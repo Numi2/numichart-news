@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T19:31:47.345379+00:00",
+ "generated": "2026-11-28T19:38:24.056111+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -424,6 +424,36 @@
    "domain": "biztoc.com",
    "published": "2026-11-28T19:08:20+00:00",
    "tickers": []
+  },
+  {
+   "id": "e7b8940bf2b2",
+   "title": "1stdibs: 3 Key Takeaways for Long-Term Investors",
+   "link": "https://www.nasdaq.com/articles/1stdibs-3-key-takeaways-long-term-investors",
+   "summary": "Key PointsBradford Shellhammer will become chief executive officer on Jan. 1, 2027.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-11-28T19:08:12+00:00",
+   "tickers": []
+  },
+  {
+   "id": "147374b2b0d3",
+   "title": "XPO: 3 Key Takeaways for Long-Term Investors",
+   "link": "https://www.nasdaq.com/articles/xpo-3-key-takeaways-long-term-investors",
+   "summary": "Key PointsXPO increased third-quarter revenue by 12% to $2.4 billion.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-11-28T19:08:09+00:00",
+   "tickers": [
+    "XPO"
+   ]
   },
   {
    "id": "d6c293513dd9",
@@ -8825,40 +8855,6 @@
    "domain": "biztoc.com",
    "published": "2026-11-28T10:20:10+00:00",
    "tickers": []
-  },
-  {
-   "id": "ca9a4c17cb71",
-   "title": "Michael Dell Races to Deliver a $132 Billion A.I. Server Backlog",
-   "link": "https://biztoc.com/x/5a96967828cc9e15?ref=rss",
-   "summary": "Michael Dell wants to see a specialist cloud provider’s customer contracts before his company agrees to supply the A.I. servers. “And if they don’t have one of those contracts, uninterested,” the Dell Technologies CEO told investors in September. His company ended October with $132.3 billion in…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-11-28T10:20:06+00:00",
-   "tickers": [
-    "DELL"
-   ]
-  },
-  {
-   "id": "32bd8db11101",
-   "title": "We worked at the White House, and we’ve seen these cyber crises before",
-   "link": "https://biztoc.com/x/cac9dd9ad110cc58?ref=rss",
-   "summary": "When flights grounded, banking operations froze, and email went dark, the first question was “Who did it?” Senior officials told Congress they had found no evidence of a coordinated cyberattack. Microsoft traced its failure to a software defect that had gone unnoticed for months; JPMorgan Chase,…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-11-28T10:19:57+00:00",
-   "tickers": [
-    "JPM",
-    "MSFT",
-    "JIRE"
-   ]
   }
  ],
  "ticker_names": {
@@ -8907,7 +8903,6 @@
   "COST": "Costco Wholesale",
   "ENSG": "The Ensign Group",
   "GTLS": "Chart Industries",
-  "JPM": "JPMorgan Chase &",
   "GE": "General Electric",
   "AGNC": "AGNC Investment",
   "ARES": "Ares Management",
