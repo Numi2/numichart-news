@@ -1,8 +1,56 @@
 {
- "generated": "2026-11-29T12:22:13.309685+00:00",
+ "generated": "2026-11-29T12:31:47.928902+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "5f3f1e55cc28",
+   "title": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
+   "link": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
+   "summary": "A good quarter from Adobe and Salesforce could show investors that the tech sector is about more than just artificial intelligence, analyst says.",
+   "article_text": "",
+   "source": "MarketWatch",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "marketwatch.com",
+   "published": "2026-11-29T12:26:00+00:00",
+   "tickers": [
+    "CRM",
+    "ADBE"
+   ]
+  },
+  {
+   "id": "134624f300ea",
+   "title": "The AI trade is faltering. Analysts like these stocks that don't depend on the technology",
+   "link": "https://www.cnbc.com/2026/11/29/ai-trade-defensive-stocks-analyst-picks.html",
+   "summary": "Non-AI stocks like Dollar General, General Dynamics and Aon could serve as places to hide out as the emerging tech trade struggles, per Wall Street analysts.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "cnbc.com",
+   "published": "2026-11-29T12:22:40+00:00",
+   "tickers": [
+    "GD",
+    "DG"
+   ]
+  },
+  {
+   "id": "876425ff4018",
+   "title": "A Japanese airline made an offer so good people flew 12 times a day, hogging critical routes",
+   "link": "https://biztoc.com/x/655541e013169884?ref=rss",
+   "summary": "Japan's Okinawa Islands are known for their white sandy beaches, colorful coral reefs and lush subtropical forests that, along with a distinct Ryukyuan heritage, entice travelers to the region. Yet, back in February, some travelers were flying up to 12 times a day around the islands without…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-11-29T12:20:17+00:00",
+   "tickers": []
+  },
   {
    "id": "5a6c2fe9a52e",
    "title": "The Blue Goo Causing Flight School Planes to Lose Power in Midair",
@@ -8704,48 +8752,6 @@
    "domain": "biztoc.com",
    "published": "2026-11-28T22:26:42+00:00",
    "tickers": []
-  },
-  {
-   "id": "c26f0dd98b05",
-   "title": "Trader Joe's opening new San Diego location next week. Here's where",
-   "link": "https://biztoc.com/x/4867494ccb1356fa?ref=rss",
-   "summary": "Starting next week, Clairemont residents will no longer have to leave their neighborhood for their Trader Joe's favorites. After months of anticipation, local Trader Joe's shoppers will be excited to know San Diego's Clairemont neighborhood is getting their first location of the popular chain…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-11-28T22:26:38+00:00",
-   "tickers": []
-  },
-  {
-   "id": "8b3a65e78250",
-   "title": "Why China’s AI bench is harder to beat than any single lab",
-   "link": "https://biztoc.com/x/52e7efa4c88132b5?ref=rss",
-   "summary": "Most debates about AI capabilities focus on whether American companies are still ahead of their Chinese competitors and how long it might take China to catch up. Much of the running commentary is about whether that gap should be measured in weeks or months. Less discussed are the differences…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-11-28T22:25:04+00:00",
-   "tickers": []
-  },
-  {
-   "id": "c02c3f87e218",
-   "title": "‘We have no money.’ Iran’s president admits U.S. economic warfare is far more difficult than destruction caused by missiles",
-   "link": "https://biztoc.com/x/1b931077b15ef01c?ref=rss",
-   "summary": "The U.S. naval blockade against Iran has been in place for 137 consecutive days, and Tehran said it’s been worse than major combat operations. During the blockade, Iran hasn’t been able to export oil, depriving the regime of its top source of revenue and foreign currency. Imports have also been…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-11-28T22:25:03+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8787,6 +8793,7 @@
   "VERA": "Vera Therapeutics",
   "AR": "Antero Resources",
   "COST": "Costco Wholesale",
+  "GD": "General Dynamics",
   "JPM": "JPMorgan Chase &",
   "BAC": "Bank of America",
   "COIN": "Coinbase Global",
