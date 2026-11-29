@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T22:19:15.250846+00:00",
+ "generated": "2026-11-29T22:25:37.700503+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -29,20 +29,6 @@
    "sentiment": "neutral",
    "domain": "cnbc.com",
    "published": "2026-11-29T22:13:37+00:00",
-   "tickers": []
-  },
-  {
-   "id": "55d5be58ad1f",
-   "title": "Soybeans Rallying on Short Friday Session",
-   "link": "https://www.nasdaq.com/articles/soybeans-rallying-short-friday-session",
-   "summary": "Soybeans shot higher on the hard 8:30 am CST open, with contracts 25 to 27 cents higher at Friday’s midday. The market will close at 12:05 pm CST. The cmdtyView national average Cash Bean price is up 28 1/4 cents at $11.16 3/4. Soymeal futures are rallying $9.30 to $9.80,...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-11-29T22:13:26+00:00",
    "tickers": []
   },
   {
@@ -223,6 +209,20 @@
    "sentiment": "positive",
    "domain": "biztoc.com",
    "published": "2026-11-29T22:09:05+00:00",
+   "tickers": []
+  },
+  {
+   "id": "bd2b6aa9b260",
+   "title": "BOJ likely to raise rates in December, may reach 2.25% next year, Maeda says",
+   "link": "https://www.investing.com/news/economy-news/boj-likely-to-raise-rates-in-december-may-reach-225-next-year-maeda-says-5054733",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2026-11-29T22:06:18+00:00",
    "tickers": []
   },
   {
@@ -1090,6 +1090,22 @@
    "domain": "nasdaq.com",
    "published": "2026-11-29T21:18:14+00:00",
    "tickers": []
+  },
+  {
+   "id": "a80fdee73623",
+   "title": "Microchip Announces Intention to Separate Its Data Center Solutions Business Unit (DCS) into a Standalone Business, and Raises Revenue Guidance for December 2026 Quarter",
+   "link": "https://www.globenewswire.com/news-release/2026/11/29/3411593/0/en/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter.html",
+   "summary": "CHANDLER, Ariz., Nov. 29, 2026 (GLOBE NEWSWIRE) -- (NASDAQ: MCHP) - Microchip Technology Incorporated, a leading provider of smart, connected, and secure embedded control solutions, today announced its intention to separate its Data Center Solutions Business Unit (DCS) into a standalone business. This action is designed to provide DCS with the autonomy and flexibility it needs to more fully accelerate its growth and more effectively compete in the fast-growing data center markets that it serves.",
+   "article_text": "",
+   "source": "GlobeNewswire",
+   "category": "press",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "globenewswire.com",
+   "published": "2026-11-29T21:15:00+00:00",
+   "tickers": [
+    "MCHP"
+   ]
   },
   {
    "id": "94698381bc00",
@@ -8845,22 +8861,6 @@
    "domain": "biztoc.com",
    "published": "2026-11-29T13:48:45+00:00",
    "tickers": []
-  },
-  {
-   "id": "9f509f8ee536",
-   "title": "I’ve joined the Muse mafia: but Meta’s new AI assistant is basically a protection racket | Emily Bell",
-   "link": "https://biztoc.com/x/1d9f0c21d7819272?ref=rss",
-   "summary": "The application clearly has good uses, but in truth it is being sold to protect us from the world AI itself created I am not using AI to write this article. But without AI this article would not have been written. My AI agent, Muse, sent me an alert that the Guardian opinion desk had been in touch…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-11-29T13:48:43+00:00",
-   "tickers": [
-    "META"
-   ]
   }
  ],
  "ticker_names": {
@@ -8890,6 +8890,7 @@
   "VZ": "Verizon Communications",
   "PLTR": "Palantir Technologies",
   "CRWD": "CrowdStrike Holdings",
+  "MCHP": "Microchip Technology",
   "VOO": "Vanguard S&P 500 ETF",
   "LULU": "lululemon athletica",
   "ZM": "Zoom Communications",
