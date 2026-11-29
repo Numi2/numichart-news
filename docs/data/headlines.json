@@ -1,8 +1,25 @@
 {
- "generated": "2026-11-29T11:24:59.763527+00:00",
+ "generated": "2026-11-29T11:31:35.585690+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "2279b4929feb",
+   "title": "Newmont: Financial Improvement Continues, As Management's Upside Strategy Is Increasingly Credible",
+   "link": "https://seekingalpha.com/article/4972832-newmont-stock-financial-improvement-continues-as-managements-upside-strategy-iincreasingly-credible?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-11-29T11:26:14+00:00",
+   "tickers": [
+    "MSTR",
+    "NEM"
+   ]
+  },
   {
    "id": "45be3cf30ca5",
    "title": "Bending Spoons CEO told us what he borrows from Warren Buffett's playbook — and what he leaves behind",
@@ -179,6 +196,20 @@
    "sentiment": "neutral",
    "domain": "seekingalpha.com",
    "published": "2026-11-29T11:10:50+00:00",
+   "tickers": []
+  },
+  {
+   "id": "f8e8e7a32b7b",
+   "title": "Tecnoglass soared 65% after InvestingPro’s fair value signal",
+   "link": "https://www.investing.com/news/investment-ideas/tecnoglass-soared-65-after-investingpros-fair-value-signal-93CH-5054501",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-11-29T11:10:33+00:00",
    "tickers": []
   },
   {
@@ -8723,34 +8754,6 @@
    "domain": "nasdaq.com",
    "published": "2026-11-28T20:53:22+00:00",
    "tickers": []
-  },
-  {
-   "id": "2205f1d3cd8a",
-   "title": "Mid-America: 3 Key Takeaways for Long-Term Investors",
-   "link": "https://www.nasdaq.com/articles/mid-america-3-key-takeaways-long-term-investors",
-   "summary": "Key PointsYear-to-date apartment absorption exceeded new supply deliveries across core markets.",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-11-28T20:53:18+00:00",
-   "tickers": []
-  },
-  {
-   "id": "bb03b3c0a447",
-   "title": "5.0 earthquake shatters windows and breaks glass at LAX",
-   "link": "https://biztoc.com/x/f3c5c58e14dddeba?ref=rss",
-   "summary": "There are no reports of any injuries from the 5.0-magnitude earthquake that shook Los Angeles on Saturday, but damage has ...",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-11-28T20:50:59+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8843,6 +8846,7 @@
   "SQ": "Cash App",
   "MDB": "MongoDB",
   "MRK": "Merck &",
+  "NEM": "Newmont",
   "SCI": "Service",
   "NFLX": "Netflix",
   "CAMT": "Camtek",
