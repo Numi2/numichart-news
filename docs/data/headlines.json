@@ -1,8 +1,25 @@
 {
- "generated": "2026-11-30T20:38:21.593946+00:00",
+ "generated": "2026-11-30T20:44:17.371994+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "7a15addfe2e6",
+   "title": "Nasdaq rises as Tesla and Anthropic help build on last week’s tech comeback: Live updates",
+   "link": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
+   "summary": "Monday's trading action saw technology names continue to gain some ground following a strong week for investors.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "positive",
+   "domain": "cnbc.com",
+   "published": "2026-11-30T20:43:13+00:00",
+   "tickers": [
+    "NDAQ",
+    "TSLA"
+   ]
+  },
   {
    "id": "dba3e1747731",
    "title": "Eni to build world’s largest floating LNG project in race to diversify supplies",
@@ -18,6 +35,20 @@
    "tickers": [
     "LNG"
    ]
+  },
+  {
+   "id": "600bbdd7b18a",
+   "title": "American Airlines had its busiest operational day since 2019 on Sunday",
+   "link": "https://seekingalpha.com/news/4677505-american-airlines-had-it-busiest-operational-day-since-2019-on-sunday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-11-30T20:36:59+00:00",
+   "tickers": []
   },
   {
    "id": "b1e19e18cb40",
@@ -47,23 +78,6 @@
    "published": "2026-11-30T20:32:59+00:00",
    "tickers": [
     "UNG"
-   ]
-  },
-  {
-   "id": "7a15addfe2e6",
-   "title": "Nasdaq rises as Tesla and Anthropic help build on last week’s tech comeback: Live updates",
-   "link": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
-   "summary": "Monday's trading action saw technology names continue to gain some ground following a strong week for investors.",
-   "article_text": "",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "positive",
-   "domain": "cnbc.com",
-   "published": "2026-11-30T20:31:48+00:00",
-   "tickers": [
-    "NDAQ",
-    "TSLA"
    ]
   },
   {
@@ -174,9 +188,9 @@
    "link": "https://www.investing.com/news/stock-market-news/exclusiveanthropic-plans-announcement-around-the-security-of-postquantum-encryption-sources-say-5056376",
    "summary": "",
    "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
    "sentiment": "neutral",
    "domain": "investing.com",
    "published": "2026-11-30T20:30:32+00:00",
@@ -202,9 +216,9 @@
    "link": "https://www.investing.com/news/stock-market-news/exclusiveoverwhelmed-cyber-firms-turn-away-hack-victims-as-aipowered-attacks-surge-5055355",
    "summary": "",
    "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
    "sentiment": "positive",
    "domain": "investing.com",
    "published": "2026-11-30T20:30:21+00:00",
@@ -244,9 +258,9 @@
    "link": "https://www.investing.com/news/stock-market-news/brazil-stocks-higher-at-close-of-trade-bovespa-up-093-5056672",
    "summary": "",
    "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
    "sentiment": "neutral",
    "domain": "investing.com",
    "published": "2026-11-30T20:30:04+00:00",
@@ -683,9 +697,9 @@
    "link": "https://www.investing.com/news/stock-market-news/two-pairs-trades-to-watch-memory-vs-ai-and-two-banks-at-the-same-pe-93CH-5056670",
    "summary": "",
    "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
    "sentiment": "neutral",
    "domain": "investing.com",
    "published": "2026-11-30T20:26:25+00:00",
@@ -774,9 +788,9 @@
    "link": "https://www.investing.com/news/stock-market-news/key-economic-data-to-watch-the-week-of-nov-30dec-4-2026-93CH-5056669",
    "summary": "",
    "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
    "sentiment": "neutral",
    "domain": "investing.com",
    "published": "2026-11-30T20:21:18+00:00",
@@ -795,6 +809,37 @@
    "domain": "nytimes.com",
    "published": "2026-11-30T20:19:38+00:00",
    "tickers": []
+  },
+  {
+   "id": "ebe39158c26c",
+   "title": "Canadian tech stocks: outlook and top picks amid market volatility",
+   "link": "https://www.investing.com/news/stock-market-news/canadian-tech-stocks-outlook-and-top-picks-amid-market-volatility-93CH-5056663",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "guidance",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2026-11-30T20:19:38+00:00",
+   "tickers": []
+  },
+  {
+   "id": "4fd7956491af",
+   "title": "Tesla–SpaceX merger premium scenarios: what Tesla holders could gain",
+   "link": "https://www.investing.com/news/stock-market-news/teslaspacex-merger-premium-scenarios-what-tesla-holders-could-gain-93CH-5056661",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "ma",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2026-11-30T20:18:48+00:00",
+   "tickers": [
+    "SPCX",
+    "TSLA"
+   ]
   },
   {
    "id": "37662252c6a7",
@@ -1330,6 +1375,20 @@
    "tickers": []
   },
   {
+   "id": "98b4b879ab4c",
+   "title": "Take-Two Interactive and gaming stocks outlook amid GTA VI",
+   "link": "https://www.investing.com/news/stock-market-news/taketwo-interactive-and-gaming-stocks-outlook-amid-gta-vi-93CH-5056652",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "guidance",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-11-30T20:11:30+00:00",
+   "tickers": []
+  },
+  {
    "id": "0817ae933ae8",
    "title": "Paymentus Holdings, Inc. (PAY) Presents at 30th Annual UBS Global Technology and AI Conference Transcript",
    "link": "https://seekingalpha.com/article/4973209-paymentus-holdings-inc-pay-presents-at-30th-annual-ubs-global-technology-and-ai-conference?source=feed_all_articles",
@@ -1437,6 +1496,20 @@
    "sentiment": "positive",
    "domain": "nasdaq.com",
    "published": "2026-11-30T20:11:04+00:00",
+   "tickers": []
+  },
+  {
+   "id": "07298cade2db",
+   "title": "Tech rally into 2027 thesis: what works and what doesn’t",
+   "link": "https://www.investing.com/news/stock-market-news/tech-rally-into-2027-thesis-what-works-and-what-doesnt-93CH-5056650",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2026-11-30T20:10:12+00:00",
    "tickers": []
   },
   {
@@ -8867,78 +8940,6 @@
    "tickers": [
     "COST"
    ]
-  },
-  {
-   "id": "81a6eb134835",
-   "title": "LVMH Names New CEO for Louis Vuitton Amid Fashion Sales Slump",
-   "link": "https://biztoc.com/x/094c3ead9b84389b?ref=rss",
-   "summary": "Damien Bertrand will be promoted to chief executive officer of Louis Vuitton from deputy CEO, effective at the beginning of next year.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-11-30T17:54:48+00:00",
-   "tickers": []
-  },
-  {
-   "id": "47b912b5b54c",
-   "title": "The 'Buy the Dip' Strategy Doesn't Mean Buy Everything",
-   "link": "https://biztoc.com/x/7763f09b1ec866a2?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-11-30T17:54:45+00:00",
-   "tickers": [
-    "MSTR"
-   ]
-  },
-  {
-   "id": "47fac3c5ae7f",
-   "title": "Wise: A Compounder With Long Runway And Moat Selling At Good Price.",
-   "link": "https://seekingalpha.com/article/4973169-wise-a-compounder-with-long-runway-and-moat-selling-at-good-price?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-11-30T17:54:19+00:00",
-   "tickers": []
-  },
-  {
-   "id": "41361f2a84dc",
-   "title": "eMazzanti Technologies Launches The Executive Edge Masterclass Series for Business Leaders",
-   "link": "https://www.prnewswire.com/news-releases/emazzanti-technologies-launches-the-executive-edge-masterclass-series-for-business-leaders-302952216.html",
-   "summary": "New executive education series debuts with leadership advisor Brian Gorman exploring the decisions leaders face when AI succeeds HOBOKEN, N.J., Nov. 30, 2026 /PRNewswire/ -- eMazzanti Technologies, a leading provider of business technology and cybersecurity services, today announced the...",
-   "article_text": "",
-   "source": "PR Newswire All",
-   "category": "press",
-   "type": "press",
-   "sentiment": "positive",
-   "domain": "prnewswire.com",
-   "published": "2026-11-30T17:54:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "391fff45e5f0",
-   "title": "DHF Vs. DHY: DHF Remains The Better High-Yield Option",
-   "link": "https://seekingalpha.com/article/4973168-dhf-vs-dhy-dhf-remains-the-better-high-yield-option?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-11-30T17:53:24+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
