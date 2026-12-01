@@ -1,8 +1,50 @@
 {
- "generated": "2026-12-01T02:53:10.078211+00:00",
+ "generated": "2026-12-01T03:00:28.032707+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "02f4f6c479c6",
+   "title": "China restricts exports of humanoid robots — and underlying tech",
+   "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+   "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "cnbc.com",
+   "published": "2026-12-01T02:56:04+00:00",
+   "tickers": []
+  },
+  {
+   "id": "5ddd95c23341",
+   "title": "Earnings call transcript: Cango posts Q3 2026 revenue drop as AI starts monetizing",
+   "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-cango-posts-q3-2026-revenue-drop-as-ai-starts-monetizing-93CH-5057317",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "earnings",
+   "sentiment": "negative",
+   "domain": "investing.com",
+   "published": "2026-12-01T02:49:16+00:00",
+   "tickers": []
+  },
+  {
+   "id": "e3502b32b1e4",
+   "title": "FAA says Airbus A220 jets cannot take off in freezing fog",
+   "link": "https://www.investing.com/news/stock-market-news/faa-says-airbus-a220s-cannot-take-off-in-freezing-fog-5057030",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-01T02:48:43+00:00",
+   "tickers": []
+  },
   {
    "id": "c794b1c9d3f8",
    "title": "AI encryption scare ebbs, but new security fears emerge",
@@ -30,6 +72,22 @@
    "domain": "biztoc.com",
    "published": "2026-12-01T02:46:19+00:00",
    "tickers": []
+  },
+  {
+   "id": "c937f07c068e",
+   "title": "Medline executive William Abrams sells $5 million in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/medline-executive-william-abrams-sells-5-million-in-stock-93CH-5057316",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-01T02:46:15+00:00",
+   "tickers": [
+    "MDLN"
+   ]
   },
   {
    "id": "76281f7d5922",
@@ -197,62 +255,6 @@
    "tickers": []
   },
   {
-   "id": "66e5344f1c82",
-   "title": "Corn Corrects Back Lower on Monday as Exports Slip",
-   "link": "https://www.nasdaq.com/articles/corn-corrects-back-lower-monday-exports-slip",
-   "summary": "Corn bears woke up from their post-Thanksgiving nap on Monday, with contracts down 4 ½ to 6 ¼ cents across most months. There were 315 delivery notices against December on first notice day. The CmdtyView national average Cash Corn price was down 1 1/4 cents at $4.17 1/2. The final...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-01T02:45:05+00:00",
-   "tickers": []
-  },
-  {
-   "id": "619598af004e",
-   "title": "Soybeans Fades Lower on Monday, Despite Export Business",
-   "link": "https://www.nasdaq.com/articles/soybeans-fades-lower-monday-despite-export-business",
-   "summary": "Soybeans posted 3 to 5 ½ cent lower trade at Monday’s close. The cmdtyView national average Cash Bean price was down 5 1/2 cents at $12.04 3/4. Soymeal futures were up 90 cents to $1.70 lower in the front months, with Soy Oil futures down 41 to 62 points at...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-01T02:45:05+00:00",
-   "tickers": []
-  },
-  {
-   "id": "2ee09100e07b",
-   "title": "Cotton Closes Monday with Gains",
-   "link": "https://www.nasdaq.com/articles/cotton-closes-monday-gains-0",
-   "summary": "Cotton futures shrugged off overnight weakness to close with Monday gains of 35 to 89 points Crude oil was down 57 cents per barrel on the session to $82.51, with the US dollar index $0.401 higher on the day. The US cotton crop was pegged at 88% harvested as of...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-01T02:45:05+00:00",
-   "tickers": []
-  },
-  {
-   "id": "37662252c6a7",
-   "title": "Wheat Retreating on Monday with Weaker Exports",
-   "link": "https://www.nasdaq.com/articles/wheat-retreating-monday-weaker-exports",
-   "summary": "The wheat complex started to fade following the weekly Export Inspections report, with midday losses. Chicago SRW futures are down 1 to 2 cents, with front months December down 7 ¼. There were 523 delivery notices issued on first notice day. KC wheat futures are down 6 to 8 cents...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-01T02:45:05+00:00",
-   "tickers": []
-  },
-  {
    "id": "e27c8ef74728",
    "title": "Hogs Come Out of the Holiday Trade with a Rally",
    "link": "https://www.nasdaq.com/articles/hogs-come-out-holiday-trade-rally",
@@ -266,36 +268,6 @@
    "published": "2026-12-01T02:45:05+00:00",
    "tickers": [
     "CME"
-   ]
-  },
-  {
-   "id": "7099fa76da8b",
-   "title": "Corn Facing a Monday Correction",
-   "link": "https://www.nasdaq.com/articles/corn-facing-monday-correction",
-   "summary": "Corn bears are back from the Thanksgiving holiday, with futures down 4 to 6 cents across the front months on Monday. There were 315 delivery notices against December on first notice day. The CmdtyView national average Cash Corn price was is down 4 1/4 cents at $4.14 3/4. Weekly FGIS...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-01T02:45:04+00:00",
-   "tickers": []
-  },
-  {
-   "id": "484989a0a910",
-   "title": "Sugar Prices Pressured by the Outlook for Higher Brazil Sugar Production",
-   "link": "https://www.nasdaq.com/articles/sugar-prices-pressured-outlook-higher-brazil-sugar-production",
-   "summary": "March NY world sugar #11 (SBH27 ) is down -0.03 (-0.16%) today, and March London ICE white sugar #5 (SWH27 ) is down -0.10 (-0.02%). Sugar prices are under pressure today amid the outlook for higher sugar production in Brazil. The Brazilian sugarcane growers’ group ORPLANA today projected 2027/28 Brazil...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "guidance",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-01T02:45:04+00:00",
-   "tickers": [
-    "ICE"
    ]
   },
   {
@@ -355,6 +327,48 @@
    "sentiment": "neutral",
    "domain": "cnbc.com",
    "published": "2026-12-01T02:39:40+00:00",
+   "tickers": []
+  },
+  {
+   "id": "8c955ffb5ba2",
+   "title": "NOW OR NEVER: InvestingPro under $1.75 a week (60% off)",
+   "link": "https://www.investing.com/news/stock-market-news/now-or-never-investingpro-under-175-a-week-60-off-5057306",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-01T02:38:04+00:00",
+   "tickers": []
+  },
+  {
+   "id": "6018e7bd5ae0",
+   "title": "Canada detects AI-enabled cyber intrusion, may take public websites offline",
+   "link": "https://www.investing.com/news/economy-news/canada-detects-aienabled-cyber-intrusion-may-take-public-websites-offline-5057294",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-01T02:37:13+00:00",
+   "tickers": []
+  },
+  {
+   "id": "d4f2802a74cf",
+   "title": "Australian housing market suffers its worst downturn in four decades",
+   "link": "https://www.investing.com/news/economy-news/australian-housing-market-suffers-its-worst-downturn-in-four-decades-5055702",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-01T02:37:00+00:00",
    "tickers": []
   },
   {
@@ -632,20 +646,6 @@
    "tickers": []
   },
   {
-   "id": "6018e7bd5ae0",
-   "title": "Canada detects AI-enabled cyber intrusion, may take public websites offline",
-   "link": "https://www.investing.com/news/economy-news/canada-detects-aienabled-cyber-intrusion-may-take-public-websites-offline-5057294",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-01T02:24:40+00:00",
-   "tickers": []
-  },
-  {
    "id": "eba31792392f",
    "title": "Applied Materials: The Growth Peak Is Priced In - The Sales Peak Isn't Coming Yet",
    "link": "https://seekingalpha.com/article/4973301-applied-materials-the-growth-peak-is-priced-in-the-sales-peak-isnt-coming-yet?source=feed_all_articles",
@@ -687,6 +687,62 @@
    "sentiment": "positive",
    "domain": "investing.com",
    "published": "2026-12-01T02:21:34+00:00",
+   "tickers": []
+  },
+  {
+   "id": "2ee09100e07b",
+   "title": "Cotton Closes Monday with Gains",
+   "link": "https://www.nasdaq.com/articles/cotton-closes-monday-gains-0",
+   "summary": "Cotton futures shrugged off overnight weakness to close with Monday gains of 35 to 89 points Crude oil was down 57 cents per barrel on the session to $82.51, with the US dollar index $0.401 higher on the day. The US cotton crop was pegged at 88% harvested as of...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-01T02:21:08+00:00",
+   "tickers": []
+  },
+  {
+   "id": "66e5344f1c82",
+   "title": "Corn Corrects Back Lower on Monday as Exports Slip",
+   "link": "https://www.nasdaq.com/articles/corn-corrects-back-lower-monday-exports-slip",
+   "summary": "Corn bears woke up from their post-Thanksgiving nap on Monday, with contracts down 4 ½ to 6 ¼ cents across most months. There were 315 delivery notices against December on first notice day. The CmdtyView national average Cash Corn price was down 1 1/4 cents at $4.17 1/2. The final...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-01T02:21:07+00:00",
+   "tickers": []
+  },
+  {
+   "id": "619598af004e",
+   "title": "Soybeans Fades Lower on Monday, Despite Export Business",
+   "link": "https://www.nasdaq.com/articles/soybeans-fades-lower-monday-despite-export-business",
+   "summary": "Soybeans posted 3 to 5 ½ cent lower trade at Monday’s close. The cmdtyView national average Cash Bean price was down 5 1/2 cents at $12.04 3/4. Soymeal futures were up 90 cents to $1.70 lower in the front months, with Soy Oil futures down 41 to 62 points at...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-01T02:21:07+00:00",
+   "tickers": []
+  },
+  {
+   "id": "37662252c6a7",
+   "title": "Wheat Retreating on Monday with Weaker Exports",
+   "link": "https://www.nasdaq.com/articles/wheat-retreating-monday-weaker-exports",
+   "summary": "The wheat complex started to fade following the weekly Export Inspections report, with midday losses. Chicago SRW futures are down 1 to 2 cents, with front months December down 7 ¼. There were 523 delivery notices issued on first notice day. KC wheat futures are down 6 to 8 cents...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-01T02:21:07+00:00",
    "tickers": []
   },
   {
@@ -836,6 +892,36 @@
    "domain": "biztoc.com",
    "published": "2026-12-01T02:15:56+00:00",
    "tickers": []
+  },
+  {
+   "id": "7099fa76da8b",
+   "title": "Corn Facing a Monday Correction",
+   "link": "https://www.nasdaq.com/articles/corn-facing-monday-correction",
+   "summary": "Corn bears are back from the Thanksgiving holiday, with futures down 4 to 6 cents across the front months on Monday. There were 315 delivery notices against December on first notice day. The CmdtyView national average Cash Corn price was is down 4 1/4 cents at $4.14 3/4. Weekly FGIS...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-01T02:15:54+00:00",
+   "tickers": []
+  },
+  {
+   "id": "484989a0a910",
+   "title": "Sugar Prices Pressured by the Outlook for Higher Brazil Sugar Production",
+   "link": "https://www.nasdaq.com/articles/sugar-prices-pressured-outlook-higher-brazil-sugar-production",
+   "summary": "March NY world sugar #11 (SBH27 ) is down -0.03 (-0.16%) today, and March London ICE white sugar #5 (SWH27 ) is down -0.10 (-0.02%). Sugar prices are under pressure today amid the outlook for higher sugar production in Brazil. The Brazilian sugarcane growers’ group ORPLANA today projected 2027/28 Brazil...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "guidance",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-01T02:15:54+00:00",
+   "tickers": [
+    "ICE"
+   ]
   },
   {
    "id": "e7f797e99720",
@@ -2267,20 +2353,6 @@
    "sentiment": "neutral",
    "domain": "investing.com",
    "published": "2026-12-01T01:24:35+00:00",
-   "tickers": []
-  },
-  {
-   "id": "d4f2802a74cf",
-   "title": "Australian housing market suffers its worst downturn in four decades",
-   "link": "https://www.investing.com/news/economy-news/australian-housing-market-suffers-its-worst-downturn-in-four-decades-5055702",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-01T01:24:18+00:00",
    "tickers": []
   },
   {
@@ -8727,76 +8799,6 @@
    "domain": "nasdaq.com",
    "published": "2026-11-30T22:31:02+00:00",
    "tickers": []
-  },
-  {
-   "id": "4d3a3a400958",
-   "title": "EverQuote CFO sells $556,200 in company shares",
-   "link": "https://www.investing.com/news/insider-trading-news/everquote-cfo-sells-556200-in-company-shares-93CH-5057039",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-11-30T22:30:56+00:00",
-   "tickers": []
-  },
-  {
-   "id": "70e9a5d57de8",
-   "title": "PesoRama reports Q3 results",
-   "link": "https://seekingalpha.com/news/4677565-pesorama-reports-q3-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha M&A",
-   "category": "ma",
-   "type": "earnings",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-11-30T22:30:56+00:00",
-   "tickers": []
-  },
-  {
-   "id": "c4af440db73b",
-   "title": "EverQuote chief accounting officer sells $36,337 in company stock",
-   "link": "https://www.investing.com/news/insider-trading-news/everquote-chief-accounting-officer-sells-36337-in-company-stock-93CH-5057036",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-11-30T22:30:49+00:00",
-   "tickers": []
-  },
-  {
-   "id": "b6a9a46773e6",
-   "title": "EverQuote chief technology officer sells $29,991 in stock",
-   "link": "https://www.investing.com/news/insider-trading-news/everquote-chief-technology-officer-sells-29991-in-stock-93CH-5057033",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-11-30T22:30:43+00:00",
-   "tickers": []
-  },
-  {
-   "id": "3a3e01cf4f66",
-   "title": "Nvidia puts new compliance chief under CEO Huang, raising governance concerns",
-   "link": "https://www.investing.com/news/stock-market-news/nvidia-to-deploy-tracking-tools-to-curb-chip-smuggling-5056198",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-11-30T22:30:42+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8895,6 +8897,7 @@
   "GKOS": "Glaukos",
   "IVZ": "Invesco",
   "LINE": "Lineage",
+  "MDLN": "Medline",
   "MRK": "Merck &",
   "MRNA": "Moderna",
   "NTR": "Nutrien",
