@@ -1,8 +1,57 @@
 {
- "generated": "2026-12-02T23:18:18.171539+00:00",
+ "generated": "2026-12-02T23:29:38.367969+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "8ba3a9b26dde",
+   "title": "TEAMSTERS TO PROTEST AMAZON IN CHICAGO",
+   "link": "https://www.prnewswire.com/news-releases/teamsters-to-protest-amazon-in-chicago-302956033.html",
+   "summary": "Union Members Demand Recognition from Multitrillion-dollar Corporation CHICAGO, Dec. 2, 2026 /PRNewswire/ -- Amazon Teamsters will be joined by elected officials as they protest outside the company's DXH5 facility in Chicago on Thursday. DXH5, located in McKinley Park neighborhood, has...",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "press",
+   "sentiment": "neutral",
+   "domain": "prnewswire.com",
+   "published": "2026-12-02T23:24:00+00:00",
+   "tickers": [
+    "AMZN"
+   ]
+  },
+  {
+   "id": "328cb6d61584",
+   "title": "FTC files lawsuit to block Cintas $5.5B purchase of UniFirst",
+   "link": "https://seekingalpha.com/news/4678943-ftc-files-lawsuit-to-block-cintas-5_5b-purchaseofunifirst?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "legal",
+   "sentiment": "negative",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-02T23:18:40+00:00",
+   "tickers": [
+    "CTAS"
+   ]
+  },
+  {
+   "id": "d92fec750ef4",
+   "title": "Adobe vs. Arista Networks: Adobe Had Higher Revenue in 8 of 8 Quarters",
+   "link": "https://www.nasdaq.com/articles/adobe-vs-arista-networks-adobe-had-higher-revenue-8-8-quarters",
+   "summary": "Key PointsAdobe posted higher revenue than Arista Networks in all eight comparable quarters.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T23:16:47+00:00",
+   "tickers": [
+    "ANET",
+    "ADBE"
+   ]
+  },
   {
    "id": "4797fefcd97f",
    "title": "Marvell Technology, Inc. (MRVL) Presents at 30th Annual UBS Global Technology and AI Conference Transcript",
@@ -81,6 +130,76 @@
    "tickers": []
   },
   {
+   "id": "5ddae352580b",
+   "title": "Lutnick Plans to Testify on Nvidia as Trump Expresses His Support",
+   "link": "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html",
+   "summary": "Commerce Secretary Howard Lutnick is set to testify before a Senate committee under oath but behind closed doors on Dec. 17, reversing an earlier refusal.",
+   "article_text": "",
+   "source": "NYT Economy",
+   "category": "macro",
+   "type": "macro",
+   "sentiment": "neutral",
+   "domain": "nytimes.com",
+   "published": "2026-12-02T23:15:54+00:00",
+   "tickers": []
+  },
+  {
+   "id": "112120743f43",
+   "title": "List of Places With John Wayne's Name As Son Reacts After Airport Change",
+   "link": "https://biztoc.com/x/e799feb0d543811c?ref=rss",
+   "summary": "The decision to rename John Wayne Airport in California's Orange County is not the first time that the actor's name has been stripped from a building over his racist comments. On Tuesday, members of the Orange County Board of Supervisors voted 3-2 to remove the actor's moniker from the airport in…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-02T23:15:48+00:00",
+   "tickers": []
+  },
+  {
+   "id": "f0bd460fea8f",
+   "title": "3 Democrats Vote to Confirm Trump-Appointed Judge 1 Month Before Term Ends",
+   "link": "https://biztoc.com/x/77fffc71452d8ae0?ref=rss",
+   "summary": "Three Democratic senators broke ranks to join Republicans in confirming another judge appointed by President Donald Trump on Wednesday, just one month before Democrats will have control of both chambers of Congress following the 2026 midterm elections. The Senate confirmed Peter Mansfield to a…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-02T23:15:30+00:00",
+   "tickers": []
+  },
+  {
+   "id": "c7109e5d023b",
+   "title": "Fox Announces Historic Viewership for Eagles-Cowboys Thanksgiving Game",
+   "link": "https://biztoc.com/x/651b289428fcb1ec?ref=rss",
+   "summary": "Millions of Americans were glued to the TV set for Thursday's Thanksgiving Day matchup between the Philadelphia Eagles and Dallas Cowboys. In fact, this NFC East division-rival clash delivered more viewers than any regular-season NFL telecast in Fox's broadcast history. An average of 48.8 million…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-02T23:15:26+00:00",
+   "tickers": []
+  },
+  {
+   "id": "7efe6afb8922",
+   "title": "Tech Shares May Weigh On Japan Stock Market",
+   "link": "https://www.nasdaq.com/articles/tech-shares-may-weigh-japan-stock-market",
+   "summary": "(RTTNews) - The Japan stock market has climbed higher in five consecutive trading days, advancing almost 3,625 points or 6.5 percent in that span. The Nikkei 225 now sits just above the 60,630-point plateau although it may run out of steam on Thursday.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T23:15:24+00:00",
+   "tickers": []
+  },
+  {
    "id": "e8088e7271ba",
    "title": "Aura Minerals Inc. (AUGO) Analyst/Investor Day - Slideshow",
    "link": "https://seekingalpha.com/article/4974247-aura-minerals-inc-augo-analyst-investor-day-slideshow?source=feed_all_articles",
@@ -113,6 +232,67 @@
    ]
   },
   {
+   "id": "b1249feb8151",
+   "title": "Wes Moss Names Dental the No. 1 Surprise Expense in Retirement",
+   "link": "https://biztoc.com/x/4881adefd3264ee1?ref=rss",
+   "summary": "The post Wes Moss Names Dental the No. 1 Surprise Expense in Retirement appeared first on 24/7 Wall St.. Say you’re 65 and on Original Medicare, and your dentist tells you a cracked molar has to come out and be replaced with an implant. You will most likely pay that whole bill yourself. Financial…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-02T23:12:50+00:00",
+   "tickers": []
+  },
+  {
+   "id": "2d236d36d86d",
+   "title": "Return of Capital Isn’t Always Your Own Money Coming Back. SPYI Shows Why",
+   "link": "https://biztoc.com/x/8d59d888fd3c5cff?ref=rss",
+   "summary": "The post Return of Capital Isn’t Always Your Own Money Coming Back. SPYI Shows Why. appeared first on 24/7 Wall St.. When you retire, the paycheck stops. NEOS S&P 500 High Income ETF (CBOE:SPYI) has sent one every month. Its record shows a monthly ex-dividend entry from September 2022 through…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-02T23:12:35+00:00",
+   "tickers": [
+    "SPYI",
+    "CBOE"
+   ]
+  },
+  {
+   "id": "2077c822f394",
+   "title": "Warren Buffett said $31,500 home was '3rd best investment;' top 2 had nothing to do with stocks",
+   "link": "https://biztoc.com/x/576f1f89f1117dee?ref=rss",
+   "summary": "Some billionaires collect mansions. Warren Buffett collected nearly seven decades of memories under one Omaha roof. Berkshire Hathaway Chairman Emeritus Warren Buffett, who died on Dec. 1 at age 96, bought his house in 1958 for $31,500 and never traded up. He counted it among the best investments…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "positive",
+   "domain": "biztoc.com",
+   "published": "2026-12-02T23:12:01+00:00",
+   "tickers": [
+    "BRK-A"
+   ]
+  },
+  {
+   "id": "068205bb1911",
+   "title": "Cattle Close with Feeders Down the Limit, Despite Beef Strength",
+   "link": "https://biztoc.com/x/ab45ba272b541193?ref=rss",
+   "summary": "",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-02T23:11:56+00:00",
+   "tickers": []
+  },
+  {
    "id": "195884dbe499",
    "title": "Soybeans Hold onto Midweek Gains, but Fade from Early Highs",
    "link": "https://biztoc.com/x/d604bd5bc441013b?ref=rss",
@@ -124,6 +304,64 @@
    "sentiment": "positive",
    "domain": "biztoc.com",
    "published": "2026-12-02T23:11:55+00:00",
+   "tickers": []
+  },
+  {
+   "id": "c88d50b9b308",
+   "title": "Cotton Corrects Lower on Wednesday",
+   "link": "https://biztoc.com/x/ec524dc080062641?ref=rss",
+   "summary": "",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "biztoc.com",
+   "published": "2026-12-02T23:11:54+00:00",
+   "tickers": []
+  },
+  {
+   "id": "0fdf1dcb5baf",
+   "title": "Hogs Fade Back Lower on Wednesday",
+   "link": "https://biztoc.com/x/43fd098a45c6929a?ref=rss",
+   "summary": "",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "biztoc.com",
+   "published": "2026-12-02T23:11:48+00:00",
+   "tickers": []
+  },
+  {
+   "id": "0e680032ef79",
+   "title": "A $22 Billion Reason to Watch Marvell Stock Closely Here",
+   "link": "https://biztoc.com/x/9b38d04f20be49f5?ref=rss",
+   "summary": "",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-02T23:11:45+00:00",
+   "tickers": [
+    "MRVL"
+   ]
+  },
+  {
+   "id": "5b7acd735df6",
+   "title": "Wheat Falls Off Early Highs on Wednesday to Close with Modest Gains",
+   "link": "https://biztoc.com/x/5a29307d2f6b63a9?ref=rss",
+   "summary": "",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-02T23:11:41+00:00",
    "tickers": []
   },
   {
@@ -199,6 +437,20 @@
    ]
   },
   {
+   "id": "3c47cdaee0dd",
+   "title": "Jeffries blasts Capitol’s medical office for being closed during Pressley emergency",
+   "link": "https://biztoc.com/x/b274ee362b559699?ref=rss",
+   "summary": "House Minority Leader Hakeem Jeffries said it was \"completely and totally unacceptable” that Congress’ dedicated doctor's office was closed Tuesday night amid Rep. Ayanna Pressley’s medical emergency at the Capitol. “We can never have a situation again where the Office of the Attending Physician…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-02T23:11:31+00:00",
+   "tickers": []
+  },
+  {
    "id": "e0a4a5f8225e",
    "title": "China's Oil Industry Turns to Plastics, and Global Rivals Feel the Heat",
    "link": "https://biztoc.com/x/6f506d0b585a238a?ref=rss",
@@ -238,6 +490,20 @@
    "category": "aggregator",
    "type": "aggregator",
    "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-02T23:11:28+00:00",
+   "tickers": []
+  },
+  {
+   "id": "928fc62335bc",
+   "title": "Hong Kong home sales inch up, but set to slow again over rate-hike fears",
+   "link": "https://biztoc.com/x/648d196123042e87?ref=rss",
+   "summary": "Hong Kong’s home sales rose slightly in November amid a wider uptick in property deals, according to official data, but analysts say the market is likely to cool again ahead of expected interest rate increases later this month. Residential property sales in the city climbed about 4.3 per cent to…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "upgrade",
+   "sentiment": "positive",
    "domain": "biztoc.com",
    "published": "2026-12-02T23:11:28+00:00",
    "tickers": []
@@ -408,6 +674,36 @@
    "tickers": []
   },
   {
+   "id": "a94f221342eb",
+   "title": "Novo’s Ozempic® pill, the only oral GLP-1 peptide for adults with type 2 diabetes, now FDA-approved in a higher 25 mg dose",
+   "link": "https://www.globenewswire.com/news-release/2026/12/02/3414405/0/en/novo-s-ozempic-pill-the-only-oral-glp-1-peptide-for-adults-with-type-2-diabetes-now-fda-approved-in-a-higher-25-mg-dose.html",
+   "summary": "",
+   "article_text": "",
+   "source": "GlobeNewswire",
+   "category": "press",
+   "type": "fda",
+   "sentiment": "positive",
+   "domain": "globenewswire.com",
+   "published": "2026-12-02T23:08:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "b7d73eef750c",
+   "title": "Berkshire Hathaway faces its future without Buffett",
+   "link": "https://www.ft.com/content/5880068c-16af-4db9-959f-0561d4371994?syn-25a6b1a6=1",
+   "summary": "Greg Abel must chart a path forward for the $1.2tn conglomerate while preserving its distinctive investment culture",
+   "article_text": "",
+   "source": "FT Companies",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "ft.com",
+   "published": "2026-12-02T23:07:51+00:00",
+   "tickers": [
+    "BRK-A"
+   ]
+  },
+  {
    "id": "b2d4607ad62e",
    "title": "Kraft Heinz CEO defends packaged food as White House weighs ultra-processed foods definition",
    "link": "https://www.investing.com/news/stock-market-news/kraft-heinz-ceo-says-ultraprocessed-foods-definition-should-be-based-on-science-5061963",
@@ -527,6 +823,54 @@
    ]
   },
   {
+   "id": "b7b9ae46fd35",
+   "title": "SpaceX and Tesla Could Announce a Merger Soon. Here’s What I’m Doing With SpaceX's Stock.",
+   "link": "https://www.nasdaq.com/articles/spacex-and-tesla-could-announce-merger-soon-heres-what-im-doing-spacexs-stock",
+   "summary": "Key PointsA merger of SpaceX and Tesla would create a company with great long-term potential.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T23:06:01+00:00",
+   "tickers": [
+    "SPCX",
+    "TSLA"
+   ]
+  },
+  {
+   "id": "f1cc055d1c1f",
+   "title": "Stock futures slide after Dow extends gains for a seventh day: Live updates",
+   "link": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
+   "summary": "November's highly anticipated jobs report is due on Friday.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "cnbc.com",
+   "published": "2026-12-02T23:05:46+00:00",
+   "tickers": []
+  },
+  {
+   "id": "57370af82db4",
+   "title": "Exxon and Chevron hold back on capital spending despite Iran war windfall",
+   "link": "https://www.ft.com/content/73bd2124-1ac6-4db8-9c84-5ae95a10d6de?syn-25a6b1a6=1",
+   "summary": "US oil majors prioritise paying down debt and shareholder returns",
+   "article_text": "",
+   "source": "FT Companies",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "ft.com",
+   "published": "2026-12-02T23:05:45+00:00",
+   "tickers": [
+    "CVX",
+    "XOM"
+   ]
+  },
+  {
    "id": "270fdb1c0d3a",
    "title": "Millions of Trump Accounts for Children Are Unclaimed, but Are Already Collecting Money",
    "link": "https://www.nytimes.com/2026/12/01/business/trump-accounts-dell-money.html",
@@ -552,6 +896,50 @@
    "sentiment": "neutral",
    "domain": "seekingalpha.com",
    "published": "2026-12-02T23:05:29+00:00",
+   "tickers": []
+  },
+  {
+   "id": "9315a2c0cedc",
+   "title": "Crude Prices Underpinned by Global Supply Disruptions",
+   "link": "https://www.nasdaq.com/articles/crude-prices-underpinned-global-supply-disruptions",
+   "summary": "January WTI crude oil (CLF27 ) closed up +0.58 (+0.67%) on Wednesday, and January RBOB gasoline (RBF27 ) closed up +0.0386 (+1.52%). Crude oil and gasoline prices rose to 2-week highs on Wednesday and settled higher. Persistent geopolitical risk in the Middle East is underpinning crude prices. However, Wednesday’s rally...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T23:04:48+00:00",
+   "tickers": []
+  },
+  {
+   "id": "06365e9f429c",
+   "title": "Stock Market Today, Dec. 2: UiPath Slides Ahead of Earnings as Analysts Cut Price Targets",
+   "link": "https://www.nasdaq.com/articles/stock-market-today-dec-2-uipath-slides-ahead-earnings-analysts-cut-price-targets",
+   "summary": "UiPath (NYSE:PATH), an enterprise automation software and AI-powered workflow orchestration provider, closed at $11.90, down 3.02%. Analysts cut price targets, and investors are positioning ahead of Thursday's earnings report. Wall Street is awaiting updates on annual recurring r",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T23:04:48+00:00",
+   "tickers": [
+    "PATH"
+   ]
+  },
+  {
+   "id": "b6edcb8aa9db",
+   "title": "Paraguay charges ex-first lady with laundering money through summer house",
+   "link": "https://www.ft.com/content/abe76523-8a84-4652-8d5f-d68d7e0849bf?syn-25a6b1a6=1",
+   "summary": "Prosecutors widen probe to include former president Santiago Peña’s wife after bank collapse",
+   "article_text": "",
+   "source": "FT Companies",
+   "category": "stocks",
+   "type": "legal",
+   "sentiment": "negative",
+   "domain": "ft.com",
+   "published": "2026-12-02T23:04:46+00:00",
    "tickers": []
   },
   {
@@ -609,6 +997,22 @@
    "domain": "seekingalpha.com",
    "published": "2026-12-02T23:03:33+00:00",
    "tickers": []
+  },
+  {
+   "id": "d9a21830ee30",
+   "title": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
+   "link": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
+   "summary": "Buffett once said he thought the stock would gain ground upon his death because investors would start speculating about a breakup of the conglomerate.",
+   "article_text": "",
+   "source": "MarketWatch",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "positive",
+   "domain": "marketwatch.com",
+   "published": "2026-12-02T23:03:00+00:00",
+   "tickers": [
+    "BRK-A"
+   ]
   },
   {
    "id": "b28fcdab2e95",
@@ -708,6 +1112,50 @@
    "sentiment": "neutral",
    "domain": "biztoc.com",
    "published": "2026-12-02T22:59:36+00:00",
+   "tickers": []
+  },
+  {
+   "id": "39f7ff752760",
+   "title": "AmpliTech Group, Inc. Reports Voting Results from its 2026 Annual Meeting of Stockholders",
+   "link": "https://www.nasdaq.com/articles/amplitech-group-inc-reports-voting-results-its-2026-annual-meeting-stockholders",
+   "summary": "On December 1, 2026, AmpliTech Group, Inc. held its 2026 Annual Meeting of Stockholders. As of the record date of October 9, 2026, 30,127,415 shares of the Company’s Common Stock were outstanding and entitled to vote. At the meeting, 16,321,644 shares of Common Stock, repre",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T22:59:29+00:00",
+   "tickers": []
+  },
+  {
+   "id": "2d5fe441a792",
+   "title": "SPX Technologies, Inc. Announces Appointment of New Board Member",
+   "link": "https://www.nasdaq.com/articles/spx-technologies-inc-announces-appointment-new-board-member",
+   "summary": "On November 30, 2026, the Board of Directors of SPX Technologies, Inc. elected Sean D. Keohane as director of the Company effective December 1, 2026. Effective on the same date, Mr. Keohane was appointed as a member of the Board’s Compensation and Governance & Sustainab",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T22:59:29+00:00",
+   "tickers": [
+    "SPXC"
+   ]
+  },
+  {
+   "id": "69552c4aebdf",
+   "title": "C3.ai, Inc. Reports Fiscal Second Quarter 2027 Revenue of $53.2 million and Withdraws Full-Year Guidance",
+   "link": "https://www.nasdaq.com/articles/c3ai-inc-reports-fiscal-second-quarter-2027-revenue-532-million-and-withdraws-full-year",
+   "summary": "C3.ai, Inc. announced its financial results for the fiscal second quarter ended October 31, 2026, reporting total revenue of $53.2 million, which was within its guidance. Subscription revenue for the quarter was $50.7 million, representing 95% of total revenue. The company report",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T22:59:27+00:00",
    "tickers": []
   },
   {
@@ -1182,20 +1630,6 @@
    "category": "stocks",
    "type": "upgrade",
    "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-02T22:49:03+00:00",
-   "tickers": []
-  },
-  {
-   "id": "9315a2c0cedc",
-   "title": "Crude Prices Underpinned by Global Supply Disruptions",
-   "link": "https://www.nasdaq.com/articles/crude-prices-underpinned-global-supply-disruptions",
-   "summary": "January WTI crude oil (CLF27 ) closed up +0.58 (+0.67%) on Wednesday, and January RBOB gasoline (RBF27 ) closed up +0.0386 (+1.52%). Crude oil and gasoline prices rose to 2-week highs on Wednesday and settled higher. Persistent geopolitical risk in the Middle East is underpinning crude prices. However, Wednesday’s rally...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
    "domain": "nasdaq.com",
    "published": "2026-12-02T22:49:03+00:00",
    "tickers": []
@@ -3197,6 +3631,22 @@
    ]
   },
   {
+   "id": "19cbff830cdd",
+   "title": "Trump administration blames contractor L3Harris for huge air traffic outage",
+   "link": "https://www.ft.com/content/b3160ce2-0bed-44ce-b866-301d86f12a87?syn-25a6b1a6=1",
+   "summary": "Transportation secretary excoriated by lawmakers for failing to properly manage modernisation work while seeking extra funding",
+   "article_text": "",
+   "source": "FT Companies",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "ft.com",
+   "published": "2026-12-02T22:19:50+00:00",
+   "tickers": [
+    "LHX"
+   ]
+  },
+  {
    "id": "1b49d4e612b6",
    "title": "Google Fixes IOS Authenticator Bug, Updates Translate Icon",
    "link": "https://www.nasdaq.com/articles/google-fixes-ios-authenticator-bug-updates-translate-icon",
@@ -4029,7 +4479,7 @@
    "title": "Stocks making the biggest moves Wednesday: Salesforce, Five Below, American Eagle, Netskope & more",
    "link": "https://www.cnbc.com/2026/12/02/stocks-moving-the-most-today-live-updates.html",
    "summary": "Follow along as CNBC highlights the biggest stock moves of the day.",
-   "article_text": "Stocks moving the most today: Live updates Skip Navigation Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu A Five Below store in Denver, Colorado, US, on Wednesday, Aug. 26, 2026. Chet Strange | Bloomberg | Getty Images In extended trading Wednesday, Salesforce dropped on a disappointing forecast for the fourth quarter. Elsewhere, Five Below shares jumped after the discount retailer shared full-year revenue guidance that topped analysts' expectations. Projections for same-store sales also beat the Street's forecast. Follow along as CNBC highlights the biggest stock moves of the day. 1 Hour Ago Netskope jumps more than 11% after posting third-quarter results Dado Ruvic | Reuters Netskope shares soared Wednesday after the company posted strong third-quarter results and said it was promoting Greg Kitchener to chief financial officer. Kitchener has been at the cybersecurity firm since 2020, and will replace Drew Del Matto, who is retiring, effective immediately. In the third quarter, revenue rose 27% to $233.3 million, while its non-GAAP loss narrowed to a penny per share from a loss of 10 cents per share a year ago. Both figures were better than analysts had expected, according to FactSet. For the full year, the company expects to post a non-GAAP loss of 11 cents per share on revenue of $899 million to $901 million. —Christina Cheddar Berk 2 Hours Ago C3.ai plummets after current-quarter forecast disappoints The artificial intelligence application software company tanked 19% after issuing disappointing guidance. C3.ai sees third-quarter revenue ranging from $47 million to $57 million, compared to the $57 million LSEG consensus estimate. C3.ai on Wednesday In the second quarter, non-GAAP gross margin fell short of estimates, coming in at 45.1% versus the FactSet consensus call for 46.4%. Though the company's loss of 17 cents a share was narrower than the LSEG consensus estimate for a 21-cent per share loss, revenue of $53 million was in line with expectations. -- Darla Mercado 2 Hours Ago Shares of American Eagle fall in after hours trading following earnings report People visit an American Eagle Outfitters store in Times Square, Nov. 30, 2026, in New York City. KHemaz | Global Visual Network | Getty Images Shares of American Eagle Outfitters are down 9% in after-hours trading Wednesday following the company's earnings delivered after the bell. The apparel retailer reported third-quarter revenue of $1.43 billion, slightly below the $1.45 billion analysts polled by LSEG anticipated. Same-store sales for the period grew 5%, shy of the StreetAccount consensus estimate of 6.5%. Revenue from the American Eagle brand of $838.3 million also missed the StreetAccount consensus estimate of $851.4 million, but Aerie sales beat expectations. In terms of full-year guidance, management expects operating income of $550 million to $555 million, ahead of its prior outlook of $540 million to $550 million, according to FactSet. — Paulina Likos 2 Hours Ago Salesforce shares tumble 10% after earnings Shares for Salesforce dropped 10% in extended trading after the cloud software vendor's fourth-quarter guidance fell short of analyst estimates. Salesforce on Wednesday The company expects earnings per share of $3.39 to $3.41 and revenue of $12.14 billion to $12.29 billion. Analysts polled by LSEG expected $3.55 in earnings per share on $12.34 billion in revenue. In the third quarter, the company reported $4.14 in adjusted earnings per share with $11.63 billion in revenue on Wednesday. Analysts polled by LSEG expected $3.44 per share and $11.47 billion in revenue. — Ananya Chetia 2 Hours Ago Five Below rises on full-year revenue, same-store sales projections The discount retailer advanced 6% after sharing a full-year forecast that beat analysts' projections. Five Below called for revenue in a range of $5.76 billion to $5.80 billion, beating the $5.73 billion LSEG consensus estimate. The company sees same-store sales rising by 12.6% to 13.3%, versus analysts' estimate of 12.1%. Five Below on Wednesday Top- and bottom-line results for the third quarter also beat estimates, as did same-store sales. -- Darla Mercado 2 Hours Ago Snowflake rises after lifting fiscal-year outlook The artificial intelligence data cloud company gained 9% after raising its outlook for the fiscal year ending January 2027. Snowflake sees product revenue of $6.232 billion, representing year-over-year growth of 39%. That's up from its earlier call for $6.070 billion, or a 36% gain year on year. Snowflake on Wednesday Third-quarter revenue of $1.74 billion beat the LSEG consensus estimate of $1.65 billion, but adjusted earnings of 57 cents a share missed analysts' expectation for 60 cents. -- Darla Mercado 6 Hours Ago Newell Brands surges nearly 20% on bullish RBC report Shares of Newell Brands, the company behind Sharpie markers and Rubbermaid containers, gained almost 20% and hit a new 52-week high. RBC Capital lifted its rating to outperform from sector perform and raised its 12-month price target to $12 a share, suggesting shares could roughly double from Tuesday's close. \"Our view on the consumer remains subdued, but we believe the company is entering a sweet spot where market share gains (driven by improved capabilities) can overpower category weakness,\" analyst Nik Modi wrote. -- Darla Mercado 6 Hours Ago Signet Jewelers stock falls on soft revenue Pedestrians walk past a Zales Jewelers store in New York, U.S. Mark Kauzlarich | Bloomberg | Getty Images Shares of Signet Jewelers are down more than 3% in midday trading Wednesday in reaction to the company's earnings, which were reported before the market open. The diamond jeweler retailer delivered soft sales in the third quarter. Revenue of $1.3 billion missed the FactSet consensus estimate of $1.4 billion. Current-quarter projections for revenue were also lighter than anticipated. The company cited \"continued softness in Bridal\" as a reason for slower sales. The results come amid the growing popularity of lab-grown diamonds . While Signet offers exposure to lab-grown diamonds, these alternatives have contributed to natural diamonds losing more than half of their value over the past five years. — Paulina Likos 6 Hours Ago Macy's sinks after earnings The retailer was down more than 14% after it reported a weaker-than-expected forecast. Full-year guidance called for adjusted earnings of between $2.20 to $2.35 per share, compared to analysts polled by FactSet's expectation on average for $2.32 per share. The midpoint of its revenue and EPS outlook came in below the Street's expectations. The company also reported for the third quarter a narrower-than-expected loss and a slight beat on net sales. Macy's 5-year. If Macy's falls more than 14.05% at the close, the stock will have posted its worst day since 2020. — Davis Giangiulio 6 Hours Ago Alexandria Real Estate shares fall after guidance update and a warning of tenant wind-downs The Alexandria Real Estate logo is seen on the new Bristol-Myers Squibb research building at 100 Binney St., Cambridge, Massachusetts. Jessica Rinaldi | Boston Globe | Getty Images Shares of Alexandria Real Estate Equities fell 9% after the company forecast 2027 adjusted funds from operations (FFO) of $4.50 to $5 per share, below analysts' estimate of $5.04, per FactSet. ARE- YTD The company said its 2027 outlook includes a $30 million to $35 million reduction in FFO from potential tenant wind-downs. The life science real estate investment trust maintained its 2026 adjusted FFO midpoint at $6.40 per share, but lowered its guidance for dispositions and other capital sources to $1.15 billion from $1.9 billion. — Deena Zaidi 6 Hours Ago Gitlab shares jump on higher outlook Shares of the coding platform advanced more than 4% after GitLab lifted its full-year guidance for the fiscal year ending January 2027. Gitlab on Wednesday The company sees adjusted earnings in a range of 90",
+   "article_text": "Stocks moving the most today: Live updates Skip Navigation Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu A Five Below store in Denver, Colorado, US, on Wednesday, Aug. 26, 2026. Chet Strange | Bloomberg | Getty Images In extended trading Wednesday, Salesforce dropped on a disappointing forecast for the fourth quarter. Elsewhere, Five Below shares jumped after the discount retailer shared full-year revenue guidance that topped analysts' expectations. Projections for same-store sales also beat the Street's forecast. Follow along as CNBC highlights the biggest stock moves of the day. 2 Hours Ago Netskope jumps more than 11% after posting third-quarter results Dado Ruvic | Reuters Netskope shares soared Wednesday after the company posted strong third-quarter results and said it was promoting Greg Kitchener to chief financial officer. Kitchener has been at the cybersecurity firm since 2020, and will replace Drew Del Matto, who is retiring, effective immediately. In the third quarter, revenue rose 27% to $233.3 million, while its non-GAAP loss narrowed to a penny per share from a loss of 10 cents per share a year ago. Both figures were better than analysts had expected, according to FactSet. For the full year, the company expects to post a non-GAAP loss of 11 cents per share on revenue of $899 million to $901 million. —Christina Cheddar Berk 2 Hours Ago C3.ai plummets after current-quarter forecast disappoints The artificial intelligence application software company tanked 19% after issuing disappointing guidance. C3.ai sees third-quarter revenue ranging from $47 million to $57 million, compared to the $57 million LSEG consensus estimate. C3.ai on Wednesday In the second quarter, non-GAAP gross margin fell short of estimates, coming in at 45.1% versus the FactSet consensus call for 46.4%. Though the company's loss of 17 cents a share was narrower than the LSEG consensus estimate for a 21-cent per share loss, revenue of $53 million was in line with expectations. -- Darla Mercado 2 Hours Ago Shares of American Eagle fall in after hours trading following earnings report People visit an American Eagle Outfitters store in Times Square, Nov. 30, 2026, in New York City. KHemaz | Global Visual Network | Getty Images Shares of American Eagle Outfitters are down 9% in after-hours trading Wednesday following the company's earnings delivered after the bell. The apparel retailer reported third-quarter revenue of $1.43 billion, slightly below the $1.45 billion analysts polled by LSEG anticipated. Same-store sales for the period grew 5%, shy of the StreetAccount consensus estimate of 6.5%. Revenue from the American Eagle brand of $838.3 million also missed the StreetAccount consensus estimate of $851.4 million, but Aerie sales beat expectations. In terms of full-year guidance, management expects operating income of $550 million to $555 million, ahead of its prior outlook of $540 million to $550 million, according to FactSet. — Paulina Likos 2 Hours Ago Salesforce shares tumble 10% after earnings Shares for Salesforce dropped 10% in extended trading after the cloud software vendor's fourth-quarter guidance fell short of analyst estimates. Salesforce on Wednesday The company expects earnings per share of $3.39 to $3.41 and revenue of $12.14 billion to $12.29 billion. Analysts polled by LSEG expected $3.55 in earnings per share on $12.34 billion in revenue. In the third quarter, the company reported $4.14 in adjusted earnings per share with $11.63 billion in revenue on Wednesday. Analysts polled by LSEG expected $3.44 per share and $11.47 billion in revenue. — Ananya Chetia 2 Hours Ago Five Below rises on full-year revenue, same-store sales projections The discount retailer advanced 6% after sharing a full-year forecast that beat analysts' projections. Five Below called for revenue in a range of $5.76 billion to $5.80 billion, beating the $5.73 billion LSEG consensus estimate. The company sees same-store sales rising by 12.6% to 13.3%, versus analysts' estimate of 12.1%. Five Below on Wednesday Top- and bottom-line results for the third quarter also beat estimates, as did same-store sales. -- Darla Mercado 2 Hours Ago Snowflake rises after lifting fiscal-year outlook The artificial intelligence data cloud company gained 9% after raising its outlook for the fiscal year ending January 2027. Snowflake sees product revenue of $6.232 billion, representing year-over-year growth of 39%. That's up from its earlier call for $6.070 billion, or a 36% gain year on year. Snowflake on Wednesday Third-quarter revenue of $1.74 billion beat the LSEG consensus estimate of $1.65 billion, but adjusted earnings of 57 cents a share missed analysts' expectation for 60 cents. -- Darla Mercado 6 Hours Ago Newell Brands surges nearly 20% on bullish RBC report Shares of Newell Brands, the company behind Sharpie markers and Rubbermaid containers, gained almost 20% and hit a new 52-week high. RBC Capital lifted its rating to outperform from sector perform and raised its 12-month price target to $12 a share, suggesting shares could roughly double from Tuesday's close. \"Our view on the consumer remains subdued, but we believe the company is entering a sweet spot where market share gains (driven by improved capabilities) can overpower category weakness,\" analyst Nik Modi wrote. -- Darla Mercado 6 Hours Ago Signet Jewelers stock falls on soft revenue Pedestrians walk past a Zales Jewelers store in New York, U.S. Mark Kauzlarich | Bloomberg | Getty Images Shares of Signet Jewelers are down more than 3% in midday trading Wednesday in reaction to the company's earnings, which were reported before the market open. The diamond jeweler retailer delivered soft sales in the third quarter. Revenue of $1.3 billion missed the FactSet consensus estimate of $1.4 billion. Current-quarter projections for revenue were also lighter than anticipated. The company cited \"continued softness in Bridal\" as a reason for slower sales. The results come amid the growing popularity of lab-grown diamonds . While Signet offers exposure to lab-grown diamonds, these alternatives have contributed to natural diamonds losing more than half of their value over the past five years. — Paulina Likos 6 Hours Ago Macy's sinks after earnings The retailer was down more than 14% after it reported a weaker-than-expected forecast. Full-year guidance called for adjusted earnings of between $2.20 to $2.35 per share, compared to analysts polled by FactSet's expectation on average for $2.32 per share. The midpoint of its revenue and EPS outlook came in below the Street's expectations. The company also reported for the third quarter a narrower-than-expected loss and a slight beat on net sales. Macy's 5-year. If Macy's falls more than 14.05% at the close, the stock will have posted its worst day since 2020. — Davis Giangiulio 6 Hours Ago Alexandria Real Estate shares fall after guidance update and a warning of tenant wind-downs The Alexandria Real Estate logo is seen on the new Bristol-Myers Squibb research building at 100 Binney St., Cambridge, Massachusetts. Jessica Rinaldi | Boston Globe | Getty Images Shares of Alexandria Real Estate Equities fell 9% after the company forecast 2027 adjusted funds from operations (FFO) of $4.50 to $5 per share, below analysts' estimate of $5.04, per FactSet. ARE- YTD The company said its 2027 outlook includes a $30 million to $35 million reduction in FFO from potential tenant wind-downs. The life science real estate investment trust maintained its 2026 adjusted FFO midpoint at $6.40 per share, but lowered its guidance for dispositions and other capital sources to $1.15 billion from $1.9 billion. — Deena Zaidi 6 Hours Ago Gitlab shares jump on higher outlook Shares of the coding platform advanced more than 4% after GitLab lifted its full-year guidance for the fiscal year ending January 2027. Gitlab on Wednesday The company sees adjusted earnings in a range of 90",
    "source": "CNBC Top",
    "category": "markets",
    "type": "markets",
@@ -4128,6 +4578,20 @@
    "sentiment": "neutral",
    "domain": "seekingalpha.com",
    "published": "2026-12-02T22:03:14+00:00",
+   "tickers": []
+  },
+  {
+   "id": "27752cd80a39",
+   "title": "FirstFT: Warren Buffett’s legacy in Asia",
+   "link": "https://www.ft.com/content/ce38c7d0-13b6-4dbf-a939-93d15781d07b?syn-25a6b1a6=1",
+   "summary": "Also in today’s newsletter: China hits back at US ‘risk’ warning and Trump’s diesel deal with Putin collapses",
+   "article_text": "",
+   "source": "FT Companies",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "ft.com",
+   "published": "2026-12-02T22:02:35+00:00",
    "tickers": []
   },
   {
@@ -8023,7 +8487,7 @@
   },
   {
    "id": "42e72f6a1980",
-   "title": "Flock to cut 28% of workforce as AI surveillance backlash takes toll",
+   "title": "Flock to cut 30% of workforce as AI surveillance backlash takes toll",
    "link": "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98?syn-25a6b1a6=1",
    "summary": "Start-up says past year has been ‘challenging’ as US lawmakers take steps to limit use of its camera technology",
    "article_text": "",
@@ -8604,478 +9068,6 @@
    "tickers": [
     "NEE"
    ]
-  },
-  {
-   "id": "3fd0bd27142b",
-   "title": "Odyssey Marine Exploration, Inc. Reports Nasdaq Listing Notice and Stockholder Approval of Merger Transactions",
-   "link": "https://www.nasdaq.com/articles/odyssey-marine-exploration-inc-reports-nasdaq-listing-notice-and-stockholder-approval",
-   "summary": "On December 1, 2026, Odyssey Marine Exploration, Inc. received a notification from Nasdaq Regulation indicating that the company did not satisfy the minimum $35.0 million market value of listed securities requirement under Nasdaq Listing Rule 5550(b)(2). The company has been gran",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "ma",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-02T21:10:15+00:00",
-   "tickers": [
-    "NDAQ"
-   ]
-  },
-  {
-   "id": "962298cb3e6c",
-   "title": "Bernie Sanders Calls AI a ‘National Emergency,’ Urges Congress to Act",
-   "link": "https://biztoc.com/x/065799aa70fd7c59?ref=rss",
-   "summary": "Bernie Sanders is taking AI head on, declaring a national emergency and urging congress to act immediately.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-02T21:10:01+00:00",
-   "tickers": []
-  },
-  {
-   "id": "f1faa9813fd9",
-   "title": "SPX Announces Appointment of New Board Member",
-   "link": "https://www.globenewswire.com/news-release/2026/12/02/3414341/0/en/spx-announces-appointment-of-new-board-member.html",
-   "summary": "",
-   "article_text": "",
-   "source": "GlobeNewswire",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "globenewswire.com",
-   "published": "2026-12-02T21:10:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "4f59232cc06d",
-   "title": "VisionWave Holdings, Inc. Announces 1-for-200 Reverse Stock Split Effective December 7, 2026",
-   "link": "https://www.globenewswire.com/news-release/2026/12/02/3414342/0/en/visionwave-holdings-inc-announces-1-for-200-reverse-stock-split-effective-december-7-2026.html",
-   "summary": "LOS ANGELES, Dec. 02, 2026 (GLOBE NEWSWIRE) -- VisionWave Holdings, Inc. (Nasdaq: VWAV) (“VisionWave” or the “Company”), a defense technology and artificial intelligence company, today announced that it will effect a 1-for-200 reverse stock split of its issued and outstanding shares of common stock (the “Reverse Stock Split”). The Company’s corporate name and the trading symbols for its common stock and publicly traded warrants will remain unchanged.The Reverse Stock Split will become effective at 12:01 a.m., Eastern Time, on December 7, 2026. The Company’s common stock is expected to begin trading on a split-adjusted basis on The Nasdaq Global Market under its existing symbol “VWAV” when the market opens on December 7, 2026, with a new CUSIP number of 927950303. The Company’s publicly traded warrants will continue trading under their existing symbol “VWAVW” and are expected to trade under a new CUSIP number of 927950121 beginning on the same date.",
-   "article_text": "",
-   "source": "GlobeNewswire",
-   "category": "press",
-   "type": "dividend",
-   "sentiment": "positive",
-   "domain": "globenewswire.com",
-   "published": "2026-12-02T21:10:00+00:00",
-   "tickers": [
-    "NDAQ"
-   ]
-  },
-  {
-   "id": "71f02b74e3bd",
-   "title": "Uniqlo is defying retail headwinds with another wave of store openings: See the full list of new locations for 2027",
-   "link": "https://biztoc.com/x/4ed04306440487cb?ref=rss",
-   "summary": "Uniqlo plans to open nine new U.S. stores in 2027, including its first in Atlanta, Georgia, and Portland, Oregon. The clothing retailer, known for its everyday basics, is the largest brand under its parent company, Fast Retailing Co. Ltd., a Japanese retail holding company headquartered in Tokyo.…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-02T21:09:57+00:00",
-   "tickers": []
-  },
-  {
-   "id": "d0123da77b5d",
-   "title": "Macy's Worst Day Since 2020 After a Beat and Raise",
-   "link": "https://biztoc.com/x/c237d38461b086de?ref=rss",
-   "summary": "Macy's stock fell 15% after beating forecasts and raising its outlook, its worst day since March 2020, while the SPDR S&P Retail ETF (XRT) barely moved.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "upgrade",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-02T21:09:53+00:00",
-   "tickers": [
-    "XRT",
-    "M"
-   ]
-  },
-  {
-   "id": "1a52cbcda2ed",
-   "title": "Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects",
-   "link": "https://biztoc.com/x/91380d17333a2086?ref=rss",
-   "summary": "The desk-friendly Cricut Joy 2 is great for making small design projects. | Photo by Sheena Vasani / The Verge Some of the most thoughtful holiday gifts are the ones that let you make stuff yourself. The Cricut Joy 2 is a small cutting machine that makes it easy to create personalized tote bags,…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-02T21:09:49+00:00",
-   "tickers": []
-  },
-  {
-   "id": "d6a0e06d0f9b",
-   "title": "Warren Buffett’s Secrets to Longevity Include These Habits You Might Try—and 1 to Avoid",
-   "link": "https://biztoc.com/x/ee18b6f520151f67?ref=rss",
-   "summary": "Warren Buffett lived to the venerable age of 96. His sleep routine likely helped more than the Coca-Cola consumption.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-02T21:09:49+00:00",
-   "tickers": [
-    "KO"
-   ]
-  },
-  {
-   "id": "629d7b5e4c5f",
-   "title": "Healthcare Shines, Helping Dow Extend Best Run Since 2022",
-   "link": "https://biztoc.com/x/58e3cf02e6bb840f?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-02T21:09:45+00:00",
-   "tickers": []
-  },
-  {
-   "id": "ce004d08288b",
-   "title": "OpenAI Wants to Connect Dots AI Agent to New Users",
-   "link": "https://biztoc.com/x/ef3a6b68efa5843d?ref=rss",
-   "summary": "OpenAI says it is expanding its artificial intelligence (AI) agent, “dots,” to more users. The AI company announced Wednesday (Dec. 2) that it would begin offering dots to customers who pay for its $20-per-month ChatGPT Plus subscription. In addition, it will extend the offering to ChatGPT users…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-02T21:09:45+00:00",
-   "tickers": []
-  },
-  {
-   "id": "0c6b493933ee",
-   "title": "Martech firm Zeta Global is making a $725 million deal as it looks to 'build the pipes' for the agentic internet",
-   "link": "https://biztoc.com/x/cb5155b115af651f?ref=rss",
-   "summary": "David Steinberg's Zeta Global is making its largest-ever acquisition. Astrida Valigorsky/Getty Images Martech company Zeta Global is making its largest-ever acquisition. It's agreed to acquire the data platform Tealium in a deal valued at up to $725 million. Zeta says the deal puts it on a path to…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "ma",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-02T21:09:44+00:00",
-   "tickers": [
-    "ZETA"
-   ]
-  },
-  {
-   "id": "de5cd0ab5301",
-   "title": "BlackRock, WTW Said to Form Superfund in UK Pensions Push",
-   "link": "https://biztoc.com/x/242c276ab55e952e?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-02T21:09:43+00:00",
-   "tickers": [
-    "BLK",
-    "WTW"
-   ]
-  },
-  {
-   "id": "7e8d1c7de7ac",
-   "title": "Iran attacks expose limits of U.S. control over Strait of Hormuz, NYT reports",
-   "link": "https://biztoc.com/x/ad01fd97f0433e5e?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-02T21:09:43+00:00",
-   "tickers": [
-    "NYT"
-   ]
-  },
-  {
-   "id": "13f3cc5a7d32",
-   "title": "Dow logs 7th straight gain, longest win streak in over a year; tech stocks lag",
-   "link": "https://biztoc.com/x/0f7a1e7fc540c95d?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-02T21:09:39+00:00",
-   "tickers": []
-  },
-  {
-   "id": "df9f7c95e417",
-   "title": "Inflation Is Heating Up Again. Five Investing Pros Share Where to Put Your Money Now",
-   "link": "https://biztoc.com/x/98b857b26e5a2073?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "macro",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-02T21:09:37+00:00",
-   "tickers": []
-  },
-  {
-   "id": "ac5d96cd1d22",
-   "title": "Lead azide detonation in Iowa shows no toxic plume, says independent research team",
-   "link": "https://biztoc.com/x/2f25f7aa17369e09?ref=rss",
-   "summary": "The detonation of 5 tons (4.54 metric tons) of dangerous lead azide did not spread a toxic plume of lead dust across southeastern Iowa as many had feared, according to the first set of findings released by a team outside of the federal government.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-02T21:09:37+00:00",
-   "tickers": []
-  },
-  {
-   "id": "b71db0163018",
-   "title": "It’s not too late to buy CrowdStrike and Palo Alto. Here are 3 levels to consider",
-   "link": "https://biztoc.com/x/0cd41af3bc514c60?ref=rss",
-   "summary": "Cybersecurity is needed now more than ever, and Wall Street is taking notice.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "ma",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-02T21:09:29+00:00",
-   "tickers": [
-    "CRWD",
-    "PANW"
-   ]
-  },
-  {
-   "id": "a60ccbc475ce",
-   "title": "2008 DéJà Vu: The Alarming Gap Between AI Credit Ratings And CDS Spreads",
-   "link": "https://seekingalpha.com/article/4974097-2008-dj-vu-alarming-gap-between-ai-credit-ratings-and-cds-spreads?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-02T21:08:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "0d0fb2d55190",
-   "title": "Carrier Transicold Celebrates 20 Years of Vector Refrigeration Innovation in North America",
-   "link": "https://www.prnewswire.com/news-releases/carrier-transicold-celebrates-20-years-of-vector-refrigeration-innovation-in-north-america-302955947.html",
-   "summary": "Vector's diesel-electric hybrid platform lays the foundation for more fuel-efficient refrigeration and end-to-end cold chain intelligence PALM BEACH GARDENS, Fla., Dec. 2, 2026 /PRNewswire/ -- Twenty years after its North American introduction, Carrier Transicold's Vector™ trailer...",
-   "article_text": "",
-   "source": "PR Newswire All",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "prnewswire.com",
-   "published": "2026-12-02T21:08:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "cdd8c51a77db",
-   "title": "Employers Holdings: 3 Key Takeaways for Long-Term Investors",
-   "link": "https://www.nasdaq.com/articles/employers-holdings-3-key-takeaways-long-term-investors",
-   "summary": "Key PointsGross premiums written declined 18% as management prioritized underwriting profitability.",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-02T21:07:06+00:00",
-   "tickers": []
-  },
-  {
-   "id": "c45f0eaaf3d8",
-   "title": "L3Harris refuses to turn over logs from November ground stop issue, US says",
-   "link": "https://www.investing.com/news/stock-market-news/l3harris-refuses-to-turn-over-logs-from-november-ground-stop-issue-us-says-5062142",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-02T21:06:46+00:00",
-   "tickers": [
-    "LHX"
-   ]
-  },
-  {
-   "id": "70a03b264afd",
-   "title": "Gilead Sciences, Inc. (GILD) Presents at 9th Annual Evercore ISI HealthCONx Conference Transcript",
-   "link": "https://seekingalpha.com/article/4974132-gilead-sciences-inc-gild-presents-at-9th-annual-evercore-isi-healthconx-conference-transcript?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-02T21:06:37+00:00",
-   "tickers": [
-    "GILD",
-    "EVR"
-   ]
-  },
-  {
-   "id": "fe609f23576e",
-   "title": "Apple retail stores face iPhone Duo parts shortages, Bloomberg News reports",
-   "link": "https://www.investing.com/news/stock-market-news/apple-retail-stores-faceiphone-duo-parts-shortages-bloomberg-news-reports-5062506",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-02T21:06:21+00:00",
-   "tickers": [
-    "AAPL",
-    "NWSA"
-   ]
-  },
-  {
-   "id": "875e4c453eac",
-   "title": "Uber's Blowout Quarter Could Be Great News for Archer Aviation. Here's Why.",
-   "link": "https://www.nasdaq.com/articles/ubers-blowout-quarter-could-be-great-news-archer-aviation-heres-why",
-   "summary": "Key PointsAt an estimated $200 per passenger, Archer's air taxis won't be for everyone.",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-02T21:05:02+00:00",
-   "tickers": [
-    "ACHR",
-    "NWSA",
-    "UBER"
-   ]
-  },
-  {
-   "id": "b1e2156357d2",
-   "title": "Amazon's Twitch CEO plans to leave livestreaming site after nearly four years",
-   "link": "https://www.cnbc.com/2026/12/02/amazons-twitch-ceo-to-step-down-from-livestreamer.html",
-   "summary": "Twitch CEO Dan Clancy said he plans to step down from the role but will remain until his successor joins.",
-   "article_text": "Amazon's Twitch CEO to step down from livestreamer Skip Navigation Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu Key Points Twitch CEO Dan Clancy said he plans to step down from the role after nearly four years. Clancy said in a blog post that he will remain as CEO until his successor \"comes on board.\" Amazon acquired Twitch for almost $1 billion in 2014, and the company hosts millions of streamers who play video games and chat about politics. In this article AMZN Follow your favorite stocks CREATE FREE ACCOUNT Dan Clancy, CEO of Twitch Interactive, at the Semafor World Economy Summit during the International Monetary Fund and World Bank Spring meetings in Washington, April 16, 2026. Aaron Schwartz | Bloomberg | Getty Images Dan Clancy, the CEO of Amazon -owned livestreaming service Twitch, said Wednesday he plans to step down from his role after nearly four years at the helm. In a blog post , Clancy said he \"won't be disappearing\" and will remain as CEO until his successor \"comes on board.\" The company didn't say who will be taking the top post once Clancy steps aside. \"When I took on the role of CEO, there was a lot of work we needed to do to put Twitch on a healthy path, so that it could be a sustainable business for many years to come,\" Clancy wrote. \"I feel very good about the progress we have made over the last four years.\" Clancy said he's leaving to do \"the other things I want to do,\" including exploring the role technology plays in society. He added that he remains \"bullish\" about the future of Twitch, and will continue to stream from his channel, DJClancy . Clancy took over as CEO in March 2023 after co-founder Emmett Shear stepped down. Amazon acquired Twitch for almost $1 billion in 2014. The site is mostly known as a popular livestreaming platform for video gamers, though in recent years it has expanded to host more lifestyle and politics content under its \"Just Chatting\" banner. The platform hosts millions of streamers and viewers who typically watch billions of hours of content each year, according to SullyGnome , a third-party analytics service dedicated to tracking Twitch data. Twitch has gone through at least two rounds of layoffs since 2023 as part of broader job cuts at Amazon. The company has laid off more than 57,000 staffers since 2022, and it has continued to downsize in smaller waves this year. Correction: This story has been revised to reflect that Twitch CEO Dan Clancy said Wednesday he plans to step down from his role at the livestreaming service. A previous version misstated the day of Clancy's announcement. WATCH: Amazon targets reluctant AI adopters at Re:Invent watch now VIDEO 9:28 09:28 Amazon targets reluctant AI adopters at AWS Re:Invent Tech Choose CNBC as your preferred source on Google and never miss a moment from the most trusted name in business news.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "cnbc.com",
-   "published": "2026-12-02T21:05:01+00:00",
-   "tickers": [
-    "AMZN"
-   ]
-  },
-  {
-   "id": "7dff573bfe67",
-   "title": "Group Led by 683 Capital Urges KNOP Unitholders to Vote BLUE at the Annual Meeting",
-   "link": "https://www.prnewswire.com/news-releases/group-led-by-683-capital-urges-knop-unitholders-to-vote-blue-at-the-annual-meeting-302955917.html",
-   "summary": "Group will distribute its own BLUE proxy card and voting instructions shortly Retains Senpoint Partners as proxy solicitor NEW YORK, Dec. 2, 2026 /PRNewswire/ -- 683 Capital, together with Pavel Oliva and Eric Brinkley (collectively, the \"Group\"), today urged unitholders of KNOT Offshore...",
-   "article_text": "",
-   "source": "PR Newswire Fin",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "prnewswire.com",
-   "published": "2026-12-02T21:05:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "2dc15941b778",
-   "title": "DIAMONDROCK HOSPITALITY DECLARES FOURTH QUARTER DIVIDEND",
-   "link": "https://www.prnewswire.com/news-releases/diamondrock-hospitality-declares-fourth-quarter-dividend-302955840.html",
-   "summary": "Common Dividends for 2026 Total $0.45 Per Share, a 25% Increase over 2025 BETHESDA, Md., Dec. 2, 2026 /PRNewswire/ -- DiamondRock Hospitality Company (the \"Company\" or \"DiamondRock\") announced that its Board of Directors has declared a fourth quarter dividend of $0.16 per common share,...",
-   "article_text": "",
-   "source": "PR Newswire Fin",
-   "category": "press",
-   "type": "dividend",
-   "sentiment": "positive",
-   "domain": "prnewswire.com",
-   "published": "2026-12-02T21:05:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "0acd9f7f9329",
-   "title": "American Outdoor Brands, Inc. Reports Second Quarter Fiscal 2027 Financial Results",
-   "link": "https://www.prnewswire.com/news-releases/american-outdoor-brands-inc-reports-second-quarter-fiscal-2027-financial-results-302955883.html",
-   "summary": "COLUMBIA, Mo., Dec. 2, 2026 /PRNewswire/ -- American Outdoor Brands, Inc. (NASDAQ Global Select: AOUT), an innovation company that provides product solutions for outdoor enthusiasts, today announced financial results for the second quarter fiscal 2027 ended October 31, 2026. Second...",
-   "article_text": "",
-   "source": "PR Newswire All",
-   "category": "press",
-   "type": "earnings",
-   "sentiment": "neutral",
-   "domain": "prnewswire.com",
-   "published": "2026-12-02T21:05:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "f91c539d836d",
-   "title": "Omnicom to Present at the UBS Global Media and Communications Conference",
-   "link": "https://www.prnewswire.com/news-releases/omnicom-to-present-at-the-ubs-global-media-and-communications-conference-302955927.html",
-   "summary": "NEW YORK, Dec. 2, 2026 /PRNewswire/ -- Omnicom (NYSE: OMC) today announced that it will present at the UBS Global Media and Communications Conference in New York, New York on Tuesday, December 8, 2026 at 10:30 a.m. Eastern Time. Live and archived webcasts will be available at the investor...",
-   "article_text": "",
-   "source": "PR Newswire All",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "prnewswire.com",
-   "published": "2026-12-02T21:05:00+00:00",
-   "tickers": [
-    "OMC",
-    "UBS"
-   ]
-  },
-  {
-   "id": "0219819e7293",
-   "title": "Einer von sechs Verbrauchern wendet sich nach dem Kauf einer Fälschung von der Originalmarke ab, wie ein Bericht von Corsearch zeigt.",
-   "link": "https://www.prnewswire.com/news-releases/einer-von-sechs-verbrauchern-wendet-sich-nach-dem-kauf-einer-falschung-von-der-originalmarke-ab-wie-ein-bericht-von-corsearch-zeigt-302955942.html",
-   "summary": "Fast ein Drittel der Verbraucher hat im vergangenen Jahr online eine Fälschung gekauft. Dies unterstreicht, warum Brand Protection über die reine Durchsetzung von Vorschriften hinausgehen muss. Wichtigste Ergebnisse Fast jeder dritte Verbraucher (30 %) hat im vergangenen Jahr online eine...",
-   "article_text": "",
-   "source": "PR Newswire All",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "prnewswire.com",
-   "published": "2026-12-02T21:05:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "0b5eae73440b",
-   "title": "Why Boeing is rising again — and what could drive its next leg higher",
-   "link": "https://www.cnbc.com/investingclub/2026/12/02/why-boeing-is-rising-again-and-what-could-drive-its-next-leg-higher.html",
-   "summary": "After a bruising stretch for the stock, it has started to dawn on investors \"that the orders are huge,\" Jim Cramer said.",
-   "article_text": "Why Boeing is rising again — and what could drive its next leg higher Skip Navigation Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu Boeing's stock is climbing again. Since closing at a 52-week low of $155.89 on Nov. 20, Boeing shares have risen 12%. They rose for six straight days before dipping slightly on Wednesday. A number of things have gone right for Boeing lately. Fellow Club name FedEx on Tuesday said it planned to buy 16 Boeing cargo jets, half of which are for the not-yet-approved 777-8 Freighters. And on Wednesday, Archer Aviation closed its deal to acquire Boeing's Wisk Aero, SkyGrid, and Insitu subsidiaries, becoming a leaner, more focused company. In exchange, Boeing received a roughly 20% equity stake in Archer, which makes electric vertical take-off and landing aircraft. This week's chain of events followed last Tuesday's big win, when China Southern Airlines said its subsidiary, Xiamen Airlines, would purchase 50 Boeing aircraft in a $7.4 billion deal. Expectations for a firm order had been high following China's May commitment to buy 200 Boeing planes. And on Nov. 23, the day that Boeing's winning streak began, President Donald Trump told CNBC that an additional order commitment from China could be on the horizon. After a bruising stretch for the stock, it has started to dawn on investors \"that the orders are huge\" and that Trump is \"like the Boeing salesman in chief,\" Jim Cramer said during Wednesday's Morning Meeting . One of the reasons to stay patient with Boeing is that, eventually, all this good news \"would just start percolating,\" Jim said. \"It was never going to be something where a bell was going off. It was just going to start leaping, and it is in that phase right now.\" To be sure, Boeing shares are still well below their 52-week closing high of $252.15 on Jan. 23. Soaring oil prices stemming from escalating tensions in the Middle East have weighed on aerospace stocks at various points this year. Shares were also hurt in mid-September when CEO Kelly Ortberg said production of its 737 Max planes was taking longer than expected to stabilize. Less than two weeks later, Boeing flagged a software glitch that further delayed the Federal Aviation Administration's certification of its 737 Max 10 aircraft. That certification eventually came in October. Disappointing third-quarter results on Oct. 27 didn't help matters, sending shares down 10.7% that day. We took advantage of that sell-off on Nov. 2, encouraged by management's realistic guidance and visibility into its multiyear cash flow outlook. That buy was, admittedly, followed by more declines. The recent rebound puts the stock about $3 below that purchase price. Still, it's a refreshing turnaround. There was a bright spot amid those challenges back in September, when Boeing secured a major contract with the U.S. Navy to produce its sixth-generation fighter jet. And on Oct. 1, Boeing's white-collar union approved the company's contract offer, avoiding a potential strike and removing one uncertainty from investors' minds. For Boeing's stock to work over the long term, the company needs to \"stay focused on making quality planes and making more of them,\" portfolio director Jeff Marks said on Wednesday's Morning Meeting. Trump himself noted during last week's CNBC interview that Boeing has received plenty of orders, but that those orders need to be delivered to customers. That's when the vast majority of its revenue gets booked. \"I'm the king of selling Boeings. But you know, you got to make them. If you take a look at Boeing's backlog, it's unbelievable,\" Trump said, while also sharing that he expects China to purchase another 250 Boeing planes, following his meeting with Chinese President Xi Jinping at the APEC summit earlier in November. The president has made a strong push to promote Boeing's American-made aircraft, especially overseas. That brings us back to one of the primary reasons for owning the stock: Boeing is uniquely positioned to serve as a negotiating tool with countries, including China, that want to reduce their trade deficits with the U.S. Despite the stock's difficult run, Jim sees more upside. The Club has 1 buy-equivalent rating and a $225 price target on Boeing shares. (Jim Cramer's Charitable Trust is long BA. See here for a full list of the stocks.) As a subscriber to the CNBC Investing Club with Jim Cramer, you will receive a trade alert before Jim makes a trade. Jim waits 45 minutes after sending a trade alert before buying or selling a stock in his charitable trust's portfolio. If Jim has talked about a stock on CNBC TV, he waits 72 hours after issuing the trade alert before executing the trade. THE ABOVE INVESTING CLUB INFORMATION IS SUBJECT TO OUR TERMS AND CONDITIONS AND PRIVACY POLICY , TOGETHER WITH OUR DISCLAIMER . NO FIDUCIARY OBLIGATION OR DUTY EXISTS, OR IS CREATED, BY VIRTUE OF YOUR RECEIPT OF ANY INFORMATION PROVIDED IN CONNECTION WITH THE INVESTING CLUB. NO SPECIFIC OUTCOME OR PROFIT IS GUARANTEED. It’s not too late to buy CrowdStrike and Palo Alto. Here are 3 levels to consider Zev Fima 3 hours ago Why the Nasdaq's win streak is at risk — plus, a nice update from the Modelo brewer Jeff Marks 3 hours ago",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "cnbc.com",
-   "published": "2026-12-02T21:04:05+00:00",
-   "tickers": [
-    "BA"
-   ]
   }
  ],
  "ticker_names": {
@@ -9086,13 +9078,13 @@
   "JEPI": "JPMorgan Equity Premium Income ETF",
   "DB": "Deutsche Bank Aktiengesellschaft",
   "EPD": "Enterprise Products Partners L.P",
-  "XRT": "State Street SPDR S&P Retail ETF",
   "BR": "Broadridge Financial Solutions",
   "CRDO": "Credo Technology Group Holding",
   "CTSH": "Cognizant Technology Solutions",
   "DJT": "Trump Media & Technology Group",
   "JBHT": "J.B. Hunt Transport Services",
   "SPMO": "Invesco S&P 500 Momentum ETF",
+  "SPYI": "NEOS S&P 500 High Income ETF",
   "CHH": "Choice Hotels International",
   "QQQ": "Invesco QQQ Trust, Series 1",
   "EL": "The Est?e Lauder Companies",
@@ -9112,7 +9104,6 @@
   "VZ": "Verizon Communications",
   "KEYS": "Keysight Technologies",
   "LHX": "L3Harris Technologies",
-  "CRWD": "CrowdStrike Holdings",
   "JAZZ": "Jazz Pharmaceuticals",
   "ZETA": "Zeta Global Holdings",
   "FIX": "Comfort Systems USA",
@@ -9122,7 +9113,6 @@
   "LUNR": "Intuitive Machines",
   "MRVL": "Marvell Technology",
   "NYT": "The New York Times",
-  "PANW": "Palo Alto Networks",
   "SPOT": "Spotify Technology",
   "SWKS": "Skyworks Solutions",
   "AUR": "Aurora Innovation",
@@ -9130,7 +9120,6 @@
   "ES": "Eversource Energy",
   "JNJ": "Johnson & Johnson",
   "RF": "Regions Financial",
-  "UBER": "Uber Technologies",
   "AR": "Antero Resources",
   "AXP": "American Express",
   "BMO": "Bank of Montreal",
@@ -9141,13 +9130,13 @@
   "GTLS": "Chart Industries",
   "IRTC": "iRhythm Holdings",
   "METC": "Ramaco Resources",
+  "SPXC": "SPX Technologies",
   "VMC": "Vulcan Materials",
-  "ACHR": "Archer Aviation",
+  "ANET": "Arista Networks",
   "CHYM": "Chime Financial",
   "COIN": "Coinbase Global",
   "DIS": "The Walt Disney",
   "EXP": "Eagle Materials",
-  "GILD": "Gilead Sciences",
   "VIK": "Viking Holdings",
   "DG": "Dollar General",
   "GLXY": "Galaxy Digital",
@@ -9162,7 +9151,6 @@
   "CSCO": "Cisco Systems",
   "IRM": "Iron Mountain",
   "KO": "The Coca-Cola",
-  "OMC": "Omnicom Group",
   "POST": "Post Holdings",
   "TOL": "Toll Brothers",
   "VEEV": "Veeva Systems",
@@ -9184,7 +9172,6 @@
   "XOM": "Exxon Mobil",
   "AAPL": "Apple Watch",
   "AMZN": "Whole Foods",
-  "BA": "The Boeing",
   "BN": "Brookfield",
   "CLX": "The Clorox",
   "CRM": "Salesforce",
@@ -9205,11 +9192,10 @@
   "SNOW": "Snowflake",
   "TEAM": "Atlassian",
   "VVV": "Valvoline",
-  "NWSA": "News Corp",
+  "ADBE": "Photoshop",
   "ALLE": "Allegion",
   "BCS": "Barclays",
   "DOCS": "Doximity",
-  "EVR": "Evercore",
   "FN": "Fabrinet",
   "GOOG": "Alphabet",
   "NI": "NiSource",
@@ -9217,6 +9203,7 @@
   "SQ": "Cash App",
   "BLSH": "Bullish",
   "CTVA": "Corteva",
+  "CVX": "Chevron",
   "IVZ": "Invesco",
   "MDB": "MongoDB",
   "MDLN": "Medline",
@@ -9232,6 +9219,7 @@
   "NDAQ": "Nasdaq",
   "NTAP": "NetApp",
   "ORCL": "Oracle",
+  "PATH": "UiPath",
   "SITM": "SiTime",
   "SPCX": "SpaceX",
   "VTR": "Ventas",
