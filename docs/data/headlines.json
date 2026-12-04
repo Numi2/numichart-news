@@ -1,8 +1,92 @@
 {
- "generated": "2026-12-04T21:50:16.715385+00:00",
+ "generated": "2026-12-04T21:56:13.674233+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "df345612838e",
+   "title": "Nvidia says quarterly earnings filing will be delayed",
+   "link": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+   "summary": "",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "cnbc.com",
+   "published": "2026-12-04T21:54:55+00:00",
+   "tickers": []
+  },
+  {
+   "id": "7d83d2e2088a",
+   "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
+   "link": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
+   "summary": "Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research",
+   "article_text": "",
+   "source": "FT Companies",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "ft.com",
+   "published": "2026-12-04T21:53:10+00:00",
+   "tickers": []
+  },
+  {
+   "id": "5bcbd9879d68",
+   "title": "My IXJ Trade Paid Off, But If You're Thinking About Doing It Now, Watch Out For This (Rating Downgrade)",
+   "link": "https://seekingalpha.com/article/4974986-my-ixj-trade-paid-off-but-if-youre-thinking-about-doing-it-now-watch-out-for-this?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-04T21:52:56+00:00",
+   "tickers": []
+  },
+  {
+   "id": "3eb6e9eb1756",
+   "title": "Nvidia stock tumbles as new AI concerns spook investors",
+   "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+   "summary": "Two-year Treasuries rally following weak US payrolls data",
+   "article_text": "",
+   "source": "FT Companies",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "ft.com",
+   "published": "2026-12-04T21:51:25+00:00",
+   "tickers": []
+  },
+  {
+   "id": "6e382ca963da",
+   "title": "Jin Medical International climbs 7% as shares rebound from four-day slide",
+   "link": "https://seekingalpha.com/news/4679680-jin-medical-international-climbs-7-as-shares-rebound-from-four-day-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-04T21:49:56+00:00",
+   "tickers": []
+  },
+  {
+   "id": "9c8d1f3f16c0",
+   "title": "Grove Collaborative receives non-compliance notice from NYSE for minimum share price",
+   "link": "https://seekingalpha.com/news/4679739-grove-collaborative-receives-non-compliance-notice-from-nyse-for-minimum-share-price?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-04T21:49:43+00:00",
+   "tickers": []
+  },
   {
    "id": "21c3cc22620c",
    "title": "Fortis Inc. 1ST PREF SER M declares $0.3434 dividend",
@@ -375,6 +459,39 @@
    "published": "2026-12-04T21:44:59+00:00",
    "tickers": [
     "BLSH"
+   ]
+  },
+  {
+   "id": "911eeae7a321",
+   "title": "Corn Feeling Midday Pressure on Friday",
+   "link": "https://www.nasdaq.com/articles/corn-feeling-midday-pressure-friday",
+   "summary": "Corn futures are trading with midday weakness on Friday, down 3 to 5 cents so far on the session. There were 110 delivery notices against December overnight. The CmdtyView national average Cash Corn price is down 6 cents at $4.20 1/2. Export Sales data now shows the total corn export...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T21:44:12+00:00",
+   "tickers": []
+  },
+  {
+   "id": "f480735aba17",
+   "title": "Stocks Slump as the Rout in Tech and Bitcoin Deepens",
+   "link": "https://www.nasdaq.com/articles/stocks-slump-rout-tech-and-bitcoin-deepens",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) is down -1.16% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.06%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -2.37%. December E-mini S&P futures (ESZ26 ) are down -1.19%, and December E-mini Nasdaq futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T21:44:12+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
    ]
   },
   {
@@ -832,6 +949,54 @@
    "domain": "biztoc.com",
    "published": "2026-12-04T21:31:53+00:00",
    "tickers": []
+  },
+  {
+   "id": "d86972c261c9",
+   "title": "Sugar Prices Slip as Supply Concerns Ease",
+   "link": "https://www.nasdaq.com/articles/sugar-prices-slip-supply-concerns-ease",
+   "summary": "March NY world sugar #11 (SBH27 ) closed down -0.07 (-0.39%) on Friday, and March London ICE white sugar #5 (SWH27 ) closed down -1.70 (-0.33%). Sugar prices slid to 1-week lows on Friday and settled lower. Sugar prices have been under pressure this week after India’s Sugar & Bio-Energy...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T21:31:51+00:00",
+   "tickers": [
+    "ICE"
+   ]
+  },
+  {
+   "id": "d47ca1f99418",
+   "title": "Cocoa Prices Climb on Ivory Coast Weather Woes",
+   "link": "https://www.nasdaq.com/articles/cocoa-prices-climb-ivory-coast-weather-woes",
+   "summary": "March ICE NY cocoa (CCH27 ) closed up +105 (+1.96%) on Friday, and March ICE London cocoa #7 (CAH27 ) closed up +90 (+2.07%). Cocoa prices finished higher on Friday, with London cocoa posting a 5-week high. Ivory Coast crop concerns and below-average cocoa shipments are underpinning cocoa prices. Ivory...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T21:31:51+00:00",
+   "tickers": [
+    "ICE"
+   ]
+  },
+  {
+   "id": "3c24dde39cc4",
+   "title": "Sugar Prices Rebound as the Dollar Weakens",
+   "link": "https://www.nasdaq.com/articles/sugar-prices-rebound-dollar-weakens",
+   "summary": "March NY world sugar #11 (SBH27 ) is up +0.02 (+0.11%) today, and March London ICE white sugar #5 (SWH27 ) is up +0.30 (+0.06%). Sugar prices recovered from 1-week lows today and edged slightly higher as short covering emerged after the dollar index ($DXY ) fell from a 1.75-year...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T21:31:51+00:00",
+   "tickers": [
+    "ICE"
+   ]
   },
   {
    "id": "e47c4096442a",
@@ -1414,6 +1579,22 @@
    "tickers": []
   },
   {
+   "id": "ab0a182426b5",
+   "title": "LSEB Creative Corp. Increases Board Size and Appoints Two New Directors",
+   "link": "https://www.nasdaq.com/articles/lseb-creative-corp-increases-board-size-and-appoints-two-new-directors",
+   "summary": "On November 30, 2026, the Board of Directors of LSEB Creative Corp. increased its size from two to five directors and elected Wayne William Seybold and Charles Frank Sills as directors to fill two of the resulting vacancies, effective immediately. Lauren Bentley and Jordan Starkm",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T21:29:52+00:00",
+   "tickers": [
+    "BSY"
+   ]
+  },
+  {
    "id": "07b3b6434041",
    "title": "House GOP looks to extend stock trading restrictions to the president and Supreme Court",
    "link": "https://biztoc.com/x/74b0b5d0f6515da1?ref=rss",
@@ -1456,6 +1637,34 @@
    "tickers": [
     "CME"
    ]
+  },
+  {
+   "id": "b7f98b1e95e9",
+   "title": "Brandywine Realty Trust Extends Revolving Credit Facility Maturity Date to June 30, 2027",
+   "link": "https://www.nasdaq.com/articles/brandywine-realty-trust-extends-revolving-credit-facility-maturity-date-june-30-2027",
+   "summary": "On November 30, 2026, Brandywine Realty Trust and Brandywine Operating Partnership, L.P. extended the maturity date of their revolving credit facility provided under their Second Amended and Restated Credit Agreement, dated as of June 30, 2022, for a period of six months from Dec",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T21:29:44+00:00",
+   "tickers": []
+  },
+  {
+   "id": "f0acaef1a0e2",
+   "title": "FiscalNote Holdings, Inc. Implements Workforce Reduction Plan",
+   "link": "https://www.nasdaq.com/articles/fiscalnote-holdings-inc-implements-workforce-reduction-plan",
+   "summary": "On December 2, 2026, FiscalNote Holdings, Inc. implemented a plan to reduce its workforce by approximately 17%, which is intended to streamline and realign the Company’s organizational and cost structure, to better align with its operating model and strategic priorities.",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T21:29:43+00:00",
+   "tickers": []
   },
   {
    "id": "1c9d30c4056b",
@@ -1514,6 +1723,39 @@
    "domain": "prnewswire.com",
    "published": "2026-12-04T21:26:00+00:00",
    "tickers": []
+  },
+  {
+   "id": "5430cda453fc",
+   "title": "Wheat Fading Lower into Friday’s Close",
+   "link": "https://www.nasdaq.com/articles/wheat-fading-lower-fridays-close",
+   "summary": "The wheat complex is falling lower on Friday. Chicago SRW futures are 3 to 5 cents in the red on the session. There were another 46 delivery notices issued against December CBT wheat overnight. KC wheat futures are 7 to 8 cents lower at midday. There were 270 deliveries against...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T21:25:52+00:00",
+   "tickers": []
+  },
+  {
+   "id": "36dad6c0fe52",
+   "title": "Stocks Retreat on Concerns Over Profitability of the AI Trade",
+   "link": "https://www.nasdaq.com/articles/stocks-retreat-concerns-over-profitability-ai-trade",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) is down -1.06% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.08%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -1.90%. December E-mini S&P futures (ESZ26 ) are down -0.90%, and December E-mini Nasdaq futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T21:25:51+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
   },
   {
    "id": "c44b14fc9b6e",
@@ -1854,36 +2096,6 @@
    "tickers": [
     "ICE"
    ]
-  },
-  {
-   "id": "d86972c261c9",
-   "title": "Sugar Prices Slip as Supply Concerns Ease",
-   "link": "https://www.nasdaq.com/articles/sugar-prices-slip-supply-concerns-ease",
-   "summary": "March NY world sugar #11 (SBH27 ) closed down -0.07 (-0.39%) on Friday, and March London ICE white sugar #5 (SWH27 ) closed down -1.70 (-0.33%). Sugar prices slid to 1-week lows on Friday and settled lower. Sugar prices have been under pressure this week after India’s Sugar & Bio-Energy...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T21:20:31+00:00",
-   "tickers": [
-    "ICE"
-   ]
-  },
-  {
-   "id": "911eeae7a321",
-   "title": "Corn Feeling Midday Pressure on Friday",
-   "link": "https://www.nasdaq.com/articles/corn-feeling-midday-pressure-friday",
-   "summary": "Corn futures are trading with midday weakness on Friday, down 3 to 5 cents so far on the session. There were 110 delivery notices against December overnight. The CmdtyView national average Cash Corn price is down 6 cents at $4.20 1/2. Export Sales data now shows the total corn export...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T21:20:31+00:00",
-   "tickers": []
   },
   {
    "id": "97e0cfeb4a31",
@@ -2339,57 +2551,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-04T21:14:50+00:00",
    "tickers": []
-  },
-  {
-   "id": "d47ca1f99418",
-   "title": "Cocoa Prices Climb on Ivory Coast Weather Woes",
-   "link": "https://www.nasdaq.com/articles/cocoa-prices-climb-ivory-coast-weather-woes",
-   "summary": "March ICE NY cocoa (CCH27 ) closed up +105 (+1.96%) on Friday, and March ICE London cocoa #7 (CAH27 ) closed up +90 (+2.07%). Cocoa prices finished higher on Friday, with London cocoa posting a 5-week high. Ivory Coast crop concerns and below-average cocoa shipments are underpinning cocoa prices. Ivory...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T21:14:50+00:00",
-   "tickers": [
-    "ICE"
-   ]
-  },
-  {
-   "id": "3c24dde39cc4",
-   "title": "Sugar Prices Rebound as the Dollar Weakens",
-   "link": "https://www.nasdaq.com/articles/sugar-prices-rebound-dollar-weakens",
-   "summary": "March NY world sugar #11 (SBH27 ) is up +0.02 (+0.11%) today, and March London ICE white sugar #5 (SWH27 ) is up +0.30 (+0.06%). Sugar prices recovered from 1-week lows today and edged slightly higher as short covering emerged after the dollar index ($DXY ) fell from a 1.75-year...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T21:14:49+00:00",
-   "tickers": [
-    "ICE"
-   ]
-  },
-  {
-   "id": "36dad6c0fe52",
-   "title": "Stocks Retreat on Concerns Over Profitability of the AI Trade",
-   "link": "https://www.nasdaq.com/articles/stocks-retreat-concerns-over-profitability-ai-trade",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) is down -1.06% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.08%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -1.90%. December E-mini S&P futures (ESZ26 ) are down -0.90%, and December E-mini Nasdaq futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T21:14:49+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
-   ]
   },
   {
    "id": "3d115335b480",
@@ -3237,20 +3398,6 @@
    ]
   },
   {
-   "id": "5430cda453fc",
-   "title": "Wheat Fading Lower into Friday’s Close",
-   "link": "https://www.nasdaq.com/articles/wheat-fading-lower-fridays-close",
-   "summary": "The wheat complex is falling lower on Friday. Chicago SRW futures are 3 to 5 cents in the red on the session. There were another 46 delivery notices issued against December CBT wheat overnight. KC wheat futures are 7 to 8 cents lower at midday. There were 270 deliveries against...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T21:03:22+00:00",
-   "tickers": []
-  },
-  {
    "id": "2cabc3af69eb",
    "title": "Soybeans Falling into the Weekend",
    "link": "https://www.nasdaq.com/articles/soybeans-falling-weekend",
@@ -3263,25 +3410,6 @@
    "domain": "nasdaq.com",
    "published": "2026-12-04T21:03:21+00:00",
    "tickers": []
-  },
-  {
-   "id": "f480735aba17",
-   "title": "Stocks Slump as the Rout in Tech and Bitcoin Deepens",
-   "link": "https://www.nasdaq.com/articles/stocks-slump-rout-tech-and-bitcoin-deepens",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) is down -1.16% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.06%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -2.37%. December E-mini S&P futures (ESZ26 ) are down -1.19%, and December E-mini Nasdaq futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T21:03:21+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
-   ]
   },
   {
    "id": "7f71ba3b1846",
@@ -6362,20 +6490,6 @@
    ]
   },
   {
-   "id": "7d83d2e2088a",
-   "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
-   "link": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
-   "summary": "Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research",
-   "article_text": "",
-   "source": "FT Companies",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "ft.com",
-   "published": "2026-12-04T20:00:08+00:00",
-   "tickers": []
-  },
-  {
    "id": "3a2a51099667",
    "title": "FOFO Enters Embodied AI and Robotics Market with Up to US$3.0 Million Robot Training Data Agreement",
    "link": "https://www.prnewswire.com/news-releases/fofo-enters-embodied-ai-and-robotics-market-with-up-to-us3-0-million-robot-training-data-agreement-302957906.html",
@@ -7393,20 +7507,6 @@
    "sentiment": "neutral",
    "domain": "nasdaq.com",
    "published": "2026-12-04T19:40:04+00:00",
-   "tickers": []
-  },
-  {
-   "id": "3eb6e9eb1756",
-   "title": "Nvidia stock tumbles as new AI concerns spook investors",
-   "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
-   "summary": "Two-year Treasuries rally following weak US payrolls data",
-   "article_text": "",
-   "source": "FT Companies",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "negative",
-   "domain": "ft.com",
-   "published": "2026-12-04T19:39:28+00:00",
    "tickers": []
   },
   {
@@ -8797,106 +8897,6 @@
    "tickers": [
     "INOD"
    ]
-  },
-  {
-   "id": "ed6d2bcc5098",
-   "title": "Pagaya Technologies: Deepening Bank Partnerships And Improving Margins Support A Buy",
-   "link": "https://seekingalpha.com/article/4974944-pagaya-technologies-deepening-bank-partnerships-and-improving-margins-support-a-buy?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-04T19:09:59+00:00",
-   "tickers": [
-    "PGY"
-   ]
-  },
-  {
-   "id": "27703cb60d90",
-   "title": "Wheat Showing Modest Gains on Friday",
-   "link": "https://www.nasdaq.com/articles/wheat-showing-modest-gains-friday",
-   "summary": "Wheat is starting off Friday with gains of 1 to 4 cents. The wheat complex was mixed on Thursday, with hard red contracts higher and SRW weaker. Chicago SRW futures were 3 to 4 1/4 cents lower across the board. Open interest rose 6,906 contracts on Thursday. There were another...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T19:09:13+00:00",
-   "tickers": []
-  },
-  {
-   "id": "ccd7fd861f73",
-   "title": "Banco Bilbao Vizcaya Argentaria, S.A. Announces Partial Execution of Share Capital Reduction",
-   "link": "https://www.nasdaq.com/articles/banco-bilbao-vizcaya-argentaria-sa-announces-partial-execution-share-capital-reduction",
-   "summary": "Banco Bilbao Vizcaya Argentaria, S.A. announced the partial execution of the share capital reduction resolution adopted by the Ordinary General Shareholders' Meeting held on 20 March 2026. The reduction involves a nominal amount of 19,700,371.60 euros through the cancellation of",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T19:08:46+00:00",
-   "tickers": []
-  },
-  {
-   "id": "06b268b426f9",
-   "title": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
-   "link": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
-   "summary": "Huang was repeatedly asked about his security clearance during his testimony before the Senate banking committee — and his answers only raised more questions.",
-   "article_text": "",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "cnbc.com",
-   "published": "2026-12-04T19:08:18+00:00",
-   "tickers": []
-  },
-  {
-   "id": "52145cde3b13",
-   "title": "Goldman says buy these 6 AI stocks with the data-center boom nowhere close to peaking",
-   "link": "https://www.businessinsider.com/goldman-sachs-ai-stocks-to-buy-nvda-mu-adi-2026-12",
-   "summary": "",
-   "article_text": "",
-   "source": "Markets Insider",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "businessinsider.com",
-   "published": "2026-12-04T19:08:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "a1c4919aa044",
-   "title": "CFP Board Promotes Public Trust With 22 Actions",
-   "link": "https://markets.businessinsider.com/news/stocks/cfp-board-promotes-public-trust-with-22-actions-1036826097",
-   "summary": "Upholding Ethical Standards in a Thriving Network of Over 110,000 CFP® ProfessionalsWASHINGTON, Dec. 04, 2026 (GLOBE NEWSWIRE) -- Certified Financial Planner Board of Standards, Inc.",
-   "article_text": "",
-   "source": "Markets Insider",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "markets.businessinsider.com",
-   "published": "2026-12-04T19:07:04+00:00",
-   "tickers": []
-  },
-  {
-   "id": "11a76c3b55fe",
-   "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
-   "link": "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5066493",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-04T19:06:24+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8935,7 +8935,6 @@
   "SPHR": "Sphere Entertainment",
   "VOO": "Vanguard S&P 500 ETF",
   "LULU": "lululemon athletica",
-  "PGY": "Pagaya Technologies",
   "BEN": "Franklin Resources",
   "NYT": "The New York Times",
   "CAR": "Avis Budget Group",
@@ -8954,6 +8953,7 @@
   "MARA": "Marathon Digital",
   "ASTS": "AST SpaceMobile",
   "BAC": "Bank of America",
+  "BSY": "Bentley Systems",
   "CALM": "Cal-Maine Foods",
   "COIN": "Coinbase Global",
   "DAL": "Delta Air Lines",
