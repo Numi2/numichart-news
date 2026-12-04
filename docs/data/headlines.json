@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T22:27:04.021051+00:00",
+ "generated": "2026-12-04T22:34:17.815061+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -14,7 +14,51 @@
    "type": "markets",
    "sentiment": "neutral",
    "domain": "cnbc.com",
-   "published": "2026-12-04T22:23:48+00:00",
+   "published": "2026-12-04T22:32:18+00:00",
+   "tickers": []
+  },
+  {
+   "id": "fd696a342c79",
+   "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+   "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+   "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+   "article_text": "",
+   "source": "MarketWatch",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "marketwatch.com",
+   "published": "2026-12-04T22:30:00+00:00",
+   "tickers": [
+    "ORCL"
+   ]
+  },
+  {
+   "id": "6172de69afb5",
+   "title": "Nvidia finds ‘material weakness’ in controls over financial reporting",
+   "link": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
+   "summary": "Chip group says it is ‘unable to file’ quarterly report as board’s probe into chief executive Jensen Huang widens",
+   "article_text": "",
+   "source": "FT Companies",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "ft.com",
+   "published": "2026-12-04T22:28:41+00:00",
+   "tickers": []
+  },
+  {
+   "id": "4c726b117bcc",
+   "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
+   "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+   "summary": "The company says senior leaders “failed to set an appropriate tone.”",
+   "article_text": "",
+   "source": "MarketWatch",
+   "category": "markets",
+   "type": "8k",
+   "sentiment": "negative",
+   "domain": "marketwatch.com",
+   "published": "2026-12-04T22:28:00+00:00",
    "tickers": []
   },
   {
@@ -60,6 +104,20 @@
    "tickers": []
   },
   {
+   "id": "5f36ef81d345",
+   "title": "KBWP: P&C Insurance Stocks Offer AI Safety, Relative Strength, And Value",
+   "link": "https://seekingalpha.com/article/4974994-kbwp-p-and-c-insurance-stocks-offer-ai-safety-relative-strength-and-value?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-04T22:21:33+00:00",
+   "tickers": []
+  },
+  {
    "id": "09be06e542e7",
    "title": "GoldMining Announces Renewed At-the-Market Equity Program",
    "link": "https://www.prnewswire.com/news-releases/goldmining-announces-renewed-at-the-market-equity-program-302958337.html",
@@ -76,6 +134,68 @@
    ]
   },
   {
+   "id": "b8645c32a1d5",
+   "title": "He Sells His 150-Cow Herd at 68 for $450,000 Amid a Broken Cattle Cycle. That One Good Year Will Cost Him and His Wife $13,174 in Extra Medicare Premiums",
+   "link": "https://biztoc.com/x/233e8c7a734a5161?ref=rss",
+   "summary": "A record-low cattle herd turns one rancher's lifetime of cows into a huge payday, but Medicare ignores capital gains rates and counts every dollar. One tax structure might shield him, until a widowed spouse flips the math.",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-04T22:19:53+00:00",
+   "tickers": []
+  },
+  {
+   "id": "cbe2070757d3",
+   "title": "Anthropic Overtakes Tesla, Hitting $1.7 Trillion Market Cap: But Still Trails SpaceX",
+   "link": "https://biztoc.com/x/15de8cd67290a420?ref=rss",
+   "summary": "ANT shares rose 4% on Friday after Nasdaq confirmed after-hours on Thursday that the company will join Nasdaq-100 effective before the open on December 21. - TSLA stock, meanwhile, closed 3.3% lower amid broad tech sector pressure. - Among companies listed in the United States, the current order…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-04T22:19:49+00:00",
+   "tickers": [
+    "TSLA",
+    "NDAQ",
+    "SPCX"
+   ]
+  },
+  {
+   "id": "43c31dda59c1",
+   "title": "DocuSign stock soars 15% to highest level in 18 months. Why one analyst thinks it's a buy",
+   "link": "https://biztoc.com/x/7a319dfa6a20cfd1?ref=rss",
+   "summary": "stock rallied to its highest level in over a year on Friday, thanks to a solid earnings report and raised outlook. After last night's closing bell, DocuSign said that it earned an adjusted $1.25 per share in the third quarter, beating the $1.18 that analysts expected. Revenue came in at $896.91…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "positive",
+   "domain": "biztoc.com",
+   "published": "2026-12-04T22:19:47+00:00",
+   "tickers": [
+    "DOCU"
+   ]
+  },
+  {
+   "id": "0a9c90dd46aa",
+   "title": "He’ll Wait Until Spring to Turn $300,000 Into a Lifetime Annuity. The 10-Year Treasury Yield Dropped From 5.15% to 4.85% Fast. Insurers Set Monthly Income Off Rates Like That One",
+   "link": "https://biztoc.com/x/92bfd3e44ea0999f?ref=rss",
+   "summary": "A retiree with $300,000 ready for a lifetime annuity has chosen to wait, but bond yields keep shifting underneath him. What does each month of delay actually cost him, and what could it earn?",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "macro",
+   "sentiment": "negative",
+   "domain": "biztoc.com",
+   "published": "2026-12-04T22:19:44+00:00",
+   "tickers": []
+  },
+  {
    "id": "274bbb71e9a3",
    "title": "SA Asks: Did Nvidia make a mistake bringing back Jensen Huang? (Update)",
    "link": "https://seekingalpha.com/news/4679705-sa-asks-did-nvidia-make-a-mistake-bringing-back-jensen-huang?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
@@ -87,6 +207,20 @@
    "sentiment": "neutral",
    "domain": "seekingalpha.com",
    "published": "2026-12-04T22:19:24+00:00",
+   "tickers": []
+  },
+  {
+   "id": "f4d2d60ebf5e",
+   "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+   "link": "https://biztoc.com/x/8d6d5a4f8dfadf14?ref=rss",
+   "summary": "It has not been the easiest week for Nvidia CEO Jensen Huang, whom senators accused of contradicting himself on the stand over a three-hour hearing before the Senate Banking, Housing, and Urban Affairs Committee yesterday. As Huang defended his return as Nvidia’s CEO, he insisted that his…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-04T22:19:02+00:00",
    "tickers": []
   },
   {
@@ -104,6 +238,22 @@
    "tickers": []
   },
   {
+   "id": "c2d58032187f",
+   "title": "Warren Buffett buried in small family ceremony, AP reports",
+   "link": "https://biztoc.com/x/b9957848d00b3fc4?ref=rss",
+   "summary": "The Associated Press reported on Friday that Warren Buffett was buried in a small family ceremony on Thursday. Legendary investor and philanthropist Warren Buffett, who served as Chairman and CEO of Berkshire Hathaway for decades, died Tuesday at age 96. According the report from The Associated…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-04T22:18:57+00:00",
+   "tickers": [
+    "BRK-A"
+   ]
+  },
+  {
    "id": "8401aa42c4c0",
    "title": "Avista Corp secures $100 million credit agreement to support liquidity needs",
    "link": "https://www.investing.com/news/sec-filings/avista-corp-secures-100-million-credit-agreement-to-support-liquidity-needs-93CH-5068200",
@@ -116,6 +266,36 @@
    "domain": "investing.com",
    "published": "2026-12-04T22:18:50+00:00",
    "tickers": []
+  },
+  {
+   "id": "954ae8f76556",
+   "title": "‘People are panic buying’: Birmingham business braces for ‘detrimental’ hemp ban",
+   "link": "https://biztoc.com/x/e3f117e96bfb5105?ref=rss",
+   "summary": "",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-04T22:18:50+00:00",
+   "tickers": []
+  },
+  {
+   "id": "86fb32697e53",
+   "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+   "link": "https://biztoc.com/x/303a19b4a6157565?ref=rss",
+   "summary": "Taiwan Semiconductor Manufacturing Company announced an additional $100 billion investment at the groundbreaking ceremony on Friday for the fifth factory at its massive campus in Phoenix, Arizona, where it began producing the country's most advanced chips for artificial intelligence in 2024. \"The…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-04T22:18:45+00:00",
+   "tickers": [
+    "TSM"
+   ]
   },
   {
    "id": "941b95a0b2f2",
@@ -143,6 +323,20 @@
    "sentiment": "neutral",
    "domain": "biztoc.com",
    "published": "2026-12-04T22:18:15+00:00",
+   "tickers": []
+  },
+  {
+   "id": "33a594b54103",
+   "title": "Kazakh billionaire charged with $4bn fraud by SEC",
+   "link": "https://biztoc.com/x/628ea59f4e9958b9?ref=rss",
+   "summary": "",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "legal",
+   "sentiment": "negative",
+   "domain": "biztoc.com",
+   "published": "2026-12-04T22:18:04+00:00",
    "tickers": []
   },
   {
@@ -1245,20 +1439,6 @@
    "tickers": []
   },
   {
-   "id": "6172de69afb5",
-   "title": "Nvidia finds ‘material weakness’ in controls over financial reporting",
-   "link": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
-   "summary": "Chip group says it is ‘unable to file’ its 10-Q report for the three-month period ended October 25",
-   "article_text": "",
-   "source": "FT Companies",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "ft.com",
-   "published": "2026-12-04T21:59:59+00:00",
-   "tickers": []
-  },
-  {
    "id": "07b2fbcd85bb",
    "title": "PLAYSTUDIOS, Inc. Commits to Internal Reorganization Plan Involving Workforce Reduction and Impairments",
    "link": "https://www.nasdaq.com/articles/playstudios-inc-commits-internal-reorganization-plan-involving-workforce-reduction-and",
@@ -2072,20 +2252,6 @@
     "SPY",
     "DIA"
    ]
-  },
-  {
-   "id": "4c726b117bcc",
-   "title": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline",
-   "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
-   "summary": "The company has an opportunity to delay the filing under SEC rules, although doing so could increase scrutiny of its accounting, according to an expert.",
-   "article_text": "",
-   "source": "MarketWatch",
-   "category": "markets",
-   "type": "8k",
-   "sentiment": "negative",
-   "domain": "marketwatch.com",
-   "published": "2026-12-04T21:44:00+00:00",
-   "tickers": []
   },
   {
    "id": "6d263836912a",
@@ -8744,166 +8910,6 @@
    "tickers": [
     "ABBV"
    ]
-  },
-  {
-   "id": "116c953a936d",
-   "title": "Everything That Happens to Your Body When You Stop Ingesting THC",
-   "link": "https://biztoc.com/x/25c4dc1e32b4d1c6?ref=rss",
-   "summary": "Some regular users of THC products like gummies, drinks and other cannabis products may soon be cutting back or stopping completely. Whether they want to or not. Unless Congress passes a last-minute reprieve, many hemp-derived THC products will no longer count as legal hemp as of December 11.…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T19:43:41+00:00",
-   "tickers": [
-    "THC"
-   ]
-  },
-  {
-   "id": "86e7c21ab771",
-   "title": "Kazakh billionaire charged with $4bn fraud by SEC",
-   "link": "https://biztoc.com/x/7e779e4737c4b019?ref=rss",
-   "summary": "Wall Street regulators allege Timur Turlov’s Freedom Holding ‘failed to execute trades for millions of shares of US IPO securities’",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "legal",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T19:43:39+00:00",
-   "tickers": []
-  },
-  {
-   "id": "b1ee95c8b7fd",
-   "title": "Supreme Court clears way for first U.S. military execution in 65 years",
-   "link": "https://biztoc.com/x/0c67aa71e5e57a06?ref=rss",
-   "summary": "The Supreme Court on Friday declined to halt the execution of Nidal Hasan, the former Army psychiatrist convicted of killing 13 people at Fort Hood in 2009. The big picture: Hasan's execution, scheduled for Saturday, would mark the first carried out by the U.S. military since 1961. \"The…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T19:43:35+00:00",
-   "tickers": []
-  },
-  {
-   "id": "ca6a63580023",
-   "title": "The Liquidity Crunch Comes for the AI Trade",
-   "link": "https://biztoc.com/x/4eb70cb8f2325717?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T19:43:34+00:00",
-   "tickers": []
-  },
-  {
-   "id": "f38b97692188",
-   "title": "Dan Holler, Rubio's \"indispensable\" adviser, leaving State Dept",
-   "link": "https://biztoc.com/x/a605c98940b29cdf?ref=rss",
-   "summary": "Marco Rubio is losing his right arm at the State Department: Dan Holler. Why it matters: Holler is essentially an extension of Rubio's brain and runs the department on a day-to-day basis because the secretary of state — who's also the national security adviser — spends much of his time at the…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T19:43:30+00:00",
-   "tickers": []
-  },
-  {
-   "id": "1b6f5438e6dc",
-   "title": "Amazon Will Pay Your Driver $5 When You Say Thanks. The Real Payoff Isn’t the Money",
-   "link": "https://biztoc.com/x/b57d72ca341c8537?ref=rss",
-   "summary": "Experts say a simple $5 bonus can lead to increased customer appreciation and brand loyalty.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T19:43:30+00:00",
-   "tickers": [
-    "AMZN"
-   ]
-  },
-  {
-   "id": "fe8ea624a5ac",
-   "title": "12-Year Old Boy Head Stomps Asian Man In Mamdani's Socialist Hellhole Amid Youth Violence Crisis In Blue Cities",
-   "link": "https://biztoc.com/x/1b5fabe5849f6556?ref=rss",
-   "summary": "12-Year Old Boy Head Stomps Asian Man In Mamdani's Socialist Hellhole Amid Youth Violence Crisis In Blue Cities Democrats and their \"Big Tent Party\" that also includes reformist socialists (far-left), who are hell-bent on defunding the police, not prosecuting criminals, and even attempting to…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T19:43:27+00:00",
-   "tickers": []
-  },
-  {
-   "id": "7f87cc8da4da",
-   "title": "Nasdaq, NYSE Arca will start trading stocks 23 hours a day this Sunday: Here’s what to know",
-   "link": "https://biztoc.com/x/743a7d2270393369?ref=rss",
-   "summary": "The New York Stock Exchange (NYSE), the Nasdaq Stock Market (Nasdaq), and several other other U.S. exchanges are extending trading hours to “23/5″—or 23 hours a day, 5 days a week starting this Sunday. Essentially, Wall Street is preparing for a stock market that never sleeps, as Bloomberg points…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T19:43:27+00:00",
-   "tickers": [
-    "NDAQ"
-   ]
-  },
-  {
-   "id": "1b5ce35a63f3",
-   "title": "Estimated Annual Reinvested Capital Gains Distributions for ETFs",
-   "link": "https://biztoc.com/x/387b62d8505d9ab3?ref=rss",
-   "summary": "TORONTO, Dec. 04, 2026 (GLOBE NEWSWIRE) -- Based on estimates as of November 20, 2026, below are the estimated annual special year-end distributions for",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T19:43:24+00:00",
-   "tickers": []
-  },
-  {
-   "id": "db816384ca2d",
-   "title": "Retail Flows Swing Positive Despite a Drop Off in Nvidia Buying",
-   "link": "https://biztoc.com/x/c5ee357460caee2a?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T19:43:23+00:00",
-   "tickers": []
-  },
-  {
-   "id": "763f7c7c5534",
-   "title": "Art, Power and Healing: Patrisse Cullors on 'We Make the World'",
-   "link": "https://biztoc.com/x/b16d27f9652384a9?ref=rss",
-   "summary": "In an era defined by social turmoil and political exhaustion, activist and artist Patrisse Cullors offers a transformative framework for collective survival. Her new book, We Make the World: Guided Aesthetics Practices for Art, Power, and Healing, draws upon two decades of community organizing,…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T19:43:20+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8943,6 +8949,7 @@
   "VOO": "Vanguard S&P 500 ETF",
   "LULU": "lululemon athletica",
   "BEN": "Franklin Resources",
+  "BRK-A": "Berkshire Hathaway",
   "NYT": "The New York Times",
   "CAR": "Avis Budget Group",
   "CMC": "Commercial Metals",
@@ -8956,7 +8963,6 @@
   "COST": "Costco Wholesale",
   "JPM": "JPMorgan Chase &",
   "PTCT": "PTC Therapeutics",
-  "THC": "Tenet Healthcare",
   "GE": "General Electric",
   "MARA": "Marathon Digital",
   "ASTS": "AST SpaceMobile",
