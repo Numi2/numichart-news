@@ -1,8 +1,52 @@
 {
- "generated": "2026-12-04T17:47:38.116899+00:00",
+ "generated": "2026-12-04T17:53:31.760631+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "c44b14fc9b6e",
+   "title": "S&P 500 falls 1%, Nasdaq slides nearly 2% as investors move out of Nvidia and other AI stocks: Live updates",
+   "link": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+   "summary": "The S&P 500 fell on Friday as pressure grew on artificial intelligence stocks.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "negative",
+   "domain": "cnbc.com",
+   "published": "2026-12-04T17:51:34+00:00",
+   "tickers": [
+    "NDAQ"
+   ]
+  },
+  {
+   "id": "da2ec99aa567",
+   "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
+   "link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+   "summary": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "cnbc.com",
+   "published": "2026-12-04T17:50:56+00:00",
+   "tickers": []
+  },
+  {
+   "id": "dce6eb6a39b7",
+   "title": "MDA SPACE SUCCESSFULLY LAUNCHES SATELLITES FOR MDA CHORUS™ CONSTELLATION",
+   "link": "https://www.prnewswire.com/news-releases/mda-space-successfully-launches-satellites-for-mda-chorus-constellation-302958158.html",
+   "summary": "Commissioning now underway, with commercial operations expected to begin in 2027 TORONTO, Dec. 4, 2026 /PRNewswire/ -- MDA Space Ltd. (TSX: MDA) (NYSE: MDA), a trusted mission partner to the rapidly expanding global defence and space industry, today, at 7:55 a.m. ET, successfully launched...",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "press",
+   "sentiment": "positive",
+   "domain": "prnewswire.com",
+   "published": "2026-12-04T17:50:00+00:00",
+   "tickers": []
+  },
   {
    "id": "00235985ac4d",
    "title": "Freedom Holding Plunges 26% After SEC Charges Company, CEO Timur Turlov",
@@ -16,6 +60,22 @@
    "domain": "biztoc.com",
    "published": "2026-12-04T17:47:17+00:00",
    "tickers": []
+  },
+  {
+   "id": "a4ca53db67da",
+   "title": "Playtika: Broken Chart, Intact Cash Machine",
+   "link": "https://seekingalpha.com/article/4974915-playtika-broken-chart-intact-cash-machine?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-04T17:47:11+00:00",
+   "tickers": [
+    "GTLS"
+   ]
   },
   {
    "id": "790ac5ff03e8",
@@ -62,6 +122,22 @@
    "published": "2026-12-04T17:47:05+00:00",
    "tickers": [
     "PATH"
+   ]
+  },
+  {
+   "id": "d07e40d3d741",
+   "title": "Alpha Metallurgical Resources: Higher Shipments Still Leave Little Cash",
+   "link": "https://seekingalpha.com/article/4974816-alpha-metallurgical-resources-higher-shipments-still-leave-little-cash?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-04T17:47:00+00:00",
+   "tickers": [
+    "AMR"
    ]
   },
   {
@@ -180,6 +256,20 @@
    "sentiment": "neutral",
    "domain": "biztoc.com",
    "published": "2026-12-04T17:42:22+00:00",
+   "tickers": []
+  },
+  {
+   "id": "1d6f5d074f69",
+   "title": "Christine Lagarde elected as next World Economic Forum chair",
+   "link": "https://www.investing.com/news/economy-news/christine-lagarde-elected-as-next-world-economic-forum-chair-5067794",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-04T17:42:18+00:00",
    "tickers": []
   },
   {
@@ -342,6 +432,20 @@
    "tickers": []
   },
   {
+   "id": "19caffc6b0ab",
+   "title": "SATA stock hits 52-week low at 78.86 USD",
+   "link": "https://www.investing.com/news/company-news/sata-stock-hits-52week-low-at-7886-usd-93CH-5067793",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-04T17:41:45+00:00",
+   "tickers": []
+  },
+  {
    "id": "dc610020eb30",
    "title": "'Iron Man' Game Pulled From Game Awards After Trailer Leak: Game On",
    "link": "https://biztoc.com/x/93d033850e96dfed?ref=rss",
@@ -386,6 +490,95 @@
    "tickers": []
   },
   {
+   "id": "afff19874cfd",
+   "title": "MatHolding to buy 70% of Netafim from Orbia for $1.2B",
+   "link": "https://www.investing.com/news/company-news/matholding-to-buy-70-of-netafim-from-orbia-for-12b-93CH-5067792",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-04T17:40:40+00:00",
+   "tickers": []
+  },
+  {
+   "id": "36dad6c0fe52",
+   "title": "Stocks Retreat on Concerns Over Profitability of the AI Trade",
+   "link": "https://www.nasdaq.com/articles/stocks-retreat-concerns-over-profitability-ai-trade",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) is down -1.06% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.08%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -1.90%. December E-mini S&P futures (ESZ26 ) are down -0.90%, and December E-mini Nasdaq futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T17:40:29+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
+  },
+  {
+   "id": "27703cb60d90",
+   "title": "Wheat Showing Modest Gains on Friday",
+   "link": "https://www.nasdaq.com/articles/wheat-showing-modest-gains-friday",
+   "summary": "Wheat is starting off Friday with gains of 1 to 4 cents. The wheat complex was mixed on Thursday, with hard red contracts higher and SRW weaker. Chicago SRW futures were 3 to 4 1/4 cents lower across the board. Open interest rose 6,906 contracts on Thursday. There were another...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T17:40:29+00:00",
+   "tickers": []
+  },
+  {
+   "id": "0759fde6e2dd",
+   "title": "Dollar Falls on Weak US Payroll Report",
+   "link": "https://www.nasdaq.com/articles/dollar-falls-weak-us-payroll-report",
+   "summary": "The dollar index (DXY00 ) fell from a 1.75-year high today and is down -0.14%. The dollar erased overnight gains and moved lower after US Nov nonfarm payrolls unexpectedly declined, signaling a weaker-than-expected labor market that could keep the Fed from aggressively tightening monetary policy, a negative factor for the...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T17:40:29+00:00",
+   "tickers": []
+  },
+  {
+   "id": "b5e616ef6094",
+   "title": "Soybeans Extending Weakness to Friday AM Trade",
+   "link": "https://www.nasdaq.com/articles/soybeans-extending-weakness-friday-am-trade",
+   "summary": "Soybeans are showing losses of 8 to 9 cents so far on Friday. Futures fell lower on Thursday, with contracts down 3 ¾ to 11 ¼ cents across the board at the close. Open interest was up 6,087 contracts on Thursday. The cmdtyView national average Cash Bean price was down...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T17:40:29+00:00",
+   "tickers": []
+  },
+  {
+   "id": "3aa410dd75a5",
+   "title": "Corn Slipping Back to Start Friday",
+   "link": "https://www.nasdaq.com/articles/corn-slipping-back-start-friday-0",
+   "summary": "Corn prices are down 1 to 2 cents early on Friday morning. Futures saw firmer trade on Thursday, with most contracts closing within a penny of unchanged. Open interest was up 1,001 contracts on Thursday, suggesting a rotation of ownership. There were 110 delivery notices against December overnight. The CmdtyView...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T17:40:28+00:00",
+   "tickers": []
+  },
+  {
    "id": "d9f39cfc3954",
    "title": "Strategy's Michael Saylor to Deliver Digital Assets Keynote at I20 Summit",
    "link": "https://www.prnewswire.com/news-releases/strategys-michael-saylor-to-deliver-digital-assets-keynote-at-i20-summit-302958159.html",
@@ -416,6 +609,52 @@
    "tickers": []
   },
   {
+   "id": "6259d9e09b2d",
+   "title": "ROSEN, NATIONAL TRIAL COUNSEL, Encourages Innodata Inc. Investors to Secure Counsel Before Important Deadline in Securities Class Action Lawsuit - INOD",
+   "link": "https://markets.businessinsider.com/news/stocks/rosen-national-trial-counsel-encourages-innodata-inc.-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-lawsuit-inod-1036825691",
+   "summary": "New York, New York--(Newsfile Corp. - December 4, 2026) - WHY: Rosen Law Firm, a global investor rights law firm, announces a class action lawsuit on behalf of purchasers of securities of Innodata Inc.",
+   "article_text": "",
+   "source": "Markets Insider",
+   "category": "stocks",
+   "type": "legal",
+   "sentiment": "negative",
+   "domain": "markets.businessinsider.com",
+   "published": "2026-12-04T17:40:00+00:00",
+   "tickers": [
+    "INOD"
+   ]
+  },
+  {
+   "id": "5c0199176214",
+   "title": "EQS-News: WeShop (NASDAQ: WSHP), The Community-Owned Shopping App That Rewards Customers With Shares, Launches In US TODAY - CEO Details Plans In Letter",
+   "link": "https://markets.businessinsider.com/news/stocks/eqs-news-weshop-nasdaq-wshp-the-community-owned-shopping-app-that-rewards-customers-with-shares-launches-in-us-today-ceo-details-plans-in-letter-1036825736",
+   "summary": "EQS-News: Benzinga / Key word(s): Retail WeShop (NASDAQ: WSHP), The Community-Owned Shopping App That Rewards Customers With Shares, Launches In US TODAY - CEO Details Plans In Letter 04.12.2026 / 18:39 CET/CEST The issuer is solely...",
+   "article_text": "",
+   "source": "Markets Insider",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "markets.businessinsider.com",
+   "published": "2026-12-04T17:39:31+00:00",
+   "tickers": [
+    "NWSA"
+   ]
+  },
+  {
+   "id": "0f1acf400c26",
+   "title": "ScienceSoft Releases Q3 2026 Insurance AI Trend Watch Report",
+   "link": "https://www.investing.com/news/company-news/sciencesoft-releases-q3-2026-insurance-ai-trend-watch-report-5067791",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-04T17:38:45+00:00",
+   "tickers": []
+  },
+  {
    "id": "2292f7a8674c",
    "title": "How cryptography guards what matters most: Visualization",
    "link": "https://www.cnbc.com/2026/12/04/cryptography-explainer.html",
@@ -427,6 +666,20 @@
    "sentiment": "neutral",
    "domain": "cnbc.com",
    "published": "2026-12-04T17:38:35+00:00",
+   "tickers": []
+  },
+  {
+   "id": "3c21bcc95c70",
+   "title": "Dollar and Gold Rally on Risk Aversion",
+   "link": "https://www.nasdaq.com/articles/dollar-and-gold-rally-risk-aversion",
+   "summary": "The dollar index (DXY00 ) climbed to a fresh 1.75-year high on Thursday and finished up +0.22%. Thursday’s plunge in Bitcoin to a 2.25-year low and stock weakness have spurred demand for dollar liquidity. The dollar also found support on Thursday’s US economic news that showed weekly jobless claims unexpectedly...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T17:38:12+00:00",
    "tickers": []
   },
   {
@@ -460,6 +713,20 @@
    ]
   },
   {
+   "id": "e51169960195",
+   "title": "Exclusive-Chinese AI firms halt IPO plans after Shanghai party chief’s downfall, sources say",
+   "link": "https://www.investing.com/news/stock-market-news/exclusivechinese-ai-firms-halt-ipo-plans-after-shanghai-party-chiefs-downfall-sources-say-5066705",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "offering",
+   "sentiment": "negative",
+   "domain": "investing.com",
+   "published": "2026-12-04T17:36:58+00:00",
+   "tickers": []
+  },
+  {
    "id": "069c5c901acc",
    "title": "Vanguard developing target-date fund with private assets for 401(k) savers",
    "link": "https://www.cnbc.com/2026/12/04/vanguard-target-date-funds-private-equity-401k.html",
@@ -475,6 +742,34 @@
     "BX",
     "VYMI"
    ]
+  },
+  {
+   "id": "968eda0e062d",
+   "title": "FTSE 100 today: Stocks close at new record high as defensives rally, oil slides",
+   "link": "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-edge-up-on-defensives-as-payrolls-loom-5066403",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-04T17:36:09+00:00",
+   "tickers": []
+  },
+  {
+   "id": "5834d97c0dce",
+   "title": "The Best 3 Utility Stocks to Buy and Hold for the Next 20 Years",
+   "link": "https://www.nasdaq.com/articles/best-3-utility-stocks-buy-and-hold-next-20-years",
+   "summary": "Key PointsRecent research suggests that electricity demand could accelerate significantly in the coming decade.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T17:35:02+00:00",
+   "tickers": []
   },
   {
    "id": "37b5a1aa5a0f",
@@ -549,6 +844,22 @@
    ]
   },
   {
+   "id": "3388d9fb62cd",
+   "title": "National Fuel Gas declares $0.555 dividend",
+   "link": "https://seekingalpha.com/news/4679679-national-fuel-gas-declares-0_555-dividend?utm_source=businessinsider&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Markets Insider",
+   "category": "stocks",
+   "type": "dividend",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-04T17:33:45+00:00",
+   "tickers": [
+    "NFG"
+   ]
+  },
+  {
    "id": "1058c029a2f8",
    "title": "Here’s the latest.",
    "link": "https://www.nytimes.com/2026/12/04/business/economy/heres-the-latest.html",
@@ -560,6 +871,36 @@
    "sentiment": "neutral",
    "domain": "nytimes.com",
    "published": "2026-12-04T17:33:35+00:00",
+   "tickers": []
+  },
+  {
+   "id": "6bef46816360",
+   "title": "Why I Bought IonQ Last Month, the Quantum Pure Play I Like Best",
+   "link": "https://www.nasdaq.com/articles/why-i-bought-ionq-last-month-quantum-pure-play-i-best",
+   "summary": "Key PointsIonQ's third-quarter revenue rose 336% to about $174 million, its sixth straight record.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T17:33:25+00:00",
+   "tickers": [
+    "IONQ"
+   ]
+  },
+  {
+   "id": "088d0f59bc71",
+   "title": "European shares close a solid week flat amid AI doubts",
+   "link": "https://www.investing.com/news/stock-market-news/european-shares-slip-as-ai-doubts-and-nvidia-grilling-snap-sixday-streak-5066398",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-04T17:33:25+00:00",
    "tickers": []
   },
   {
@@ -607,6 +948,22 @@
    ]
   },
   {
+   "id": "34fa79b8a3d6",
+   "title": "Energy Transfer urges swift approval for gas pipeline needed for Oracle data center",
+   "link": "https://seekingalpha.com/news/4679675-energy-transfer-urges-swift-approval-for-gas-pipeline-needed-for-oracle-data-center?utm_source=businessinsider&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Markets Insider",
+   "category": "stocks",
+   "type": "fda",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-04T17:32:29+00:00",
+   "tickers": [
+    "ORCL"
+   ]
+  },
+  {
    "id": "15f8a88bc68a",
    "title": "Stock Market Today: Stocks Drop on Tech Sector Worries",
    "link": "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html",
@@ -628,6 +985,20 @@
    "article_text": "",
    "source": "Seeking Alpha M&A",
    "category": "ma",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-04T17:31:50+00:00",
+   "tickers": []
+  },
+  {
+   "id": "34b79532764f",
+   "title": "Absecon Bancorp raises quarterly dividend by 14.3% to $1.20/share",
+   "link": "https://seekingalpha.com/news/4679678-absecon-bancorp-raises-quarterly-dividend-by-143-to-120share?utm_source=businessinsider&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Markets Insider",
+   "category": "stocks",
    "type": "upgrade",
    "sentiment": "positive",
    "domain": "seekingalpha.com",
@@ -677,6 +1048,20 @@
    "tickers": []
   },
   {
+   "id": "9408f2a5e582",
+   "title": "Trump backs Nvidia’s Jensen Huang despite bipartisan grilling",
+   "link": "https://www.investing.com/news/economy-news/trump-says-told-republicans-to-do-what-they-want-to-do-on-nvidias-huang-5067465",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-04T17:31:10+00:00",
+   "tickers": []
+  },
+  {
    "id": "1b90bc7469d3",
    "title": "Invesco International Value Fund Q3 2026 Commentary",
    "link": "https://seekingalpha.com/article/4974910-invesco-international-value-fund-q3-2026-commentary?source=feed_all_articles",
@@ -693,6 +1078,20 @@
    ]
   },
   {
+   "id": "aca6f60857ea",
+   "title": "Oil falls after US employment declines, crude inventories build",
+   "link": "https://www.investing.com/news/commodities-news/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions-5065931",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "negative",
+   "domain": "investing.com",
+   "published": "2026-12-04T17:30:26+00:00",
+   "tickers": []
+  },
+  {
    "id": "bbbe2329690f",
    "title": "Fortis Inc. declares CAD 0.665 dividend",
    "link": "https://seekingalpha.com/news/4679677-fortis-inc-declares-cad-0_665-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
@@ -707,6 +1106,36 @@
    "tickers": [
     "FTS"
    ]
+  },
+  {
+   "id": "6fa0ec74d211",
+   "title": "Fortis Inc. declares CAD 0.665 dividend",
+   "link": "https://seekingalpha.com/news/4679677-fortis-inc-declares-cad-0_665-dividend?utm_source=businessinsider&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Markets Insider",
+   "category": "stocks",
+   "type": "dividend",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-04T17:30:25+00:00",
+   "tickers": [
+    "FTS"
+   ]
+  },
+  {
+   "id": "76df6f6d7d5f",
+   "title": "Eurobattery Minerals appoints Ilari Kinnunen as new CEO",
+   "link": "https://markets.businessinsider.com/news/stocks/eurobattery-minerals-appoints-ilari-kinnunen-as-new-ceo-1036825685",
+   "summary": "EQS-Media / 04.12.2026 / 18:30 CET/CEST Stockholm, 4 December 2026 – The mining company Eurobattery Minerals AB (hereinafter “Eurobattery Minerals” or the “Company”) announces that the Company’s Board of Directors has unanimously resolved to dismiss Roberto García Martínez as CEO of the Company...",
+   "article_text": "",
+   "source": "Markets Insider",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "markets.businessinsider.com",
+   "published": "2026-12-04T17:30:03+00:00",
+   "tickers": []
   },
   {
    "id": "4fa35d14b52e",
@@ -741,7 +1170,7 @@
    "title": "Stocks making the biggest moves Friday: Ulta, CoreWeave, Oracle, Nvidia & more",
    "link": "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html",
    "summary": "Follow along as CNBC highlights the biggest stock moves of the day.",
-   "article_text": "Stocks moving the most today: Live updates Skip Navigation Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu An Ulta Beauty store in Concord, California, US, on Wednesday, Dec. 3, 2025. Ulta Beauty Inc. is scheduled to release earnings figures on December 4. David Paul Morris | Bloomberg | Getty Images Traders sought relative safety from a steep sell-off in tech stocks, flocking to steadier corners of the market like consumer staples. Kroger and McCormick were trading higher Friday afternoon. Nvidia slumped after Semafor reported that the company is likely to delay its quarterly earnings filing ahead of Friday's deadline. CoreWeave and Nebius, as well as semis AMD and Broadcom, languished after The Wall Street Journal reported that OpenAI is falling short of its internal revenue targets for the fourth quarter. These are some of the stocks CNBC is closely monitoring. 37 Min Ago Ulta Beauty jumps on guidance raise, beats on top and bottom lines The beauty retailer gained more than 6% on the back of a strong third-quarter report and a guidance raise for the fiscal year ending January 2027. Ulta Beauty on Friday Earnings of $5.90 per share on revenue of $3.08 billion in the third quarter surpassed the FactSet consensus call for $5.70 a share and $3.01 billion. Same-store sales growth of 5.8% also came in ahead of the consensus estimate for 3.5%. Ulta sees earnings in a range of $29.05 to $29.25 per share and revenue growth of 7.9% to 8% for the fiscal year. That compares to the FactSet consensus estimate of $29.09 per share and revenue growth of 7.3%. — Darla Mercado 42 Min Ago Consumer staples stocks perk up as traders seek relative safety The State Street Consumer Staples Select Sector SPDR ETF (XLP) gained more than 1% as traders fled tech names for the relative safety of staples. Supermarket giant Kroger added more than 4%, while McCormick & Co – the company behind Old Bay seasoning – advanced 3%. J.M. Smucker Co gained 2%. Kroger in Friday's trading — Darla Mercado, Nick Wells 47 Min Ago Brokerage Freedom Holding plummets on SEC fraud charges Shares of Freedom Holding tanked more than 25% after the U.S. Securities and Exchange Commission charged the company and CEO Timur Turlov with fraud. Freedom Holding on Friday The agency alleged that the firm and Turlov misled investors about the company's overseas brokerage business, its financial condition and \"the substantial risks of investing in Freedom.\" — Darla Mercado, Nick Wells 1 Hour Ago Oracle slumps to touch its lowest level since May 2023 The software giant dropped 8% to slip below the $100 threshold. At one point, the stock dropped to its lowest level since May 2023. Oracle on Friday The sell-off in Oracle comes as its 5-year credit default swaps – a derivative that protects against the risk of a default on debt – have climbed to a new all-time high. — Darla Mercado, Nick Wells 1 Hour Ago PVH moves lower on downgrade Shares of PVH dipped slightly following a downgrade to hold from buy at Jefferies. Softer direct-to-consumer trends, challenges in Europe and a projected revenue decline in the fourth quarter suggests risk to the apparel company's near-term estimates, analyst Blake Anderson said in a note Friday. — Michelle Fox 1 Hour Ago Trade Desk rises on report that YouTube is weighing selling ads through outside firms Shares jumped 6% after The Information reported YouTube is considering selling its ads through outside companies including The Trade Desk and Yahoo. The Information cited two people familiar with the discussions. TTD YouTube's consideration comes amid slower ad growth, the outlet reported. — Ananya Chetia 3 Hours Ago TeraWulf falls after report of $5 billion bond raise Shares of TeraWulf tumbled more than 5% after the Financial Times said a $5 billion high yield bond sale will help finance Kentucky data centers and power infrastructure leased to Anthropic . The deal is built around Anthropic receiving an investment grade credit rating soon, the newspaper said, citing people familiar with the deal. The bond sale is slated to start in the next few days. TeraWulf 1-day. — Davis Giangiulio 4 Hours Ago Monster Beverage upgraded at Deutsche Bank Cans of Monster Beverage Corporation energy drinks fill a store's shelves in Miami, Florida, on April 16, 2025. Joe Raedle | Getty Images Deutsche Bank upgraded Monster Beverage to buy from hold as part of a broader 2027 outlook analysis, which featured a rotation stocks with strong fundamentals. The investment bank bumped its price target to $50 from $47, implying 14% upside. \"[Monster] increased our confidence in the breadth, quality, and likely duration of MNST's growth, while also reducing our concerns around the downside should growth simply normalize rather than remain exceptional,\" Deutsche analyst Steve Powers wrote Thursday. \"The company also appears positioned for improved earnings flow-through over time.\" – Tobias Burns 4 Hours Ago GE Vernova slumps after Rothschild & Co. Redburn downgrade GE Vernova is up 29% in 2026, more than three times the S&P 500 return GE Vernova shares are down more than 4% early Friday after the gas turbine manufacturer was downgraded to neutral Rothschild & Co. Redburn. The bank slashed its price target to $590 a share from $807, implying nearly 30% downside from Thursday's close of $841.39. GE Vernova has surged during the AI boom with its gas turbines in high demand to meet rising energy needs. But the market has shifted, Rothschild & Co. Redburn said. \"We now expect substantial oversupply in the gas turbine market stretching into the 2030s,\" analyst Simon Toyne told clients in a Friday note. On the plus side, GE Vernova has a robust balance sheet, industry-leading products and large service backlogs, the analyst said. — Spencer Kimball 4 Hours Ago UBS upgrades Victoria Secret to buy Shoppers walk by a Victoria's Secret store at Fashion Valley, an upscale shopping mall in San Diego, California, Dec. 13, 2024. Kevin Carter | Getty Images Victoria's Secret rose more than 4% early Friday after UBS upgraded the women's intimates retailer to buy from neutral. \"While VSCO's Q3 EPS miss and softer Q4 outlook reflect near-term freight pressures, we think the underlying business continues to strengthen,\" analyst Mauricio Serna wrote. UBS said Victoria's has plenty of room to win back customers, adding that fewer discounts and easing shipping costs could help earnings to recover. Serna added that investors are too focused on near-term profit pressures and are undervaluing Victoria's Secret's long-term earnings potential. — Ananya Chetia 5 Hours Ago Morgan Stanley upgrades Ford Motor and Visteon Ford Motor and Visteon Corporation gained slightly after Morgan Stanley upgraded the auto stocks to overweight from equal weight. Morgan Stanley analyst Andrew Percoco said investors are undervaluing Ford Energy, and cited new launches, rising cockpit content and customer diversification as catalysts behind the improved Visteon recommendation. Ford has slumped 28% over the past six months — Ananya Chetia 5 Hours Ago Elon Musk admits to challenges in Tesla's Cybercabs A Tesla \"Cybercab\" in downtown Austin, Texas, on Sept. 3, 2026. Ronaldo Schemidt | Afp | Getty Images Tesla slipped nearly 2% after CEO Elon Musk said at the annual shareholder meeting on Thursday that passengers do \"unspeakable things\" in Tesla's driverless Cybercabs. \"The taxi life is a hard life,\" Musk said at the meeting. \"People do unspeakable things sometimes in these cars. Let's just say, if there's a bodily fluid, it somehow made its way to the seats.\" — Ananya Chetia 5 Hours Ago SentinelOne surges 10% after earnings SentinelOne gained more than 10.5% premarket Friday after the cybersecurity provider posted strong third- quarter earnings late Thursday. The Silicon Valley firm, with a market cap above $9 billion, reported 11 cents in earnings per share and $315 million in revenue versus analyst",
+   "article_text": "Stocks moving the most today: Live updates Skip Navigation Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu An Ulta Beauty store in Concord, California, US, on Wednesday, Dec. 3, 2025. Ulta Beauty Inc. is scheduled to release earnings figures on December 4. David Paul Morris | Bloomberg | Getty Images Traders sought relative safety from a steep sell-off in tech stocks, flocking to steadier corners of the market like consumer staples. Kroger and McCormick were trading higher Friday afternoon. Nvidia slumped after Semafor reported that the company is likely to delay its quarterly earnings filing ahead of Friday's deadline. CoreWeave and Nebius, as well as semis AMD and Broadcom, languished after The Wall Street Journal reported that OpenAI is falling short of its internal revenue targets for the fourth quarter. These are some of the stocks CNBC is closely monitoring. 43 Min Ago Ulta Beauty jumps on guidance raise, beats on top and bottom lines The beauty retailer gained more than 6% on the back of a strong third-quarter report and a guidance raise for the fiscal year ending January 2027. Ulta Beauty on Friday Earnings of $5.90 per share on revenue of $3.08 billion in the third quarter surpassed the FactSet consensus call for $5.70 a share and $3.01 billion. Same-store sales growth of 5.8% also came in ahead of the consensus estimate for 3.5%. Ulta sees earnings in a range of $29.05 to $29.25 per share and revenue growth of 7.9% to 8% for the fiscal year. That compares to the FactSet consensus estimate of $29.09 per share and revenue growth of 7.3%. — Darla Mercado 47 Min Ago Consumer staples stocks perk up as traders seek relative safety The State Street Consumer Staples Select Sector SPDR ETF (XLP) gained more than 1% as traders fled tech names for the relative safety of staples. Supermarket giant Kroger added more than 4%, while McCormick & Co – the company behind Old Bay seasoning – advanced 3%. J.M. Smucker Co gained 2%. Kroger in Friday's trading — Darla Mercado, Nick Wells 53 Min Ago Brokerage Freedom Holding plummets on SEC fraud charges Shares of Freedom Holding tanked more than 25% after the U.S. Securities and Exchange Commission charged the company and CEO Timur Turlov with fraud. Freedom Holding on Friday The agency alleged that the firm and Turlov misled investors about the company's overseas brokerage business, its financial condition and \"the substantial risks of investing in Freedom.\" — Darla Mercado, Nick Wells 1 Hour Ago Oracle slumps to touch its lowest level since May 2023 The software giant dropped 8% to slip below the $100 threshold. At one point, the stock dropped to its lowest level since May 2023. Oracle on Friday The sell-off in Oracle comes as its 5-year credit default swaps – a derivative that protects against the risk of a default on debt – have climbed to a new all-time high. — Darla Mercado, Nick Wells 1 Hour Ago PVH moves lower on downgrade Shares of PVH dipped slightly following a downgrade to hold from buy at Jefferies. Softer direct-to-consumer trends, challenges in Europe and a projected revenue decline in the fourth quarter suggests risk to the apparel company's near-term estimates, analyst Blake Anderson said in a note Friday. — Michelle Fox 1 Hour Ago Trade Desk rises on report that YouTube is weighing selling ads through outside firms Shares jumped 6% after The Information reported YouTube is considering selling its ads through outside companies including The Trade Desk and Yahoo. The Information cited two people familiar with the discussions. TTD YouTube's consideration comes amid slower ad growth, the outlet reported. — Ananya Chetia 3 Hours Ago TeraWulf falls after report of $5 billion bond raise Shares of TeraWulf tumbled more than 5% after the Financial Times said a $5 billion high yield bond sale will help finance Kentucky data centers and power infrastructure leased to Anthropic . The deal is built around Anthropic receiving an investment grade credit rating soon, the newspaper said, citing people familiar with the deal. The bond sale is slated to start in the next few days. TeraWulf 1-day. — Davis Giangiulio 4 Hours Ago Monster Beverage upgraded at Deutsche Bank Cans of Monster Beverage Corporation energy drinks fill a store's shelves in Miami, Florida, on April 16, 2025. Joe Raedle | Getty Images Deutsche Bank upgraded Monster Beverage to buy from hold as part of a broader 2027 outlook analysis, which featured a rotation stocks with strong fundamentals. The investment bank bumped its price target to $50 from $47, implying 14% upside. \"[Monster] increased our confidence in the breadth, quality, and likely duration of MNST's growth, while also reducing our concerns around the downside should growth simply normalize rather than remain exceptional,\" Deutsche analyst Steve Powers wrote Thursday. \"The company also appears positioned for improved earnings flow-through over time.\" – Tobias Burns 4 Hours Ago GE Vernova slumps after Rothschild & Co. Redburn downgrade GE Vernova is up 29% in 2026, more than three times the S&P 500 return GE Vernova shares are down more than 4% early Friday after the gas turbine manufacturer was downgraded to neutral Rothschild & Co. Redburn. The bank slashed its price target to $590 a share from $807, implying nearly 30% downside from Thursday's close of $841.39. GE Vernova has surged during the AI boom with its gas turbines in high demand to meet rising energy needs. But the market has shifted, Rothschild & Co. Redburn said. \"We now expect substantial oversupply in the gas turbine market stretching into the 2030s,\" analyst Simon Toyne told clients in a Friday note. On the plus side, GE Vernova has a robust balance sheet, industry-leading products and large service backlogs, the analyst said. — Spencer Kimball 5 Hours Ago UBS upgrades Victoria Secret to buy Shoppers walk by a Victoria's Secret store at Fashion Valley, an upscale shopping mall in San Diego, California, Dec. 13, 2024. Kevin Carter | Getty Images Victoria's Secret rose more than 4% early Friday after UBS upgraded the women's intimates retailer to buy from neutral. \"While VSCO's Q3 EPS miss and softer Q4 outlook reflect near-term freight pressures, we think the underlying business continues to strengthen,\" analyst Mauricio Serna wrote. UBS said Victoria's has plenty of room to win back customers, adding that fewer discounts and easing shipping costs could help earnings to recover. Serna added that investors are too focused on near-term profit pressures and are undervaluing Victoria's Secret's long-term earnings potential. — Ananya Chetia 5 Hours Ago Morgan Stanley upgrades Ford Motor and Visteon Ford Motor and Visteon Corporation gained slightly after Morgan Stanley upgraded the auto stocks to overweight from equal weight. Morgan Stanley analyst Andrew Percoco said investors are undervaluing Ford Energy, and cited new launches, rising cockpit content and customer diversification as catalysts behind the improved Visteon recommendation. Ford has slumped 28% over the past six months — Ananya Chetia 5 Hours Ago Elon Musk admits to challenges in Tesla's Cybercabs A Tesla \"Cybercab\" in downtown Austin, Texas, on Sept. 3, 2026. Ronaldo Schemidt | Afp | Getty Images Tesla slipped nearly 2% after CEO Elon Musk said at the annual shareholder meeting on Thursday that passengers do \"unspeakable things\" in Tesla's driverless Cybercabs. \"The taxi life is a hard life,\" Musk said at the meeting. \"People do unspeakable things sometimes in these cars. Let's just say, if there's a bodily fluid, it somehow made its way to the seats.\" — Ananya Chetia 5 Hours Ago SentinelOne surges 10% after earnings SentinelOne gained more than 10.5% premarket Friday after the cybersecurity provider posted strong third- quarter earnings late Thursday. The Silicon Valley firm, with a market cap above $9 billion, reported 11 cents in earnings per share and $315 million in revenue versus analyst",
    "source": "CNBC Top",
    "category": "markets",
    "type": "markets",
@@ -991,22 +1420,6 @@
    ]
   },
   {
-   "id": "c44b14fc9b6e",
-   "title": "S&P 500 falls 1%, Nasdaq slides nearly 2% as investors move out of Nvidia and other AI stocks: Live updates",
-   "link": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
-   "summary": "The S&P 500 fell on Friday as pressure grew on artificial intelligence stocks.",
-   "article_text": "",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "negative",
-   "domain": "cnbc.com",
-   "published": "2026-12-04T17:26:03+00:00",
-   "tickers": [
-    "NDAQ"
-   ]
-  },
-  {
    "id": "d8dfb549f870",
    "title": "How Trump and Kennedy Have Overruled F.D.A. Scientists on Product Safety",
    "link": "https://www.nytimes.com/2026/12/04/health/fda-trump-kennedy-interference.html",
@@ -1083,6 +1496,22 @@
    ]
   },
   {
+   "id": "820b9509c8ad",
+   "title": "Fortinet receives upgrade due to post-quantum cryptography development: Scotiabank",
+   "link": "https://seekingalpha.com/news/4679670-fortinet-receives-upgrade-due-to-post-quantum-cryptography-development-scotiabank?utm_source=businessinsider&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Markets Insider",
+   "category": "stocks",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-04T17:23:55+00:00",
+   "tickers": [
+    "FTNT"
+   ]
+  },
+  {
    "id": "859afb9b5ea5",
    "title": "Jefferies names top picks in U.S. machinery sector for 2027",
    "link": "https://www.investing.com/news/stock-market-news/jefferies-names-top-picks-in-us-machinery-sector-for-2027-5067782",
@@ -1125,25 +1554,6 @@
    "domain": "seekingalpha.com",
    "published": "2026-12-04T17:22:52+00:00",
    "tickers": []
-  },
-  {
-   "id": "36dad6c0fe52",
-   "title": "Stocks Retreat on Concerns Over Profitability of the AI Trade",
-   "link": "https://www.nasdaq.com/articles/stocks-retreat-concerns-over-profitability-ai-trade",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) is down -1.06% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.08%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -1.90%. December E-mini S&P futures (ESZ26 ) are down -0.90%, and December E-mini Nasdaq futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T17:22:37+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
-   ]
   },
   {
    "id": "892ad0637f05",
@@ -1192,34 +1602,6 @@
    ]
   },
   {
-   "id": "27703cb60d90",
-   "title": "Wheat Showing Modest Gains on Friday",
-   "link": "https://www.nasdaq.com/articles/wheat-showing-modest-gains-friday",
-   "summary": "Wheat is starting off Friday with gains of 1 to 4 cents. The wheat complex was mixed on Thursday, with hard red contracts higher and SRW weaker. Chicago SRW futures were 3 to 4 1/4 cents lower across the board. Open interest rose 6,906 contracts on Thursday. There were another...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T17:20:29+00:00",
-   "tickers": []
-  },
-  {
-   "id": "3aa410dd75a5",
-   "title": "Corn Slipping Back to Start Friday",
-   "link": "https://www.nasdaq.com/articles/corn-slipping-back-start-friday-0",
-   "summary": "Corn prices are down 1 to 2 cents early on Friday morning. Futures saw firmer trade on Thursday, with most contracts closing within a penny of unchanged. Open interest was up 1,001 contracts on Thursday, suggesting a rotation of ownership. There were 110 delivery notices against December overnight. The CmdtyView...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T17:20:28+00:00",
-   "tickers": []
-  },
-  {
    "id": "6aa7d05b24a2",
    "title": "'Pretty foolish': Elon Musk's 2026 election donations topped $500 million, FEC filings reveal",
    "link": "https://www.cnbc.com/2026/12/04/elon-musk-election-spending-republicans-texas-talarico.html",
@@ -1244,6 +1626,20 @@
    "type": "stocks",
    "sentiment": "neutral",
    "domain": "seekingalpha.com",
+   "published": "2026-12-04T17:20:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "7483924bee7c",
+   "title": "NETCAPITAL DEADLINE: ROSEN, SKILLED INVESTOR COUNSEL, Encourages Netcapital Inc. Investors to Secure Counsel Before Important December 7 Deadline in Securities Class Action First Filed by the Firm...",
+   "link": "https://markets.businessinsider.com/news/stocks/netcapital-deadline-rosen-skilled-investor-counsel-encourages-netcapital-inc.-investors-to-secure-counsel-before-important-december-7-deadline-in-securities-class-action-first-filed-by-the-firm-ncpl-1036825642",
+   "summary": "New York, New York--(Newsfile Corp. - December 4, 2026) - WHY: Rosen Law Firm, a global investor rights law firm, reminds purchasers of securities of Netcapital Inc. (NASDAQ: NCPL) between December...",
+   "article_text": "",
+   "source": "Markets Insider",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "markets.businessinsider.com",
    "published": "2026-12-04T17:20:00+00:00",
    "tickers": []
   },
@@ -1507,20 +1903,6 @@
    ]
   },
   {
-   "id": "0759fde6e2dd",
-   "title": "Dollar Falls on Weak US Payroll Report",
-   "link": "https://www.nasdaq.com/articles/dollar-falls-weak-us-payroll-report",
-   "summary": "The dollar index (DXY00 ) fell from a 1.75-year high today and is down -0.14%. The dollar erased overnight gains and moved lower after US Nov nonfarm payrolls unexpectedly declined, signaling a weaker-than-expected labor market that could keep the Fed from aggressively tightening monetary policy, a negative factor for the...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T17:15:05+00:00",
-   "tickers": []
-  },
-  {
    "id": "6a260cc4739f",
    "title": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang",
    "link": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
@@ -1547,6 +1929,22 @@
    "domain": "seekingalpha.com",
    "published": "2026-12-04T17:15:00+00:00",
    "tickers": []
+  },
+  {
+   "id": "086d802ac9f4",
+   "title": "ROSEN, TRUSTED INVESTOR COUNSEL, Encourages Advanced Micro Devices, Inc. Investors to Inquire About Securities Class Action Investigation - AMD",
+   "link": "https://markets.businessinsider.com/news/stocks/rosen-trusted-investor-counsel-encourages-advanced-micro-devices-inc.-investors-to-inquire-about-securities-class-action-investigation-amd-1036825644",
+   "summary": "New York, New York--(Newsfile Corp. - December 4, 2026) - WHY: Rosen Law Firm, a global investor rights law firm, continues to investigate potential securities claims on behalf of shareholders of...",
+   "article_text": "",
+   "source": "Markets Insider",
+   "category": "stocks",
+   "type": "legal",
+   "sentiment": "negative",
+   "domain": "markets.businessinsider.com",
+   "published": "2026-12-04T17:15:00+00:00",
+   "tickers": [
+    "AMD"
+   ]
   },
   {
    "id": "b1a898f56097",
@@ -2543,6 +2941,20 @@
    "tickers": []
   },
   {
+   "id": "97a36de21c6b",
+   "title": "Warren Buffett said buying his home was one of his best investments—but not because of how much money it made him",
+   "link": "https://www.cnbc.com/make-it/2026/12/04/warren-buffet-rent-buy-home.html",
+   "summary": "Buffett could have made more money by investing in stocks instead of buying his home, but he doesn't regret the purchase.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "cnbc.com",
+   "published": "2026-12-04T17:00:01+00:00",
+   "tickers": []
+  },
+  {
    "id": "c45fe5c2fd91",
    "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
    "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
@@ -2901,7 +3313,7 @@
    "title": "Robinhood CEO Vlad Tenev on private market access",
    "link": "https://www.cnbc.com/video/2026/12/03/robinhood-ceo-vlad-tenev-on-private-market-access.html",
    "summary": "Vlad Tenev, Robinhood chairman and CEO, joins 'Fast Money' to talk possible changes to private market access through updated accreditation.",
-   "article_text": "Skip Navigation Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu watch now In this video HOOD Share Share Article via Facebook Share Article via Twitter Share Article via LinkedIn Share Article via Email Fast Money Robinhood CEO Vlad Tenev on private market access Vlad Tenev, Robinhood chairman and CEO, joins 'Fast Money' to talk possible changes to private market access through updated accreditation. 05:10 Thu, Dec 3 2026 5:35 PM EST watch now watch now VIDEO 04:15 IBM CEO Krishna: AI is discovering new math techniques that quantum could use to break encryption an hour ago watch now watch now VIDEO 08:54 Experts react to the November jobs report 4 hours ago watch now watch now VIDEO 02:50 U.S. payrolls unexpectedly fell by 6,000 in November; unemployment rate at 4% 4 hours ago watch now watch now VIDEO 09:01 Sen. Kevin Cramer on Jensen Huang hearing: He's too cozy and comfortable with China 6 hours ago watch now watch now VIDEO 12:00 Watch Morgan Brennan’s full interview with Huntington Ingalls Industries CEO Christopher Kastner watch now watch now VIDEO 04:15 IBM CEO Krishna: AI is discovering new math techniques that quantum could use to break encryption an hour ago watch now watch now VIDEO 08:54 Experts react to the November jobs report 4 hours ago watch now watch now VIDEO 02:50 U.S. payrolls unexpectedly fell by 6,000 in November; unemployment rate at 4% 4 hours ago watch now watch now VIDEO 09:01 Sen. Kevin Cramer on Jensen Huang hearing: He's too cozy and comfortable with China 6 hours ago watch now watch now VIDEO 12:00 Watch Morgan Brennan’s full interview with Huntington Ingalls Industries CEO Christopher Kastner Load More",
+   "article_text": "",
    "source": "CNBC Investing",
    "category": "markets",
    "type": "markets",
@@ -2924,20 +3336,6 @@
    "sentiment": "neutral",
    "domain": "biztoc.com",
    "published": "2026-12-04T16:56:25+00:00",
-   "tickers": []
-  },
-  {
-   "id": "3c21bcc95c70",
-   "title": "Dollar and Gold Rally on Risk Aversion",
-   "link": "https://www.nasdaq.com/articles/dollar-and-gold-rally-risk-aversion",
-   "summary": "The dollar index (DXY00 ) climbed to a fresh 1.75-year high on Thursday and finished up +0.22%. Thursday’s plunge in Bitcoin to a 2.25-year low and stock weakness have spurred demand for dollar liquidity. The dollar also found support on Thursday’s US economic news that showed weekly jobless claims unexpectedly...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T16:56:18+00:00",
    "tickers": []
   },
   {
@@ -3442,20 +3840,6 @@
    "sentiment": "neutral",
    "domain": "seekingalpha.com",
    "published": "2026-12-04T16:43:01+00:00",
-   "tickers": []
-  },
-  {
-   "id": "9408f2a5e582",
-   "title": "Trump backs Nvidia’s Jensen Huang despite bipartisan grilling",
-   "link": "https://www.investing.com/news/economy-news/trump-says-told-republicans-to-do-what-they-want-to-do-on-nvidias-huang-5067465",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-04T16:42:45+00:00",
    "tickers": []
   },
   {
@@ -4181,7 +4565,7 @@
    "title": "IBM CEO Krishna: AI is discovering new math techniques that quantum could use to break encryption",
    "link": "https://www.cnbc.com/video/2026/12/04/ibm-ceo-krishna-ai-is-discovering-new-math-techniques-that-quantum-could-use-to-break-encryption.html",
    "summary": "The National Security Agency said Wednesday that businesses urgently need to upgrade their digital systems to protect against artificial intelligence security risks that “present a significant threat to cryptographic systems protecting sensitive information.” Arvind Krishna, IBM CEO, joins 'Squawk on the Street' to discuss.",
-   "article_text": "Skip Navigation Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu watch now In this video IBM Share Share Article via Facebook Share Article via Twitter Share Article via LinkedIn Share Article via Email Squawk on the Street IBM CEO Krishna: AI is discovering new math techniques that quantum could use to break encryption The National Security Agency said Wednesday that businesses urgently need to upgrade their digital systems to protect against artificial intelligence security risks that “present a significant threat to cryptographic systems protecting sensitive information.” Arvind Krishna, IBM CEO, joins 'Squawk on the Street' to discuss. 04:15 an hour ago watch now watch now VIDEO 04:15 IBM CEO Krishna: AI is discovering new math techniques that quantum could use to break encryption an hour ago watch now watch now VIDEO 08:54 Experts react to the November jobs report 4 hours ago watch now watch now VIDEO 02:50 U.S. payrolls unexpectedly fell by 6,000 in November; unemployment rate at 4% 4 hours ago watch now watch now VIDEO 09:01 Sen. Kevin Cramer on Jensen Huang hearing: He's too cozy and comfortable with China 6 hours ago watch now watch now VIDEO 12:00 Watch Morgan Brennan’s full interview with Huntington Ingalls Industries CEO Christopher Kastner watch now watch now VIDEO 04:15 IBM CEO Krishna: AI is discovering new math techniques that quantum could use to break encryption an hour ago watch now watch now VIDEO 08:54 Experts react to the November jobs report 4 hours ago watch now watch now VIDEO 02:50 U.S. payrolls unexpectedly fell by 6,000 in November; unemployment rate at 4% 4 hours ago watch now watch now VIDEO 09:01 Sen. Kevin Cramer on Jensen Huang hearing: He's too cozy and comfortable with China 6 hours ago watch now watch now VIDEO 12:00 Watch Morgan Brennan’s full interview with Huntington Ingalls Industries CEO Christopher Kastner Load More",
+   "article_text": "",
    "source": "CNBC Investing",
    "category": "markets",
    "type": "markets",
@@ -5326,20 +5710,6 @@
    "tickers": []
   },
   {
-   "id": "b5e616ef6094",
-   "title": "Soybeans Extending Weakness to Friday AM Trade",
-   "link": "https://www.nasdaq.com/articles/soybeans-extending-weakness-friday-am-trade",
-   "summary": "Soybeans are showing losses of 8 to 9 cents so far on Friday. Futures fell lower on Thursday, with contracts down 3 ¾ to 11 ¼ cents across the board at the close. Open interest was up 6,087 contracts on Thursday. The cmdtyView national average Cash Bean price was down...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T16:11:36+00:00",
-   "tickers": []
-  },
-  {
    "id": "dc25d35cc26d",
    "title": "Espresso reveals ‘quantum-safe’ Bitcoin method behind unusual mainnet transaction",
    "link": "https://biztoc.com/x/6b98445ca8fe6750?ref=rss",
@@ -5764,20 +6134,6 @@
    "sentiment": "neutral",
    "domain": "seekingalpha.com",
    "published": "2026-12-04T16:04:52+00:00",
-   "tickers": []
-  },
-  {
-   "id": "da2ec99aa567",
-   "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
-   "link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-   "summary": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
-   "article_text": "",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "cnbc.com",
-   "published": "2026-12-04T16:03:54+00:00",
    "tickers": []
   },
   {
@@ -8573,363 +8929,6 @@
    "domain": "nasdaq.com",
    "published": "2026-12-04T15:26:36+00:00",
    "tickers": []
-  },
-  {
-   "id": "ab01796637e2",
-   "title": "DHF Ex-Dividend Reminder - 12/8/26",
-   "link": "https://www.nasdaq.com/articles/dhf-ex-dividend-reminder-12-8-26",
-   "summary": "Looking at the universe of stocks we cover at Dividend Channel, on 12/8/26, Dreyfus High Yield Strategies Fund (Symbol: DHF) will trade ex-dividend, for its monthly dividend of $0.0175, payable on 12/22/26. As a percentage of DHF's recent stock price of $2.23, this dividend wor",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "dividend",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T15:26:32+00:00",
-   "tickers": []
-  },
-  {
-   "id": "e146b098f16e",
-   "title": "BMNR Ex-Dividend Reminder - 12/8/26",
-   "link": "https://www.nasdaq.com/articles/bmnr-ex-dividend-reminder-12-8-26",
-   "summary": "Looking at the universe of stocks we cover at Dividend Channel, on 12/8/26, Bitmine Immersion Technologies Inc (Symbol: BMNR) will trade ex-dividend, for its annual dividend of $0.01, payable on 12/29/26. As a percentage of BMNR's recent stock price of $12.64, this dividend wor",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "dividend",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T15:26:28+00:00",
-   "tickers": [
-    "BMNR"
-   ]
-  },
-  {
-   "id": "ade79302263d",
-   "title": "The States Where Parents Can't Claim Religious Vaccine Exemptions",
-   "link": "https://biztoc.com/x/49eee9159e73dd36?ref=rss",
-   "summary": "Five states—California, Connecticut, Maine, New York and West Virginia—have laws that generally prevent parents from claiming religious exemptions to mandatory school vaccination requirements. But legal challenges, executive actions and changing public-health policies are testing the boundaries of…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T15:26:14+00:00",
-   "tickers": [
-    "WST"
-   ]
-  },
-  {
-   "id": "151f6c431027",
-   "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
-   "link": "https://biztoc.com/x/2ddd9bf881fde2e5?ref=rss",
-   "summary": "Vercel Security Checkpoint cle1::1796397944-i8a3NARAWR9sYaQ5x7UQLYiRAEfkpWpQ-f7636b68a871",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "upgrade",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T15:26:13+00:00",
-   "tickers": []
-  },
-  {
-   "id": "4926ffbf84d2",
-   "title": "Lumentum Holdings retreats 8% as technology shares slide across the sector",
-   "link": "https://seekingalpha.com/news/4679583-lumentum-holdings-retreats-8-percent-as-technology-shares-slide-across-the-sector?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha M&A",
-   "category": "ma",
-   "type": "ma",
-   "sentiment": "negative",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-04T15:26:06+00:00",
-   "tickers": [
-    "LITE"
-   ]
-  },
-  {
-   "id": "0441fa9d7ac7",
-   "title": "RBC Investor Services wins four industry awards for fund administration, client service, sub-custody and ETF administration",
-   "link": "https://biztoc.com/x/ebce244e02d049df?ref=rss",
-   "summary": "TORONTO, Dec. 4, 2026 /CNW/ -- RBC Investor Services (RBCIS) has won four 2026 industry awards, reflecting client loyalty and service excellence across",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T15:26:01+00:00",
-   "tickers": [
-    "RBC"
-   ]
-  },
-  {
-   "id": "fb49168491fa",
-   "title": "Jensen Huang’s testimony does not compute",
-   "link": "https://biztoc.com/x/19cbd6fd0a2f4ba5?ref=rss",
-   "summary": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a public hearing on Thursday that might have made things even worse. Everyone…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T15:26:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "a37434260b99",
-   "title": "Elon Musk lived on hot dogs and oranges for $1 a day to test the one number that changes everything",
-   "link": "https://biztoc.com/x/92ee8ca72fe09986?ref=rss",
-   "summary": "The richest man alive can afford anything in the grocery store, along with the grocery store itself. Back when he was a college kid in Canada, he wanted to see how little of it he could get by on. Tesla and SpaceX CEO Elon Musk, who became a trillionaire after SpaceX went public in June, spent…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T15:25:58+00:00",
-   "tickers": [
-    "SPCX",
-    "TSLA"
-   ]
-  },
-  {
-   "id": "2e697bad3b57",
-   "title": "SpaceX Texas Expansion Sparks Showdown With Gina Hinojosa",
-   "link": "https://biztoc.com/x/33451424eaf4b7e4?ref=rss",
-   "summary": "The Texas Parks and Wildlife Department (TPWD) commission is scheduled to meet on December 11 to discuss the proposed sale of the Boca Chica State Park in Texas to SpaceX, despite Governor-elect Gina Hinojosa saying she asked its director David Yoskowitz to take no action during her…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T15:25:57+00:00",
-   "tickers": [
-    "SPCX"
-   ]
-  },
-  {
-   "id": "dac7d83b0e6d",
-   "title": "Myles Garrett Gives Update on Double Hamstring Injury After Chiefs Loss",
-   "link": "https://biztoc.com/x/e3e39368ea4c7e7c?ref=rss",
-   "summary": "On Thursday night, Myles Garrett suffered a concerning hamstring injury during his team's 17-10 loss to the Kansas City Chiefs, with the Los Angeles Rams star needing assistance to get to the bench. Cameras caught Garrett limping off the field in the third quarter. He then fell to the ground on…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T15:25:55+00:00",
-   "tickers": []
-  },
-  {
-   "id": "094ba86a181e",
-   "title": "Canada invests in Ontario’s electricity grid to enhance reliability and efficiency",
-   "link": "https://biztoc.com/x/cde382c4b12a254b?ref=rss",
-   "summary": "ETOBICOKE, ON, Dec. 4, 2026 /CNW/ -- Canada's clean electricity advantage is one of our greatest economic strengths. Faced with global volatility and",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T15:25:55+00:00",
-   "tickers": []
-  },
-  {
-   "id": "bc00a6722896",
-   "title": "Rival takes over former Petsense stores after 75 closures",
-   "link": "https://biztoc.com/x/6db1d94ff28d9529?ref=rss",
-   "summary": "Petsense has shut down dozens of stores in a major retreat from the pet retail market, leaving communities across the country with fewer places to shop for their pets. Now, a rival retailer is stepping in to convert some of its shuttered locations as it looks to capitalize on the shrinking…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T15:25:51+00:00",
-   "tickers": []
-  },
-  {
-   "id": "a86365073906",
-   "title": "CN Reports Record Grain Movement for November",
-   "link": "https://biztoc.com/x/c746415b8a1b557b?ref=rss",
-   "summary": "MONTREAL, Dec. 04, 2026 (GLOBE NEWSWIRE) -- CN (TSX: CNR) (NYSE: CNI) announced today that it set another monthly record for grain and processed grain",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T15:25:51+00:00",
-   "tickers": [
-    "CNI",
-    "CNR"
-   ]
-  },
-  {
-   "id": "7ae1120a238f",
-   "title": "Safe Software Becomes Official Partner of Vancouver Goldeneyes for the 2026-27 Season",
-   "link": "https://biztoc.com/x/3171f7bed88e0a43?ref=rss",
-   "summary": "The Surrey-based data integration leader builds on local partnership roster with support for professional women's hockey SURREY, British Columbia -- Safe",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T15:25:50+00:00",
-   "tickers": []
-  },
-  {
-   "id": "06c01c39b12f",
-   "title": "Watch: AI Avatar Rage-Quits After Alex Jones Asks About White Slavery",
-   "link": "https://biztoc.com/x/3857dac0097199ff?ref=rss",
-   "summary": "Watch: AI Avatar Rage-Quits After Alex Jones Asks About White Slavery Apparently, even artificial intelligence has its breaking point, and Alex Jones needed just 60 seconds to find it. The Infowars founder went viral Thursday after a bizarre encounter with Nora, an AI-powered avatar that…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T15:25:45+00:00",
-   "tickers": []
-  },
-  {
-   "id": "35af6e080a37",
-   "title": "I'm Gen Z, and I taught students decades older than me. I didn't expect to learn so much from them",
-   "link": "https://biztoc.com/x/32a3bbe51f0c8449?ref=rss",
-   "summary": "I learned unexpected lessons while teaching an older generation at 21. Alessa Hickman When I was 21, I became a college instructor and some of my students were 40 years older than me. A few students initially questioned whether I had enough experience, but I eventually won them over. Spending time…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T15:25:41+00:00",
-   "tickers": []
-  },
-  {
-   "id": "325ca8814877",
-   "title": "The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday",
-   "link": "https://biztoc.com/x/ffa81dadd68b6da7?ref=rss",
-   "summary": "Many of our favorite gadgets are back to full price now that Black Friday and Cyber Monday are behind us, but thankfully, that’s not the case with Google’s latest smartwatch. The 41mm, GPS-enabled Google Pixel Watch 5 is still going for $284.99 ($115 off) in black at Amazon, matching its Black…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T15:25:39+00:00",
-   "tickers": [
-    "GOOGL",
-    "AMZN"
-   ]
-  },
-  {
-   "id": "2c41c5ecb11c",
-   "title": "Democrats Celebrate, Republicans Mourn: UMich Sentiment Surged In December As Inflation Fears Tumble",
-   "link": "https://biztoc.com/x/5106f8565e2f4891?ref=rss",
-   "summary": "Democrats Celebrate, Republicans Mourn: UMich Sentiment Surged In December As Inflation Fears Tumble Having jumped in November (following the Midterms, led by a surge in confidence among 'Independents'), UMich sentiment survey was expected to extend its recent improvement in preliminary December…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "macro",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T15:25:36+00:00",
-   "tickers": []
-  },
-  {
-   "id": "1310ca645a26",
-   "title": "Why fair trading for all strengthens EU competitiveness [Promoted Content]",
-   "link": "https://biztoc.com/x/201dab27b049b04d?ref=rss",
-   "summary": "Extending EU fair trading protections to suppliers of all sizes and everyday consumer goods would strengthen supply chains. Consistent safeguards can protect farmers, preserve robust negotiations and support investment, innovation and affordability, helping build a more competitive European…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T15:25:31+00:00",
-   "tickers": []
-  },
-  {
-   "id": "73da903a4255",
-   "title": "Here Comes the Dovish Hawk Fed—or the Hawkish Dove Fed",
-   "link": "https://biztoc.com/x/4fdb84b6cc24bc9f?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "macro",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T15:25:30+00:00",
-   "tickers": []
-  },
-  {
-   "id": "a013451c491e",
-   "title": "'Nuhvidia' and 'Ali-abba': Jensen Huang's Senate hearing was filled with mispronounced names",
-   "link": "https://biztoc.com/x/4bb0ed78c0cef377?ref=rss",
-   "summary": "Jensen Huang testified before the Senate Banking Committee on Thursday. Kenny HOLSTON / POOL / AFP via Getty Images Jensen Huang's Senate hearing was replete with mispronunciations. Some of the senators couldn't correctly enunciate the name of the headline-dominating chipmaker. Elizabeth Warren…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T15:25:30+00:00",
-   "tickers": [
-    "POOL"
-   ]
-  },
-  {
-   "id": "b75b674a1d85",
-   "title": "U.S. hiring stalls as employers cut 6,000 jobs in November and wage growth was weak",
-   "link": "https://biztoc.com/x/133ec3e93517b54a?ref=rss",
-   "summary": "U.S. hiring unexpectedly stalled last month as employers cut 6,000 jobs. Economists had expected to see a solid 90,000 new jobs in November. The Labor Department also reported Friday that revisions had shaved 78,000 jobs from September and October payrolls.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T15:25:23+00:00",
-   "tickers": []
-  },
-  {
-   "id": "19a08bff1e1f",
-   "title": "Declining Payrolls and Falling Unemployment? Get Used to It",
-   "link": "https://biztoc.com/x/aaa7b5e5b7e7f73d?ref=rss",
-   "summary": "The United States economy needs to generate jobs each month just to keep up with growth in the population.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "macro",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T15:25:20+00:00",
-   "tickers": []
-  },
-  {
-   "id": "e5e7c6161a03",
-   "title": "Centerbridge's Plan for Canaccord Wealth UK Includes AI, M&A",
-   "link": "https://biztoc.com/x/b4bd19ad0a509817?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T15:25:20+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8952,8 +8951,8 @@
   "IBM": "International Business Machines",
   "PPA": "Invesco Aerospace & Defense ETF",
   "SCHF": "Schwab International Equity ETF",
-  "BMNR": "Bitmine Immersion Technologies",
   "CRDO": "Credo Technology Group Holding",
+  "AMR": "Alpha Metallurgical Resources",
   "SEI": "Solaris Energy Infrastructure",
   "VGT": "Vanguard Information Tech ETF",
   "ILF": "iShares Latin America 40 ETF",
@@ -8961,7 +8960,6 @@
   "QQQ": "Invesco QQQ Trust, Series 1",
   "STX": "Seagate Technology Holdings",
   "EL": "The Est?e Lauder Companies",
-  "CNI": "Canadian National Railway",
   "ICE": "Intercontinental Exchange",
   "JEF": "Jefferies Financial Group",
   "BNAI": "Brand Engagement Network",
@@ -8973,7 +8971,6 @@
   "HON": "Honeywell International",
   "AMD": "Advanced Micro Devices",
   "CMG": "Chipotle Mexican Grill",
-  "CNR": "Core Natural Resources",
   "AWK": "American Water Works",
   "CRWD": "CrowdStrike Holdings",
   "ELAN": "Elanco Animal Health",
@@ -8994,7 +8991,6 @@
   "DELL": "Dell Technologies",
   "HOOD": "Robinhood Markets",
   "JNJ": "Johnson & Johnson",
-  "LITE": "Lumentum Holdings",
   "MU": "Micron Technology",
   "NFG": "National Fuel Gas",
   "POWL": "Powell Industries",
@@ -9031,7 +9027,6 @@
   "IREN": "IREN Limited",
   "KIM": "Kimco Realty",
   "MP": "MP Materials",
-  "RBC": "RBC Bearings",
   "SPY": "SPDR S&P 500",
   "TTAN": "ServiceTitan",
   "GOOGL": "Google Cloud",
@@ -9043,7 +9038,6 @@
   "S": "SentinelOne",
   "TMUS": "T-Mobile US",
   "AAPL": "Apple Watch",
-  "AMZN": "Whole Foods",
   "BA": "The Boeing",
   "BX": "Blackstone",
   "CLSK": "CleanSpark",
@@ -9077,6 +9071,7 @@
   "ENTG": "Entegris",
   "FN": "Fabrinet",
   "FTNT": "Fortinet",
+  "INOD": "Innodata",
   "MCK": "McKesson",
   "SNPS": "Synopsys",
   "TER": "Teradyne",
@@ -9114,6 +9109,7 @@
   "INTC": "Intel",
   "VICR": "Vicor",
   "AAON": "AAON",
+  "IONQ": "IonQ",
   "OKLO": "Oklo",
   "POOL": "Pool",
   "T": "AT&T"
