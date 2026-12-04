@@ -1,8 +1,64 @@
 {
- "generated": "2026-12-04T04:39:31.956224+00:00",
+ "generated": "2026-12-04T04:46:17.599186+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "a0472915c439",
+   "title": "TechPrecision projects $34M-$35M FY2027 revenue and lowers EBITDA view to $1.8M-$2.2M amid STADCO delays",
+   "link": "https://seekingalpha.com/news/4679400-techprecision-projects-34m-35m-fy2027-revenue-and-lowers-ebitda-view-to-1_8m-2_2m-amid-stadco?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-04T04:42:39+00:00",
+   "tickers": []
+  },
+  {
+   "id": "23edc7cb4d0c",
+   "title": "TechPrecision Corporation (TPCS) Q2 2027 Earnings Call Transcript",
+   "link": "https://seekingalpha.com/article/4974697-techprecision-corporation-tpcs-q2-2027-earnings-call-transcript?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-04T04:41:49+00:00",
+   "tickers": []
+  },
+  {
+   "id": "4564046da26b",
+   "title": "KNOT Offshore Partners reports Q3 results",
+   "link": "https://seekingalpha.com/news/4679399-knot-offshore-partners-reports-q3-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-04T04:41:09+00:00",
+   "tickers": []
+  },
+  {
+   "id": "d680aad33d4e",
+   "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation bites",
+   "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+   "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
+   "article_text": "",
+   "source": "CNBC Economy",
+   "category": "macro",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "cnbc.com",
+   "published": "2026-12-04T04:39:32+00:00",
+   "tickers": []
+  },
   {
    "id": "a53ec0b92e42",
    "title": "Blue Bird Corporation 2026 Q4 - Results - Earnings Call Presentation",
@@ -241,6 +297,25 @@
    "tickers": []
   },
   {
+   "id": "b3d0ac3736ba",
+   "title": "With the World's Biggest Tech Stocks Down as Much as 57%, Here's What the Most Popular Market Indicators Are Signaling",
+   "link": "https://www.nasdaq.com/articles/worlds-biggest-tech-stocks-down-much-57-heres-what-most-popular-market-indicators-are",
+   "summary": "Key Points• Oracle closed Dec. 3 about 57% below its 2026 high, Nvidia 37%, Alphabet 30%, and Broadcom 29%, yet the S&P 500 is up about 6.7% this year.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T04:31:20+00:00",
+   "tickers": [
+    "AVGO",
+    "GOOG",
+    "BPOP",
+    "ORCL"
+   ]
+  },
+  {
    "id": "51a8bb6eaa48",
    "title": "Meta declares $0.525 dividend",
    "link": "https://seekingalpha.com/news/4679397-meta-declares-0_525-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
@@ -271,20 +346,6 @@
    "tickers": [
     "CRM"
    ]
-  },
-  {
-   "id": "966bd4c4aba6",
-   "title": "Soybeans Fall as Meal Leads the Way",
-   "link": "https://www.nasdaq.com/articles/soybeans-fall-meal-leads-way",
-   "summary": "Soybeans fell lower on Thursday, with contracts down 3 ¾ to 11 ¼ cents across the board at the close. The cmdtyView national average Cash Bean price was down 13 cents at $12.08 1/4. Soymeal futures were down $4.80 to $7.80, with Soy Oil futures down 22 to 48 points....",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T04:26:09+00:00",
-   "tickers": []
   },
   {
    "id": "8e5661143c76",
@@ -960,6 +1021,20 @@
    "sentiment": "negative",
    "domain": "investing.com",
    "published": "2026-12-04T03:53:24+00:00",
+   "tickers": []
+  },
+  {
+   "id": "966bd4c4aba6",
+   "title": "Soybeans Fall as Meal Leads the Way",
+   "link": "https://www.nasdaq.com/articles/soybeans-fall-meal-leads-way",
+   "summary": "Soybeans fell lower on Thursday, with contracts down 3 ¾ to 11 ¼ cents across the board at the close. The cmdtyView national average Cash Bean price was down 13 cents at $12.08 1/4. Soymeal futures were down $4.80 to $7.80, with Soy Oil futures down 22 to 48 points....",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T03:52:16+00:00",
    "tickers": []
   },
   {
@@ -8781,82 +8856,6 @@
    "tickers": [
     "DOCU"
    ]
-  },
-  {
-   "id": "42d76ff089e2",
-   "title": "Jahmyr Gibbs Places Lions' Loss to Bears on One Person",
-   "link": "https://biztoc.com/x/dd2f0086c58fb2bf?ref=rss",
-   "summary": "Detroit Lions star running back Jahmyr Gibbs had a record-breaking performance against the Chicago Bears on Thanksgiving. He rushed for 205 yards and three touchdowns and moved past legendary running back Barry Sanders for the most rushing touchdowns in NFL history before turning 25. Unfortunately…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-12-03T23:18:35+00:00",
-   "tickers": []
-  },
-  {
-   "id": "368b87314625",
-   "title": "Chuck Schumer Reveals Senate Democratic Leadership Team: Who's Doing What",
-   "link": "https://biztoc.com/x/98d050c02231fcd2?ref=rss",
-   "summary": "Senator Chuck Schumer revealed his leadership team for the 120th Congress on Thursday, just days after defeating a leadership challenge from progressive Senator Chris Van Hollen. Just weeks after Democrats flipped control of the Senate during the November 3 midterm elections, Schumer, of New York,…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-03T23:18:21+00:00",
-   "tickers": []
-  },
-  {
-   "id": "6550b3fe35b8",
-   "title": "Veeva Q3 FY2027 slides: beats estimates but shares slide on growth mix",
-   "link": "https://www.investing.com/news/company-news/veeva-q3-fy2027-slides-beats-estimates-but-shares-slide-on-growth-mix-93CH-5065795",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "earnings",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-03T23:17:55+00:00",
-   "tickers": [
-    "VEEV"
-   ]
-  },
-  {
-   "id": "8b18c7b746fb",
-   "title": "DoorDash says customer data stolen in AI breach",
-   "link": "https://biztoc.com/x/8d35a46c21c227ef?ref=rss",
-   "summary": "Food delivery company DoorDash confirmed that unauthorized actors used artificial intelligence (AI) tools to steal customer phone numbers, email addresses, and delivery addresses between October 22 an...",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-03T23:16:32+00:00",
-   "tickers": [
-    "DASH"
-   ]
-  },
-  {
-   "id": "dc11264ecce7",
-   "title": "Chime Financial general counsel sells $404,234 in company stock",
-   "link": "https://www.investing.com/news/insider-trading-news/chime-financial-general-counsel-sells-404234-in-company-stock-93CH-5065794",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-03T23:16:21+00:00",
-   "tickers": [
-    "CHYM"
-   ]
   }
  ],
  "ticker_names": {
@@ -8908,7 +8907,6 @@
   "UMAC": "Unusual Machines",
   "ANET": "Arista Networks",
   "BG": "Bunge Global SA",
-  "CHYM": "Chime Financial",
   "COIN": "Coinbase Global",
   "DAL": "Delta Air Lines",
   "DIS": "The Walt Disney",
@@ -8952,6 +8950,7 @@
   "SBUX": "Starbucks",
   "NWSA": "News Corp",
   "APP": "AppLovin",
+  "AVGO": "Broadcom",
   "BP": "BP p.l.c",
   "DASH": "DoorDash",
   "DOCU": "DocuSign",
@@ -8959,6 +8958,7 @@
   "GOOG": "Alphabet",
   "WULF": "TeraWulf",
   "FOX": "Fox Corp",
+  "BPOP": "Popular",
   "COMP": "Compass",
   "IOT": "Samsara",
   "IVZ": "Invesco",
