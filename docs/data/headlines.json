@@ -1,8 +1,39 @@
 {
- "generated": "2026-12-04T10:16:54.323862+00:00",
+ "generated": "2026-12-04T10:25:33.163793+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "f1edbaae0d4f",
+   "title": "FirstFT: Crypto crash",
+   "link": "https://www.ft.com/content/534aa99e-3d52-42d8-87fc-4d8a69a40b9e?syn-25a6b1a6=1",
+   "summary": "Also in today’s newsletter: Anthropic prepares to join Nasdaq 100 and gold’s weirdness",
+   "article_text": "",
+   "source": "FT Companies",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "ft.com",
+   "published": "2026-12-04T10:18:08+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ"
+   ]
+  },
+  {
+   "id": "916d07c71f6e",
+   "title": "Rain expandiert nach Europa und bietet seine Dienste über eine globale Plattform in mehr als 100 Ländern an",
+   "link": "https://www.prnewswire.com/news-releases/rain-expandiert-nach-europa-und-bietet-seine-dienste-uber-eine-globale-plattform-in-mehr-als-100-landern-an-302957894.html",
+   "summary": "Durch die Übernahme von Dipocket durch Rain können Partner im gesamten Europäischen Wirtschaftsraum und im Vereinigten Königreich Guthabenkonten, Geldtransfers und lokal ausgegebene Karten anbieten. Neue Funktionen wie Mehrwährungskarten sorgen zudem für mehr Flexibilität und senken die...",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "press",
+   "sentiment": "neutral",
+   "domain": "prnewswire.com",
+   "published": "2026-12-04T10:16:00+00:00",
+   "tickers": []
+  },
   {
    "id": "57081fcbba94",
    "title": "Alvotech jumps 13% as AVT06 wins FDA approval",
@@ -205,6 +236,22 @@
    "domain": "seekingalpha.com",
    "published": "2026-12-04T10:10:00+00:00",
    "tickers": []
+  },
+  {
+   "id": "7903453b56d5",
+   "title": "BBC warns that AI companies pose ‘real jeopardy’ for UK media",
+   "link": "https://www.ft.com/content/633894cf-74a2-4aeb-a7ad-6eb3bd804c58?syn-25a6b1a6=1",
+   "summary": "Director-general Matt Brittin’s comments come after US voiced opposition to licence fee being applied to anyone who watches Netflix or other streamers",
+   "article_text": "",
+   "source": "FT Companies",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "ft.com",
+   "published": "2026-12-04T10:08:42+00:00",
+   "tickers": [
+    "NFLX"
+   ]
   },
   {
    "id": "b9c18d4229df",
@@ -8485,20 +8532,6 @@
    ]
   },
   {
-   "id": "f1edbaae0d4f",
-   "title": "FirstFT: Banks braced for multibillion-dollar bill to overhaul cyber security",
-   "link": "https://www.ft.com/content/534aa99e-3d52-42d8-87fc-4d8a69a40b9e?syn-25a6b1a6=1",
-   "summary": "Also in today’s newsletter: ‘existential’ threat to bitcoin and gold’s weirdness",
-   "article_text": "",
-   "source": "FT Companies",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "ft.com",
-   "published": "2026-12-04T05:31:51+00:00",
-   "tickers": []
-  },
-  {
    "id": "32adf1e888f9",
    "title": "ServiceTitan, Inc. (TTAN) Q3 2027 Earnings Call Transcript",
    "link": "https://seekingalpha.com/article/4974715-servicetitan-inc-ttan-q3-2027-earnings-call-transcript?source=feed_all_articles",
@@ -8749,36 +8782,6 @@
     "GOOGL",
     "META"
    ]
-  },
-  {
-   "id": "bc15b8c41b5b",
-   "title": "This 1 Projection Could Be Why Micron Is the Best-Performing S&P 500 Stock of 2027",
-   "link": "https://www.nasdaq.com/articles/1-projection-could-be-why-micron-best-performing-sp-500-stock-2027",
-   "summary": "Key PointsMicron's management sees the memory chip shortage lasting.",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T05:20:02+00:00",
-   "tickers": [
-    "MU"
-   ]
-  },
-  {
-   "id": "db90fa3837f7",
-   "title": "Q3 Earnings Defies Index Concentration Story",
-   "link": "https://seekingalpha.com/article/4974708-q3-earnings-defies-index-concentration-story?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "earnings",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-04T05:20:00+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8815,7 +8818,6 @@
   "SCHW": "The Charles Schwab",
   "RBLX": "Roblox Corporation",
   "DD": "DuPont de Nemours",
-  "MU": "Micron Technology",
   "QUBT": "Quantum Computing",
   "TMDX": "TransMedics Group",
   "AMTM": "Amentum Holdings",
@@ -8882,6 +8884,7 @@
   "GDDY": "GoDaddy",
   "HUBB": "Hubbell",
   "SCI": "Service",
+  "NFLX": "Netflix",
   "ZS": "Zscaler",
   "BIIB": "Biogen",
   "CTAS": "Cintas",
