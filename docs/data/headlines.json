@@ -1,20 +1,78 @@
 {
- "generated": "2026-12-04T05:27:36.062074+00:00",
+ "generated": "2026-12-04T05:34:19.911521+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
   {
-   "id": "d699cdf1ebde",
-   "title": "Cattle Bounce Back on Thursday",
-   "link": "https://www.nasdaq.com/articles/cattle-bounce-back-thursday",
-   "summary": "Live cattle futures closed the session with contracts 57 cents to $1.37 higher across the board. Cash trade has seen some light $219-220 trade so far this week in the north, with $220 sales in the South. The Thursday Fed Cattle Exchange online auction showed a couple bids of $218-219.50...",
+   "id": "f1edbaae0d4f",
+   "title": "FirstFT: Banks braced for multibillion-dollar bill to overhaul cyber security",
+   "link": "https://www.ft.com/content/534aa99e-3d52-42d8-87fc-4d8a69a40b9e?syn-25a6b1a6=1",
+   "summary": "Also in today’s newsletter: ‘existential’ threat to bitcoin and gold’s weirdness",
    "article_text": "",
-   "source": "NASDAQ Stocks",
+   "source": "FT Companies",
    "category": "stocks",
    "type": "stocks",
    "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T05:21:34+00:00",
+   "domain": "ft.com",
+   "published": "2026-12-04T05:31:51+00:00",
+   "tickers": []
+  },
+  {
+   "id": "d680aad33d4e",
+   "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+   "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+   "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
+   "article_text": "",
+   "source": "CNBC Economy",
+   "category": "macro",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "cnbc.com",
+   "published": "2026-12-04T05:31:17+00:00",
+   "tickers": []
+  },
+  {
+   "id": "41758fb62960",
+   "title": "ServiceTitan, Inc. 2027 Q3 - Results - Earnings Call Presentation",
+   "link": "https://seekingalpha.com/article/4974712-servicetitan-inc-2027-q3-results-earnings-call-presentation?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-04T05:31:04+00:00",
+   "tickers": [
+    "TTAN"
+   ]
+  },
+  {
+   "id": "3c4708649ec4",
+   "title": "Omnicom declares $0.80 dividend",
+   "link": "https://seekingalpha.com/news/4679412-omnicom-declares-080-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "dividend",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-04T05:26:40+00:00",
+   "tickers": []
+  },
+  {
+   "id": "163965a700dc",
+   "title": "Fear AI could break encryption sends investors chasing quantum-safe assets",
+   "link": "https://www.investing.com/news/stock-market-news/fear-ai-could-break-encryption-sends-investors-chasing-quantumsafe-assets-5066152",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-04T05:24:19+00:00",
    "tickers": []
   },
   {
@@ -30,6 +88,24 @@
    "domain": "seekingalpha.com",
    "published": "2026-12-04T05:20:55+00:00",
    "tickers": []
+  },
+  {
+   "id": "f834daf1cf45",
+   "title": "Top AI firms set US safety deadlines",
+   "link": "https://biztoc.com/x/f8515086ae3b0da4?ref=rss",
+   "summary": "Six major technology companies, SpaceX, Google, Meta, Nvidia, OpenAI, and Anthropic, set compliance deadlines on Thursday during a meeting with the White House AI task force.By December 31, 2026, each...",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "positive",
+   "domain": "biztoc.com",
+   "published": "2026-12-04T05:20:13+00:00",
+   "tickers": [
+    "SPCX",
+    "GOOGL",
+    "META"
+   ]
   },
   {
    "id": "bc15b8c41b5b",
@@ -348,6 +424,20 @@
    "tickers": []
   },
   {
+   "id": "58347beee353",
+   "title": "India raises policy rate by a surprise 50 bps as inflation risks grow",
+   "link": "https://www.investing.com/news/economy-news/india-raises-policy-rate-by-a-surprise-50-bps-as-inflation-risks-grow-5066130",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2026-12-04T05:18:15+00:00",
+   "tickers": []
+  },
+  {
    "id": "19e4731af822",
    "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
    "link": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
@@ -359,20 +449,6 @@
    "sentiment": "positive",
    "domain": "cnbc.com",
    "published": "2026-12-04T05:17:33+00:00",
-   "tickers": []
-  },
-  {
-   "id": "d680aad33d4e",
-   "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation bites",
-   "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-   "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
-   "article_text": "",
-   "source": "CNBC Economy",
-   "category": "macro",
-   "type": "upgrade",
-   "sentiment": "positive",
-   "domain": "cnbc.com",
-   "published": "2026-12-04T05:16:07+00:00",
    "tickers": []
   },
   {
@@ -420,6 +496,20 @@
    ]
   },
   {
+   "id": "6dab0c934a97",
+   "title": "India central bank surprises with outsized 50-basis-point hike as inflation risks grow",
+   "link": "https://www.investing.com/news/economy-news/india-central-bank-surprises-with-outsized-50basispoint-hike-as-inflation-risks-grow-5066118",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2026-12-04T05:12:32+00:00",
+   "tickers": []
+  },
+  {
    "id": "9ae5f2e72d07",
    "title": "IDT Corporation (IDT) Q1 2027 Earnings Call Transcript",
    "link": "https://seekingalpha.com/article/4974705-idt-corporation-idt-q1-2027-earnings-call-transcript?source=feed_all_articles",
@@ -431,6 +521,20 @@
    "sentiment": "neutral",
    "domain": "seekingalpha.com",
    "published": "2026-12-04T05:11:50+00:00",
+   "tickers": []
+  },
+  {
+   "id": "106abfda1311",
+   "title": "Dollar at 20-mth high ahead of payrolls test; Asia FX falls on rate hike jitters",
+   "link": "https://www.investing.com/news/forex-news/dollar-at-20mth-high-ahead-of-payrolls-test-asia-fx-falls-on-rate-hike-jitters-5066151",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Forex",
+   "category": "fx",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2026-12-04T05:10:38+00:00",
    "tickers": []
   },
   {
@@ -508,6 +612,20 @@
    "tickers": [
     "IOT"
    ]
+  },
+  {
+   "id": "673376e92af3",
+   "title": "Slower pace of US job growth anticipated in November after October’s surge",
+   "link": "https://www.investing.com/news/economy-news/slower-pace-of-us-job-growth-anticipated-in-november-after-octobers-surge-5066149",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2026-12-04T05:06:24+00:00",
+   "tickers": []
   },
   {
    "id": "b0b135f8cc87",
@@ -937,20 +1055,6 @@
    "tickers": []
   },
   {
-   "id": "58347beee353",
-   "title": "India raises policy rate by a surprise 50 bps as inflation risks grow",
-   "link": "https://www.investing.com/news/economy-news/india-raises-policy-rate-by-a-surprise-50-bps-as-inflation-risks-grow-5066130",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "upgrade",
-   "sentiment": "positive",
-   "domain": "investing.com",
-   "published": "2026-12-04T05:00:25+00:00",
-   "tickers": []
-  },
-  {
    "id": "0d9d8679c0ba",
    "title": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat",
    "link": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
@@ -1251,6 +1355,20 @@
    "tickers": []
   },
   {
+   "id": "d699cdf1ebde",
+   "title": "Cattle Bounce Back on Thursday",
+   "link": "https://www.nasdaq.com/articles/cattle-bounce-back-thursday",
+   "summary": "Live cattle futures closed the session with contracts 57 cents to $1.37 higher across the board. Cash trade has seen some light $219-220 trade so far this week in the north, with $220 sales in the South. The Thursday Fed Cattle Exchange online auction showed a couple bids of $218-219.50...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T04:57:40+00:00",
+   "tickers": []
+  },
+  {
    "id": "ff47971a66a6",
    "title": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
    "link": "https://www.cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html",
@@ -1290,20 +1408,6 @@
    "sentiment": "neutral",
    "domain": "investing.com",
    "published": "2026-12-04T04:56:27+00:00",
-   "tickers": []
-  },
-  {
-   "id": "6dab0c934a97",
-   "title": "India central bank surprises with outsized 50-basis-point hike as inflation risks grow",
-   "link": "https://www.investing.com/news/economy-news/india-central-bank-surprises-with-outsized-50basispoint-hike-as-inflation-risks-grow-5066118",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "upgrade",
-   "sentiment": "positive",
-   "domain": "investing.com",
-   "published": "2026-12-04T04:54:23+00:00",
    "tickers": []
   },
   {
@@ -8721,106 +8825,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-04T00:15:54+00:00",
    "tickers": []
-  },
-  {
-   "id": "6f2e3f2c26c5",
-   "title": "OpenAI and Anthropic disclosures triggered US encryption warning",
-   "link": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1",
-   "summary": "Discoveries signalled that the technology would come under threat from AI sooner than anticipated",
-   "article_text": "",
-   "source": "FT Companies",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "negative",
-   "domain": "ft.com",
-   "published": "2026-12-04T00:15:31+00:00",
-   "tickers": []
-  },
-  {
-   "id": "bb4d7c54d1ac",
-   "title": "Prediction: Novo Stock Will Be Worth This Much by 2030",
-   "link": "https://www.nasdaq.com/articles/prediction-novo-stock-will-be-worth-much-2030",
-   "summary": "Key PointsNovo’s medium-term goals look promising. Recent developments suggest it could achieve them.",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T00:15:02+00:00",
-   "tickers": []
-  },
-  {
-   "id": "fc9365d9e875",
-   "title": "ISM Services PMI: Continued Expansion In November",
-   "link": "https://seekingalpha.com/article/4974656-ism-services-pmi-continued-expansion-in-november?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-04T00:15:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "559aabd17eb0",
-   "title": "The London Company Small-Mid Cap Vs. R2500 Portfolio Q3 2026 Commentary",
-   "link": "https://seekingalpha.com/article/4974657-the-london-company-small-mid-cap-vs-r2500-portfolio-q3-2026-commentary?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "earnings",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-04T00:15:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "33ee0e75a65c",
-   "title": "Smith & Wesson earnings missed, revenue topped estimates",
-   "link": "https://www.investing.com/news/earnings/smith--wesson-earnings-missed-revenue-topped-estimates-5065848",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-04T00:13:18+00:00",
-   "tickers": []
-  },
-  {
-   "id": "83d59639bb8e",
-   "title": "Wall Street ends mixed after US senators grill Nvidia CEO",
-   "link": "https://www.investing.com/news/economy-news/wall-st-futures-fall-as-investors-await-huangs-senate-hearing-5063926",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-04T00:12:21+00:00",
-   "tickers": []
-  },
-  {
-   "id": "b6b3548806ec",
-   "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Ford Motor Company - F",
-   "link": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-ford-motor-company---f-302957404.html",
-   "summary": "NEW YORK, Dec. 3, 2026 /PRNewswire/ -- Pomerantz LLP is investigating claims on behalf of investors of Ford Motor Company (\"Ford\" or the \"Company\") (NYSE: F). Such investors are advised to contact Danielle Peyton at newaction@pomlaw.com or 646-581-9980, ext. 7980. The investigation...",
-   "article_text": "",
-   "source": "PR Newswire All",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "prnewswire.com",
-   "published": "2026-12-04T00:09:00+00:00",
-   "tickers": [
-    "F"
-   ]
   }
  ],
  "ticker_names": {
@@ -8893,6 +8897,7 @@
   "RBC": "RBC Bearings",
   "SPY": "SPDR S&P 500",
   "STT": "State Street",
+  "TTAN": "ServiceTitan",
   "UBS": "UBS Group AG",
   "GOOGL": "Google Cloud",
   "TSLA": "Supercharger",
