@@ -1,8 +1,40 @@
 {
- "generated": "2026-12-04T07:16:05.258372+00:00",
+ "generated": "2026-12-04T07:26:03.284139+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "e83131c6fcec",
+   "title": "Lockheed Martin wins $31.1M Navy order for submarine imaging systems",
+   "link": "https://seekingalpha.com/news/4679405-lockheed-martin-wins-311m-navy-order-for-submarine-imaging-systems?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "ma",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-04T07:18:02+00:00",
+   "tickers": [
+    "LMT"
+   ]
+  },
+  {
+   "id": "d0fdbc62edd1",
+   "title": "IREN Ltd.: A Cheaper Stock In A More Expensive Financing Environment, But I'm Waiting On The Sidelines",
+   "link": "https://seekingalpha.com/article/4974720-iren-cheaper-stock-in-more-expensive-financing-environment-i-am-waiting-on-sidelines?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-04T07:15:40+00:00",
+   "tickers": [
+    "IREN"
+   ]
+  },
   {
    "id": "7a9e050f03d3",
    "title": "Grenzüberschreitende Innovation im Mittelpunkt: EFICYENT trifft Branchenpioniere auf dem SFF 2026",
@@ -15,6 +47,20 @@
    "sentiment": "neutral",
    "domain": "prnewswire.com",
    "published": "2026-12-04T07:12:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "ec5e334c7831",
+   "title": "Air France-KLM: Stronger Q3, But The Rally Limits Further Upside",
+   "link": "https://seekingalpha.com/article/4974719-air-france-klm-stronger-q3-but-the-rally-limits-further-upside?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "earnings",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-04T07:11:00+00:00",
    "tickers": []
   },
   {
@@ -209,36 +255,6 @@
    "tickers": []
   },
   {
-   "id": "d699cdf1ebde",
-   "title": "Cattle Bounce Back on Thursday",
-   "link": "https://www.nasdaq.com/articles/cattle-bounce-back-thursday",
-   "summary": "Live cattle futures closed the session with contracts 57 cents to $1.37 higher across the board. Cash trade has seen some light $219-220 trade so far this week in the north, with $220 sales in the South. The Thursday Fed Cattle Exchange online auction showed a couple bids of $218-219.50...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T07:04:38+00:00",
-   "tickers": []
-  },
-  {
-   "id": "6bc68827fd07",
-   "title": "Hogs Rally on Thursday",
-   "link": "https://www.nasdaq.com/articles/hogs-rally-thursday",
-   "summary": "Lean hog futures posted gains of 12 cents to $1.30 across the board on Thursday. USDA’s national base hog price reported at $32.11 on Thursday afternoon, down 11 cents from the day prior. The CME Lean Hog Index was down 16 cents on December 1 at $53.89. Weekly Export Sales...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T07:04:38+00:00",
-   "tickers": [
-    "CME"
-   ]
-  },
-  {
    "id": "992f1fa8603c",
    "title": "TD Cowen names under-the-radar biotech a top pick for 2027 on obesity drug",
    "link": "https://www.investing.com/news/stock-market-news/td-cowen-names-undertheradar-biotech-a-top-pick-for-2027-on-obesity-drug-5066304",
@@ -408,6 +424,36 @@
    "sentiment": "neutral",
    "domain": "cnbc.com",
    "published": "2026-12-04T06:55:42+00:00",
+   "tickers": []
+  },
+  {
+   "id": "6bc68827fd07",
+   "title": "Hogs Rally on Thursday",
+   "link": "https://www.nasdaq.com/articles/hogs-rally-thursday",
+   "summary": "Lean hog futures posted gains of 12 cents to $1.30 across the board on Thursday. USDA’s national base hog price reported at $32.11 on Thursday afternoon, down 11 cents from the day prior. The CME Lean Hog Index was down 16 cents on December 1 at $53.89. Weekly Export Sales...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T06:55:30+00:00",
+   "tickers": [
+    "CME"
+   ]
+  },
+  {
+   "id": "d699cdf1ebde",
+   "title": "Cattle Bounce Back on Thursday",
+   "link": "https://www.nasdaq.com/articles/cattle-bounce-back-thursday",
+   "summary": "Live cattle futures closed the session with contracts 57 cents to $1.37 higher across the board. Cash trade has seen some light $219-220 trade so far this week in the north, with $220 sales in the South. The Thursday Fed Cattle Exchange online auction showed a couple bids of $218-219.50...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T06:55:29+00:00",
    "tickers": []
   },
   {
@@ -1563,7 +1609,7 @@
    "title": "Nasdaq futures drop 2.5% as OpenAI reportedly struggles to meet revenue targets: Live updates",
    "link": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
    "summary": "The Wall Street Journal reported that OpenAI was struggling to meet its internal revenue targets for the fourth quarter.",
-   "article_text": "Stock market today: Live updates Skip Navigation Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu Traders work on the floor of the New York Stock Exchange (NYSE) in New York, US, on Friday, Nov. 20, 2026. Michael Nagle | Bloomberg | Getty Images U.S. stock futures fell early Friday as traders looked forward to the release of November's payrolls report. Nasdaq-100 futures dropped 2.5% as The Wall Street Journal reported that OpenAI was struggling to meet its internal revenue targets for the fourth quarter, citing people familiar with the matter. S&P 500 futures were down 1.16%. Futures tied to the Dow Jones Industrial Average lost 260 points, or 0.51%. In Asia, South Korea's Kospi reversed course to drop 4.6%, while Japan's Nikkei 225 fell 2.6%. Hong Kong's Hang Seng Index fell 1% and mainland's CSI 300 declined 1.5%. Australia's S&P/ASX 200 advanced 0.4%. In regular U.S. trading, the S&P 500 eked out a narrow gain of 0.06%. The Nasdaq Composite climbed despite Nvidia shares slipping as CEO Jensen Huang appeared before the Senate Banking Committee Thursday. The Dow was the underperformer of the major averages, losing about 100 points, or 0.2%. Week to date, the major averages are poised for gains. Through Thursday's close, the S&P 500 is up 1.5%, while the Dow is heading for a 0.8% advance. The Nasdaq is on track to gain 2.7%. Traders' attention is turning toward the release of November's jobs report, due Friday morning. Economists surveyed by Dow Jones expect employers to have added 86,000 jobs last month. The unemployment rate is expected to hold at 4.1%, with average hourly earnings estimated to rise 0.3% from October. Those headline numbers only tell part of the story when it comes to the economy. Traders will want to know which sectors are seeing job growth, as well as the impact that artificial intelligence may be having on the hiring environment. The report comes at a pivotal time for the market, as the Federal Reserve will make its interest rate decision on Dec. 9. Fed funds futures trading suggests a roughly 92% likelihood of policymakers raising rates by a quarter percentage point, according to CME FedWatch . The current target rate range is at 3.75% to 4%. \"The November jobs report will almost certainly show the continued improvement in hiring in 2026. This is now a 'medium hire, low fire' job market, which is a big step up from the hiring recession in 2025,\" said Heather Long, chief economist at Navy Federal Credit Union. \"The No. 1 problem for the U.S. economy is inflation,\" she added. \"The stable labor market allows the Fed to put its full force on fighting inflation with more rates hikes in December and likely January.\" Investors will also watch Friday's University of Michigan sentiment data, ahead of the Fed's decision and November CPI report next week. CNBC's Jeff Cox contributed reporting. 1 Hour Ago Moody’s downgrades Nike on prolonged turnaround, weak cash flow Moody's downgraded Nike on Thursday and maintained a negative outlook , warning that the athletic apparel giant's turnaround will take longer than previously expected and weigh on cash flow. The agency lowered Nike's senior unsecured notes rating by one notch to A3 from A2, its senior unsecured shelf and medium-term note program ratings to (P)A3 from (P)A2, and its commercial paper rating to Prime-2 from Prime-1. The ratings remain investment-grade, but the negative outlook signals the risk of another downgrade over the next 12 to 18 months. \"We project revenue and earnings declines for fiscal 2027 and 2028, as NIKE reduces the supply of large Sportswear franchises and resets digital distribution in Greater China, amid elevated markdowns and rising input costs,\" Moody's said in a statement. Moody's expects adjusted debt-to-EBITDA to rise to roughly 2.9 times in fiscal 2028, while EBIT-to-interest expense falls below 6 times. Those metrics are expected to improve to 2.3 times and 8.1 times, respectively, in fiscal 2029. —Shikhar Gupta 2 Hours Ago India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation bites The Reserve Bank of India on Friday raised benchmark interest rates by a higher-than-expected 50 basis points, as it seeks to curb inflation that breached the central bank's 6% threshold last month. The hike to 6% was 25 basis points higher than expectations of economists polled by Reuters, with strong economic growth allowing the RBI room to tighten policy. The last time the policy rate was at 6% was in April 2025. \"Inflationary pressures are becoming more entrenched and broad-based,\" Sanjay Malholtra, RBI governor, said in his address on Friday, adding that this rise is primarily due to higher food and fuel prices. India's retail inflation in October reached 6.09%, rising for 12 straight months, and several economists expect it to remain elevated at this level till mid-2027. Read more here . —Priyanka Salve 4 Hours Ago South Korea's Kospi reverses course to fall 2% after flirting with bull market territory South Korea's Kospi reversed sharp early gains that had put it on track to enter bull territory, as the index swings wildly due to the extreme volatility in the AI trade. Kospi fell 2.35% Friday, after climbing more than 2% earlier in the session — taking gains from its recent November low to just over 20%, the threshold that typically defines a bull market. The reversal underscores the fragility of the recent recovery in South Korean equities, which have swung between bull and bear market territory multiple times this year amid shifting investor sentiment toward artificial intelligence. —Lee Ying Shan 5 Hours Ago MiniMax shares surge over 40% after Chinese firm unveils latest AI model Shares in Chinese artificial intelligence company MiniMax surged 41% early Friday after the company unveiled its latest AI model, MiniMax M4. The new model, launched Thursday, features 2.74 trillion parameters — variables that help AI models learn patterns and generate responses. The company highlighted the model's capabilities across a range of tasks, including coding, chip design, finance, business and video production. —Jenny Lee 6 Hours Ago South Korea's Kospi set to enter bull market — gains over 20% from November low South Korea's Kospi jumped 2.6% Friday, and would enter bull market territory if those gains hold, gaining more than 20% from its Nov. 25 low. The rally was led by heavyweight chipmakers, with Samsung Electronics climbing 4.5% and SK Hynix surging 6.8%. The rebound marks the latest twist in a volatile year for South Korean equities. The Kospi in November had nearly halved from its June peak, as mounting concerns over the sustainability of artificial intelligence spending prompted investors to dump semiconductor stocks that had powered its earlier rally. Sentiment has since improved after South Korean authorities and major financial institutions agreed earlier this week to expand the country's stock market stabilization fund. Nomura in a note on Tuesday said its technology analysts believe the AI investment cycle has yet to peak, forecasting that capital expenditure by hyperscalers will rise around 50% in 2027, sustaining demand for South Korean memory chips. —Lee Ying Shan 7 Hours Ago Asia-Pacific markets open higher as Japan and Korea markets extend rally Asia-Pacific markets rose Friday, with Japanese and Korean benchmarks extending their rally as the week ends. Japan's Nikkei 225 was up 0.46%, though the Topix lost 0.23%. South Korea's Kospi added 1.55%, and was on course to clock a seventh straight winning session. The small-cap and tech heavy Kosdaq rose 0.39%. Australia's S&P/ASX 200 was up 0.55%. — Lee Ying Shan 7 Hours Ago Gold rises as bitcoin sinks 10% on encryption concerns Adventtr | Istock | Getty Images Gold rose above $3,700 while bitcoin sank about 10%, breaking below support near $60,000 after U.S. security agencies warned about potential encryption risks from AI",
+   "article_text": "Stock market today: Live updates Skip Navigation Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu Traders work on the floor of the New York Stock Exchange (NYSE) in New York, US, on Friday, Nov. 20, 2026. Michael Nagle | Bloomberg | Getty Images U.S. stock futures fell early Friday as traders looked forward to the release of November's payrolls report. Nasdaq-100 futures dropped 2.5% as The Wall Street Journal reported that OpenAI was struggling to meet its internal revenue targets for the fourth quarter, citing people familiar with the matter. S&P 500 futures were down 1.16%. Futures tied to the Dow Jones Industrial Average lost 260 points, or 0.51%. In Asia, South Korea's Kospi reversed course to drop 4.6%, while Japan's Nikkei 225 fell 2.6%. Hong Kong's Hang Seng Index fell 1% and mainland's CSI 300 declined 1.5%. Australia's S&P/ASX 200 advanced 0.4%. In regular U.S. trading, the S&P 500 eked out a narrow gain of 0.06%. The Nasdaq Composite climbed despite Nvidia shares slipping as CEO Jensen Huang appeared before the Senate Banking Committee Thursday. The Dow was the underperformer of the major averages, losing about 100 points, or 0.2%. Week to date, the major averages are poised for gains. Through Thursday's close, the S&P 500 is up 1.5%, while the Dow is heading for a 0.8% advance. The Nasdaq is on track to gain 2.7%. Traders' attention is turning toward the release of November's jobs report, due Friday morning. Economists surveyed by Dow Jones expect employers to have added 86,000 jobs last month. The unemployment rate is expected to hold at 4.1%, with average hourly earnings estimated to rise 0.3% from October. Those headline numbers only tell part of the story when it comes to the economy. Traders will want to know which sectors are seeing job growth, as well as the impact that artificial intelligence may be having on the hiring environment. The report comes at a pivotal time for the market, as the Federal Reserve will make its interest rate decision on Dec. 9. Fed funds futures trading suggests a roughly 92% likelihood of policymakers raising rates by a quarter percentage point, according to CME FedWatch . The current target rate range is at 3.75% to 4%. \"The November jobs report will almost certainly show the continued improvement in hiring in 2026. This is now a 'medium hire, low fire' job market, which is a big step up from the hiring recession in 2025,\" said Heather Long, chief economist at Navy Federal Credit Union. \"The No. 1 problem for the U.S. economy is inflation,\" she added. \"The stable labor market allows the Fed to put its full force on fighting inflation with more rates hikes in December and likely January.\" Investors will also watch Friday's University of Michigan sentiment data, ahead of the Fed's decision and November CPI report next week. CNBC's Jeff Cox contributed reporting. 1 Hour Ago Moody’s downgrades Nike on prolonged turnaround, weak cash flow Moody's downgraded Nike on Thursday and maintained a negative outlook , warning that the athletic apparel giant's turnaround will take longer than previously expected and weigh on cash flow. The agency lowered Nike's senior unsecured notes rating by one notch to A3 from A2, its senior unsecured shelf and medium-term note program ratings to (P)A3 from (P)A2, and its commercial paper rating to Prime-2 from Prime-1. The ratings remain investment-grade, but the negative outlook signals the risk of another downgrade over the next 12 to 18 months. \"We project revenue and earnings declines for fiscal 2027 and 2028, as NIKE reduces the supply of large Sportswear franchises and resets digital distribution in Greater China, amid elevated markdowns and rising input costs,\" Moody's said in a statement. Moody's expects adjusted debt-to-EBITDA to rise to roughly 2.9 times in fiscal 2028, while EBIT-to-interest expense falls below 6 times. Those metrics are expected to improve to 2.3 times and 8.1 times, respectively, in fiscal 2029. —Shikhar Gupta 2 Hours Ago India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation bites The Reserve Bank of India on Friday raised benchmark interest rates by a higher-than-expected 50 basis points, as it seeks to curb inflation that breached the central bank's 6% threshold last month. The hike to 6% was 25 basis points higher than expectations of economists polled by Reuters, with strong economic growth allowing the RBI room to tighten policy. The last time the policy rate was at 6% was in April 2025. \"Inflationary pressures are becoming more entrenched and broad-based,\" Sanjay Malholtra, RBI governor, said in his address on Friday, adding that this rise is primarily due to higher food and fuel prices. India's retail inflation in October reached 6.09%, rising for 12 straight months, and several economists expect it to remain elevated at this level till mid-2027. Read more here . —Priyanka Salve 4 Hours Ago South Korea's Kospi reverses course to fall 2% after flirting with bull market territory South Korea's Kospi reversed sharp early gains that had put it on track to enter bull territory, as the index swings wildly due to the extreme volatility in the AI trade. Kospi fell 2.35% Friday, after climbing more than 2% earlier in the session — taking gains from its recent November low to just over 20%, the threshold that typically defines a bull market. The reversal underscores the fragility of the recent recovery in South Korean equities, which have swung between bull and bear market territory multiple times this year amid shifting investor sentiment toward artificial intelligence. —Lee Ying Shan 5 Hours Ago MiniMax shares surge over 40% after Chinese firm unveils latest AI model Shares in Chinese artificial intelligence company MiniMax surged 41% early Friday after the company unveiled its latest AI model, MiniMax M4. The new model, launched Thursday, features 2.74 trillion parameters — variables that help AI models learn patterns and generate responses. The company highlighted the model's capabilities across a range of tasks, including coding, chip design, finance, business and video production. —Jenny Lee 6 Hours Ago South Korea's Kospi set to enter bull market — gains over 20% from November low South Korea's Kospi jumped 2.6% Friday, and would enter bull market territory if those gains hold, gaining more than 20% from its Nov. 25 low. The rally was led by heavyweight chipmakers, with Samsung Electronics climbing 4.5% and SK Hynix surging 6.8%. The rebound marks the latest twist in a volatile year for South Korean equities. The Kospi in November had nearly halved from its June peak, as mounting concerns over the sustainability of artificial intelligence spending prompted investors to dump semiconductor stocks that had powered its earlier rally. Sentiment has since improved after South Korean authorities and major financial institutions agreed earlier this week to expand the country's stock market stabilization fund. Nomura in a note on Tuesday said its technology analysts believe the AI investment cycle has yet to peak, forecasting that capital expenditure by hyperscalers will rise around 50% in 2027, sustaining demand for South Korean memory chips. —Lee Ying Shan 7 Hours Ago Asia-Pacific markets open higher as Japan and Korea markets extend rally Asia-Pacific markets rose Friday, with Japanese and Korean benchmarks extending their rally as the week ends. Japan's Nikkei 225 was up 0.46%, though the Topix lost 0.23%. South Korea's Kospi added 1.55%, and was on course to clock a seventh straight winning session. The small-cap and tech heavy Kosdaq rose 0.39%. Australia's S&P/ASX 200 was up 0.55%. — Lee Ying Shan 8 Hours Ago Gold rises as bitcoin sinks 10% on encryption concerns Adventtr | Istock | Getty Images Gold rose above $3,700 while bitcoin sank about 10%, breaking below support near $60,000 after U.S. security agencies warned about potential encryption risks from AI",
    "source": "CNBC Top",
    "category": "markets",
    "type": "markets",
@@ -8730,51 +8776,6 @@
    "tickers": [
     "NVT"
    ]
-  },
-  {
-   "id": "105f47e5a68d",
-   "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
-   "link": "https://biztoc.com/x/eeedf0b223433dfc?ref=rss",
-   "summary": "President Trump, who has been quite protective of Nvidia CEO Jensen Huang throughout the company’s Megaspeed scandal, now says he supports a congressional probe into the company’s activities. The president made the comments not long after Huang’s tumultuous public appearance before Congress, when…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "legal",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T01:50:41+00:00",
-   "tickers": []
-  },
-  {
-   "id": "cf78258953e2",
-   "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
-   "link": "https://biztoc.com/x/671d0586ed5279cd?ref=rss",
-   "summary": "Tesla Board Chair Robyn Denholm said on Thursday that the automaker hasn't yet come to terms on a merger agreement with SpaceX, and told investors at the annual shareholders meeting that she's leading the company's special committee in the negotiations. If approved by shareholders and regulators,…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "ma",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T01:50:18+00:00",
-   "tickers": [
-    "SPCX",
-    "TSLA"
-   ]
-  },
-  {
-   "id": "e143fe8998c3",
-   "title": "Georgia firefighter goes overboard from cruise ship balcony on family trip, leaving wife seeking answers",
-   "link": "https://biztoc.com/x/7fb7754adcd59f19?ref=rss",
-   "summary": "A Georgia woman is demanding answers after her husband, a Savannah firefighter, went overboard from a Royal Caribbean cruise ship balcony and officials allegedly refused to let her see security footage of his final moments. Leo Conlon, 40, vanished from his eighth-story cabin aboard the Allure of…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T01:49:47+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8824,6 +8825,7 @@
   "D": "Dominion Energy",
   "DIS": "The Walt Disney",
   "GH": "Guardant Health",
+  "LMT": "Lockheed Martin",
   "META": "Meta Platforms",
   "MS": "Morgan Stanley",
   "NVT": "nVent Electric",
@@ -8836,6 +8838,7 @@
   "TOL": "Toll Brothers",
   "MSTR": "MicroStrategy",
   "IDCC": "InterDigital",
+  "IREN": "IREN Limited",
   "SPY": "SPDR S&P 500",
   "STT": "State Street",
   "TTAN": "ServiceTitan",
