@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T04:52:32.854206+00:00",
+ "generated": "2026-12-04T04:58:29.104150+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -14,7 +14,63 @@
    "type": "upgrade",
    "sentiment": "positive",
    "domain": "cnbc.com",
-   "published": "2026-12-04T04:46:16+00:00",
+   "published": "2026-12-04T04:54:48+00:00",
+   "tickers": []
+  },
+  {
+   "id": "3eb6e9eb1756",
+   "title": "Wall Street set to open lower after new OpenAI fears spook investors",
+   "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+   "summary": "Report about ChatGPT maker’s revenues falling behind internal targets sends Asian markets into reverse",
+   "article_text": "",
+   "source": "FT Companies",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "ft.com",
+   "published": "2026-12-04T04:53:58+00:00",
+   "tickers": []
+  },
+  {
+   "id": "f7d2e84a2f17",
+   "title": "Bitcoin: Panic-Selling Would Be A Mistake (Rating Upgrade)",
+   "link": "https://seekingalpha.com/article/4974687-bitcoin-panic-selling-would-be-a-mistake?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-04T04:53:39+00:00",
+   "tickers": []
+  },
+  {
+   "id": "c67453d26cbe",
+   "title": "Trump Said Fed Chairman Called Him to Laud Strong Economy",
+   "link": "https://www.nytimes.com/2026/12/03/business/economy/president-trump-federal-reserve.html",
+   "summary": "The Federal Reserve is expected to raise interest rates next week, despite President Trump’s ongoing push for lower borrowing costs.",
+   "article_text": "",
+   "source": "NYT Economy",
+   "category": "macro",
+   "type": "macro",
+   "sentiment": "positive",
+   "domain": "nytimes.com",
+   "published": "2026-12-04T04:52:09+00:00",
+   "tickers": []
+  },
+  {
+   "id": "999475c69cee",
+   "title": "Victory Sycamore Small Company Opportunity Fund Q3 2026 Commentary",
+   "link": "https://seekingalpha.com/article/4974698-victory-sycamore-small-company-opportunity-fund-q3-2026-commentary?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-04T04:50:00+00:00",
    "tickers": []
   },
   {
@@ -418,6 +474,20 @@
    "tickers": [
     "CRM"
    ]
+  },
+  {
+   "id": "966bd4c4aba6",
+   "title": "Soybeans Fall as Meal Leads the Way",
+   "link": "https://www.nasdaq.com/articles/soybeans-fall-meal-leads-way",
+   "summary": "Soybeans fell lower on Thursday, with contracts down 3 ¾ to 11 ¼ cents across the board at the close. The cmdtyView national average Cash Bean price was down 13 cents at $12.08 1/4. Soymeal futures were down $4.80 to $7.80, with Soy Oil futures down 22 to 48 points....",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T04:26:09+00:00",
+   "tickers": []
   },
   {
    "id": "8e5661143c76",
@@ -1093,20 +1163,6 @@
    "sentiment": "negative",
    "domain": "investing.com",
    "published": "2026-12-04T03:53:24+00:00",
-   "tickers": []
-  },
-  {
-   "id": "966bd4c4aba6",
-   "title": "Soybeans Fall as Meal Leads the Way",
-   "link": "https://www.nasdaq.com/articles/soybeans-fall-meal-leads-way",
-   "summary": "Soybeans fell lower on Thursday, with contracts down 3 ¾ to 11 ¼ cents across the board at the close. The cmdtyView national average Cash Bean price was down 13 cents at $12.08 1/4. Soymeal futures were down $4.80 to $7.80, with Soy Oil futures down 22 to 48 points....",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T03:52:16+00:00",
    "tickers": []
   },
   {
@@ -2069,20 +2125,6 @@
    "sentiment": "positive",
    "domain": "investing.com",
    "published": "2026-12-04T03:07:37+00:00",
-   "tickers": []
-  },
-  {
-   "id": "3eb6e9eb1756",
-   "title": "Korean stocks rally towards bull market as AI trade recovers",
-   "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
-   "summary": "Benchmark index is up 20% over the past seven sessions",
-   "article_text": "",
-   "source": "FT Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "positive",
-   "domain": "ft.com",
-   "published": "2026-12-04T03:07:04+00:00",
    "tickers": []
   },
   {
@@ -8810,50 +8852,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-03T23:19:41+00:00",
    "tickers": []
-  },
-  {
-   "id": "882d7b782de7",
-   "title": "Savannah firefighter disappears overboard on cruise during family Thanksgiving trip",
-   "link": "https://biztoc.com/x/40d22a6044424341?ref=rss",
-   "summary": "Savannah firefighter disappears overboard on cruise during family Thanksgiving trip The family of a Savannah firefighter who went overboard during a Thanksgiving cruise is preparing to meet with Royal Caribbean as loved ones mourn a devoted husband and father of two. Leo Conlon, 40, was aboard the…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-03T23:19:06+00:00",
-   "tickers": []
-  },
-  {
-   "id": "2826f98d2d2d",
-   "title": "Japan Stock Market May Spin Its Wheels On Friday",
-   "link": "https://www.nasdaq.com/articles/japan-stock-market-may-spin-its-wheels-friday",
-   "summary": "(RTTNews) - The Japan stock market has climbed higher in six consecutive trading days, advancing almost 4,600 points or 8.1 percent in that span. The Nikkei 225 now sits just above the 61,600-point plateau although it may run out of steam on Wednesday.",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-03T23:19:03+00:00",
-   "tickers": []
-  },
-  {
-   "id": "98868de0ab1e",
-   "title": "Spectral Capital Corporation Reports Departure of Chief Financial Officer",
-   "link": "https://www.nasdaq.com/articles/spectral-capital-corporation-reports-departure-chief-financial-officer",
-   "summary": "On November 27, 2026, Daniel Gilcher resigned from his position as Chief Financial Officer and Principal Accounting Officer of Spectral Capital Corporation, effective immediately.",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-03T23:19:01+00:00",
-   "tickers": [
-    "PFG"
-   ]
   }
  ],
  "ticker_names": {
