@@ -1,8 +1,24 @@
 {
- "generated": "2026-12-04T09:37:58.983215+00:00",
+ "generated": "2026-12-04T09:44:49.849383+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "dec60f7fbec5",
+   "title": "Comstock Delivered Another Strong Quarter, So Why Won't I Buy? (Rating Downgrade)",
+   "link": "https://seekingalpha.com/article/4974760-comstock-delivered-another-strong-quarter-so-why-wont-i-buy?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-04T09:41:32+00:00",
+   "tickers": [
+    "CRK"
+   ]
+  },
   {
    "id": "8456df7571a3",
    "title": "U.S. Stocks Mixed After Nvidia CEO’s Senate Testimony",
@@ -217,6 +233,34 @@
    "sentiment": "negative",
    "domain": "ft.com",
    "published": "2026-12-04T09:35:48+00:00",
+   "tickers": []
+  },
+  {
+   "id": "1f1d74f884ee",
+   "title": "PIVT: A Core Portfolio With Thematic Tilts",
+   "link": "https://seekingalpha.com/article/4974774-pivt-core-portfolio-with-thematic-tilts?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-04T09:35:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "d4d7c5e7c36d",
+   "title": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption",
+   "link": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html",
+   "summary": "The cryptocurrency fell to its lowest level in more than two years after federal agencies warned that A.I. could threaten the systems that digital assets rely on.",
+   "article_text": "",
+   "source": "NYT Business",
+   "category": "macro",
+   "type": "macro",
+   "sentiment": "negative",
+   "domain": "nytimes.com",
+   "published": "2026-12-04T09:34:51+00:00",
    "tickers": []
   },
   {
@@ -8727,48 +8771,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-04T04:48:47+00:00",
    "tickers": []
-  },
-  {
-   "id": "5a6de985dcf6",
-   "title": "Warsh Promised Regime Change at the Fed. Here is the Obese Balance Sheet that Needs a Regime Change",
-   "link": "https://biztoc.com/x/77f9c84e77c973fd?ref=rss",
-   "summary": "Update on the pre-regime-change balance sheet. We may hear more about it at the December meeting. By Wolf Richter for WOLF STREET. Total assets on the Fed’s balance sheet have remained essentially unchanged in the four-month period of August through November, with today’s weekly balance sheet, at…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "macro",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T04:48:47+00:00",
-   "tickers": []
-  },
-  {
-   "id": "d87f735aac95",
-   "title": "Bill Gates warns major cyberattacks could become a weekly reality",
-   "link": "https://biztoc.com/x/8ad5afe1d7d73437?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T04:48:43+00:00",
-   "tickers": []
-  },
-  {
-   "id": "f14cdddf933d",
-   "title": "China Tries to Build a Floor Under the Sliding Stock Market",
-   "link": "https://biztoc.com/x/eff018616501c8a4?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T04:48:42+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8796,6 +8798,7 @@
   "FIX": "Comfort Systems USA",
   "ACGL": "Arch Capital Group",
   "BEN": "Franklin Resources",
+  "CRK": "Comstock Resources",
   "NYT": "The New York Times",
   "SCHW": "The Charles Schwab",
   "RBLX": "Roblox Corporation",
