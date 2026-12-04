@@ -1,8 +1,36 @@
 {
- "generated": "2026-12-04T05:54:16.572334+00:00",
+ "generated": "2026-12-04T05:59:42.212004+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "3170cef98d48",
+   "title": "BriaCell Therapeutics sinks 37% after pricing $6.4M public offering",
+   "link": "https://seekingalpha.com/news/4679416-briacell-therapeutics-sinks-37-after-pricing-64m-public-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "offering",
+   "sentiment": "negative",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-04T05:54:02+00:00",
+   "tickers": []
+  },
+  {
+   "id": "834c256c57ae",
+   "title": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
+   "link": "https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html",
+   "summary": "President Prabowo Subianto said Indonesia has identified more than $200 billion in new rare earth reserves as it expands its mineral ambitions.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "cnbc.com",
+   "published": "2026-12-04T05:50:43+00:00",
+   "tickers": []
+  },
   {
    "id": "ddc26984294d",
    "title": "Ford rethinks hands-free driving from the chip up, starting with its Fathom electric truck",
@@ -101,6 +129,20 @@
    "sentiment": "neutral",
    "domain": "biztoc.com",
    "published": "2026-12-04T05:49:48+00:00",
+   "tickers": []
+  },
+  {
+   "id": "a45459b3e264",
+   "title": "Global Education Communities GAAP EPS of -C$0.10, revenue of C$21.62M",
+   "link": "https://seekingalpha.com/news/4679418-global-education-communities-gaap-eps-of-c010-revenue-of-c2162m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-04T05:49:39+00:00",
    "tickers": []
   },
   {
@@ -8762,50 +8804,6 @@
    "domain": "nasdaq.com",
    "published": "2026-12-04T00:34:04+00:00",
    "tickers": []
-  },
-  {
-   "id": "d26dae83e232",
-   "title": "Vitesse Energy: A 12% Yield Hedged Into 2030 - I'm A Buyer",
-   "link": "https://seekingalpha.com/article/4974648-vitesse-energy-stock-12-percent-yield-hedged-into-2030-i-am-buyer?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-04T00:33:53+00:00",
-   "tickers": []
-  },
-  {
-   "id": "82e07ba64848",
-   "title": "Docusign Q3 Earnings Call Highlights",
-   "link": "https://biztoc.com/x/6166296e9115a8c9?ref=rss",
-   "summary": "Key Points - Interested in Docusign Inc.? Here are five stocks we like better. - Q3 revenue grew 9.6% to $897 million, while non-GAAP diluted EPS rose 24% to $1.25. Free cash flow increased nearly 26% to $331 million. - Adoption of Intelligent Agreement Management (IAM) expanded, reaching 17.4% of…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "earnings",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T00:33:48+00:00",
-   "tickers": []
-  },
-  {
-   "id": "f9f687b9eeb0",
-   "title": "BlackRock reveals how ready crypto is for quantum threat",
-   "link": "https://biztoc.com/x/7eb63a61a40df21b?ref=rss",
-   "summary": "As the world grapples with sudden cybersecurity warnings from Washington and Big Tech, BlackRock released a paper on Dec.2 in which it addressed the threats posed by quantum computers and artificial intelligence (AI) to blockchain networks and cryptocurrencies. A blockchain earns trust by…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T00:33:40+00:00",
-   "tickers": [
-    "BLK"
-   ]
   }
  ],
  "ticker_names": {
@@ -8893,7 +8891,6 @@
   "SPGI": "S&P Global",
   "MSFT": "Office 365",
   "BAP": "Credicorp",
-  "BLK": "BlackRock",
   "CME": "CME Group",
   "NWSA": "News Corp",
   "APP": "AppLovin",
