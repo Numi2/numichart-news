@@ -1,8 +1,94 @@
 {
- "generated": "2026-12-04T05:10:40.007950+00:00",
+ "generated": "2026-12-04T05:19:02.990247+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "d680aad33d4e",
+   "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation bites",
+   "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+   "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
+   "article_text": "",
+   "source": "CNBC Economy",
+   "category": "macro",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "cnbc.com",
+   "published": "2026-12-04T05:16:07+00:00",
+   "tickers": []
+  },
+  {
+   "id": "555d098fa77b",
+   "title": "IDT expects results toward the top of fiscal 2027 guidance of $545M-$555M gross profit and $176M-$180M adjusted EBITDA",
+   "link": "https://seekingalpha.com/news/4679411-idt-expects-results-toward-the-top-of-fiscal-2027-guidance-of-545m-555m-gross-profit-and-176m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "earnings",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-04T05:12:37+00:00",
+   "tickers": []
+  },
+  {
+   "id": "1c3f38171b7b",
+   "title": "Skydance said to plan broad layoffs after Warner Bros. merger, targets over $6B in cost savings",
+   "link": "https://seekingalpha.com/news/4679408-skydance-said-to-plans-broad-layoffs-after-warner-bros-merger-targets-over-6b-in-cost-savings?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "ma",
+   "sentiment": "negative",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-04T05:12:34+00:00",
+   "tickers": [
+    "WBD"
+   ]
+  },
+  {
+   "id": "9ae5f2e72d07",
+   "title": "IDT Corporation (IDT) Q1 2027 Earnings Call Transcript",
+   "link": "https://seekingalpha.com/article/4974705-idt-corporation-idt-q1-2027-earnings-call-transcript?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-04T05:11:50+00:00",
+   "tickers": []
+  },
+  {
+   "id": "bf3fe8fc5570",
+   "title": "Impax High Yield Bond Fund Q3 2026 Commentary",
+   "link": "https://seekingalpha.com/article/4974707-impax-high-yield-bond-fund-q3-2026-commentary?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-04T05:10:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "966bd4c4aba6",
+   "title": "Soybeans Fall as Meal Leads the Way",
+   "link": "https://www.nasdaq.com/articles/soybeans-fall-meal-leads-way",
+   "summary": "Soybeans fell lower on Thursday, with contracts down 3 ¾ to 11 ¼ cents across the board at the close. The cmdtyView national average Cash Bean price was down 13 cents at $12.08 1/4. Soymeal futures were down $4.80 to $7.80, with Soy Oil futures down 22 to 48 points....",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T05:08:32+00:00",
+   "tickers": []
+  },
   {
    "id": "829adba347a4",
    "title": "Samsara expects Q4 revenue $547M-$549M as it signals a $600M deferred tax benefit",
@@ -719,6 +805,20 @@
    ]
   },
   {
+   "id": "d699cdf1ebde",
+   "title": "Cattle Bounce Back on Thursday",
+   "link": "https://www.nasdaq.com/articles/cattle-bounce-back-thursday",
+   "summary": "Live cattle futures closed the session with contracts 57 cents to $1.37 higher across the board. Cash trade has seen some light $219-220 trade so far this week in the north, with $220 sales in the South. The Thursday Fed Cattle Exchange online auction showed a couple bids of $218-219.50...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T04:57:40+00:00",
+   "tickers": []
+  },
+  {
    "id": "ff47971a66a6",
    "title": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
    "link": "https://www.cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html",
@@ -758,20 +858,6 @@
    "sentiment": "neutral",
    "domain": "investing.com",
    "published": "2026-12-04T04:56:27+00:00",
-   "tickers": []
-  },
-  {
-   "id": "d680aad33d4e",
-   "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation bites",
-   "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-   "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
-   "article_text": "",
-   "source": "CNBC Economy",
-   "category": "macro",
-   "type": "upgrade",
-   "sentiment": "positive",
-   "domain": "cnbc.com",
-   "published": "2026-12-04T04:54:48+00:00",
    "tickers": []
   },
   {
@@ -1096,6 +1182,50 @@
    "tickers": []
   },
   {
+   "id": "c8627436dec1",
+   "title": "Spire Inc. Completed the Sale of $500,000,000 Convertible Senior Notes",
+   "link": "https://www.nasdaq.com/articles/spire-inc-completed-sale-500000000-convertible-senior-notes",
+   "summary": "On December 3, 2026, Spire Inc. completed the sale of $500,000,000 aggregate principal amount of 3.750% Convertible Senior Notes due 2029. The offering included an additional $50,000,000 aggregate principal amount of Notes purchased through the full exercise of an option granted",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T04:48:34+00:00",
+   "tickers": []
+  },
+  {
+   "id": "b04474282ba2",
+   "title": "Simmons First National Corporation Appoints Greg Barnes to Board of Directors",
+   "link": "https://www.nasdaq.com/articles/simmons-first-national-corporation-appoints-greg-barnes-board-directors",
+   "summary": "Simmons First National Corporation announced that its board of directors approved an increase in the size of the board from fourteen to fifteen directors and elected Gregory Barnes to the board, effective December 3, 2026, to fill the resulting vacancy. Barnes was also appointed",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T04:48:34+00:00",
+   "tickers": []
+  },
+  {
+   "id": "9de2caa4ce7b",
+   "title": "Brown & Brown, Inc. Reports Executive Employment Agreement for Stephen P. Hearn",
+   "link": "https://www.nasdaq.com/articles/brown-brown-inc-reports-executive-employment-agreement-stephen-p-hearn",
+   "summary": "On December 1, 2026, Stephen P. Hearn, Executive Vice President, Chief Operating Officer and President – Retail Segment, entered into a new executive employment agreement with Brown & Brown, Inc. The Employment Agreement replaces the services agreement between Mr. Hearn",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T04:48:33+00:00",
+   "tickers": [
+    "BRO"
+   ]
+  },
+  {
    "id": "18863ac4e1c4",
    "title": "Jack in the Box executive sells $15,907 in common stock",
    "link": "https://www.investing.com/news/insider-trading-news/jack-in-the-box-executive-sells-15907-in-common-stock-93CH-5066129",
@@ -1194,6 +1324,36 @@
    "tickers": [
     "PFSI"
    ]
+  },
+  {
+   "id": "6cab7adeb93b",
+   "title": "Alnylam Pharmaceuticals, Inc. Appoints Alisha A. Alaimo as Executive Vice President, Chief Commercialization Officer",
+   "link": "https://www.nasdaq.com/articles/alnylam-pharmaceuticals-inc-appoints-alisha-alaimo-executive-vice-president-chief",
+   "summary": "On December 3, 2026, Alnylam Pharmaceuticals, Inc. announced that the Board of Directors of the Company appointed Alisha A. Alaimo as Executive Vice President, Chief Commercialization Officer, effective December 14, 2026. Ms. Alaimo has served as President, Head of North America",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T04:38:34+00:00",
+   "tickers": [
+    "ALNY"
+   ]
+  },
+  {
+   "id": "810b18d04109",
+   "title": "Cerus Corporation Announces Retirement of Chief Medical Officer Richard Benjamin",
+   "link": "https://www.nasdaq.com/articles/cerus-corporation-announces-retirement-chief-medical-officer-richard-benjamin",
+   "summary": "On November 30, 2026, Richard Benjamin notified Cerus Corporation of his intent to retire as the Company's Chief Medical Officer, effective December 31, 2026. Pursuant to the terms of an employment transition agreement dated November 30, 2026, Dr. Benjamin will remain employed wi",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T04:38:33+00:00",
+   "tickers": []
   },
   {
    "id": "a53ec0b92e42",
@@ -1570,20 +1730,6 @@
    "tickers": [
     "CRM"
    ]
-  },
-  {
-   "id": "966bd4c4aba6",
-   "title": "Soybeans Fall as Meal Leads the Way",
-   "link": "https://www.nasdaq.com/articles/soybeans-fall-meal-leads-way",
-   "summary": "Soybeans fell lower on Thursday, with contracts down 3 ¾ to 11 ¼ cents across the board at the close. The cmdtyView national average Cash Bean price was down 13 cents at $12.08 1/4. Soymeal futures were down $4.80 to $7.80, with Soy Oil futures down 22 to 48 points....",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T04:26:09+00:00",
-   "tickers": []
   },
   {
    "id": "8e5661143c76",
@@ -2127,20 +2273,6 @@
    "tickers": [
     "CME"
    ]
-  },
-  {
-   "id": "d699cdf1ebde",
-   "title": "Cattle Bounce Back on Thursday",
-   "link": "https://www.nasdaq.com/articles/cattle-bounce-back-thursday",
-   "summary": "Live cattle futures closed the session with contracts 57 cents to $1.37 higher across the board. Cash trade has seen some light $219-220 trade so far this week in the north, with $220 sales in the South. The Thursday Fed Cattle Exchange online auction showed a couple bids of $218-219.50...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T04:03:17+00:00",
-   "tickers": []
   },
   {
    "id": "1ab307efafe5",
@@ -8703,137 +8835,6 @@
    "tickers": [
     "CAR"
    ]
-  },
-  {
-   "id": "c8200e773ab6",
-   "title": "Alley Cat Allies Files First-Of-Its-Kind Lawsuit Against a California City to Prevent Starvation of Community Cats",
-   "link": "https://www.prnewswire.com/news-releases/alley-cat-allies-files-first-of-its-kind-lawsuit-against-a-california-city-to-prevent-starvation-of-community-cats-302957449.html",
-   "summary": "RIPON, Calif., Dec. 3, 2026 /PRNewswire/ -- Alley Cat Allies, the leader of the global movement to protect cats and kittens, has filed a lawsuit against the City of Ripon to stop a cruel ban on feeding community cats set to take effect December 10, 2026. The complaint is the first of its...",
-   "article_text": "",
-   "source": "PR Newswire All",
-   "category": "press",
-   "type": "legal",
-   "sentiment": "negative",
-   "domain": "prnewswire.com",
-   "published": "2026-12-03T23:59:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "05837faf13f4",
-   "title": "Twitch names former Google exec, Discord Chair Gilltett as CEO",
-   "link": "https://www.investing.com/news/stock-market-news/twitch-names-former-google-exec-discord-chair-gilltett-as-ceo-5065833",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-03T23:57:30+00:00",
-   "tickers": [
-    "GOOGL"
-   ]
-  },
-  {
-   "id": "d30f3837273a",
-   "title": "Student Chefs Turn Up the Heat at GENYOUth's Second Annual Super Schools Student Culinary Showdown",
-   "link": "https://www.prnewswire.com/news-releases/student-chefs-turn-up-the-heat-at-genyouths-second-annual-super-schools-student-culinary-showdown-302957447.html",
-   "summary": "Los Angeles Unified School District Wins a $10,000 School Grant, With the Winning Recipe Heading to the School Menu and to Taste of the NFL During Super Bowl LXI Weekend DOWNEY, Calif., Dec. 3, 2026 /PRNewswire/ -- The school kitchen is officially heating up! Student chefs from Los...",
-   "article_text": "",
-   "source": "PR Newswire All",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "prnewswire.com",
-   "published": "2026-12-03T23:57:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "73c11850b5b3",
-   "title": "Crypto's Pain Is Cybersecurity's Gain",
-   "link": "https://seekingalpha.com/article/4974650-cryptos-pain-is-cybersecuritys-gain?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-03T23:55:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "080cdce377dd",
-   "title": "U.K. government decision on Rosebank oil field likely delayed to 2027",
-   "link": "https://seekingalpha.com/news/4679385-u-k-government-decision-on-rosebank-oil-field-likely-delayed-to-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha M&A",
-   "category": "ma",
-   "type": "ma",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-03T23:54:11+00:00",
-   "tickers": []
-  },
-  {
-   "id": "46f698c79adb",
-   "title": "Trump Signals That His Support for Nvidia’s Jensen Huang Has Its Limits",
-   "link": "https://biztoc.com/x/cd9606037ec63d6b?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-03T23:50:17+00:00",
-   "tickers": []
-  },
-  {
-   "id": "72eb62b91724",
-   "title": "'Never been anything like it': Trump says Fed's Warsh called to gush about economy",
-   "link": "https://biztoc.com/x/ae15bfd7db2cbdcd?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "macro",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-03T23:50:04+00:00",
-   "tickers": []
-  },
-  {
-   "id": "89c522077aaf",
-   "title": "Bitcoin Plunges Below $52,000 on Quantum Computing Fears. Here's Why Investors Should Be Concerned.",
-   "link": "https://www.nasdaq.com/articles/bitcoin-plunges-below-52000-quantum-computing-fears-heres-why-investors-should-be",
-   "summary": "Key PointsBitcoin is crashing due to a new advisory published by the National Security Agency (NSA).",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-03T23:50:01+00:00",
-   "tickers": [
-    "NSA",
-    "QUBT"
-   ]
-  },
-  {
-   "id": "43f79686ec15",
-   "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
-   "link": "https://biztoc.com/x/a405b8616dd58f26?ref=rss",
-   "summary": "Vercel Security Checkpoint cle1::1796341791-asqXxZQeYyUeS5pnOFITJZ6BETyy842n-df3ff7922dfd",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-03T23:49:57+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8861,8 +8862,10 @@
   "APO": "Apollo Global Management",
   "IWB": "iShares Russell 1000 ETF",
   "MDGL": "Madrigal Pharmaceuticals",
+  "ALNY": "Alnylam Pharmaceuticals",
   "ARR": "ARMOUR Residential REIT",
   "CHTR": "Charter Communications",
+  "WBD": "Warner Bros. Discovery",
   "PLTR": "Palantir Technologies",
   "CORT": "Corcept Therapeutics",
   "CRWD": "CrowdStrike Holdings",
@@ -8891,6 +8894,7 @@
   "MS": "Morgan Stanley",
   "NVT": "nVent Electric",
   "NET": "Cloudflare Inc",
+  "BRO": "Brown & Brown",
   "CNX": "CNX Resources",
   "FTAI": "FTAI Aviation",
   "KO": "The Coca-Cola",
