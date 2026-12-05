@@ -1,8 +1,82 @@
 {
- "generated": "2026-12-05T21:31:01.355212+00:00",
+ "generated": "2026-12-05T21:37:21.740431+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "e0ca555aec93",
+   "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+   "link": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
+   "summary": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "cnbc.com",
+   "published": "2026-12-05T21:33:46+00:00",
+   "tickers": []
+  },
+  {
+   "id": "b731f04f4dc8",
+   "title": "Paycom sales officer reports $247,800 stock sale",
+   "link": "https://www.investing.com/news/insider-trading-news/paycom-sales-officer-reports-247800-stock-sale-93CH-5069245",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-05T21:31:12+00:00",
+   "tickers": []
+  },
+  {
+   "id": "db6a973075a3",
+   "title": "Huntington Bancshares executive sells $290,777 in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/huntington-bancshares-executive-sells-290777-in-stock-93CH-5069244",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-05T21:31:01+00:00",
+   "tickers": [
+    "HBAN"
+   ]
+  },
+  {
+   "id": "c2f9dde7c06b",
+   "title": "Sprout Social executive chair Justyn Howard sells $120,414 in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/sprout-social-executive-chair-justyn-howard-sells-120414-in-stock-93CH-5069243",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-05T21:30:59+00:00",
+   "tickers": []
+  },
+  {
+   "id": "c901f3738ad4",
+   "title": "$HAREHOLDER ALERT: The M&A Class Action Firm Announces An Investigation of Insmed Incorporated (NASDAQ: INSM)",
+   "link": "https://www.prnewswire.com/news-releases/hareholder-alert-the-ma-class-action-firm-announces-an-investigation-of-insmed-incorporated-nasdaq-insm-302958540.html",
+   "summary": "NEW YORK, Dec. 5, 2026 /PRNewswire/ -- Class Action Attorney Juan Monteverde with Monteverde & Associates PC (the \"M&A Class Action Firm\"), has recovered millions of dollars for shareholders and is recognized as a Top 50 Firm in the 2025 ISS Securities Class Action Services Report. The...",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "legal",
+   "sentiment": "negative",
+   "domain": "prnewswire.com",
+   "published": "2026-12-05T21:30:00+00:00",
+   "tickers": [
+    "INSM"
+   ]
+  },
   {
    "id": "6df7ca17058e",
    "title": "Jensen Huang does not recall",
@@ -51,6 +125,34 @@
    ]
   },
   {
+   "id": "15c3a6e7eb61",
+   "title": "Cotton Posting Midday Pressure",
+   "link": "https://www.nasdaq.com/articles/cotton-posting-midday-pressure",
+   "summary": "Cotton futures are trading with most contracts 9 to 13 cents at midday, as December is up 41 points and thin. Crude oil is down $1.58 per barrel on the session to $82.93, with the US dollar index $0.094 higher on the day. USDA Export Sales data has 6.783 million...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-05T21:28:25+00:00",
+   "tickers": []
+  },
+  {
+   "id": "5430cda453fc",
+   "title": "Wheat Fading Lower into Friday’s Close",
+   "link": "https://www.nasdaq.com/articles/wheat-fading-lower-fridays-close",
+   "summary": "The wheat complex is falling lower on Friday. Chicago SRW futures are 3 to 5 cents in the red on the session. There were another 46 delivery notices issued against December CBT wheat overnight. KC wheat futures are 7 to 8 cents lower at midday. There were 270 deliveries against...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-05T21:28:25+00:00",
+   "tickers": []
+  },
+  {
    "id": "fa8087aaa45c",
    "title": "Iran Reverses On US F-16 Downing: 'It Was Not Us' - Says Friendly Fire",
    "link": "https://biztoc.com/x/34677d08df788240?ref=rss",
@@ -90,20 +192,6 @@
    "sentiment": "negative",
    "domain": "biztoc.com",
    "published": "2026-12-05T21:28:19+00:00",
-   "tickers": []
-  },
-  {
-   "id": "e0ca555aec93",
-   "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
-   "link": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
-   "summary": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution.",
-   "article_text": "",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "cnbc.com",
-   "published": "2026-12-05T21:28:07+00:00",
    "tickers": []
   },
   {
@@ -165,17 +253,47 @@
    "tickers": []
   },
   {
-   "id": "15c3a6e7eb61",
-   "title": "Cotton Posting Midday Pressure",
-   "link": "https://www.nasdaq.com/articles/cotton-posting-midday-pressure",
-   "summary": "Cotton futures are trading with most contracts 9 to 13 cents at midday, as December is up 41 points and thin. Crude oil is down $1.58 per barrel on the session to $82.93, with the US dollar index $0.094 higher on the day. USDA Export Sales data has 6.783 million...",
+   "id": "fc8b5f102466",
+   "title": "Vivmark residential CFO sells $963,900 in common shares",
+   "link": "https://www.investing.com/news/insider-trading-news/vivmark-residential-cfo-sells-963900-in-common-shares-93CH-5069233",
+   "summary": "",
    "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-05T21:16:07+00:00",
+   "tickers": []
+  },
+  {
+   "id": "5e8587285a70",
+   "title": "Pegasystems director Dianne Ledingham sells $29,321 in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/pegasystems-director-dianne-ledingham-sells-29321-in-company-stock-93CH-5069232",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-05T21:15:44+00:00",
+   "tickers": [
+    "PEGA"
+   ]
+  },
+  {
+   "id": "8bb1599d8070",
+   "title": "Lightwave Logic: 3 Key Takeaways for Long-Term Investors",
+   "link": "https://www.nasdaq.com/articles/lightwave-logic-3-key-takeaways-long-term-investors",
+   "summary": "Key PointsVolume production timing moved from 2027 to 2028.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
    "sentiment": "neutral",
    "domain": "nasdaq.com",
-   "published": "2026-12-05T21:15:44+00:00",
+   "published": "2026-12-05T21:13:44+00:00",
    "tickers": []
   },
   {
@@ -343,6 +461,22 @@
    "tickers": []
   },
   {
+   "id": "9a405b94256d",
+   "title": "SpaceX’s Starlink Nearly Doubled Its Subscribers While Revenue per User Slid 17%",
+   "link": "https://www.nasdaq.com/articles/spacexs-starlink-nearly-doubled-its-subscribers-while-revenue-user-slid-17",
+   "summary": "Key PointsSome investors likely view a shrinking bill as a warning sign that the business is losing pricing power.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-05T21:05:02+00:00",
+   "tickers": [
+    "SPCX"
+   ]
+  },
+  {
    "id": "37e8ea70a106",
    "title": "Barclays lists 10 U.S. policy wildcards for 2027",
    "link": "https://www.investing.com/news/economy-news/barclays-lists-10-us-policy-wildcards-for-2027-5069221",
@@ -387,6 +521,20 @@
    "tickers": [
     "SN"
    ]
+  },
+  {
+   "id": "2259840ef023",
+   "title": "Before You Make Plans to Max Out Your 401(k) in 2027, Read This",
+   "link": "https://www.nasdaq.com/articles/you-make-plans-max-out-your-401k-2027-read",
+   "summary": "Key PointsPutting all of your savings into a 401(k) could limit you down the line.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-05T21:01:02+00:00",
+   "tickers": []
   },
   {
    "id": "41a911f5fe1d",
@@ -8715,154 +8863,6 @@
    "domain": "cnbc.com",
    "published": "2026-12-05T14:09:31+00:00",
    "tickers": []
-  },
-  {
-   "id": "ad2f6682b33f",
-   "title": "TCOM SHAREHOLDER ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Trip.com Group Limited (NASDAQ: TCOM) Investors of Securities Class Action Lawsuit Deadline on January 25, 2027",
-   "link": "https://www.prnewswire.com/news-releases/tcom-shareholder-action-reminder-faruqi--faruqi-llp-reminds-tripcom-group-limited-nasdaq-tcom-investors-of-securities-class-action-lawsuit-deadline-on-january-25-2027-302958287.html",
-   "summary": "Faruqi & Faruqi, LLP Securities Litigation Partner James (Josh) Wilson Encourages Investors Who Suffered Losses In Trip.com Group Limited To Contact Him Directly To Discuss Their Options If you purchased or acquired securities in Trip.com Group Limited between April 30, 2024 and June 24,...",
-   "article_text": "",
-   "source": "PR Newswire All",
-   "category": "press",
-   "type": "legal",
-   "sentiment": "negative",
-   "domain": "prnewswire.com",
-   "published": "2026-12-05T14:08:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "f97f04b9d6a5",
-   "title": "Morgan Stanley’s bull signal: Why European stocks could be set for a rebound",
-   "link": "https://www.investing.com/news/stock-market-news/morgan-stanleys-bull-signal-why-european-stocks-could-be-set-for-a-rebound-5068969",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-05T14:07:45+00:00",
-   "tickers": [
-    "MS"
-   ]
-  },
-  {
-   "id": "ad703b8cd63a",
-   "title": "US Army prepares to execute Fort Hood shooter Nidal Hasan",
-   "link": "https://www.investing.com/news/world-news/us-army-prepares-to-execute-fort-hood-shooternidal-hasan-5068638",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-05T14:06:47+00:00",
-   "tickers": []
-  },
-  {
-   "id": "fa00022a1684",
-   "title": "US Supreme Court clears way for Fort Hood shooter’s execution",
-   "link": "https://www.investing.com/news/world-news/us-supreme-court-wont-halt-fort-hood-shooters-execution-5067902",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-05T14:06:35+00:00",
-   "tickers": []
-  },
-  {
-   "id": "b80effbd2049",
-   "title": "Communication services sector rebounds in November; AppLovin leads gains",
-   "link": "https://seekingalpha.com/news/4679701-communication-services-sector-rebounds-in-november-applovin-leads-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha M&A",
-   "category": "ma",
-   "type": "ma",
-   "sentiment": "positive",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-05T14:05:29+00:00",
-   "tickers": [
-    "APP"
-   ]
-  },
-  {
-   "id": "21687b8a95e0",
-   "title": "A Once-in-a-Decade Opportunity: 1 S&P 500 Dividend Stock Down 68% to Buy in 2027",
-   "link": "https://www.nasdaq.com/articles/once-decade-opportunity-1-sp-500-dividend-stock-down-68-buy-2027",
-   "summary": "Key PointsZoetis trades near 12.5 times forward earnings after increasing competition, and fewer vet visits cut its 2026 forecast.",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "ma",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-05T14:05:02+00:00",
-   "tickers": []
-  },
-  {
-   "id": "db6199571539",
-   "title": "Teledyne director Michael T. Smith sells $2.02M in common stock",
-   "link": "https://www.investing.com/news/insider-trading-news/teledyne-director-michael-t-smith-sells-202m-in-common-stock-93CH-5068967",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-05T14:01:07+00:00",
-   "tickers": [
-    "TDY"
-   ]
-  },
-  {
-   "id": "9915f81e168d",
-   "title": "Bitcoin drop just triggered a chart pattern that portends further losses",
-   "link": "https://www.cnbc.com/2026/12/05/bitcoin-drop-just-triggered-a-chart-pattern-that-portends-further-losses.html",
-   "summary": "Bitcoin’s 50-day moving average fell below its 200-day on Friday after the cryptocurrency fell below the $50k mark.",
-   "article_text": "",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "negative",
-   "domain": "cnbc.com",
-   "published": "2026-12-05T14:00:27+00:00",
-   "tickers": []
-  },
-  {
-   "id": "545dd6c50831",
-   "title": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO",
-   "link": "https://www.investing.com/news/stock-market-news/us-lawmakers-release-transcript-of-nvidia-ceo-huangs-tuesday-testimony-5068359",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-05T14:00:22+00:00",
-   "tickers": []
-  },
-  {
-   "id": "6499778a3584",
-   "title": "AI notetakers are spreading at work. The legal risks are growing",
-   "link": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html",
-   "summary": "AI from Otter, Zoom and Granola make it easy to record and transcribe work meetings. Consent, privacy, biometric and employment-law risk may be underestimated.",
-   "article_text": "",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "cnbc.com",
-   "published": "2026-12-05T14:00:01+00:00",
-   "tickers": [
-    "ZM"
-   ]
   }
  ],
  "ticker_names": {
@@ -8897,9 +8897,9 @@
   "AMD": "Advanced Micro Devices",
   "AJG": "Arthur J. Gallagher &",
   "DOG": "ProShares Short Dow30",
+  "HBAN": "Huntington Bancshares",
   "IONS": "Ionis Pharmaceuticals",
   "PLTR": "Palantir Technologies",
-  "TDY": "Teledyne Technologies",
   "CRWD": "CrowdStrike Holdings",
   "MCHP": "Microchip Technology",
   "PG": "The Procter & Gamble",
@@ -8958,6 +8958,7 @@
   "DUK": "Duke Energy",
   "HSY": "The Hershey",
   "MORN": "Morningstar",
+  "PEGA": "Pegasystems",
   "ROST": "Ross Stores",
   "AAPL": "Apple Watch",
   "AMZN": "Whole Foods",
@@ -8976,7 +8977,6 @@
   "WHR": "Whirlpool",
   "ADBE": "Photoshop",
   "NWSA": "News Corp",
-  "APP": "AppLovin",
   "AVGO": "Broadcom",
   "BBY": "Best Buy",
   "BCS": "Barclays",
@@ -8999,6 +8999,7 @@
   "NFLX": "Netflix",
   "BULL": "Webull",
   "DVA": "DaVita",
+  "INSM": "Insmed",
   "NDAQ": "Nasdaq",
   "ORCL": "Oracle",
   "RDDT": "Reddit",
