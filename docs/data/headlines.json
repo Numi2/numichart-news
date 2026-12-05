@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-05T12:46:07.225263+00:00",
+ "generated": "2026-12-05T12:52:09.560973+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "f34f086a0840",
+   "title": "The Gabelli U.S. Treasury Money Market Fund Q3 2026 Commentary",
+   "link": "https://seekingalpha.com/article/4975128-the-gabelli-us-treasury-money-market-fund-q3-2026-commentary?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-05T12:45:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "7ebdf48ab453",
+   "title": "NHTSA closes Tesla unintended acceleration recall petition",
+   "link": "https://www.investing.com/news/stock-market-news/nhtsa-closes-tesla-unintended-acceleration-recall-petition-5068930",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "investing.com",
+   "published": "2026-12-05T12:41:43+00:00",
+   "tickers": [
+    "TSLA"
+   ]
+  },
   {
    "id": "12d1a5017dfa",
    "title": "Prediction: Apple Stock Will Be Worth This Much by the End of 2027",
@@ -179,6 +209,22 @@
    "domain": "seekingalpha.com",
    "published": "2026-12-05T12:36:37+00:00",
    "tickers": []
+  },
+  {
+   "id": "991feb34a811",
+   "title": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims",
+   "link": "https://www.investing.com/news/stock-market-news/us-rejects-petition-seeking-recall-of-22-million-tesla-vehicles-over-acceleration-claims-5068929",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "investing.com",
+   "published": "2026-12-05T12:36:19+00:00",
+   "tickers": [
+    "TSLA"
+   ]
   },
   {
    "id": "1bfd45d55199",
@@ -8749,52 +8795,6 @@
    "tickers": [
     "GIL"
    ]
-  },
-  {
-   "id": "599d50fa18e3",
-   "title": "Everest Group, Ltd. Notice of December 28, 2026 Application Deadline for Class Action Lawsuit - Contact Lewis Kahn, Esq. at Kahn Swick & Foti, LLC, Before Application Deadline",
-   "link": "https://www.prnewswire.com/news-releases/everest-group-ltd-notice-of-december-28-2026-application-deadline-for-class-action-lawsuit---contact-lewis-kahn-esq-at-kahn-swick--foti-llc-before-application-deadline-302958321.html",
-   "summary": "NEW YORK CITY and NEW ORLEANS, Dec. 4, 2026 /PRNewswire/ -- Kahn Swick & Foti, LLC (\"KSF\") and KSF partner, former Attorney General of Louisiana, Charles C. Foti, Jr., notifies investors in Everest Group, Ltd. (\"Everest\" or the \"Company\") (NYSE: EG) of a class action securities lawsuit....",
-   "article_text": "",
-   "source": "PR Newswire All",
-   "category": "press",
-   "type": "legal",
-   "sentiment": "negative",
-   "domain": "prnewswire.com",
-   "published": "2026-12-05T03:00:00+00:00",
-   "tickers": [
-    "EG"
-   ]
-  },
-  {
-   "id": "761f49c3a4d0",
-   "title": "Highway Holdings Receives Bid Price Compliance Letter from Nasdaq",
-   "link": "https://www.nasdaq.com/articles/highway-holdings-receives-bid-price-compliance-letter-nasdaq",
-   "summary": "Highway Holdings Limited announced that on December 1, 2026, it received notification from The Nasdaq Stock Market LLC confirming that the company has regained compliance under Nasdaq’s minimum bid price requirement as of November 30, 2026.",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-05T02:58:33+00:00",
-   "tickers": [
-    "NDAQ"
-   ]
-  },
-  {
-   "id": "8125aee6abdc",
-   "title": "Microbot Medical Inc. Terminates At The Market Offering Agreement",
-   "link": "https://www.nasdaq.com/articles/microbot-medical-inc-terminates-market-offering-agreement",
-   "summary": "On November 30, 2026, Microbot Medical Inc. provided notice to H.C. Wainwright & Co., LLC that it is terminating the At The Market Offering Agreement, dated June 10, 2021, as amended by the letter amendment dated July 1, 2024, between the company and the manager. The terminat",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "offering",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-05T02:58:32+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8858,7 +8858,6 @@
   "QBTS": "D-Wave Quantum",
   "TTD": "The Trade Desk",
   "NET": "Cloudflare Inc",
-  "EG": "Everest Group",
   "KO": "The Coca-Cola",
   "LLY": "Eli Lilly and",
   "WFC": "Wells Fargo &",
