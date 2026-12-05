@@ -1,8 +1,36 @@
 {
- "generated": "2026-12-05T14:40:39.077122+00:00",
+ "generated": "2026-12-05T14:47:34.446306+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "98f0ac022347",
+   "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead",
+   "link": "https://www.cnbc.com/2026/12/05/british-spy-chief-warns-of-ai-catastrophic-risks-cyber-disruption.html",
+   "summary": "AI may be used to develop chemical, biological or autonomous weapons, attacks on critical infrastructure and cryptography that underpins the economy, she said.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "negative",
+   "domain": "cnbc.com",
+   "published": "2026-12-05T14:45:08+00:00",
+   "tickers": []
+  },
+  {
+   "id": "a50951f16498",
+   "title": "Twelve killed by Russian attacks on Ukraine, key dam targeted",
+   "link": "https://www.investing.com/news/world-news/four-killed-by-russian-attacks-on-ukraine-zelenskiy-says-5068777",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-05T14:42:25+00:00",
+   "tickers": []
+  },
   {
    "id": "d9558897e7fa",
    "title": "Nvidia: Biggest Mispricing In The Past 10 Years Should Excite Us",
@@ -18,6 +46,20 @@
    "tickers": [
     "NVDA"
    ]
+  },
+  {
+   "id": "9e58d64ca414",
+   "title": "Earnings Scoreboard: 9 of 11 reporting firms beat EPS estimates and grow Y/Y profits",
+   "link": "https://seekingalpha.com/news/4679407-earnings-scoreboard-9-of-11-reporting-firms-beat-eps-estimates-and-grow-yy-profits?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "earnings",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-05T14:35:14+00:00",
+   "tickers": []
   },
   {
    "id": "2fd61575e639",
@@ -75,6 +117,65 @@
    "published": "2026-12-05T14:31:28+00:00",
    "tickers": [
     "ASO"
+   ]
+  },
+  {
+   "id": "8223c34719a2",
+   "title": "Ceribell CTO Raymond Woo sells $332,339 in company shares",
+   "link": "https://www.investing.com/news/insider-trading-news/ceribell-cto-raymond-woo-sells-332339-in-company-shares-93CH-5068981",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-05T14:30:56+00:00",
+   "tickers": []
+  },
+  {
+   "id": "35f87670b57b",
+   "title": "Sinclair COO Robert Weisbord sells $659,744 in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/sinclair-coo-robert-weisbord-sells-659744-in-company-stock-93CH-5068980",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-05T14:30:49+00:00",
+   "tickers": []
+  },
+  {
+   "id": "125c6db92e83",
+   "title": "Cuba condemns airspace violation after plane flies over Havana, pamphlets scattered",
+   "link": "https://www.investing.com/news/world-news/lowflying-jet-seen-speeding-over-cuban-capital-5067655",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-05T14:30:39+00:00",
+   "tickers": []
+  },
+  {
+   "id": "52e6783a50c1",
+   "title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
+   "link": "https://www.investing.com/news/stock-market-news/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning-5068358",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "investing.com",
+   "published": "2026-12-05T14:30:21+00:00",
+   "tickers": [
+    "GOOGL",
+    "NSA"
    ]
   },
   {
@@ -858,6 +959,34 @@
    "tickers": [
     "MS"
    ]
+  },
+  {
+   "id": "ad703b8cd63a",
+   "title": "US Army prepares to execute Fort Hood shooter Nidal Hasan",
+   "link": "https://www.investing.com/news/world-news/us-army-prepares-to-execute-fort-hood-shooternidal-hasan-5068638",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-05T14:06:47+00:00",
+   "tickers": []
+  },
+  {
+   "id": "fa00022a1684",
+   "title": "US Supreme Court clears way for Fort Hood shooter’s execution",
+   "link": "https://www.investing.com/news/world-news/us-supreme-court-wont-halt-fort-hood-shooters-execution-5067902",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-05T14:06:35+00:00",
+   "tickers": []
   },
   {
    "id": "ec246fb5f88a",
@@ -5683,23 +5812,6 @@
    "tickers": []
   },
   {
-   "id": "52e6783a50c1",
-   "title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
-   "link": "https://www.investing.com/news/stock-market-news/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning-5068358",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "negative",
-   "domain": "investing.com",
-   "published": "2026-12-05T10:48:17+00:00",
-   "tickers": [
-    "GOOGL",
-    "NSA"
-   ]
-  },
-  {
    "id": "12ef73003ae6",
    "title": "Shoulder Innovations COO sells $541,717 in common stock",
    "link": "https://www.investing.com/news/insider-trading-news/shoulder-innovations-coo-sells-541717-in-common-stock-93CH-5068827",
@@ -8683,121 +8795,6 @@
     "ADBE",
     "MSFT"
    ]
-  },
-  {
-   "id": "e3c099be4904",
-   "title": "There's Only 1 Good Reason to Pause Investing -- and Even Then, Be Careful",
-   "link": "https://biztoc.com/x/11003324faad9a37?ref=rss",
-   "summary": "The past few weeks have hit home for investors as to just how volatile and unpredictable the stock market can be. Between Oct. 6 and Nov. 20, the S&P 500 (SNPINDEX:^GSPC) declined by 11.6%. But since closing at that Nov. 20 low, the market bounced back, gaining 6% as of Dec. 4. Some investors get…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-05T07:22:12+00:00",
-   "tickers": []
-  },
-  {
-   "id": "390375b10ee4",
-   "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
-   "link": "https://biztoc.com/x/f19bebb19108a573?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-12-05T07:21:58+00:00",
-   "tickers": []
-  },
-  {
-   "id": "8432b7c3a142",
-   "title": "Thousands of toys on offer from £1 at charity sale",
-   "link": "https://biztoc.com/x/f04fdd197d24d793?ref=rss",
-   "summary": "Published A toy sale offering items from just £1 is being held for three Saturdays before Christmas. The Jacob's Well Appeal is opening its warehouse on Swinemoor Lane, Beverley, to the public and says \"thousands\" of toys will be up for grabs. The charity helps people in need locally and…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-05T07:21:58+00:00",
-   "tickers": []
-  },
-  {
-   "id": "83a3fcd3f021",
-   "title": "FT journalists escalate row over order to return to office four days a week",
-   "link": "https://biztoc.com/x/7c96d1ec76103dca?ref=rss",
-   "summary": "Union members vote to take dispute to Acas with NUJ saying management have not ‘presented a business case’ for move Journalists at the Financial Times have escalated a row over management plans to order staff back to the office four days a week. Members of the FT’s union have overwhelmingly voted…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-05T07:21:53+00:00",
-   "tickers": []
-  },
-  {
-   "id": "2a887f81e699",
-   "title": "Lumentum Holdings Inc. (LITE) Presents at 30th Annual UBS Global Technology and AI Conference Transcript",
-   "link": "https://seekingalpha.com/article/4975076-lumentum-holdings-inc-lite-presents-at-30th-annual-ubs-global-technology-and-ai-conference?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-05T07:21:50+00:00",
-   "tickers": [
-    "LITE",
-    "UBS"
-   ]
-  },
-  {
-   "id": "005f612168d5",
-   "title": "The US lost 6,000 jobs last month, but unemployment eked down",
-   "link": "https://biztoc.com/x/ad99e3bbeb98ab76?ref=rss",
-   "summary": "Nick Iluzada Surprise! The economy lost a lot more jobs than economists expected in November. Nonfarm payrolls dropped by roughly 6,000 jobs last month, according to the Labor Department data released yesterday. It’s a huge miss compared with estimates that ranged from adding potentially 50,000 to…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "macro",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-05T07:21:42+00:00",
-   "tickers": []
-  },
-  {
-   "id": "82825d2d79a8",
-   "title": "FDA approves Dr. Reddy’s denosumab biosimilars Sybdensi and Fidoncy",
-   "link": "https://www.investing.com/news/company-news/fda-approves-dr-reddys-denosumab-biosimilars-sybdensi-and-fidoncy-93CH-5068679",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "fda",
-   "sentiment": "positive",
-   "domain": "investing.com",
-   "published": "2026-12-05T07:20:32+00:00",
-   "tickers": []
-  },
-  {
-   "id": "e70fd7abfbe3",
-   "title": "Chiron real estate CIO buys $33,530 in company stock",
-   "link": "https://www.investing.com/news/insider-trading-news/chiron-real-estate-cio-buys-33530-in-company-stock-93CH-5068672",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-05T07:16:14+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
