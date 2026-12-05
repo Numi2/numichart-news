@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T15:25:28.821437+00:00",
+ "generated": "2026-12-05T15:31:46.132025+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -15,6 +15,36 @@
    "sentiment": "negative",
    "domain": "cnbc.com",
    "published": "2026-12-05T15:23:35+00:00",
+   "tickers": []
+  },
+  {
+   "id": "df6705073608",
+   "title": "Ionis Pharmaceuticals: The Price Already Bakes In Tryngolza's Rebuild",
+   "link": "https://seekingalpha.com/article/4975139-ionis-pharmaceuticals-the-price-already-bakes-in-tryngolzas-rebuild?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-05T15:22:06+00:00",
+   "tickers": [
+    "IONS"
+   ]
+  },
+  {
+   "id": "9b4b78343479",
+   "title": "Bitcoin tumbles 16% to lowest since Jan 2024 on quantum fears, liquidations",
+   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-5068655",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "negative",
+   "domain": "investing.com",
+   "published": "2026-12-05T15:20:28+00:00",
    "tickers": []
   },
   {
@@ -2880,20 +2910,6 @@
    "tickers": [
     "PSA"
    ]
-  },
-  {
-   "id": "9b4b78343479",
-   "title": "Bitcoin plunges to lowest since Jan 2024 as quantum fears spark liquidations",
-   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-5068655",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "negative",
-   "domain": "investing.com",
-   "published": "2026-12-05T13:16:46+00:00",
-   "tickers": []
   },
   {
    "id": "719051bfb019",
@@ -8801,20 +8817,6 @@
    "tickers": [
     "LCID"
    ]
-  },
-  {
-   "id": "07f970c14920",
-   "title": "Stock Sees Fair Value Cut As Analysts Reset Expectations",
-   "link": "https://biztoc.com/x/e3e66443a28cc31e?ref=rss",
-   "summary": "Price targets for Goodyear Tire & Rubber have been reset into a tighter US$4 to US$6 range, with some implied fair value estimates now around US$4.93 per share compared with prior figures near US$5.64. Recent analyst commentary links these lower targets to softer auto production, volume weakness…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-12-05T08:22:52+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8838,6 +8840,7 @@
   "VZ": "Verizon Communications",
   "COF": "Capital One Financial",
   "DOG": "ProShares Short Dow30",
+  "IONS": "Ionis Pharmaceuticals",
   "TDY": "Teledyne Technologies",
   "CEG": "Constellation Energy",
   "CRWD": "CrowdStrike Holdings",
