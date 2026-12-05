@@ -1,8 +1,24 @@
 {
- "generated": "2026-12-05T20:22:00.591851+00:00",
+ "generated": "2026-12-05T20:28:31.615320+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "c8118c40eedd",
+   "title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing",
+   "link": "https://www.prnewswire.com/news-releases/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing-302958532.html",
+   "summary": "Quantinuum will collaborate with Nu Quantum and Riverlane on a UK-based development platform for future fault-tolerant systems. The project will expand Quantinuum's UK R&D and build on the proven trapped-ion architecture behind its commercial quantum computers LONDON, Dec. 5, 2026...",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "press",
+   "sentiment": "neutral",
+   "domain": "prnewswire.com",
+   "published": "2026-12-05T20:24:00+00:00",
+   "tickers": [
+    "QUBT"
+   ]
+  },
   {
    "id": "ce915e6622c7",
    "title": "Key deals this week: HSY, TRGP, SSNLF and more",
@@ -371,6 +387,20 @@
    "sentiment": "neutral",
    "domain": "investing.com",
    "published": "2026-12-05T20:00:45+00:00",
+   "tickers": []
+  },
+  {
+   "id": "fe46384c9c53",
+   "title": "Mercedes workers agree longer hours to avoid closure of German plants",
+   "link": "https://www.ft.com/content/3472604a-9cec-4ad8-88f4-2fc7cb02e45a?syn-25a6b1a6=1",
+   "summary": "Carmaker will invest €7bn in its vehicle assembly and component facilities",
+   "article_text": "",
+   "source": "FT Companies",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "ft.com",
+   "published": "2026-12-05T20:00:16+00:00",
    "tickers": []
   },
   {
@@ -8835,39 +8865,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-05T13:09:37+00:00",
    "tickers": []
-  },
-  {
-   "id": "32a9dc112f7d",
-   "title": "Disney Suspended Its Dividend in 2020. Now It’s Raising the Payout by 33%",
-   "link": "https://biztoc.com/x/710bc55270ce6a2d?ref=rss",
-   "summary": "Disney Suspended Its Dividend in 2020. Now It’s Raising the Payout by 33% Disney (NYSE:DIS | DIS Price Prediction), a Dow Jones Industrial Average member, just lifted its dividend 33%[1] to $2.00 per share for fiscal 2027, up from the $1.50 paid in fiscal 2026. The payout arrives in two $1.00[1]…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "dividend",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-12-05T13:09:34+00:00",
-   "tickers": [
-    "DIS"
-   ]
-  },
-  {
-   "id": "2f3475c55184",
-   "title": "Ulta Beauty, CrowdStrike Lead Five Stocks Near Buy Points After Tough Week",
-   "link": "https://biztoc.com/x/3bb063b82b72f1c7?ref=rss",
-   "summary": "Ulta Beauty broke out on earnings. CrowdStrike surged on security threats. The post Ulta Beauty, CrowdStrike Lead Five Stocks Near Buy Points After Tough Week appeared first on Investor's Business Daily.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-05T13:09:33+00:00",
-   "tickers": [
-    "CRWD",
-    "ULTA"
-   ]
   }
  ],
  "ticker_names": {
@@ -8923,6 +8920,7 @@
   "GIL": "Gildan Activewear",
   "HOOD": "Robinhood Markets",
   "MU": "Micron Technology",
+  "QUBT": "Quantum Computing",
   "RIVN": "Rivian Automotive",
   "UBER": "Uber Technologies",
   "AMKR": "Amkor Technology",
@@ -8966,7 +8964,6 @@
   "HSY": "The Hershey",
   "MORN": "Morningstar",
   "ROST": "Ross Stores",
-  "ULTA": "Ulta Beauty",
   "AAPL": "Apple Watch",
   "AMZN": "Whole Foods",
   "BA": "The Boeing",
