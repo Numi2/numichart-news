@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T01:14:10.070437+00:00",
+ "generated": "2026-12-05T01:22:21.751400+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -14,8 +14,143 @@
    "type": "markets",
    "sentiment": "neutral",
    "domain": "cnbc.com",
-   "published": "2026-12-05T01:12:23+00:00",
+   "published": "2026-12-05T01:14:19+00:00",
    "tickers": []
+  },
+  {
+   "id": "52163f8c68ad",
+   "title": "Wheat Falls on Friday",
+   "link": "https://www.nasdaq.com/articles/wheat-falls-friday",
+   "summary": "The wheat complex failed to see buying into the weekend, with Friday losses across the board. Chicago SRW futures were down 4 to 6 cents on the session, with March down 6 ½ cents this week. KC wheat futures fell 4 ½ to 7 cents on the day, with a...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-05T01:13:57+00:00",
+   "tickers": []
+  },
+  {
+   "id": "f1f0f62ff8e9",
+   "title": "Corn Fades Lower into the Weekend",
+   "link": "https://www.nasdaq.com/articles/corn-fades-lower-weekend-0",
+   "summary": "Corn futures posted losses of 2 ¾ to 5 ½ cents across the board on Friday. March closed with a 2 ¾ cent loss on the week. The CmdtyView national average Cash Corn price was down 6 1/2 cents at $4.19. CFTC data from Friday showed managed money in corn...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-05T01:13:57+00:00",
+   "tickers": []
+  },
+  {
+   "id": "5430cda453fc",
+   "title": "Wheat Fading Lower into Friday’s Close",
+   "link": "https://www.nasdaq.com/articles/wheat-fading-lower-fridays-close",
+   "summary": "The wheat complex is falling lower on Friday. Chicago SRW futures are 3 to 5 cents in the red on the session. There were another 46 delivery notices issued against December CBT wheat overnight. KC wheat futures are 7 to 8 cents lower at midday. There were 270 deliveries against...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-05T01:13:56+00:00",
+   "tickers": []
+  },
+  {
+   "id": "911eeae7a321",
+   "title": "Corn Feeling Midday Pressure on Friday",
+   "link": "https://www.nasdaq.com/articles/corn-feeling-midday-pressure-friday",
+   "summary": "Corn futures are trading with midday weakness on Friday, down 3 to 5 cents so far on the session. There were 110 delivery notices against December overnight. The CmdtyView national average Cash Corn price is down 6 cents at $4.20 1/2. Export Sales data now shows the total corn export...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-05T01:13:56+00:00",
+   "tickers": []
+  },
+  {
+   "id": "19449897ba93",
+   "title": "Warren Buffett Paid $25 Million for His Favorite Investment of All Time. It Wasn't a Stock",
+   "link": "https://biztoc.com/x/f97cabf3d8640c43?ref=rss",
+   "summary": "Warren Buffett, who died Dec. 1, spent decades buying stocks. But the purchase he held up as the model of a great business was a company that sold boxed chocolates. In 1972, he and Charlie Munger paid $25 million for See's Candies, later folding it into the growing Berkshire Hathaway…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-05T01:07:30+00:00",
+   "tickers": [
+    "BRK-A"
+   ]
+  },
+  {
+   "id": "697c222b248b",
+   "title": "Jensen Huang said 'I do not recall' 138 times in Nvidia spy-probe testimony",
+   "link": "https://biztoc.com/x/04dd702f83d3f35b?ref=rss",
+   "summary": "Jensen Huang runs the chipmaker at the center of the AI boom. Under oath on Tuesday, he couldn't remember much about who was buying its chips. The Nvidia (NVDA) CEO said \"I do not recall\" 138 times and \"I don't know\" 122 times in nearly 12 hours of closed-door questioning. That tally comes from…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "legal",
+   "sentiment": "negative",
+   "domain": "biztoc.com",
+   "published": "2026-12-05T01:07:10+00:00",
+   "tickers": [
+    "NVDA"
+   ]
+  },
+  {
+   "id": "c94c67101c58",
+   "title": "Warren Buffett Said He Didn't Understand Tech. Here's How Apple Became Berkshire Hathaway's Biggest Winner of All Time",
+   "link": "https://biztoc.com/x/966d914d04ffcea4?ref=rss",
+   "summary": "Warren Buffett Said He Didn't Understand Tech. Here's How Apple Became Berkshire Hathaway's Biggest Winner of All Time. In his 1999 letter to shareholders, Warren Buffett explained why Berkshire Hathaway (NYSE:BRKB)(NYSE:BRKA) owned no tech stocks. He couldn't tell which tech companies had a truly…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-05T01:07:09+00:00",
+   "tickers": [
+    "BRK-A",
+    "AAPL"
+   ]
+  },
+  {
+   "id": "b22686bb93d5",
+   "title": "Nvidia Says No Issues In Older Earnings Reports, Yet ‘Material Weaknesses’ Hold Up Q3 Filing",
+   "link": "https://biztoc.com/x/9d8cbfac42cfc4e0?ref=rss",
+   "summary": "The delay stems from an independent investigation the board started on November 8 into its CEO and another senior executive's romantic affairs, the company said. - Nvidia said senior management failed to set a proper tone at the top and did not report relationships as required by company policy. -…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-05T01:07:09+00:00",
+   "tickers": []
+  },
+  {
+   "id": "11469c7378ae",
+   "title": "2 Key Takeaways From Nvidia CEO Jensen Huang's Latest All-Hands Meeting",
+   "link": "https://biztoc.com/x/12523454e7e99d5b?ref=rss",
+   "summary": "A few short months ago, experts were almost unanimous in their views on Nvidia (NASDAQ:NVDA) and its future. Artificial intelligence (AI) spending was rising rapidly to keep pace with the rapid growth in AI adoption. Nvidia's graphics processing units (GPUs) were at the center of that arms race --…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-05T01:07:06+00:00",
+   "tickers": [
+    "NVDA"
+   ]
   },
   {
    "id": "43e12d7af259",
@@ -43,48 +178,6 @@
    "sentiment": "neutral",
    "domain": "nasdaq.com",
    "published": "2026-12-05T01:04:54+00:00",
-   "tickers": []
-  },
-  {
-   "id": "52163f8c68ad",
-   "title": "Wheat Falls on Friday",
-   "link": "https://www.nasdaq.com/articles/wheat-falls-friday",
-   "summary": "The wheat complex failed to see buying into the weekend, with Friday losses across the board. Chicago SRW futures were down 4 to 6 cents on the session, with March down 6 ½ cents this week. KC wheat futures fell 4 ½ to 7 cents on the day, with a...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-05T01:04:53+00:00",
-   "tickers": []
-  },
-  {
-   "id": "5430cda453fc",
-   "title": "Wheat Fading Lower into Friday’s Close",
-   "link": "https://www.nasdaq.com/articles/wheat-fading-lower-fridays-close",
-   "summary": "The wheat complex is falling lower on Friday. Chicago SRW futures are 3 to 5 cents in the red on the session. There were another 46 delivery notices issued against December CBT wheat overnight. KC wheat futures are 7 to 8 cents lower at midday. There were 270 deliveries against...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-05T01:04:53+00:00",
-   "tickers": []
-  },
-  {
-   "id": "f1f0f62ff8e9",
-   "title": "Corn Fades Lower into the Weekend",
-   "link": "https://www.nasdaq.com/articles/corn-fades-lower-weekend-0",
-   "summary": "Corn futures posted losses of 2 ¾ to 5 ½ cents across the board on Friday. March closed with a 2 ¾ cent loss on the week. The CmdtyView national average Cash Corn price was down 6 1/2 cents at $4.19. CFTC data from Friday showed managed money in corn...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-05T01:04:53+00:00",
    "tickers": []
   },
   {
@@ -1276,20 +1369,6 @@
     "SPY",
     "DIA"
    ]
-  },
-  {
-   "id": "911eeae7a321",
-   "title": "Corn Feeling Midday Pressure on Friday",
-   "link": "https://www.nasdaq.com/articles/corn-feeling-midday-pressure-friday",
-   "summary": "Corn futures are trading with midday weakness on Friday, down 3 to 5 cents so far on the session. There were 110 delivery notices against December overnight. The CmdtyView national average Cash Corn price is down 6 cents at $4.20 1/2. Export Sales data now shows the total corn export...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-05T00:29:12+00:00",
-   "tickers": []
   },
   {
    "id": "36dad6c0fe52",
@@ -8795,78 +8874,6 @@
     "BC",
     "MA"
    ]
-  },
-  {
-   "id": "9fb46da535bb",
-   "title": "AI Chip Boom Faces a High-Stakes 2027 | Presented by CME Group",
-   "link": "https://biztoc.com/x/4465a0884f107dd0?ref=rss",
-   "summary": "Global semiconductor sales are projected to surge 44% in 2027, fueled by growing demand for AI infrastructure. But tighter export controls, geopolitical uncertainty and rising financing costs are threatening the outlook. With demand expanding beyond the leading GPU makers, can the chip industry…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T21:30:12+00:00",
-   "tickers": [
-    "CME"
-   ]
-  },
-  {
-   "id": "fc2bceb55b30",
-   "title": "I tried every Trader Joe's frozen pasta dish I could find. I'd buy more than half of them again",
-   "link": "https://biztoc.com/x/48bd966407564c5a?ref=rss",
-   "summary": "I tried all of the frozen pasta meals I could find at Trader Joe's. Ivy Carbone I tried 11 different frozen pasta meals from Trader Joe's to see which were worth buying regularly. I loved the spaghetti cacio e pepe, garlicky pasta, and rigatoni alla contadina. However, I wasn't impressed by the…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T21:30:07+00:00",
-   "tickers": []
-  },
-  {
-   "id": "b3e0c36aed1b",
-   "title": "Samsung Nears $15 Billion Acquisition of Modexus Solutions",
-   "link": "https://biztoc.com/x/2bbf9bcc00c4bb75?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "ma",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T21:30:03+00:00",
-   "tickers": []
-  },
-  {
-   "id": "4e13ba3605f6",
-   "title": "Canada stocks lower at close of trade; S&P/TSX Composite down 0.04%",
-   "link": "https://www.investing.com/news/stock-market-news/canada-stocks-lower-at-close-of-trade-sptsx-composite-down-004-5068062",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "investing.com",
-   "published": "2026-12-04T21:30:03+00:00",
-   "tickers": []
-  },
-  {
-   "id": "87c58e63ce83",
-   "title": "AI and Quantum Are on a Collision Course. That’s Not Necessarily a Bad Thing",
-   "link": "https://biztoc.com/x/89ddfb281c8f6ae4?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T21:30:02+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
