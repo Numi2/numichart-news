@@ -1,8 +1,50 @@
 {
- "generated": "2026-12-05T04:31:11.627750+00:00",
+ "generated": "2026-12-05T04:37:51.236334+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "08d1d4248333",
+   "title": "Industrial Production, PMI Holding Near Highs, Construction Spend In Power, Data Centers Strong",
+   "link": "https://seekingalpha.com/article/4974699-industrial-production-pmi-holding-near-highs-construction-spend-in-power-data-centers-strong?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-05T04:35:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "ec674639110e",
+   "title": "ACRES Commercial Realty: Internalization Reverses Share Buybacks Progress",
+   "link": "https://seekingalpha.com/article/4975048-acres-commercial-realty-internalization-reverses-share-buybacks-progress?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-05T04:29:30+00:00",
+   "tickers": []
+  },
+  {
+   "id": "ed3b1b47fc49",
+   "title": "Journey Medical: A Cheaper Stock With Something Left To Prove",
+   "link": "https://seekingalpha.com/article/4975047-journey-medical-a-cheaper-stock-with-something-left-to-prove?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-05T04:27:27+00:00",
+   "tickers": []
+  },
   {
    "id": "96273de83eb8",
    "title": "3 AI Infrastructure Stocks Investors Are Watching Beyond Nvidia Stock",
@@ -78,6 +120,39 @@
    "tickers": []
   },
   {
+   "id": "019c558ff098",
+   "title": "Cattle Falls into the Weekend, as Cash Fades",
+   "link": "https://www.nasdaq.com/articles/cattle-falls-weekend-cash-fades",
+   "summary": "Live cattle futures posted Friday losses of $1.45 to $2.75 across the board, as December was down $5.80 for the week. Cash trade came in weaker this week, showing $218-220 sales in the north, with $220 trade in the South. Feeder Cattle futures were down $2.77 to $3.95 across the...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-05T04:19:38+00:00",
+   "tickers": []
+  },
+  {
+   "id": "2b06beb2e240",
+   "title": "Stocks End Sharply Lower on Tech Worries and Weak US Payrolls",
+   "link": "https://www.nasdaq.com/articles/stocks-end-sharply-lower-tech-worries-and-weak-us-payrolls",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed down -1.47% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.77%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -2.59%. December E-mini S&P futures (ESZ26 ) fell -1.56%, and December E-mini Nasdaq futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-05T04:19:38+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
+  },
+  {
    "id": "d5ef74b302de",
    "title": "Hogs Rally on Friday",
    "link": "https://www.nasdaq.com/articles/hogs-rally-friday",
@@ -134,39 +209,6 @@
    "domain": "nasdaq.com",
    "published": "2026-12-05T04:13:17+00:00",
    "tickers": []
-  },
-  {
-   "id": "019c558ff098",
-   "title": "Cattle Falls into the Weekend, as Cash Fades",
-   "link": "https://www.nasdaq.com/articles/cattle-falls-weekend-cash-fades",
-   "summary": "Live cattle futures posted Friday losses of $1.45 to $2.75 across the board, as December was down $5.80 for the week. Cash trade came in weaker this week, showing $218-220 sales in the north, with $220 trade in the South. Feeder Cattle futures were down $2.77 to $3.95 across the...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-05T04:06:56+00:00",
-   "tickers": []
-  },
-  {
-   "id": "2b06beb2e240",
-   "title": "Stocks End Sharply Lower on Tech Worries and Weak US Payrolls",
-   "link": "https://www.nasdaq.com/articles/stocks-end-sharply-lower-tech-worries-and-weak-us-payrolls",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed down -1.47% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.77%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -2.59%. December E-mini S&P futures (ESZ26 ) fell -1.56%, and December E-mini Nasdaq futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-05T04:06:56+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
-   ]
   },
   {
    "id": "a19abd927deb",
@@ -321,6 +363,50 @@
    ]
   },
   {
+   "id": "1ee251379438",
+   "title": "Bragg Gaming Group Inc. Announces Intention to Voluntarily Delist Common Shares from Nasdaq",
+   "link": "https://www.nasdaq.com/articles/bragg-gaming-group-inc-announces-intention-voluntarily-delist-common-shares-nasdaq",
+   "summary": "Bragg Gaming Group Inc. (NASDAQ: BRAG, TSX: BRAG) (\"bragg\" or the \"Company\"), a leading iGaming content and platform technology solutions provider, today announced that its Board of Directors has approved the voluntary delisting of its common shares (the \"Shares\") from the Nasdaq",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-05T03:48:50+00:00",
+   "tickers": [
+    "NDAQ"
+   ]
+  },
+  {
+   "id": "3b3973f3ca8f",
+   "title": "Safe & Green Holdings Corp. Reports Unregistered Sales of Equity Securities",
+   "link": "https://www.nasdaq.com/articles/safe-green-holdings-corp-reports-unregistered-sales-equity-securities",
+   "summary": "On November 30, 2026, Safe & Green Holdings Corp. (filing as Olenox Industries Inc.) issued multiple blocks of common stock in unregistered transactions. The company issued 429,000 shares to John Chambers upon conversion of shares of the Company’s Series F Preferred Sto",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-05T03:48:49+00:00",
+   "tickers": []
+  },
+  {
+   "id": "863a7aedefce",
+   "title": "Zhongchao Inc. Announces Notice of Extraordinary General Meeting of Shareholders",
+   "link": "https://www.nasdaq.com/articles/zhongchao-inc-announces-notice-extraordinary-general-meeting-shareholders",
+   "summary": "Zhongchao Inc. announced that it will hold an extraordinary general meeting of shareholders on December 15, 2026, at the offices of Robinson & Cole LLP located at 666 Third Avenue, 20th Floor, New York, NY 10017. The meeting is called for shareholders to consider and vote upo",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-05T03:48:48+00:00",
+   "tickers": []
+  },
+  {
    "id": "911eeae7a321",
    "title": "Corn Feeling Midday Pressure on Friday",
    "link": "https://www.nasdaq.com/articles/corn-feeling-midday-pressure-friday",
@@ -417,6 +503,50 @@
    "domain": "prnewswire.com",
    "published": "2026-12-05T03:41:00+00:00",
    "tickers": []
+  },
+  {
+   "id": "f03f187ea764",
+   "title": "GoldMining Inc. Announces Renewed US$50 million At-the-Market Equity Program",
+   "link": "https://www.nasdaq.com/articles/goldmining-inc-announces-renewed-us-50-million-market-equity-program",
+   "summary": "GoldMining Inc. has renewed its at-the-market equity program, allowing the company to distribute up to US$50 million of common shares to the public from time to time at its discretion. The sales will be made at prevailing market prices pursuant to an equity distribution agreement",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-05T03:38:30+00:00",
+   "tickers": []
+  },
+  {
+   "id": "a81e430544da",
+   "title": "Vale S.A. clarifies press reports regarding mining royalties",
+   "link": "https://www.nasdaq.com/articles/vale-sa-clarifies-press-reports-regarding-mining-royalties",
+   "summary": "Vale S.A. issued a press release on December 4, 2026, in response to news reports regarding the collection of mining royalties known as CFEM by the National Mining Agency. Vale S.A. stated that it regularly pays CFEM in compliance with applicable regulations and existing constitu",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-05T03:38:29+00:00",
+   "tickers": []
+  },
+  {
+   "id": "d9eade2c3922",
+   "title": "EastGroup Properties, Inc. Enters into Sales Agency Financing Agreement for Up to $1,500,000,000",
+   "link": "https://www.nasdaq.com/articles/eastgroup-properties-inc-enters-sales-agency-financing-agreement-1500000000",
+   "summary": "On December 4, 2026, EastGroup Properties, Inc. entered into a sales agency financing agreement with several sales agents, forward sellers, and forward purchasers to offer and sell shares of its common stock having an aggregate gross sales price of up to $1,500,000,000 from time",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-05T03:38:29+00:00",
+   "tickers": [
+    "EGP"
+   ]
   },
   {
    "id": "5e02358d0d44",
@@ -571,6 +701,41 @@
    "domain": "prnewswire.com",
    "published": "2026-12-05T03:30:00+00:00",
    "tickers": []
+  },
+  {
+   "id": "dbdc1a079b0a",
+   "title": "Life360, Inc. Enters into AWS Private Pricing Addendum",
+   "link": "https://www.nasdaq.com/articles/life360-inc-enters-aws-private-pricing-addendum",
+   "summary": "On November 30, 2026, Life360, Inc. entered into an AWS Private Pricing Addendum with Amazon Web Services, Inc., replacing a prior agreement effective December 29, 2022. The new addendum provides discounted pricing on eligible AWS services for a discount term running from Decembe",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-05T03:28:34+00:00",
+   "tickers": [
+    "AMZN",
+    "LIF"
+   ]
+  },
+  {
+   "id": "2f7354cbcd11",
+   "title": "Charles River Laboratories International, Inc. amended its existing credit agreement",
+   "link": "https://www.nasdaq.com/articles/charles-river-laboratories-international-inc-amended-its-existing-credit-agreement",
+   "summary": "On December 4, 2026, Charles River Laboratories International, Inc. amended its existing credit agreement with certain financial institutions and JPMorgan Chase Bank, N.A., as administrative agent. The Amendment increases the revolving commitments thereunder by $500.00 million, f",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-05T03:28:33+00:00",
+   "tickers": [
+    "CRL",
+    "JPM",
+    "JIRE"
+   ]
   },
   {
    "id": "4c07a1d0098e",
@@ -8695,171 +8860,11 @@
    "domain": "seekingalpha.com",
    "published": "2026-12-04T22:33:32+00:00",
    "tickers": []
-  },
-  {
-   "id": "4b517d212bc9",
-   "title": "Jobs Print Down, But Bigger Risks To GDP Are Unexpected Events And A New Congress",
-   "link": "https://seekingalpha.com/article/4974995-jobs-print-down-but-bigger-risks-to-gdp-are-unexpected-events-and-a-new-congress?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "macro",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-04T22:31:51+00:00",
-   "tickers": []
-  },
-  {
-   "id": "12b02bb5f48f",
-   "title": "Gina Hinojosa Gives Inside Look Into Texas Transition Plans",
-   "link": "https://biztoc.com/x/ce6690ec87d9f6cf?ref=rss",
-   "summary": "Texas Governor-elect Gina Hinojosa is using her transition period to signal what could become one of the most consequential shifts in state government in a generation, with public education emerging as an early centerpiece of an agenda that would reverse several policies pursued under outgoing…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T22:31:38+00:00",
-   "tickers": []
-  },
-  {
-   "id": "06a4de75312e",
-   "title": "Hamilton ETFs Announces Estimated 2026 Non-Cash Distributions",
-   "link": "https://biztoc.com/x/f7f04db466565785?ref=rss",
-   "summary": "TORONTO -- Hamilton Capital Partners Inc. (“Hamilton ETFs”) announced today the estimated non-cash distributions for the 2026 tax year for holders of",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T22:31:35+00:00",
-   "tickers": []
-  },
-  {
-   "id": "f638f48c8a74",
-   "title": "Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
-   "link": "https://biztoc.com/x/b0c0fadb0cabbcb4?ref=rss",
-   "summary": "closed at $64.40 on Friday, down nearly 20% this week, as bitcoin fell below $49,000.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T22:31:31+00:00",
-   "tickers": [
-    "MSTR"
-   ]
-  },
-  {
-   "id": "1a9e021e324a",
-   "title": "Michigan Loses Top Playmaker as Kyle Whittingham’s Future Hangs in the Balance",
-   "link": "https://biztoc.com/x/7f20d6db8e1de259?ref=rss",
-   "summary": "After finishing 6-6 in his first season at Michigan, head coach Kyle Whittingham may have already coached his last game in Ann Arbor. The Wolverines capped off a brutal season by getting blown out 45-0 by rival Ohio State last weekend, the worst defeat in the history of the rivalry. The offense…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T22:31:27+00:00",
-   "tickers": []
-  },
-  {
-   "id": "5a18595983c8",
-   "title": "Bitcoin On Pace For Historically Bad Month Amid Quantum Threats, AI Softness",
-   "link": "https://biztoc.com/x/afb14c693e46ac66?ref=rss",
-   "summary": "Bitcoin price falls to two-year lows as investors jump ship amid quantum threats, AI softness. The post Bitcoin On Pace For Historically Bad Month Amid Quantum Threats, AI Softness appeared first on Investor's Business Daily.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T22:31:24+00:00",
-   "tickers": []
-  },
-  {
-   "id": "7e3adaa5c8b0",
-   "title": "AGF Reports November 2026 Assets Under Management and Fee-Earning Assets",
-   "link": "https://biztoc.com/x/4a4080c2550444df?ref=rss",
-   "summary": "TORONTO, Dec. 04, 2026 (GLOBE NEWSWIRE) -- AGF Management Limited reported total assets under management (AUM) and fee-earning assets of $74.4 billion as",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T22:31:23+00:00",
-   "tickers": []
-  },
-  {
-   "id": "b294d44c471c",
-   "title": "Bills’ Dion Dawkins Gets Refreshingly Honest on Chase for AFC’s Top Seed",
-   "link": "https://biztoc.com/x/5ef3f4d2c05d6176?ref=rss",
-   "summary": "The Buffalo Bills are 10-1, sitting atop the AFC standings through Week 12 of the 2026 NFL season. The Bills lead the 9-3 Kansas City Chiefs, 8-3 Jacksonville Jaguars, 8-3 Cincinnati Bengals and 8-3 Denver Broncos in the overall AFC standings. If they can hold on and keep the No. 1 seed at the end…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T22:31:22+00:00",
-   "tickers": []
-  },
-  {
-   "id": "2fcbea4033b3",
-   "title": "Shedeur Sanders Gets Encouraging News on Top Target Before Browns-Bengals Clash",
-   "link": "https://biztoc.com/x/d3bc2e3fd327686f?ref=rss",
-   "summary": "The Cleveland Browns are heading into a significant matchup against division rival the Cincinnati Bengals, and Shedeur Sanders will take over as starting quarterback following Deshaun Watson's season-ending injury. Tight end Harold Fannin Jr. also suffered a concussion during the Browns' \"Sunday…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T22:31:21+00:00",
-   "tickers": [
-    "NWSA"
-   ]
-  },
-  {
-   "id": "a33d9a6ae2ee",
-   "title": "Barrick Confirms Security Incident at Reko Diq Project in Pakistan",
-   "link": "https://biztoc.com/x/f35ec8d229530470?ref=rss",
-   "summary": "TORONTO, Dec. 04, 2026 (GLOBE NEWSWIRE) -- Barrick Mining Corporation can confirm that an attack has occurred at the Reko Diq project in Pakistan. The",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T22:31:19+00:00",
-   "tickers": [
-    "B"
-   ]
-  },
-  {
-   "id": "3a52008a9a5a",
-   "title": "Unifor welcomes project to build sleeper trucks at PACCAR’s Sainte-Thérèse plant",
-   "link": "https://biztoc.com/x/92405a48abe639ca?ref=rss",
-   "summary": "SAINTE-THÉRÈSE, QC, Dec. 4, 2026 /CNW/ -- Unifor Quebec welcomes today's announcement of a project that will allow PACCAR's Sainte-Thérèse plant to",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T22:31:16+00:00",
-   "tickers": [
-    "PCAR"
-   ]
   }
  ],
  "ticker_names": {
+  "JIRE": "JPMorgan International Research Enhanced Equity ETF",
+  "CRL": "Charles River Laboratories International",
   "DIA": "SPDR Dow Jones Industrial Average ETF",
   "BTC": "Grayscale Bitcoin Mini Trust (BTC)",
   "TSM": "Taiwan Semiconductor Manufacturing",
@@ -8885,6 +8890,7 @@
   "PLTR": "Palantir Technologies",
   "BMY": "Bristol-Myers Squibb",
   "CRWD": "CrowdStrike Holdings",
+  "EGP": "EastGroup Properties",
   "JAZZ": "Jazz Pharmaceuticals",
   "OXY": "Occidental Petroleum",
   "SMCI": "Super Micro Computer",
@@ -8906,6 +8912,7 @@
   "UBER": "Uber Technologies",
   "COST": "Costco Wholesale",
   "GD": "General Dynamics",
+  "JPM": "JPMorgan Chase &",
   "RKT": "Rocket Companies",
   "ROIV": "Roivant Sciences",
   "THC": "Tenet Healthcare",
@@ -8919,7 +8926,6 @@
   "LNG": "Cheniere Energy",
   "TXRH": "Texas Roadhouse",
   "ADI": "Analog Devices",
-  "B": "Barrick Mining",
   "CCK": "Crown Holdings",
   "META": "Meta Platforms",
   "MS": "Morgan Stanley",
