@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-05T08:45:07.472915+00:00",
+ "generated": "2026-12-05T08:51:55.035177+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "97d7f5d2bde6",
+   "title": "Oracle: The OpenAI Bet Is Getting Harder To Defend",
+   "link": "https://seekingalpha.com/article/4975080-oracle-the-openai-bet-is-getting-harder-to-defend?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-05T08:47:34+00:00",
+   "tickers": [
+    "ORCL"
+   ]
+  },
+  {
+   "id": "632bab4acbea",
+   "title": "2 Positive 2027 Social Security Changes That Could Put More Money in Your Pocket",
+   "link": "https://www.nasdaq.com/articles/2-positive-2027-social-security-changes-could-put-more-money-your-pocket",
+   "summary": "Key PointsSocial Security is changing for the better in some ways next year.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-05T08:38:02+00:00",
+   "tickers": []
+  },
   {
    "id": "0f1ef24db917",
    "title": "Nebius: Too Cheap For What's Coming In 2027",
@@ -130,6 +160,22 @@
    "domain": "nytimes.com",
    "published": "2026-12-05T08:29:03+00:00",
    "tickers": []
+  },
+  {
+   "id": "18f1d6c78c28",
+   "title": "Lucid’s Gross Margin Improved. But Here’s What That Number Didn’t Tell You.",
+   "link": "https://www.nasdaq.com/articles/lucids-gross-margin-improved-heres-what-number-didnt-tell-you",
+   "summary": "Key PointsLucid made notable progress with its gross margin during the third quarter.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-05T08:25:02+00:00",
+   "tickers": [
+    "LCID"
+   ]
   },
   {
    "id": "07f970c14920",
@@ -8791,50 +8837,6 @@
    "tickers": [
     "ICE"
    ]
-  },
-  {
-   "id": "7ff9bd0f00de",
-   "title": "Vision Marine Technologies issues shares in private placements for cash and supplier payment",
-   "link": "https://www.investing.com/news/sec-filings/vision-marine-technologies-issues-shares-in-private-placements-for-cash-and-supplier-payment-93CH-5068339",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-04T23:54:38+00:00",
-   "tickers": []
-  },
-  {
-   "id": "96702129dff7",
-   "title": "Expion Energy shareholders approve increase in authorized shares at annual meeting",
-   "link": "https://www.investing.com/news/sec-filings/expion-energy-shareholders-approve-increase-in-authorized-shares-at-annual-meeting-93CH-5068338",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "positive",
-   "domain": "investing.com",
-   "published": "2026-12-04T23:50:55+00:00",
-   "tickers": []
-  },
-  {
-   "id": "c7147f4fb137",
-   "title": "Trump joins TSMC groundbreaking for Arizona chip campus",
-   "link": "https://biztoc.com/x/c78c8e9998c3b666?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T23:48:59+00:00",
-   "tickers": [
-    "TSM"
-   ]
   }
  ],
  "ticker_names": {
@@ -8919,6 +8921,7 @@
   "TSLA": "Supercharger",
   "NVDA": "Grace Hopper",
   "GEN": "Gen Digital",
+  "LCID": "Lucid Group",
   "MTCH": "Match Group",
   "NU": "Nu Holdings",
   "RHI": "Robert Half",
@@ -8961,6 +8964,7 @@
   "SCI": "Service",
   "HUM": "Humana",
   "NDAQ": "Nasdaq",
+  "ORCL": "Oracle",
   "PCAR": "PACCAR",
   "SPCX": "SpaceX",
   "FDX": "FedEx",
