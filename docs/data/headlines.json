@@ -1,8 +1,25 @@
 {
- "generated": "2026-12-05T17:19:25.867301+00:00",
+ "generated": "2026-12-05T17:25:55.297218+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "127b74a776d5",
+   "title": "This is a test from PRN Test - ABCXYZ",
+   "link": "https://www.prnewswire.com/news-releases/this-is-a-test-from-prn-test---abcxyz-302958517.html",
+   "summary": "This is a test subheadline. This is a test from PRN Test CLEVELAND, Dec. 5, 2026 /PRNewswire/ -- THE QUICK BROWN FOX JUMPS OVER THE LAZY DOG'S TAIL This is a test from PRN Test The Quick Brown Fox Jumps Over The Lazy Dog's Tail. The Quick Brown Fox Jumps Over The Lazy Dog's Tail. The...",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "press",
+   "sentiment": "neutral",
+   "domain": "prnewswire.com",
+   "published": "2026-12-05T17:18:00+00:00",
+   "tickers": [
+    "FOX",
+    "DOG"
+   ]
+  },
   {
    "id": "57ef1ff9d02f",
    "title": "Errol Musk admitted to intensive care in Rome",
@@ -8805,24 +8822,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-05T10:54:30+00:00",
    "tickers": []
-  },
-  {
-   "id": "f6df418e7330",
-   "title": "Billionaire Israel Englander Buys an Index Fund That Could Turn $500 Per Month Into $614,600 as the AI Boom Unfolds",
-   "link": "https://biztoc.com/x/3598dd1155fb3ffc?ref=rss",
-   "summary": "The Nasdaq-100, a subset of the growth-focused Nasdaq Composite (NASDAQINDEX:^IXIC), has advanced just 6.5% year to date, putting the index on pace for its worst year since the 2022 bear market. Nevertheless, billionaire Israel Englander has been buying shares of the Invesco QQQ Trust…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-05T10:54:21+00:00",
-   "tickers": [
-    "IVZ",
-    "NDAQ",
-    "QQQ"
-   ]
   }
  ],
  "ticker_names": {
@@ -8938,7 +8937,6 @@
   "FOX": "Fox Corp",
   "BPOP": "Popular",
   "CMCSA": "Comcast",
-  "IVZ": "Invesco",
   "MRNA": "Moderna",
   "RDW": "Redwire",
   "SCI": "Service",
