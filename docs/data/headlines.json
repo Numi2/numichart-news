@@ -1,8 +1,24 @@
 {
- "generated": "2026-12-05T07:15:26.783033+00:00",
+ "generated": "2026-12-05T07:22:51.173316+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "669e9928e857",
+   "title": "Colgate-Palmolive: Resilient Dividend King At A Fair Price (Rating Downgrade)",
+   "link": "https://seekingalpha.com/article/4975068-colgate-palmolive-resilient-dividend-king-at-a-fair-price-downgrade?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-05T07:14:47+00:00",
+   "tickers": [
+    "CL"
+   ]
+  },
   {
    "id": "eb7c1c70d051",
    "title": "Karat Packaging: Strong Sales Growth, But Profitability Remains Under Pressure",
@@ -166,20 +182,6 @@
    "tickers": []
   },
   {
-   "id": "f1f0f62ff8e9",
-   "title": "Corn Fades Lower into the Weekend",
-   "link": "https://www.nasdaq.com/articles/corn-fades-lower-weekend-0",
-   "summary": "Corn futures posted losses of 2 ¾ to 5 ½ cents across the board on Friday. March closed with a 2 ¾ cent loss on the week. The CmdtyView national average Cash Corn price was down 6 1/2 cents at $4.19. CFTC data from Friday showed managed money in corn...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-05T06:58:06+00:00",
-   "tickers": []
-  },
-  {
    "id": "a48e197d25d1",
    "title": "Hims & Hers Stock: Strong Buy After The Collapse",
    "link": "https://seekingalpha.com/article/4975063-hims-and-hers-stock-strong-buy-after-the-collapse?source=feed_all_articles",
@@ -307,6 +309,20 @@
    "sentiment": "positive",
    "domain": "seekingalpha.com",
    "published": "2026-12-05T06:41:43+00:00",
+   "tickers": []
+  },
+  {
+   "id": "f1f0f62ff8e9",
+   "title": "Corn Fades Lower into the Weekend",
+   "link": "https://www.nasdaq.com/articles/corn-fades-lower-weekend-0",
+   "summary": "Corn futures posted losses of 2 ¾ to 5 ½ cents across the board on Friday. March closed with a 2 ¾ cent loss on the week. The CmdtyView national average Cash Corn price was down 6 1/2 cents at $4.19. CFTC data from Friday showed managed money in corn...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-05T06:39:14+00:00",
    "tickers": []
   },
   {
@@ -8810,20 +8826,6 @@
    "domain": "prnewswire.com",
    "published": "2026-12-04T23:17:00+00:00",
    "tickers": []
-  },
-  {
-   "id": "d18f39150de4",
-   "title": "US F-16 said to have crashed near Hormuz, pilot rescued",
-   "link": "https://biztoc.com/x/93a2c9f398139c34?ref=rss",
-   "summary": "A US F-16 fighter jet crashed near the Strait of Hormuz on Friday, after which the pilot was rescued by an American drone boat, the Wall Street Journal reported, citing people familiar with the matter...",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-12-04T23:16:53+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8864,6 +8866,7 @@
   "NYT": "The New York Times",
   "AU": "AngloGold Ashanti",
   "BEAM": "Beam Therapeutics",
+  "CL": "Colgate-Palmolive",
   "ES": "Eversource Energy",
   "GIL": "Gildan Activewear",
   "MU": "Micron Technology",
