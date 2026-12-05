@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T14:20:56.734355+00:00",
+ "generated": "2026-12-05T14:27:50.086099+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -15,6 +15,34 @@
    "sentiment": "neutral",
    "domain": "seekingalpha.com",
    "published": "2026-12-05T14:18:03+00:00",
+   "tickers": []
+  },
+  {
+   "id": "d11795a83f23",
+   "title": "Ceribell CFO Scott Blumberg sells $258,716 in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/ceribell-cfo-scott-blumberg-sells-258716-in-company-stock-93CH-5068973",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-05T14:15:58+00:00",
+   "tickers": []
+  },
+  {
+   "id": "726cb0dbc7a8",
+   "title": "Ceribell CEO sells over $522,000 in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/ceribell-ceo-sells-over-522000-in-company-stock-93CH-5068974",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-05T14:15:58+00:00",
    "tickers": []
   },
   {
@@ -317,6 +345,22 @@
    "domain": "cnbc.com",
    "published": "2026-12-05T14:09:31+00:00",
    "tickers": []
+  },
+  {
+   "id": "f97f04b9d6a5",
+   "title": "Morgan Stanley’s bull signal: Why European stocks could be set for a rebound",
+   "link": "https://www.investing.com/news/stock-market-news/morgan-stanleys-bull-signal-why-european-stocks-could-be-set-for-a-rebound-5068969",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-05T14:07:45+00:00",
+   "tickers": [
+    "MS"
+   ]
   },
   {
    "id": "ec246fb5f88a",
@@ -8756,50 +8800,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-05T06:21:32+00:00",
    "tickers": []
-  },
-  {
-   "id": "e86654d0be18",
-   "title": "Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour",
-   "link": "https://biztoc.com/x/c3d2ecadbd5895b4?ref=rss",
-   "summary": "The bitcoin price plunged about 13% in roughly 35 minutes on Friday evening, falling from near $48,100 at 5:30 p.m. ET toward $42,000 shortly after 6 p.m. as a wave of forced selling hit a market that had already broken below $50,000 hours earlier. The drop came in two legs. Bitcoin first slid to…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-12-05T06:21:25+00:00",
-   "tickers": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "7f632d1357b0",
-   "title": "Nvidia Delays Filing Over Internal Control Weaknesses",
-   "link": "https://biztoc.com/x/126a7bd31410a4c3?ref=rss",
-   "summary": "Nvidia delays its quarterly filing after identifying internal control weaknesses as federal investigations involving CEO continue to widen.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-05T06:21:22+00:00",
-   "tickers": []
-  },
-  {
-   "id": "cffe3aae6a46",
-   "title": "Caleres Managed The Stuart Weitzman Transition, But Now It's Famous Footwear's Turn",
-   "link": "https://seekingalpha.com/article/4975057-caleres-managed-the-stuart-weitzman-transition-but-now-its-famous-footwears-turn?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-05T06:16:30+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8860,6 +8860,7 @@
   "LNG": "Cheniere Energy",
   "B": "Barrick Mining",
   "HD": "The Home Depot",
+  "MS": "Morgan Stanley",
   "PSA": "Public Storage",
   "QBTS": "D-Wave Quantum",
   "NET": "Cloudflare Inc",
