@@ -1,8 +1,22 @@
 {
- "generated": "2026-12-05T19:16:40.047355+00:00",
+ "generated": "2026-12-05T19:23:39.627186+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "d457707e093b",
+   "title": "Uncrustables Announced a Possible Shortage. Cue Panic.",
+   "link": "https://www.nytimes.com/2026/12/05/business/uncrustables-smuckers-shortage.html",
+   "summary": "Smucker’s, which makes the peanut butter and jelly snacks, stoked worry among parents, athletes and others when it said it was struggling to keep up with demand.",
+   "article_text": "",
+   "source": "NYT Business",
+   "category": "macro",
+   "type": "macro",
+   "sentiment": "neutral",
+   "domain": "nytimes.com",
+   "published": "2026-12-05T19:15:44+00:00",
+   "tickers": []
+  },
   {
    "id": "0087020b8e00",
    "title": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
@@ -92,6 +106,25 @@
    ]
   },
   {
+   "id": "2b06beb2e240",
+   "title": "Stocks End Sharply Lower on Tech Worries and Weak US Payrolls",
+   "link": "https://www.nasdaq.com/articles/stocks-end-sharply-lower-tech-worries-and-weak-us-payrolls",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed down -1.47% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.77%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -2.59%. December E-mini S&P futures (ESZ26 ) fell -1.56%, and December E-mini Nasdaq futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-05T19:08:47+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
+  },
+  {
    "id": "2f204be35263",
    "title": "How El Niño Is Hurting India’s Farmers",
    "link": "https://biztoc.com/x/5c9551083b68f2cb?ref=rss",
@@ -164,6 +197,50 @@
    "sentiment": "neutral",
    "domain": "seekingalpha.com",
    "published": "2026-12-05T19:04:47+00:00",
+   "tickers": []
+  },
+  {
+   "id": "fe8f5b3d3b5a",
+   "title": "Equinix executive sells $158,300 in company shares",
+   "link": "https://www.investing.com/news/insider-trading-news/equinix-executive-sells-158300-in-company-shares-93CH-5069128",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-05T19:01:16+00:00",
+   "tickers": [
+    "EQIX"
+   ]
+  },
+  {
+   "id": "242bdc87e603",
+   "title": "Enanta Pharmaceuticals officer sells $4,290 in common stock",
+   "link": "https://www.investing.com/news/insider-trading-news/enanta-pharmaceuticals-officer-sells-4290-in-common-stock-93CH-5069127",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-05T19:00:56+00:00",
+   "tickers": []
+  },
+  {
+   "id": "705a75228e41",
+   "title": "Australian, South African nationals among eight killed in Pakistan’s Barrick’s gold mine attack",
+   "link": "https://www.investing.com/news/stock-market-news/militants-take-hostages-at-barrick-mining-project-in-pakistan-5068269",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-05T19:00:21+00:00",
    "tickers": []
   },
   {
@@ -329,20 +406,6 @@
    "sentiment": "neutral",
    "domain": "biztoc.com",
    "published": "2026-12-05T18:56:49+00:00",
-   "tickers": []
-  },
-  {
-   "id": "d457707e093b",
-   "title": "Uncrustables Announced a Possible Shortage. Cue Panic.",
-   "link": "https://www.nytimes.com/2026/12/05/business/uncrustables-smuckers-shortage.html",
-   "summary": "Smucker’s, which makes the peanut butter and jelly snacks, stoked worry among parents, athletes and others when it said it was struggling to keep up with demand.",
-   "article_text": "",
-   "source": "NYT Business",
-   "category": "macro",
-   "type": "macro",
-   "sentiment": "neutral",
-   "domain": "nytimes.com",
-   "published": "2026-12-05T18:51:31+00:00",
    "tickers": []
   },
   {
@@ -1246,20 +1309,6 @@
    "tickers": [
     "TYL"
    ]
-  },
-  {
-   "id": "705a75228e41",
-   "title": "One Australian, two South African nationals among eight killed in Pakistan’s Barrick’s gold mine attack",
-   "link": "https://www.investing.com/news/stock-market-news/militants-take-hostages-at-barrick-mining-project-in-pakistan-5068269",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-05T17:54:38+00:00",
-   "tickers": []
   },
   {
    "id": "cc2e68108ba7",
@@ -2990,25 +3039,6 @@
    "domain": "nasdaq.com",
    "published": "2026-12-05T16:25:02+00:00",
    "tickers": []
-  },
-  {
-   "id": "2b06beb2e240",
-   "title": "Stocks End Sharply Lower on Tech Worries and Weak US Payrolls",
-   "link": "https://www.nasdaq.com/articles/stocks-end-sharply-lower-tech-worries-and-weak-us-payrolls",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed down -1.47% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.77%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -2.59%. December E-mini S&P futures (ESZ26 ) fell -1.56%, and December E-mini Nasdaq futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-05T16:17:29+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
-   ]
   },
   {
    "id": "4f057a65b5c8",
@@ -8806,34 +8836,6 @@
    "tickers": [
     "MU"
    ]
-  },
-  {
-   "id": "f35caca8179f",
-   "title": "Community cafe tackles food poverty and isolation",
-   "link": "https://biztoc.com/x/43fc2f0dd2c00a0e?ref=rss",
-   "summary": "Published A new community kitchen offering a 'pay as you go' model to support those struggling with the cost of living and loneliness will be opening in spring 2027. Ow Bist community centre in Cinderford in the Forest of Dean is already a hub for the community offering services like banking hubs,…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-05T12:23:56+00:00",
-   "tickers": []
-  },
-  {
-   "id": "7fc8328915c5",
-   "title": "‘It’s just an empty tax’: small retailers reel from Trump tariffs as holiday season heats up",
-   "link": "https://biztoc.com/x/8e21ba973e5fb19e?ref=rss",
-   "summary": "Store owners reliant on imported goods say slew of levies means they have been forced to pass cost rises to shoppers As the holiday season gets into full swing, US small business retailers reliant on holiday shopping sales are reeling from wide-ranging tariffs imposed by the Trump administration…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-05T12:23:50+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8948,6 +8950,7 @@
   "FOX": "Fox Corp",
   "BPOP": "Popular",
   "CMCSA": "Comcast",
+  "EQIX": "Equinix",
   "MRNA": "Moderna",
   "RDW": "Redwire",
   "SCI": "Service",
