@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T08:49:02.951633+00:00",
+ "generated": "2026-12-06T08:55:03.157725+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -29,6 +29,20 @@
    "sentiment": "neutral",
    "domain": "biztoc.com",
    "published": "2026-12-06T08:46:23+00:00",
+   "tickers": []
+  },
+  {
+   "id": "2db5f3fda05a",
+   "title": "Trip.com Trades 40% Below Its Average Multiple, But I'm Waiting",
+   "link": "https://seekingalpha.com/article/4975178-tripcom-trades-40-percent-below-its-average-multiple-but-im-waiting?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-06T08:46:05+00:00",
    "tickers": []
   },
   {
@@ -8812,23 +8826,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-05T19:42:21+00:00",
    "tickers": []
-  },
-  {
-   "id": "3da2a24d7301",
-   "title": "Ryan Cohen vs. eBay: GameStop’s $100 Million Auction Is Gone",
-   "link": "https://biztoc.com/x/a0d0b89a638fbba3?ref=rss",
-   "summary": "Ryan Cohen vs. eBay: GameStop’s $100 Million Auction Is Gone On Wednesday, bidding opened at $1 on a GameStop (NYSE:GME | GME Price Prediction) listing for the Game Informer Vault. The vault holds more than 14,000 games, consoles, and collectibles that GameStop’s former magazine gathered over…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-05T19:42:15+00:00",
-   "tickers": [
-    "GME",
-    "EBAY"
-   ]
   }
  ],
  "ticker_names": {
@@ -8938,7 +8935,6 @@
   "BCS": "Barclays",
   "DOCU": "DocuSign",
   "FAST": "Fastenal",
-  "GME": "GameStop",
   "GOOG": "Alphabet",
   "TPR": "Tapestry",
   "FOX": "Fox Corp",
@@ -8963,7 +8959,6 @@
   "KEX": "Kirby",
   "L": "Loews",
   "DAVE": "Dave",
-  "EBAY": "eBay",
   "ETSY": "Etsy",
   "OKLO": "Oklo",
   "PCG": "PG&E",
