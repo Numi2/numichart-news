@@ -1,8 +1,22 @@
 {
- "generated": "2026-12-06T15:24:42.683179+00:00",
+ "generated": "2026-12-06T15:31:03.078271+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "181b979ec41a",
+   "title": "U.K. spy chief warns AI threats could disrupt cybersecurity, global economy",
+   "link": "https://seekingalpha.com/news/4679787-u-k-spy-chief-warns-ai-threats-could-disrupt-cybersecurity-global-economy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "ma",
+   "sentiment": "negative",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-06T15:25:15+00:00",
+   "tickers": []
+  },
   {
    "id": "498f8ba4bd66",
    "title": "Dollar General leans into something Walmart doesn't offer",
@@ -48,6 +62,22 @@
    "published": "2026-12-06T15:21:23+00:00",
    "tickers": [
     "C"
+   ]
+  },
+  {
+   "id": "43ea6b55ddd3",
+   "title": "West Fraser Timber: Operating Leverage In Place, But Needs Recovery",
+   "link": "https://seekingalpha.com/article/4975216-west-fraser-timber-operating-leverage-in-place-but-needs-recovery?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-06T15:21:22+00:00",
+   "tickers": [
+    "WST"
    ]
   },
   {
@@ -8760,34 +8790,6 @@
    "tickers": [
     "TSM"
    ]
-  },
-  {
-   "id": "46e5e32a50d9",
-   "title": "Politics And The Markets 12/06/26",
-   "link": "https://seekingalpha.com/article/4960845-politics-and-the-markets-120626?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-06T05:00:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "5c20f3785b30",
-   "title": "Nvidia, OpenAI, And The Anatomy Of A Market Panic",
-   "link": "https://seekingalpha.com/article/4975158-nvidia-openai-and-the-anatomy-of-a-market-panic?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-06T04:57:00+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8804,6 +8806,7 @@
   "DJT": "Trump Media & Technology Group",
   "SCHD": "Schwab US Dividend Equity ETF",
   "SPYI": "NEOS S&P 500 High Income ETF",
+  "WST": "West Pharmaceutical Services",
   "CHH": "Choice Hotels International",
   "QQQ": "Invesco QQQ Trust, Series 1",
   "APD": "Air Products and Chemicals",
