@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:42:12.798603+00:00",
+ "generated": "2026-12-06T19:48:19.699920+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -242,6 +242,52 @@
    "domain": "biztoc.com",
    "published": "2026-12-06T19:37:59+00:00",
    "tickers": []
+  },
+  {
+   "id": "b76e0b9ba469",
+   "title": "ByteDance’s $40B Brazil project highlights Latin America’s data-center boom",
+   "link": "https://seekingalpha.com/news/4679797-bytedance-s-40b-brazil-project-highlights-latin-america-s-data-center-boom?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-06T19:37:29+00:00",
+   "tickers": []
+  },
+  {
+   "id": "ff51abbe1253",
+   "title": "Teradyne director Mercedes Johnson sells $40,313 in common stock",
+   "link": "https://www.investing.com/news/insider-trading-news/teradyne-director-mercedes-johnson-sells-40313-in-common-stock-93CH-5069727",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-06T19:31:04+00:00",
+   "tickers": [
+    "TER"
+   ]
+  },
+  {
+   "id": "467fe6df4b0a",
+   "title": "Citi explains what fund managers are buying into year-end 2026",
+   "link": "https://www.investing.com/news/stock-market-news/citi-explains-what-fund-managers-are-buying-into-yearend-2026-5069725",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-06T19:30:10+00:00",
+   "tickers": [
+    "C"
+   ]
   },
   {
    "id": "d22350e0e74f",
@@ -8817,50 +8863,6 @@
    "tickers": [
     "NVDA"
    ]
-  },
-  {
-   "id": "5ba309fdbc6a",
-   "title": "Nvidia’s Massive Investment Portfolio Is Really a Bet on 4 Companies",
-   "link": "https://biztoc.com/x/0c1460d291ccbb0b?ref=rss",
-   "summary": "Investors might start to look at Nvidia (NASDAQ:NVDA) as the artificial intelligence (AI) industry's central bank. Its advanced chips have become the currency nearly every AI lab and cloud provider needs. And increasingly, it has been helping supply the capital that those companies are using to…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-06T11:36:24+00:00",
-   "tickers": [
-    "NVDA"
-   ]
-  },
-  {
-   "id": "7875f2db43be",
-   "title": "Stablecoins hit $270B but are under 4% of the $7T T-bill market — analysts say crypto's selloff won't rattle Treasuries",
-   "link": "https://biztoc.com/x/133f8803849c34ee?ref=rss",
-   "summary": "A sharp selloff in cryptocurrencies has sparked debate over whether a prolonged downturn in digital assets could hit the Treasury market, by slowing the growth of stablecoins that have emerged as significant buyers of U.S. Treasury bills. Bitcoin and other cryptocurrencies tumbled as much as 14%…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-06T11:36:18+00:00",
-   "tickers": []
-  },
-  {
-   "id": "78ec8de1d79d",
-   "title": "Mortgage and refinance interest rates today, Sunday, December 6, 2026: Purchase and refinance rates up significantly from last week",
-   "link": "https://biztoc.com/x/d4b5f025440d2507?ref=rss",
-   "summary": "Mortgage and refinance interest rates today, Sunday, December 6, 2026: Purchase and refinance rates up significantly from last week Compared with last week, purchase and refinance mortgage rates are up significantly, according to Zillow rate data provided to Yahoo Finance. The average 30-year…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "macro",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-06T11:36:11+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8968,6 +8970,7 @@
   "GOOG": "Alphabet",
   "INOD": "Innodata",
   "MCK": "McKesson",
+  "TER": "Teradyne",
   "SQ": "Cash App",
   "BPOP": "Popular",
   "CMCSA": "Comcast",
