@@ -1,8 +1,52 @@
 {
- "generated": "2026-12-06T13:12:19.356757+00:00",
+ "generated": "2026-12-06T13:19:06.103936+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "3c668491a107",
+   "title": "Bitcoin rebounds after testing $40K",
+   "link": "https://seekingalpha.com/news/4679782-bitcoin-rebounds-after-testing-40k?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-06T13:15:28+00:00",
+   "tickers": []
+  },
+  {
+   "id": "fdb7d8b2c056",
+   "title": "SK hynix's Leading Position In HBM Is Not Enough",
+   "link": "https://seekingalpha.com/article/4975207-sk-hynix-leading-position-in-hbm-not-enough?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-06T13:11:46+00:00",
+   "tickers": [
+    "HBM"
+   ]
+  },
+  {
+   "id": "644e5189855f",
+   "title": "Signet Jewelers: Aggressive Buybacks And Strong Free Cash Flow Keep It Worthwhile",
+   "link": "https://seekingalpha.com/article/4975173-signet-jewelers-stock-aggressive-buybacks-and-strong-free-cash-flow-keep-it-worthwhile?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-06T13:10:15+00:00",
+   "tickers": []
+  },
   {
    "id": "d4d24d81dab0",
    "title": "Earnings Week Ahead: AVGO, COST, ADBE, LULU, and more",
@@ -4369,20 +4413,6 @@
    "sentiment": "positive",
    "domain": "investing.com",
    "published": "2026-12-06T08:12:18+00:00",
-   "tickers": []
-  },
-  {
-   "id": "644e5189855f",
-   "title": "Signet Jewelers: Aggressive Buybacks And Strong Free Cash Flow Keep It Worthwhile",
-   "link": "https://seekingalpha.com/article/4975173-signet-jewelers-stock-aggressive-buybacks-and-strong-free-cash-flow-keep-it-worthwhile?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-06T08:07:15+00:00",
    "tickers": []
   },
   {
@@ -8766,36 +8796,6 @@
    "tickers": [
     "TSLA"
    ]
-  },
-  {
-   "id": "d8691a752672",
-   "title": "Blue Owl: 3 Key Takeaways for Long-Term Investors",
-   "link": "https://www.nasdaq.com/articles/blue-owl-3-key-takeaways-long-term-investors",
-   "summary": "Key PointsBlue Owl generated adjusted net investment income of $0.33 per share.",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-06T00:05:01+00:00",
-   "tickers": [
-    "OWL"
-   ]
-  },
-  {
-   "id": "8d3e67c63400",
-   "title": "CRA International: 3 Key Takeaways for Long-Term Investors",
-   "link": "https://www.nasdaq.com/articles/cra-international-3-key-takeaways-long-term-investors",
-   "summary": "Key PointsFull-year 2026 revenue guidance increased to $830 million to $840 million.",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-06T00:04:57+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8849,10 +8849,10 @@
   "GNRC": "Generac Holdings",
   "GTLS": "Chart Industries",
   "NOC": "Northrop Grumman",
-  "OWL": "Blue Owl Capital",
   "BAC": "Bank of America",
   "CHD": "Church & Dwight",
   "DIS": "The Walt Disney",
+  "HBM": "Hudbay Minerals",
   "LMT": "Lockheed Martin",
   "B": "Barrick Mining",
   "LBRT": "Liberty Energy",
