@@ -1,8 +1,22 @@
 {
- "generated": "2026-12-06T09:21:21.910130+00:00",
+ "generated": "2026-12-06T09:27:27.619152+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "477baeec84de",
+   "title": "Brink's Company: The Re-Rating Is Half Done, Accretion Is The Longer Half (Rating Downgrade)",
+   "link": "https://seekingalpha.com/article/4975180-brinks-company-re-rating-half-done-accretion-is-longer-half-rating-downgrade?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-06T09:23:16+00:00",
+   "tickers": []
+  },
   {
    "id": "e7e106060ccc",
    "title": "SK Hynix to pause output of flagship phone chip",
@@ -169,6 +183,52 @@
    "sentiment": "neutral",
    "domain": "seekingalpha.com",
    "published": "2026-12-06T09:14:47+00:00",
+   "tickers": []
+  },
+  {
+   "id": "ebd2edcafdfb",
+   "title": "Meta says Australia social media ban hit 1.5 million teen accounts in first year",
+   "link": "https://www.investing.com/news/economy-news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-5069471",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-06T09:12:19+00:00",
+   "tickers": [
+    "META"
+   ]
+  },
+  {
+   "id": "b9b8c33693fb",
+   "title": "Prediction: This Is What Will Happen to Micron's Stock Price in 2027",
+   "link": "https://www.nasdaq.com/articles/prediction-what-will-happen-microns-stock-price-2027",
+   "summary": "Key PointsMicron has been riding surging memory prices.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-06T09:05:02+00:00",
+   "tickers": [
+    "MU"
+   ]
+  },
+  {
+   "id": "86511f1d005a",
+   "title": "Bank of Japan informs government of plans to raise rates to 1.5% - Kyodo",
+   "link": "https://www.investing.com/news/stock-market-news/bank-of-japan-informs-government-of-plans-to-raise-rates-to-15--kyodo-5069555",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2026-12-06T09:05:02+00:00",
    "tickers": []
   },
   {
@@ -1584,22 +1644,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-06T06:32:16+00:00",
    "tickers": []
-  },
-  {
-   "id": "ebd2edcafdfb",
-   "title": "Meta says Australia social media ban hit 1.5 million teen accounts in first year",
-   "link": "https://www.investing.com/news/economy-news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-5069471",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-06T06:24:15+00:00",
-   "tickers": [
-    "META"
-   ]
   },
   {
    "id": "72a5ae48886b",
@@ -8775,48 +8819,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-05T19:58:41+00:00",
    "tickers": []
-  },
-  {
-   "id": "b21745d27c41",
-   "title": "U.S.-China A.I. Race Creates a World of Nervous Spectators",
-   "link": "https://biztoc.com/x/c79b781aaec16571?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-05T19:58:14+00:00",
-   "tickers": []
-  },
-  {
-   "id": "9590e4af8b78",
-   "title": "AI notetakers are spreading at work. The legal risks are growing",
-   "link": "https://biztoc.com/x/bb32267d44e12488?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-05T19:57:57+00:00",
-   "tickers": []
-  },
-  {
-   "id": "346359f1d051",
-   "title": "US Army executes Fort Hood gunman, a first since 1961",
-   "link": "https://biztoc.com/x/8b105f7d2f0452da?ref=rss",
-   "summary": "The US Army executed Nidal Hasan by firing squad Saturday at Fort Hood, Texas, in the first US military execution since 1961. Hasan, 56, was pronounced dead at 1:17 pm CST, the Army said.Hasan, a form...",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-05T19:57:54+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8862,6 +8864,7 @@
   "NYT": "The New York Times",
   "PANW": "Palo Alto Networks",
   "TYL": "Tyler Technologies",
+  "MU": "Micron Technology",
   "QUBT": "Quantum Computing",
   "AXP": "American Express",
   "BKNG": "Booking Holdings",
