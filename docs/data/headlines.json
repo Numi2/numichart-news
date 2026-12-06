@@ -1,8 +1,22 @@
 {
- "generated": "2026-12-06T14:53:26.344869+00:00",
+ "generated": "2026-12-06T14:59:47.158053+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "9557be1816b9",
+   "title": "How much data is too much? Inside Max Verstappen's data-driven approach to Formula 1",
+   "link": "https://www.cnbc.com/2026/12/04/max-verstappen-f1-data-driven-ai.html",
+   "summary": "Max Verstappen told CNBC how he balances data, experience and instinct as Formula 1 teams process ever growing amounts of information.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "cnbc.com",
+   "published": "2026-12-06T14:55:04+00:00",
+   "tickers": []
+  },
   {
    "id": "3586a43bb5fb",
    "title": "Scoop: White House warns Venezuela's Machado not to interfere with oil deals",
@@ -391,6 +405,20 @@
    "sentiment": "neutral",
    "domain": "prnewswire.com",
    "published": "2026-12-06T14:35:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "7949cf671504",
+   "title": "First student loan bills are coming due for recent college grads. Here are 5 steps to prepare",
+   "link": "https://www.cnbc.com/2026/12/06/student-loan-repayment-new-graduates.html",
+   "summary": "Spring 2026 graduates will face their first student loan bills as repayment plans have changed and many struggle to find full-time work.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "cnbc.com",
+   "published": "2026-12-06T14:30:02+00:00",
    "tickers": []
   },
   {
@@ -8737,36 +8765,6 @@
    "domain": "investing.com",
    "published": "2026-12-06T03:41:20+00:00",
    "tickers": []
-  },
-  {
-   "id": "541b019bd8df",
-   "title": "HQH: Dipping Into The VC Pool As Biotech And Pharma M&A Heats Up",
-   "link": "https://seekingalpha.com/article/4975152-hqh-dipping-into-the-vc-pool-as-biotech-and-pharma-m-and-a-heats-up?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-06T03:37:17+00:00",
-   "tickers": [
-    "POOL"
-   ]
-  },
-  {
-   "id": "67e7e87b4cdc",
-   "title": "$HAREHOLDER ALERT: The M&A Class Action Firm Announces An Investigation of EagleRock Land, LLC (NYSE: EROK)",
-   "link": "https://www.prnewswire.com/news-releases/hareholder-alert-the-ma-class-action-firm-announces-an-investigation-of-eaglerock-land-llc-nyse-erok-302958562.html",
-   "summary": "NEW YORK, Dec. 5, 2026 /PRNewswire/ -- Class Action Attorney Juan Monteverde with Monteverde & Associates PC (the \"M&A Class Action Firm\"), has recovered millions of dollars for shareholders and is recognized as a Top 50 Firm in the 2025 ISS Securities Class Action Services Report. The...",
-   "article_text": "",
-   "source": "PR Newswire Fin",
-   "category": "press",
-   "type": "legal",
-   "sentiment": "negative",
-   "domain": "prnewswire.com",
-   "published": "2026-12-06T03:37:00+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8888,7 +8886,6 @@
   "KEX": "Kirby",
   "DAVE": "Dave",
   "ETSY": "Etsy",
-  "POOL": "Pool",
   "V": "Visa"
  }
 }
