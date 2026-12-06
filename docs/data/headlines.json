@@ -1,8 +1,50 @@
 {
- "generated": "2026-12-06T03:52:01.774417+00:00",
+ "generated": "2026-12-06T03:58:11.284336+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "52163f8c68ad",
+   "title": "Wheat Falls on Friday",
+   "link": "https://www.nasdaq.com/articles/wheat-falls-friday",
+   "summary": "The wheat complex failed to see buying into the weekend, with Friday losses across the board. Chicago SRW futures were down 4 to 6 cents on the session, with March down 6 ½ cents this week. KC wheat futures fell 4 ½ to 7 cents on the day, with a...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-06T03:56:09+00:00",
+   "tickers": []
+  },
+  {
+   "id": "911eeae7a321",
+   "title": "Corn Feeling Midday Pressure on Friday",
+   "link": "https://www.nasdaq.com/articles/corn-feeling-midday-pressure-friday",
+   "summary": "Corn futures are trading with midday weakness on Friday, down 3 to 5 cents so far on the session. There were 110 delivery notices against December overnight. The CmdtyView national average Cash Corn price is down 6 cents at $4.20 1/2. Export Sales data now shows the total corn export...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-06T03:49:46+00:00",
+   "tickers": []
+  },
+  {
+   "id": "1f28461d87ad",
+   "title": "Cotton Pushes Higher into the Weekend",
+   "link": "https://www.nasdaq.com/articles/cotton-pushes-higher-weekend",
+   "summary": "Cotton futures saw strength to round out the week of trade, as contracts were up 28 to 59 points in the front months and down in the deferreds. March was up 503 points for the week. Crude oil was down $1.29 per barrel on the session to $83.07, with the...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-06T03:49:46+00:00",
+   "tickers": []
+  },
   {
    "id": "c9ff2e6af390",
    "title": "VIXY: Market-Based Indicators Say Sell Volatility Into Year-End",
@@ -66,31 +108,17 @@
    ]
   },
   {
-   "id": "52163f8c68ad",
-   "title": "Wheat Falls on Friday",
-   "link": "https://www.nasdaq.com/articles/wheat-falls-friday",
-   "summary": "The wheat complex failed to see buying into the weekend, with Friday losses across the board. Chicago SRW futures were down 4 to 6 cents on the session, with March down 6 ½ cents this week. KC wheat futures fell 4 ½ to 7 cents on the day, with a...",
+   "id": "b2ff9b00e27b",
+   "title": "U.S. blockade could wipe out Iran’s oil revenue by year-end, CIA chief says",
+   "link": "https://www.investing.com/news/economy-news/us-blockade-could-wipe-out-irans-oil-revenue-by-yearend-cia-chief-says-5069409",
+   "summary": "",
    "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-06T03:38:39+00:00",
-   "tickers": []
-  },
-  {
-   "id": "911eeae7a321",
-   "title": "Corn Feeling Midday Pressure on Friday",
-   "link": "https://www.nasdaq.com/articles/corn-feeling-midday-pressure-friday",
-   "summary": "Corn futures are trading with midday weakness on Friday, down 3 to 5 cents so far on the session. There were 110 delivery notices against December overnight. The CmdtyView national average Cash Corn price is down 6 cents at $4.20 1/2. Export Sales data now shows the total corn export...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
    "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-06T03:38:39+00:00",
+   "domain": "investing.com",
+   "published": "2026-12-06T03:41:20+00:00",
    "tickers": []
   },
   {
@@ -256,18 +284,20 @@
    "tickers": []
   },
   {
-   "id": "1f28461d87ad",
-   "title": "Cotton Pushes Higher into the Weekend",
-   "link": "https://www.nasdaq.com/articles/cotton-pushes-higher-weekend",
-   "summary": "Cotton futures saw strength to round out the week of trade, as contracts were up 28 to 59 points in the front months and down in the deferreds. March was up 503 points for the week. Crude oil was down $1.29 per barrel on the session to $83.07, with the...",
+   "id": "41ff09ed2fef",
+   "title": "I Wouldn't Sell Vanguard's Tech ETF Now. Here's What Would Change My Mind.",
+   "link": "https://www.nasdaq.com/articles/i-wouldnt-sell-vanguards-tech-etf-now-heres-what-would-change-my-mind",
+   "summary": "Key PointsNvidia raised its outlook for fiscal 2028 revenue growth to around 75%.",
    "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
    "sentiment": "neutral",
    "domain": "nasdaq.com",
-   "published": "2026-12-06T03:27:29+00:00",
-   "tickers": []
+   "published": "2026-12-06T03:27:02+00:00",
+   "tickers": [
+    "VYMI"
+   ]
   },
   {
    "id": "7bc138d6aab2",
@@ -3341,7 +3371,7 @@
    "type": "macro",
    "sentiment": "neutral",
    "domain": "nytimes.com",
-   "published": "2026-12-05T22:08:10+00:00",
+   "published": "2026-12-05T22:08:11+00:00",
    "tickers": []
   },
   {
@@ -8819,34 +8849,6 @@
    "tickers": [
     "DOCS"
    ]
-  },
-  {
-   "id": "1ad5da77438c",
-   "title": "Real estate stocks gain in November despite sharp selloff in broader markets",
-   "link": "https://seekingalpha.com/news/4679700-real-estate-stocks-gain-in-november-despite-sharp-selloff-in-broader-markets?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha M&A",
-   "category": "ma",
-   "type": "ma",
-   "sentiment": "positive",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-05T17:00:08+00:00",
-   "tickers": []
-  },
-  {
-   "id": "ad613227822c",
-   "title": "S&P 500 Snapshot: Early Week Gains Erased",
-   "link": "https://seekingalpha.com/article/4975127-sp-500-snapshot-early-week-gains-erased?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-05T17:00:00+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
