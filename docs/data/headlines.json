@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T09:45:43.644857+00:00",
+ "generated": "2026-12-07T09:52:01.592038+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -12,6 +12,20 @@
    "source": "PR Newswire All",
    "category": "press",
    "type": "press",
+   "sentiment": "neutral",
+   "domain": "prnewswire.com",
+   "published": "2026-12-07T09:45:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "993fa5dbf338",
+   "title": "KOÇ HOLDING SIGNS AGREEMENT TO ACQUIRE A MAJORITY STAKE IN GÜNTNER GROUP",
+   "link": "https://www.prnewswire.com/news-releases/koc-holding-signs-agreement-to-acquire-a-majority-stake-in-guntner-group-302959015.html",
+   "summary": "A STRATEGIC INVESTMENT IN THE FUTURE OF GLOBAL INDUSTRIAL AND DIGITAL INFRASTRUCTURE Continuing its global growth journey, Koç Holding is taking a strategic step to address the growing demand for advanced cooling and heat exchange technologies across global industrial and digital...",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "ma",
    "sentiment": "neutral",
    "domain": "prnewswire.com",
    "published": "2026-12-07T09:45:00+00:00",
@@ -310,6 +324,20 @@
    "tickers": []
   },
   {
+   "id": "1d743ade1310",
+   "title": "Prediction: Dec. 17 Will Be a Crucial Moment for Nvidia Stock",
+   "link": "https://www.nasdaq.com/articles/prediction-dec-17-will-be-crucial-moment-nvidia-stock",
+   "summary": "Key PointsInvestors listened carefully to Nvidia chief Jensen Huang’s testimony before Congress last week.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-07T09:30:02+00:00",
+   "tickers": []
+  },
+  {
    "id": "fe872e2ef2b5",
    "title": "FOMC Meeting Wednesday, November CPI Release Thursday, Corporate Earnings For This Week, And Nvidia",
    "link": "https://seekingalpha.com/article/4975272-fomc-meeting-wednesday-november-cpi-release-thursday-corporate-earnings-this-week-nvidia?source=feed_all_articles",
@@ -537,6 +565,20 @@
    "sentiment": "neutral",
    "domain": "investing.com",
    "published": "2026-12-07T09:27:29+00:00",
+   "tickers": []
+  },
+  {
+   "id": "9da46b1d4aff",
+   "title": "Buckle Up! Here's How Many Federal Reserve Rate Hikes Are Forecast for 2027.",
+   "link": "https://www.nasdaq.com/articles/buckle-heres-how-many-federal-reserve-rate-hikes-are-forecast-2027",
+   "summary": "Key PointsFed Chair Kevin Warsh has overseen a reform-oriented central bank since being sworn in on May 22.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-07T09:26:02+00:00",
    "tickers": []
   },
   {
@@ -8719,50 +8761,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-07T04:12:22+00:00",
    "tickers": []
-  },
-  {
-   "id": "969614689162",
-   "title": "One Causeway Bay brings offices, dining and lifestyle together on the harbourfront",
-   "link": "https://biztoc.com/x/1272d9e1b47072d6?ref=rss",
-   "summary": "Getting employees into the office and making them glad they came require different approaches to management. In a 2025 report by Crown Workspace on working arrangements, 75 per cent of Hong Kong office workers surveyed said they commuted to an office every day – the highest proportion among the…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-07T04:12:21+00:00",
-   "tickers": [
-    "CCK"
-   ]
-  },
-  {
-   "id": "140438212738",
-   "title": "Musk dismisses Bitcoin encryption fears",
-   "link": "https://biztoc.com/x/52709f1b10ea48ec?ref=rss",
-   "summary": "Tech mogul and world's richest man, Elon Musk, said investors do not need to panic over recent fears that Bitcoin's security is broken, stating that Bitcoin \"will be fine.\"\"I think we've got plenty of...",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-07T04:12:16+00:00",
-   "tickers": []
-  },
-  {
-   "id": "843f24c8d0ff",
-   "title": "Wheat Slumps to Near Two-Week Low on Stronger Supply Outlook",
-   "link": "https://biztoc.com/x/6effdb61e3c85ca6?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "guidance",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-12-07T04:12:09+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8815,7 +8813,6 @@
   "BAC": "Bank of America",
   "LMT": "Lockheed Martin",
   "LNG": "Cheniere Energy",
-  "CCK": "Crown Holdings",
   "CSIQ": "Canadian Solar",
   "GLXY": "Galaxy Digital",
   "GM": "General Motors",
