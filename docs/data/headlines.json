@@ -1,8 +1,36 @@
 {
- "generated": "2026-12-07T08:53:46.980030+00:00",
+ "generated": "2026-12-07T08:59:43.486641+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "fdb59963ab1e",
+   "title": "European stocks slip as Nvidia disclosure raises investor concerns",
+   "link": "https://seekingalpha.com/news/4679834-european-stocks-slip-as-nvidia-disclosure-raises-investor-concerns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-07T08:54:30+00:00",
+   "tickers": []
+  },
+  {
+   "id": "3763814afaf1",
+   "title": "TCW Strategic Income Fund declares $0.0283 monthly dividend plus $0.0231 special payout",
+   "link": "https://seekingalpha.com/news/4679871-tcw-strategic-income-fund-declares-00283-monthly-dividend-plus-00231-special-payout?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "dividend",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-07T08:52:36+00:00",
+   "tickers": []
+  },
   {
    "id": "6c3c1e440d2a",
    "title": "Why Income Is Becoming A More Important Driver Of Bond Returns",
@@ -756,6 +784,22 @@
    "tickers": [
     "HOOD",
     "BPOP"
+   ]
+  },
+  {
+   "id": "8a5009bba8c9",
+   "title": "Aumovio To Invest €180 Mln In New Automotive Plant Near Gurgaon, India",
+   "link": "https://www.nasdaq.com/articles/aumovio-invest-eu180-mln-new-automotive-plant-near-gurgaon-india",
+   "summary": "(RTTNews) - Aumovio SE (AMV0.DE, AMVOY), an automotive technology company, on Monday announced that it plans to build a new manufacturing plant near Gurgaon, India, to expand its production capacity and strengthen its local presence.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-07T08:19:36+00:00",
+   "tickers": [
+    "DE"
    ]
   },
   {
@@ -8702,48 +8746,6 @@
    "domain": "investing.com",
    "published": "2026-12-07T01:43:13+00:00",
    "tickers": []
-  },
-  {
-   "id": "9cb0049827e9",
-   "title": "Honda shares rise 2.9% after report Shikama to become president",
-   "link": "https://www.investing.com/news/stock-market-news/honda-shares-rise-29-after-report-shikama-to-become-president-5069836",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "investing.com",
-   "published": "2026-12-07T01:42:24+00:00",
-   "tickers": []
-  },
-  {
-   "id": "2cc4177f0ab4",
-   "title": "and Quantinuum (QNT) Win UK Contracts as Britain Unveils £140 Million Quantum Push",
-   "link": "https://biztoc.com/x/ee697a4fd0260db7?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-07T01:40:49+00:00",
-   "tickers": []
-  },
-  {
-   "id": "712d47eb40fc",
-   "title": "‘He Was Like a Prophet’: Jensen Huang’s Biographer Says Disagreeing With Nvidia CEO Was Like ‘Lighting a Fuse…",
-   "link": "https://biztoc.com/x/de1ce0079a89a061?ref=rss",
-   "summary": "Huang's biographer says Nvidia employees feared challenging the CEO because of his explosive temper and demanding leadership style.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-07T01:40:48+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8825,6 +8827,7 @@
   "SPGI": "S&P Global",
   "TTEK": "Tetra Tech",
   "MSFT": "Office 365",
+  "DE": "John Deere",
   "PARA": "Paramount+",
   "BC": "Brunswick",
   "BLK": "BlackRock",
