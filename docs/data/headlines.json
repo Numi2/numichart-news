@@ -1,8 +1,36 @@
 {
- "generated": "2026-12-08T01:49:07.517907+00:00",
+ "generated": "2026-12-08T01:54:31.225322+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "30753f615ad3",
+   "title": "CNBC's The China Connection newsletter: The rising dilemma for global companies",
+   "link": "https://www.cnbc.com/2026/12/07/china-business-dilemma-global-companies.html",
+   "summary": "For some foreign businesses, navigating geopolitical and economic uncertainty means using lessons from China to shape their global strategy.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "cnbc.com",
+   "published": "2026-12-08T01:46:07+00:00",
+   "tickers": []
+  },
+  {
+   "id": "334b4390311d",
+   "title": "The Church of Jesus Christ of Latter-day Saints Marks America250 Milestone With 250th Food Donation in New York",
+   "link": "https://www.prnewswire.com/news-releases/the-church-of-jesus-christ-of-latter-day-saints-marks-america250-milestone-with-250th-food-donation-in-new-york-302959763.html",
+   "summary": "Delivery highlights nationwide effort that provided more than 9 million pounds of food in all 50 states this year HARLEM, N.Y., Dec. 7, 2026 /PRNewswire/ -- The Church of Jesus Christ of Latter-day Saints marked a major milestone in its nationwide America250 food-donation initiative today...",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "press",
+   "sentiment": "neutral",
+   "domain": "prnewswire.com",
+   "published": "2026-12-08T01:46:00+00:00",
+   "tickers": []
+  },
   {
    "id": "1412a96a8f19",
    "title": "Albemarle says will not restart Kemerton lithium processing operations",
@@ -20,28 +48,14 @@
    ]
   },
   {
-   "id": "38362015aca5",
-   "title": "Cotton Closes Monday on a Mixed Note",
-   "link": "https://www.nasdaq.com/articles/cotton-closes-monday-mixed-note",
-   "summary": "Cotton futures closed the Monday session with contracts mixed, as front months were steady to 63 points higher and other contracts down 7 to 53 points. Crude oil was down $1.92 per barrel on the session to $81.23, with the US dollar index $0.266 lower on the day. The Seam...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-08T01:42:07+00:00",
-   "tickers": []
-  },
-  {
    "id": "612fd1d53e1f",
    "title": "Citi favours China machine vision, robotics stocks as physical AI gains traction",
    "link": "https://www.investing.com/news/stock-market-news/citi-favours-china-machine-vision-robotics-stocks-as-physical-ai-gains-traction-5072292",
    "summary": "",
    "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
    "sentiment": "positive",
    "domain": "investing.com",
    "published": "2026-12-08T01:41:19+00:00",
@@ -273,32 +287,13 @@
    "tickers": []
   },
   {
-   "id": "866bfbd5a824",
-   "title": "Stocks Settle Sharply Lower as Tech Weakness Weighs",
-   "link": "https://www.nasdaq.com/articles/stocks-settle-sharply-lower-tech-weakness-weighs",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed down -1.02% on Monday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.67%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -1.64%. December E-mini S&P futures (ESZ26 ) fell -1.04%, and December E-mini Nasdaq futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-08T01:36:03+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
-   ]
-  },
-  {
    "id": "b566d90877b6",
    "title": "Northern Star rejects Gold Fields’ sweetened $25.9 bln takeover bid",
    "link": "https://www.investing.com/news/stock-market-news/northern-star-rejects-gold-fields-sweetened-259-bln-takeover-bid-5072291",
    "summary": "",
    "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
+   "source": "Investing Stock",
+   "category": "stocks",
    "type": "ma",
    "sentiment": "neutral",
    "domain": "investing.com",
@@ -696,6 +691,39 @@
    "domain": "seekingalpha.com",
    "published": "2026-12-08T01:24:45+00:00",
    "tickers": []
+  },
+  {
+   "id": "38362015aca5",
+   "title": "Cotton Closes Monday on a Mixed Note",
+   "link": "https://www.nasdaq.com/articles/cotton-closes-monday-mixed-note",
+   "summary": "Cotton futures closed the Monday session with contracts mixed, as front months were steady to 63 points higher and other contracts down 7 to 53 points. Crude oil was down $1.92 per barrel on the session to $81.23, with the US dollar index $0.266 lower on the day. The Seam...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-08T01:24:10+00:00",
+   "tickers": []
+  },
+  {
+   "id": "866bfbd5a824",
+   "title": "Stocks Settle Sharply Lower as Tech Weakness Weighs",
+   "link": "https://www.nasdaq.com/articles/stocks-settle-sharply-lower-tech-weakness-weighs",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed down -1.02% on Monday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.67%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -1.64%. December E-mini S&P futures (ESZ26 ) fell -1.04%, and December E-mini Nasdaq futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-08T01:24:10+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
   },
   {
    "id": "c7aeb118ab11",
@@ -1496,6 +1524,20 @@
    "sentiment": "neutral",
    "domain": "biztoc.com",
    "published": "2026-12-08T00:56:05+00:00",
+   "tickers": []
+  },
+  {
+   "id": "05a810ffba61",
+   "title": "China expands space diplomacy with first foreign astronaut mission into orbit. The Moon could be next",
+   "link": "https://www.cnbc.com/2026/12/08/china-us-space-diplomacy-moon.html",
+   "summary": "China's first foreign astronaut mission underscores Beijing's growing space diplomacy as ISS retirement plans reshape access to orbit.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "positive",
+   "domain": "cnbc.com",
+   "published": "2026-12-08T00:55:47+00:00",
    "tickers": []
   },
   {
@@ -8879,50 +8921,6 @@
    "sentiment": "negative",
    "domain": "investing.com",
    "published": "2026-12-07T22:04:21+00:00",
-   "tickers": []
-  },
-  {
-   "id": "ee9f39e394ba",
-   "title": "Eli Lilly authorizes $30B stock buyback program; boosts dividend",
-   "link": "https://seekingalpha.com/news/4680157-eli-lilly-authorizes-30b-stock-buyback-program-boosts-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha M&A",
-   "category": "ma",
-   "type": "upgrade",
-   "sentiment": "positive",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-07T22:03:05+00:00",
-   "tickers": [
-    "LLY"
-   ]
-  },
-  {
-   "id": "6f63f74aaa27",
-   "title": "Bitcoin jumps above $47k as encryption fears cools",
-   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rises-to-465k-after-encryption-fears-spark-crypto-crash-5069812",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "positive",
-   "domain": "investing.com",
-   "published": "2026-12-07T22:03:01+00:00",
-   "tickers": []
-  },
-  {
-   "id": "f737ed3e20eb",
-   "title": "Congressman Ro Khanna in Conversation with Robert Costa at the National Press Club on Dec. 9",
-   "link": "https://www.prnewswire.com/news-releases/congressman-ro-khanna-in-conversation-with-robert-costa-at-the-national-press-club-on-dec-9-302959646.html",
-   "summary": "WASHINGTON, Dec. 7, 2026 /PRNewswire/ -- Join Congressman Ro Khanna for a Headliners coffee and conversation on Wednesday, December 9, from 10:30 a.m. to 11:30 a.m. at the National Press Club. Representative Khanna (CA-17) will outline his economic vision for the next New Deal. Purchase a...",
-   "article_text": "",
-   "source": "PR Newswire All",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "prnewswire.com",
-   "published": "2026-12-07T22:03:00+00:00",
    "tickers": []
   }
  ],
