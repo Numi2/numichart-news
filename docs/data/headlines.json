@@ -1,20 +1,65 @@
 {
- "generated": "2026-12-09T22:51:32.715487+00:00",
+ "generated": "2026-12-09T22:58:49.423120+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
   {
+   "id": "69fd5d127bf5",
+   "title": "AMD And AMDL: Helios Tests Nvidia's Moat",
+   "link": "https://seekingalpha.com/article/4976476-amd-and-amdl-helios-tests-nvidia-moat?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-09T22:55:26+00:00",
+   "tickers": [
+    "AMD",
+    "AMDL"
+   ]
+  },
+  {
    "id": "d00b9a43cb42",
-   "title": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
+   "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
    "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
    "summary": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
    "article_text": "",
    "source": "CNBC Top",
    "category": "markets",
-   "type": "markets",
+   "type": "8k",
    "sentiment": "neutral",
    "domain": "cnbc.com",
-   "published": "2026-12-09T22:47:47+00:00",
+   "published": "2026-12-09T22:54:22+00:00",
+   "tickers": []
+  },
+  {
+   "id": "5e70ae4881c1",
+   "title": "COMUNICADO:Menarini Group presenta datos en el Simposio sobre Cáncer de Mama de San Antonio de 2026",
+   "link": "https://www.prnewswire.com/news-releases/comunicadomenarini-group-presenta-datos-en-el-simposio-sobre-cancer-de-mama-de-san-antonio-de-2026-302962576.html",
+   "summary": "-Menarini Group presenta datos de su creciente cartera de productos para el cáncer de mama en el Simposio sobre Cáncer de Mama de San Antonio de 2026, incluyendo elacestrant (ORSERDU®) y el inhibidor de KAT6A/B en investigación MEN2312 En el estudio de fase 1b/2 ELEVATE, la combinación de...",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "press",
+   "sentiment": "neutral",
+   "domain": "prnewswire.com",
+   "published": "2026-12-09T22:54:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "2cd3fac4f22b",
+   "title": "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests",
+   "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+   "summary": "Inside the Federal Reserve's December interest rate decision, economic projections and impact on markets and consumers as the central bank faces presidential pressure.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "cnbc.com",
+   "published": "2026-12-09T22:53:22+00:00",
    "tickers": []
   },
   {
@@ -28,7 +73,67 @@
    "type": "markets",
    "sentiment": "neutral",
    "domain": "marketwatch.com",
-   "published": "2026-12-09T22:47:00+00:00",
+   "published": "2026-12-09T22:52:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "6535baf0970e",
+   "title": "Chinese brands take aim at Australia’s beloved ’ute’ trucks",
+   "link": "https://www.investing.com/news/stock-market-news/chinese-brands-take-aim-at-australias-beloved-ute-trucks-5077660",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-09T22:48:44+00:00",
+   "tickers": []
+  },
+  {
+   "id": "c4e47c626c1e",
+   "title": "Global-e at Nasdaq London conference: growth stays strong, risks remain",
+   "link": "https://www.investing.com/news/transcripts/globale-at-nasdaq-london-conference-growth-stays-strong-risks-remain-93CH-5077759",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2026-12-09T22:48:42+00:00",
+   "tickers": [
+    "NDAQ"
+   ]
+  },
+  {
+   "id": "f5bcb26102b8",
+   "title": "WISeQey surges after subsidiary SEALSQ inks long-term agreements with Texas Instruments",
+   "link": "https://seekingalpha.com/news/4681029-wiseqey-surges-after-subsidiary-sealsq-inks-long-term-agreements-with-texas-instruments?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "ma",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-09T22:48:17+00:00",
+   "tickers": [
+    "TXN"
+   ]
+  },
+  {
+   "id": "12492a7cec6a",
+   "title": "authID updates executive bonus structure following recent financing",
+   "link": "https://www.investing.com/news/sec-filings/authid-updates-executive-bonus-structure-following-recent-financing-93CH-5077758",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-09T22:47:30+00:00",
    "tickers": []
   },
   {
@@ -61,6 +166,34 @@
     "DE",
     "TU"
    ]
+  },
+  {
+   "id": "386681101a00",
+   "title": "Star Equity Holdings CEO sells $30,000 of preferred stock",
+   "link": "https://www.investing.com/news/insider-trading-news/star-equity-holdings-ceo-sells-30000-of-preferred-stock-93CH-5077757",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-09T22:46:01+00:00",
+   "tickers": []
+  },
+  {
+   "id": "58a3f39f4dbf",
+   "title": "Verisign CEO James Bidzos sells $1.09 million in common stock",
+   "link": "https://www.investing.com/news/insider-trading-news/verisign-ceo-james-bidzos-sells-109-million-in-common-stock-93CH-5077756",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-09T22:45:57+00:00",
+   "tickers": []
   },
   {
    "id": "455831dfb2bf",
@@ -107,6 +240,20 @@
    "sentiment": "neutral",
    "domain": "seekingalpha.com",
    "published": "2026-12-09T22:45:10+00:00",
+   "tickers": []
+  },
+  {
+   "id": "3c4d540767e3",
+   "title": "Piermont Valley Acquisition shareholders approve merger with Tigerless Health",
+   "link": "https://www.investing.com/news/sec-filings/piermont-valley-acquisition-shareholders-approve-merger-with-tigerless-health-93CH-5077749",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "ma",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2026-12-09T22:44:04+00:00",
    "tickers": []
   },
   {
@@ -196,6 +343,67 @@
    "tickers": []
   },
   {
+   "id": "f069d9c6b47e",
+   "title": "Nth Cycle Holdings completes business combination and NYSE debut",
+   "link": "https://www.investing.com/news/sec-filings/nth-cycle-holdings-completes-business-combination-and-nyse-debut-93CH-5077748",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-09T22:40:38+00:00",
+   "tickers": []
+  },
+  {
+   "id": "79ae3dfd438d",
+   "title": "Mag Mile Capital posts 137.5% revenue growth, swings to profit",
+   "link": "https://www.investing.com/news/company-news/mag-mile-capital-posts-1375-revenue-growth-swings-to-profit-93CH-5077747",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2026-12-09T22:40:32+00:00",
+   "tickers": []
+  },
+  {
+   "id": "1c999ead9bf2",
+   "title": "Astera Labs at Barclays conference: AI demand stays strong",
+   "link": "https://www.investing.com/news/transcripts/astera-labs-at-barclays-conference-ai-demand-stays-strong-93CH-5077746",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2026-12-09T22:39:25+00:00",
+   "tickers": [
+    "ALAB",
+    "BCS"
+   ]
+  },
+  {
+   "id": "52d07932c7a5",
+   "title": "Jack Henry at Barclays tech conference: cyber spend, growth intact",
+   "link": "https://www.investing.com/news/transcripts/jack-henry-at-barclays-tech-conference-cyber-spend-growth-intact-93CH-5077744",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-09T22:38:46+00:00",
+   "tickers": [
+    "BCS"
+   ]
+  },
+  {
    "id": "febb4a3528e4",
    "title": "Microsoft’s stock just had its worst day since June. Here’s why.",
    "link": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories",
@@ -259,6 +467,20 @@
    ]
   },
   {
+   "id": "84a61527a1c3",
+   "title": "Nvidia shares rise after it files its delayed quarterly report, slashes CEO Huang’s pay",
+   "link": "https://www.investing.com/news/stock-market-news/nvidia-shares-rise-after-it-files-its-delayed-quarterly-report-slashes-ceo-huangs-pay-5077739",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "investing.com",
+   "published": "2026-12-09T22:36:57+00:00",
+   "tickers": []
+  },
+  {
    "id": "9d1f5ed32bc8",
    "title": "Cyber auditor sues Pentagon over pause on CMMC audit requirements",
    "link": "https://biztoc.com/x/37edf8a5ea295965?ref=rss",
@@ -284,6 +506,34 @@
    "sentiment": "positive",
    "domain": "biztoc.com",
    "published": "2026-12-09T22:36:47+00:00",
+   "tickers": []
+  },
+  {
+   "id": "15ecf11ebe7a",
+   "title": "Trump meets with AI advisers, corporate executives about AI-powered hacks",
+   "link": "https://www.investing.com/news/stock-market-news/trump-meets-with-ai-advisers-corporate-executives-about-aipowered-hacks-5077737",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-09T22:36:40+00:00",
+   "tickers": []
+  },
+  {
+   "id": "e9cf90693f38",
+   "title": "Samsung makes a $14.5 billion bet that the AI bottleneck is no longer just chips",
+   "link": "https://www.investing.com/news/stock-market-news/samsung-makes-a-145-billion-bet-that-the-ai-bottleneck-is-no-longer-just-chips-5077736",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-09T22:36:39+00:00",
    "tickers": []
   },
   {
@@ -326,6 +576,20 @@
    "sentiment": "neutral",
    "domain": "biztoc.com",
    "published": "2026-12-09T22:36:28+00:00",
+   "tickers": []
+  },
+  {
+   "id": "7aa2df7883de",
+   "title": "US House approves Chinese car ban bill but fate is uncertain in Senate",
+   "link": "https://www.investing.com/news/stock-market-news/us-house-approves-chinese-car-ban-bill-but-fate-is-uncertain-in-senate-5077557",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2026-12-09T22:36:24+00:00",
    "tickers": []
   },
   {
@@ -2045,20 +2309,6 @@
    "tickers": []
   },
   {
-   "id": "6535baf0970e",
-   "title": "Chinese brands take aim at Australia’s beloved ’ute’ trucks",
-   "link": "https://www.investing.com/news/stock-market-news/chinese-brands-take-aim-at-australias-beloved-ute-trucks-5077660",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-09T22:12:42+00:00",
-   "tickers": []
-  },
-  {
    "id": "39fc2648766c",
    "title": "Customers Bancorp launches $50M share buyback, boosting capacity to $52.7M",
    "link": "https://seekingalpha.com/news/4681016-customers-bancorp-launches-50m-share-buyback-boosting-capacity-to-527m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
@@ -3625,20 +3875,6 @@
    "tickers": []
   },
   {
-   "id": "2cd3fac4f22b",
-   "title": "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests",
-   "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
-   "summary": "Inside the Federal Reserve's December interest rate decision, economic projections and impact on markets and consumers as the central bank faces presidential pressure.",
-   "article_text": "",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "upgrade",
-   "sentiment": "positive",
-   "domain": "cnbc.com",
-   "published": "2026-12-09T21:51:13+00:00",
-   "tickers": []
-  },
-  {
    "id": "7a8970cc3f8e",
    "title": "Giants’ John Harbaugh Weighs in on Eli Manning’s Hall of Fame Chances",
    "link": "https://biztoc.com/x/1eca709e0804d4c6?ref=rss",
@@ -4121,7 +4357,7 @@
    "title": "Stocks making the biggest moves Wednesday: Micron surges on buyback hopes",
    "link": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html",
    "summary": "Follow along as CNBC covers the biggest stock market moves of the day.",
-   "article_text": "Stocks moving the most today: Live updates Skip Navigation Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu The Micron Technology Inc. booth at the Semicon India expo in New Delhi, India, on Thursday, Sept. 17, 2026. Prakash Singh | Bloomberg | Getty Images Shares of Micron Technology soared as a key buyback restriction window related to the CHIPS Act is set to expire on Wednesday, setting off speculation that the memory maker could be poised for hefty share repurchases. Follow along as CNBC covers the biggest stock market moves of the day. 1 Hour Ago Adobe falls as fiscal year revenue projections disappoint The software giant lost 4% in extended trading after disappointing revenue projections for the fiscal year overshadowed beats in the latest quarter. Adobe sees revenue in a range of $27.90 billion to $28.10 billion for the fiscal year ending November 2027, falling short of the LSEG consensus estimate of $29.02 billion. Adobe on Wednesday In the fourth quarter, adjusted earnings of $6.38 per share on revenue of $6.87 billion came in ahead of the LSEG consensus estimate of $6.33 per share and $6.83 billion. -- Darla Mercado 1 Hour Ago Broadcom shares tick higher as chipmaker beats on earnings Shares of Broadcom advanced about 1% in extended trading after results for the fiscal fourth quarter topped Wall Street's estimates. The chipmaker earned $3.91 per share on an adjusted basis on revenue of $35.44 billion. Analysts surveyed by LSEG were looking for $3.81 per share and $34.88 billion. — Darla Mercado 6 Hours Ago Micron shares surge as buyback restriction tied to federal funding is lifted Micron shares surged on speculation the memory chipmaker would embark on massive buybacks as a restriction on repurchases tied to federal funding it received is lifted. The company received $6.1 billion in funding from the CHIPS and Science Act in 2024. A condition of that funding was a restriction on stock repurchases that expires on December 9th, according to Melius Research. \"The CHIPS handcuffs come off December 9th for MU,\" wrote analyst Ben Reitzes. The analyst estimates Micron has the cash to \"buy back 15% of itself.\" Micron, 1 day Micron shares surged more than 10% on Wednesday. —John Melloy 6 Hours Ago Software stocks take a breather following solid gains Traders sold software stocks on Wednesday after the sector saw sizable gains in the prior session. The iShares Expanded Tech-Software Sector ETF (IGV) was last down almost 1%, taking back some of the 3.9% advance it saw on Tuesday. iShares Expanded Tech-Software Sector ETF (IGV) on Wednesday Microsoft and Adobe were both down more than 4%, while S alesforce lost 3%. Okta declined 5%. -- Darla Mercado 6 Hours Ago Modexus Solutions climbs more than 20% after Samsung says it will acquire the company Data center cooling systems company Modexus Solutions popped 23% in midday trading after Samsung Electronics said it would acquire the company. Modexus Solutions on Wednesday Samsung will buy the company for $14.5 billion. The deal is expected to close in mid 2027. -- Darla Mercado, Nick Wells 6 Hours Ago Traders snap up chip stocks, memory plays rise Semiconductors rose in midday trading, with the VanEck Semiconductor ETF (SMH ) up more than 2% on the day. Advanced Micro Devices added more than 4% and Qualcomm gained 1%. Broadcom was marginally higher ahead of its quarterly report due Wednesday afternoon. AMD on Wednesday Memory stocks also saw a lift, with Sandisk was last up 3% and so was Seagate Technology . — Darla Mercado 6 Hours Ago AeroVironment surges on higher guidance Shares of defense technology company AeroVironment were higher by more than 31% on Wednesday after the company raised its guidance in its fiscal second-quarter earnings report. AeroVironment is now estimating adjusted earnings of between $3.50 to $3.82 per share for the fiscal year ending April 2027, higher than the mid-point expectation of analysts polled by FactSet at $3.26 per share. The company also beat on earnings and revenue in the second quarter. AeroVironment 1-day. — Davis Giangiulio 6 Hours Ago Crypto stocks rise as bitcoin reclaims $50,000 level Crypto-linked names rose alongside bitcoin after a Google research published tempered worries about the digital currency's vulnerability to quantum computing . Strategy and Strive surged 9% and 11%, respectively. Coinbase jumped 10%, while Circle and Galaxy each gained more than 8%. Bitcoin also jumped more than 6% to trade back above $50,000. — Tanaya Macheel 7 Hours Ago Citi upgrades PulteGroup to Buy A contractor cuts wood while working at the PulteGroup Inc. Sage housing development under construction David Paul Morris | Bloomberg | Getty Images Residential construction company PulteGroup gained 1.5% after a Citi upgrade to buy from neutral. \"Our more bullish view is based on expectations for a volume & margin trough in '27, which will likely be the 6th consecutive year of negative Y/Y housing starts. Historically, the spring selling season (late Feb-late May) is critical period for the builders, but we see very low investor expectations heading into next year,\" analyst Anthony Pettinari wrote. The upgrade came as Treasury yields eased Wednesday ahead of a major Fed announcement. – Tobias Burns 8 Hours Ago ADP rises after JPMorgan upgrades the stock Shares of Automatic Data Processing were higher by 0.6% after JPMorgan upgraded the stock to neutral from underweight. Analysts at the bank said they have more faith in the labor market than in consumer spending figures, which makes them favor payroll processors over payment processing companies. The analysts added ADP's macroeconomic exposure makes them a beneficiary from higher interest rates. ADP 3-month. - Davis Giangiulio 9 Hours Ago Nvidia recovers earlier losses Nvidia rebounded to erase earlier losses Wednesday. As of 8:17 a.m. ET, the stock was up 1.9%. At one point in premarket trading, shares were down as much as 1.6%. — Fred Imbert 10 Hours Ago Synopsys pops after on strong fiscal fourth quarter Shares of specialized software company Synopsys advanced as much as 6% on fiscal fourth-quarter results that beat expectations. The company, known as one of the \"picks and shovels\" behind the chip industry, delivered revenue of $2.61 billion versus a FactSet consensus of $2.56 billion. Earnings per share of $4.42 also came in ahead FactSet's expected $4.12. Synopsys also delivered strong backlog performance, margin expansion and guidance for 2027 fiscal first quarter that was better than anticipated. — Paulina Likos 11 Hours Ago Nvidia falls on report it may need further delay regulatory filing Nvidia shares dropped 0.8% after Semafor reported , citing people familiar with the matter, that the chipmaker was mulling another delay to its 10-Q quarterly filing as it tries to address questions around revenue tied to Megaspeed and other financial risks. Nvidia missed the initial deadline to file its report. Semafor sources noted that the company expects to finalize the report on Wednesday. — Fred Imbert 11 Hours Ago Memory stocks fall after Chinese AI firm releases software to cut reliance on memory storage Justin Sullivan | Getty Images Volatility continued in the memory stock cohort early Wednesday. Shares of SanDisk and Micron fell 4.5% and nearly 2%, respectively. The pressure comes after Chinese artificial intelligence firm MiniMax released open-sourced MFlashKV, an open-source storage that lets long-context AI sessions store most of their memory data for cheap. This competition threatens the high bandwidth memory companies because, if hyperscalers running data centers reduce the need for high bandwidth memory, these top industry names have less pricing power and business. — Paulina Likos 11 Hours Ago GameStop slips on revenue miss GameStop shares dropped 6% after the company reported weaker-than-expected revenue for the third quarter. The video game retailer's top line came",
+   "article_text": "Stocks moving the most today: Live updates Skip Navigation Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu The Micron Technology Inc. booth at the Semicon India expo in New Delhi, India, on Thursday, Sept. 17, 2026. Prakash Singh | Bloomberg | Getty Images Shares of Micron Technology soared as a key buyback restriction window related to the CHIPS Act is set to expire on Wednesday, setting off speculation that the memory maker could be poised for hefty share repurchases. Follow along as CNBC covers the biggest stock market moves of the day. 1 Hour Ago Adobe falls as fiscal year revenue projections disappoint The software giant lost 4% in extended trading after disappointing revenue projections for the fiscal year overshadowed beats in the latest quarter. Adobe sees revenue in a range of $27.90 billion to $28.10 billion for the fiscal year ending November 2027, falling short of the LSEG consensus estimate of $29.02 billion. Adobe on Wednesday In the fourth quarter, adjusted earnings of $6.38 per share on revenue of $6.87 billion came in ahead of the LSEG consensus estimate of $6.33 per share and $6.83 billion. -- Darla Mercado 1 Hour Ago Broadcom shares tick higher as chipmaker beats on earnings Shares of Broadcom advanced about 1% in extended trading after results for the fiscal fourth quarter topped Wall Street's estimates. The chipmaker earned $3.91 per share on an adjusted basis on revenue of $35.44 billion. Analysts surveyed by LSEG were looking for $3.81 per share and $34.88 billion. — Darla Mercado 6 Hours Ago Micron shares surge as buyback restriction tied to federal funding is lifted Micron shares surged on speculation the memory chipmaker would embark on massive buybacks as a restriction on repurchases tied to federal funding it received is lifted. The company received $6.1 billion in funding from the CHIPS and Science Act in 2024. A condition of that funding was a restriction on stock repurchases that expires on December 9th, according to Melius Research. \"The CHIPS handcuffs come off December 9th for MU,\" wrote analyst Ben Reitzes. The analyst estimates Micron has the cash to \"buy back 15% of itself.\" Micron, 1 day Micron shares surged more than 10% on Wednesday. —John Melloy 6 Hours Ago Software stocks take a breather following solid gains Traders sold software stocks on Wednesday after the sector saw sizable gains in the prior session. The iShares Expanded Tech-Software Sector ETF (IGV) was last down almost 1%, taking back some of the 3.9% advance it saw on Tuesday. iShares Expanded Tech-Software Sector ETF (IGV) on Wednesday Microsoft and Adobe were both down more than 4%, while S alesforce lost 3%. Okta declined 5%. -- Darla Mercado 6 Hours Ago Modexus Solutions climbs more than 20% after Samsung says it will acquire the company Data center cooling systems company Modexus Solutions popped 23% in midday trading after Samsung Electronics said it would acquire the company. Modexus Solutions on Wednesday Samsung will buy the company for $14.5 billion. The deal is expected to close in mid 2027. -- Darla Mercado, Nick Wells 6 Hours Ago Traders snap up chip stocks, memory plays rise Semiconductors rose in midday trading, with the VanEck Semiconductor ETF (SMH ) up more than 2% on the day. Advanced Micro Devices added more than 4% and Qualcomm gained 1%. Broadcom was marginally higher ahead of its quarterly report due Wednesday afternoon. AMD on Wednesday Memory stocks also saw a lift, with Sandisk was last up 3% and so was Seagate Technology . — Darla Mercado 6 Hours Ago AeroVironment surges on higher guidance Shares of defense technology company AeroVironment were higher by more than 31% on Wednesday after the company raised its guidance in its fiscal second-quarter earnings report. AeroVironment is now estimating adjusted earnings of between $3.50 to $3.82 per share for the fiscal year ending April 2027, higher than the mid-point expectation of analysts polled by FactSet at $3.26 per share. The company also beat on earnings and revenue in the second quarter. AeroVironment 1-day. — Davis Giangiulio 6 Hours Ago Crypto stocks rise as bitcoin reclaims $50,000 level Crypto-linked names rose alongside bitcoin after a Google research published tempered worries about the digital currency's vulnerability to quantum computing . Strategy and Strive surged 9% and 11%, respectively. Coinbase jumped 10%, while Circle and Galaxy each gained more than 8%. Bitcoin also jumped more than 6% to trade back above $50,000. — Tanaya Macheel 7 Hours Ago Citi upgrades PulteGroup to Buy A contractor cuts wood while working at the PulteGroup Inc. Sage housing development under construction David Paul Morris | Bloomberg | Getty Images Residential construction company PulteGroup gained 1.5% after a Citi upgrade to buy from neutral. \"Our more bullish view is based on expectations for a volume & margin trough in '27, which will likely be the 6th consecutive year of negative Y/Y housing starts. Historically, the spring selling season (late Feb-late May) is critical period for the builders, but we see very low investor expectations heading into next year,\" analyst Anthony Pettinari wrote. The upgrade came as Treasury yields eased Wednesday ahead of a major Fed announcement. – Tobias Burns 8 Hours Ago ADP rises after JPMorgan upgrades the stock Shares of Automatic Data Processing were higher by 0.6% after JPMorgan upgraded the stock to neutral from underweight. Analysts at the bank said they have more faith in the labor market than in consumer spending figures, which makes them favor payroll processors over payment processing companies. The analysts added ADP's macroeconomic exposure makes them a beneficiary from higher interest rates. ADP 3-month. - Davis Giangiulio 10 Hours Ago Nvidia recovers earlier losses Nvidia rebounded to erase earlier losses Wednesday. As of 8:17 a.m. ET, the stock was up 1.9%. At one point in premarket trading, shares were down as much as 1.6%. — Fred Imbert 11 Hours Ago Synopsys pops after on strong fiscal fourth quarter Shares of specialized software company Synopsys advanced as much as 6% on fiscal fourth-quarter results that beat expectations. The company, known as one of the \"picks and shovels\" behind the chip industry, delivered revenue of $2.61 billion versus a FactSet consensus of $2.56 billion. Earnings per share of $4.42 also came in ahead FactSet's expected $4.12. Synopsys also delivered strong backlog performance, margin expansion and guidance for 2027 fiscal first quarter that was better than anticipated. — Paulina Likos 11 Hours Ago Nvidia falls on report it may need further delay regulatory filing Nvidia shares dropped 0.8% after Semafor reported , citing people familiar with the matter, that the chipmaker was mulling another delay to its 10-Q quarterly filing as it tries to address questions around revenue tied to Megaspeed and other financial risks. Nvidia missed the initial deadline to file its report. Semafor sources noted that the company expects to finalize the report on Wednesday. — Fred Imbert 11 Hours Ago Memory stocks fall after Chinese AI firm releases software to cut reliance on memory storage Justin Sullivan | Getty Images Volatility continued in the memory stock cohort early Wednesday. Shares of SanDisk and Micron fell 4.5% and nearly 2%, respectively. The pressure comes after Chinese artificial intelligence firm MiniMax released open-sourced MFlashKV, an open-source storage that lets long-context AI sessions store most of their memory data for cheap. This competition threatens the high bandwidth memory companies because, if hyperscalers running data centers reduce the need for high bandwidth memory, these top industry names have less pricing power and business. — Paulina Likos 11 Hours Ago GameStop slips on revenue miss GameStop shares dropped 6% after the company reported weaker-than-expected revenue for the third quarter. The video game retailer's top line came",
    "source": "CNBC Top",
    "category": "markets",
    "type": "dividend",
@@ -4278,20 +4514,6 @@
    "tickers": [
     "CPB"
    ]
-  },
-  {
-   "id": "7aa2df7883de",
-   "title": "US House approves Chinese car ban bill but fate is uncertain in Senate",
-   "link": "https://www.investing.com/news/stock-market-news/us-house-approves-chinese-car-ban-bill-but-fate-is-uncertain-in-senate-5077557",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "investing.com",
-   "published": "2026-12-09T21:42:48+00:00",
-   "tickers": []
   },
   {
    "id": "6577bd3e12d0",
@@ -8679,231 +8901,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-09T20:51:17+00:00",
    "tickers": []
-  },
-  {
-   "id": "63b5e3dcdf17",
-   "title": "NYC Subway Attack: Councilwoman Warns People Are Asking, ‘Who Will Be Next?’",
-   "link": "https://biztoc.com/x/f8e0c832c34ab16c?ref=rss",
-   "summary": "Two weeks after the fatal beating of a Chinese chef at a New York City subway station, some residents are still plagued by fear and anxiety over the attack, a local lawmaker told Newsweek. Council Member Susan Zhuang, who will host a public-safety town hall meeting in Brooklyn Wednesday evening,…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-12-09T20:51:12+00:00",
-   "tickers": []
-  },
-  {
-   "id": "0e1e8d2a41d9",
-   "title": "Two 49ers Offensive Stars to Miss Practice, Casting Doubt vs Rams",
-   "link": "https://biztoc.com/x/79e5c6c3972d8827?ref=rss",
-   "summary": "The San Francisco 49ers have a huge matchup against their NFC West rivals the Los Angeles Rams on Sunday afternoon. The 49ers will hold onto the top divisional spot no matter what the outcome, but a win would officially let San Francisco secure the NFC West title and a playoff spot. However, the…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-09T20:51:11+00:00",
-   "tickers": [
-    "WST"
-   ]
-  },
-  {
-   "id": "485ce17f2601",
-   "title": "CNBC’s Jim Cramer Just Issued a Blistering Rebuke of Nvidia CEO Jensen Huang",
-   "link": "https://biztoc.com/x/7e9095919b59655c?ref=rss",
-   "summary": "By Bram Berkowitz – Key Points - Cramer, who has long been a Nvidia bull, said he thinks Huang should have been much more apologetic. - Cramer's charitable trust recently sold Nvidia stock. - Cramer's sentiment could reflect how many investors are feeling. Jensen Huang's Congressional testimony…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-09T20:51:01+00:00",
-   "tickers": []
-  },
-  {
-   "id": "048ce596b362",
-   "title": "Rivian Unveils Point-To-Point Driving Technology, Introduces Robotaxi For Uber",
-   "link": "https://www.nasdaq.com/articles/rivian-unveils-point-point-driving-technology-introduces-robotaxi-uber",
-   "summary": "(RTTNews) - Rivian Automotive, Inc. (RIVN), an electric vehicle manufacturer, on Wednesday introduced its new Point-to-Point driver-assistance technology and unveiled a purpose-built robotaxi developed for Uber's ride-hailing network, as part of its broader push into autonomous d",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T20:50:06+00:00",
-   "tickers": [
-    "RIVN",
-    "UBER"
-   ]
-  },
-  {
-   "id": "9f8fb8bf4d60",
-   "title": "Life Time: 3 Key Takeaways for Long-Term Investors",
-   "link": "https://www.nasdaq.com/articles/life-time-3-key-takeaways-long-term-investors",
-   "summary": "Key PointsLife Time raised its full-year comparable center revenue guidance to 8.7%.",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T20:50:01+00:00",
-   "tickers": []
-  },
-  {
-   "id": "7a85379b38db",
-   "title": "Petco Stock Is in the Doghouse, Dropping 24% on Wednesday",
-   "link": "https://www.nasdaq.com/articles/petco-stock-doghouse-dropping-24-wednesday",
-   "summary": "Key PointsPetco stock fell 23.8% on Wednesday afternoon, pairing a solid Q4 report with soft guidance.",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T20:50:01+00:00",
-   "tickers": []
-  },
-  {
-   "id": "8c91869268ea",
-   "title": "Prediction: This Will Be Anthropic's Stock Price by the End of 2027",
-   "link": "https://www.nasdaq.com/articles/prediction-will-be-anthropics-stock-price-end-2027-0",
-   "summary": "Key PointsAnthropic's growth slowed down in Q3, but it's still fast.",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T20:50:01+00:00",
-   "tickers": []
-  },
-  {
-   "id": "51c01e964763",
-   "title": "Prediction: This Will Be Nvidia's Stock Price by the End of 2027",
-   "link": "https://www.nasdaq.com/articles/prediction-will-be-nvidias-stock-price-end-2027-1",
-   "summary": "Key PointsNvidia's growth isn't slowing down anytime soon.",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T20:50:01+00:00",
-   "tickers": []
-  },
-  {
-   "id": "7fa087aa1475",
-   "title": "Dave Portnoy Buys the Bitcoin Dip: ‘Every Time People Say Bitcoin is Dead, it Comes Back’",
-   "link": "https://biztoc.com/x/bb97b904d666640f?ref=rss",
-   "summary": "Dave Portnoy is buying Bitcoin again. Here's what he had to say about his latest purchase.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-09T20:48:52+00:00",
-   "tickers": [
-    "DAVE"
-   ]
-  },
-  {
-   "id": "0c52758847d0",
-   "title": "Waters secures backing to return as Financial Committee chair",
-   "link": "https://biztoc.com/x/4b44961502061b83?ref=rss",
-   "summary": "United States Representative Maxine Waters secured the support of the Democratic Steering Committee to lead the House Financial Services Committee in the next Congress, Politico reported on Wednesday,...",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-09T20:48:51+00:00",
-   "tickers": [
-    "WAT"
-   ]
-  },
-  {
-   "id": "f2b1ff68eaf0",
-   "title": "Check Point Software Announces the Appointment of Guy Rosen to its Board of Directors",
-   "link": "https://www.nasdaq.com/articles/check-point-software-announces-appointment-guy-rosen-its-board-directors",
-   "summary": "On December 9, 2026, the Board of Directors of Check Point Software Technologies Ltd. appointed Mr. Guy Rosen as a director of the Company, effective December 9, 2026. Mr. Rosen will be filling a vacancy on the Board and will serve for a term ending at the Company’s 2027 an",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T20:48:41+00:00",
-   "tickers": [
-    "CHKP"
-   ]
-  },
-  {
-   "id": "604149d240c1",
-   "title": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
-   "link": "https://biztoc.com/x/998d9b4f806fe6e3?ref=rss",
-   "summary": "The price of bitcoin slipped below $50,000 following the Fed's unanimous decision to raise rates by 25 basis points.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "upgrade",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-09T20:48:14+00:00",
-   "tickers": []
-  },
-  {
-   "id": "cc0829907197",
-   "title": "Hi-Tech Bounty Hunters Unleashing AI To Track Down Fraud",
-   "link": "https://biztoc.com/x/94efb9f94d7ee0b0?ref=rss",
-   "summary": "By James Varney | December 8, 2026 Bounty hunting has gone high-tech. Instead of using pluck and guile to corral dangerous fugitives, this new breed of citizen sleuths is using artificial intelligence to mine terabytes of data to track down government fraud – and potentially pocket a slice of…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "legal",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-12-09T20:47:59+00:00",
-   "tickers": []
-  },
-  {
-   "id": "71a78945f556",
-   "title": "TrumpCare: The President Should Meet With Thune, Not El-Sayed",
-   "link": "https://biztoc.com/x/411088bf8d5b9e77?ref=rss",
-   "summary": "By DEROY MURDOCK via The Daily Signal | December 07, 2026 President Donald Trump loves monuments. From the White House Ballroom to the One Big, Beautiful Arch (in National Airport’s flight path), Trump likes to build lasting things. Sen.-elect Abdul El-Sayed is offering his own vision for Trump’s…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-09T20:47:57+00:00",
-   "tickers": [
-    "ACGL"
-   ]
-  },
-  {
-   "id": "c34703fd3e77",
-   "title": "Kinder Morgan: Secure A 3.6% Yield From This Pipeline Gem",
-   "link": "https://seekingalpha.com/article/4976436-kinder-morgan-secure-a-3-6-percent-yield-from-this-pipeline-gem?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-09T20:47:56+00:00",
-   "tickers": [
-    "KMI"
-   ]
   }
  ],
  "ticker_names": {
@@ -8911,7 +8908,7 @@
   "VYMI": "Vanguard International High Dividend Yield ETF",
   "IAGG": "iShares International Aggregate Bond Fund",
   "DIA": "SPDR Dow Jones Industrial Average ETF",
-  "CHKP": "Check Point Software Technologies",
+  "AMDL": "GraniteShares 2x Long AMD Daily ETF",
   "PNC": "The PNC Financial Services Group",
   "IBM": "International Business Machines",
   "BR": "Broadridge Financial Solutions",
@@ -8941,7 +8938,6 @@
   "STZ": "Constellation Brands",
   "SYF": "Synchrony Financial",
   "TROW": "T. Rowe Price Group",
-  "ACGL": "Arch Capital Group",
   "BRK-A": "Berkshire Hathaway",
   "EQH": "Equitable Holdings",
   "LUV": "Southwest Airlines",
@@ -8951,6 +8947,7 @@
   "DELL": "Dell Technologies",
   "MU": "Micron Technology",
   "RIVN": "Rivian Automotive",
+  "TXN": "Texas Instruments",
   "UBER": "Uber Technologies",
   "VERA": "Vera Therapeutics",
   "BKNG": "Booking Holdings",
@@ -8976,7 +8973,6 @@
   "NET": "Cloudflare Inc",
   "CSCO": "Cisco Systems",
   "FHN": "First Horizon",
-  "KMI": "Kinder Morgan",
   "LLY": "Eli Lilly and",
   "MT": "ArcelorMittal",
   "O": "Realty Income",
@@ -8993,6 +8989,7 @@
   "GOOGL": "Google Cloud",
   "TSLA": "Supercharger",
   "PDD": "PDD Holdings",
+  "ALAB": "Astera Labs",
   "PSX": "Phillips 66",
   "AMZN": "Whole Foods",
   "DDOG": "Datadog Inc",
@@ -9048,7 +9045,6 @@
   "SAP": "SAP SE",
   "SPCX": "SpaceX",
   "STE": "STERIS",
-  "WAT": "Waters",
   "CHWY": "Chewy",
   "DOV": "Dover",
   "ETN": "Eaton",
