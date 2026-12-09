@@ -1,8 +1,36 @@
 {
- "generated": "2026-12-09T03:54:33.608215+00:00",
+ "generated": "2026-12-09T04:01:02.351651+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "087fbc7d24a2",
+   "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+   "link": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+   "summary": "Samsung is expanding its AI data center cooling business with a $14.5 billion acquisition of U.S.-based Modexus Solutions.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "cnbc.com",
+   "published": "2026-12-09T03:58:35+00:00",
+   "tickers": []
+  },
+  {
+   "id": "bc1ff43983d1",
+   "title": "Bob Landon, Mr. Wine of Texas, Outlines How a Wine Tasting Dinner Pairs Each Course in HelloNation",
+   "link": "https://www.prnewswire.com/news-releases/bob-landon-mr-wine-of-texas-outlines-how-a-wine-tasting-dinner-pairs-each-course-in-hellonation-302960774.html",
+   "summary": "The Article Explains How Chefs and Sommeliers Match Each Course to a Wine and What Guests Can Expect at the Table. KEY HIGHLIGHTS Most tasting dinners include four to six courses, each served with a smaller pour of two or three ounces. The sequence usually moves from delicate dishes and...",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "press",
+   "sentiment": "neutral",
+   "domain": "prnewswire.com",
+   "published": "2026-12-09T03:58:00+00:00",
+   "tickers": []
+  },
   {
    "id": "6640b350076e",
    "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates",
@@ -14,8 +42,116 @@
    "type": "downgrade",
    "sentiment": "negative",
    "domain": "nytimes.com",
-   "published": "2026-12-09T03:51:51+00:00",
+   "published": "2026-12-09T03:57:22+00:00",
    "tickers": []
+  },
+  {
+   "id": "d1273da5b585",
+   "title": "Apple App Store, Music, Podcasts suffering outage",
+   "link": "https://biztoc.com/x/55a760af27bcdba3?ref=rss",
+   "summary": "Apple said that its App Store, Apple Music and Podcasts have been hit by an outage, with its system status page also showing that the company resolved disruptions that affected Apple TV and iTunes Sto...",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-09T03:57:03+00:00",
+   "tickers": [
+    "AAPL"
+   ]
+  },
+  {
+   "id": "c76d7ccbadc2",
+   "title": "Bitcoin, Ethereum, XRP, Dogecoin Tick Up While Institutional Crypto Demand Fades: Analyst Says You Will Not…",
+   "link": "https://biztoc.com/x/ff802c42c100e29d?ref=rss",
+   "summary": "Leading cryptocurrencies ticked up on Tuesday, December 8, while investors assessed softening institutional appetite and the prospect of higher interest rates.",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-09T03:56:52+00:00",
+   "tickers": []
+  },
+  {
+   "id": "b981de5c1fc0",
+   "title": "China’s producer prices ease for first time in four months",
+   "link": "https://biztoc.com/x/c9391c06570d0477?ref=rss",
+   "summary": "Beijing – China’s factory gate prices eased for the first time in four months, official data showed Wednesday, reversing a monthslong trend as global energy costs have soared in response to the Middle East conflict. The producer price index — which measures the cost of goods as they leave the…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-09T03:56:42+00:00",
+   "tickers": []
+  },
+  {
+   "id": "4918aec246f1",
+   "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates",
+   "link": "https://biztoc.com/x/da4902e594dc10bb?ref=rss",
+   "summary": "",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "biztoc.com",
+   "published": "2026-12-09T03:56:41+00:00",
+   "tickers": []
+  },
+  {
+   "id": "ffc4fb7f95d6",
+   "title": "Google fixes 273 security flaws in Chrome update",
+   "link": "https://biztoc.com/x/23b45186a817a8d6?ref=rss",
+   "summary": "Alphabet Inc.'s Google LLC announced the release of Chrome 159, the latest stable version of its web browser, featuring 273 security fixes alongside other improvements.Google also announced the releas...",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-09T03:56:37+00:00",
+   "tickers": [
+    "GOOG",
+    "GOOGL"
+   ]
+  },
+  {
+   "id": "37e2be0ac251",
+   "title": "Trump Presses Fed for Lower Interest Rates as Another Hike Looms - State Street SPDR S&P 500 ETF Trust…",
+   "link": "https://biztoc.com/x/f967cb462b2d41ef?ref=rss",
+   "summary": "Trump pressed Fed board members to lower interest rates ahead of a Wednesday decision that markets widely expect to bring another rate hike.",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "biztoc.com",
+   "published": "2026-12-09T03:56:27+00:00",
+   "tickers": [
+    "SPY",
+    "STT"
+   ]
+  },
+  {
+   "id": "e4d158dd0cc9",
+   "title": "ModelBest and OpenBMB Release MiniCPM5-15B-A2.5B, the First On-Device Model to Reach Gold-Medal Level at Both the IMO and the CMO",
+   "link": "https://www.prnewswire.com/news-releases/modelbest-and-openbmb-release-minicpm5-15b-a2-5b-the-first-on-device-model-to-reach-gold-medal-level-at-both-the-imo-and-the-cmo-302961386.html",
+   "summary": "BEIJING, Dec. 8, 2026 /PRNewswire/ -- On Dec. 4, 2026, ModelBest, together with the OpenBMB open-source community, released and open-sourced MiniCPM5-15B-A2.5B, a native on-device agentic foundation model designed from the ground up to run capable AI agents locally on smartphones and PCs....",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "press",
+   "sentiment": "neutral",
+   "domain": "prnewswire.com",
+   "published": "2026-12-09T03:53:00+00:00",
+   "tickers": [
+    "IMO"
+   ]
   },
   {
    "id": "2dc7d8438f1c",
@@ -32,6 +168,62 @@
    "tickers": [
     "OPEN"
    ]
+  },
+  {
+   "id": "c8c163fa4951",
+   "title": "Volkswagen flags $3.8 billion in job cut costs as overhaul accelerates",
+   "link": "https://www.investing.com/news/stock-market-news/porsche-se-revises-up-2026-profit-guidance-after-volkswagens-everllence-deal-5074372",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "investing.com",
+   "published": "2026-12-09T03:48:24+00:00",
+   "tickers": []
+  },
+  {
+   "id": "2d038bbb9fd7",
+   "title": "Riley Exploration Permian 10% owner sells $2.97M in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/riley-exploration-permian-10-owner-sells-297m-in-stock-93CH-5075323",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-09T03:46:22+00:00",
+   "tickers": []
+  },
+  {
+   "id": "9d6b9cbf3b1b",
+   "title": "StubHub officer Mark Streams sells $20,194 in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/stubhub-officer-mark-streams-sells-20194-in-company-stock-93CH-5075322",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-09T03:45:54+00:00",
+   "tickers": []
+  },
+  {
+   "id": "9958e1b04040",
+   "title": "StubHub officer sells $1.6M in class A stock",
+   "link": "https://www.investing.com/news/insider-trading-news/stubhub-officer-sells-16m-in-class-a-stock-93CH-5075321",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-09T03:45:45+00:00",
+   "tickers": []
   },
   {
    "id": "efb1f269234a",
@@ -348,6 +540,20 @@
    "tickers": []
   },
   {
+   "id": "c4605a03423f",
+   "title": "US House set to consider defense bill with new China chip restrictions",
+   "link": "https://www.investing.com/news/stock-market-news/us-house-set-to-consider-defense-bill-with-new-china-chip-restrictions-5075309",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-09T03:36:18+00:00",
+   "tickers": []
+  },
+  {
    "id": "2e9ac6e4fdcc",
    "title": "Space Exploration Technologies Corp. (SPCX) Presents at 10th Annual Wells Fargo TMT Summit Transcript",
    "link": "https://seekingalpha.com/article/4976078-space-exploration-technologies-corp-spcx-presents-at-10th-annual-wells-fargo-tmt-summit?source=feed_all_articles",
@@ -478,20 +684,6 @@
    "sentiment": "neutral",
    "domain": "prnewswire.com",
    "published": "2026-12-09T03:31:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "c4605a03423f",
-   "title": "US House set to consider defense bill with new China chip restrictions",
-   "link": "https://www.investing.com/news/stock-market-news/us-house-set-to-consider-defense-bill-with-new-china-chip-restrictions-5075309",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-09T03:30:22+00:00",
    "tickers": []
   },
   {
@@ -1816,7 +2008,7 @@
   },
   {
    "id": "530ca848f906",
-   "title": "Cloudflare experiencing outages, Downdetector shows",
+   "title": "Cloudflare says it is operating normally after Downdetector shows some outages",
    "link": "https://www.investing.com/news/stock-market-news/cloudflare-experiencing-outages-downdetector-shows-5075252",
    "summary": "",
    "article_text": "",
@@ -5111,20 +5303,6 @@
    ]
   },
   {
-   "id": "c8c163fa4951",
-   "title": "Volkswagen flags $3.8 billion in job cut costs as overhaul accelerates",
-   "link": "https://www.investing.com/news/stock-market-news/porsche-se-revises-up-2026-profit-guidance-after-volkswagens-everllence-deal-5074372",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "investing.com",
-   "published": "2026-12-09T01:00:23+00:00",
-   "tickers": []
-  },
-  {
    "id": "07726c722e70",
    "title": "Nvidia: 10-Q Delay Wash Out",
    "link": "https://seekingalpha.com/article/4975983-nvidia-10-q-delay-wash-out?source=feed_all_articles",
@@ -5580,20 +5758,6 @@
    "sentiment": "neutral",
    "domain": "investing.com",
    "published": "2026-12-09T00:45:57+00:00",
-   "tickers": []
-  },
-  {
-   "id": "087fbc7d24a2",
-   "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
-   "link": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
-   "summary": "Samsung is expanding its AI data center cooling business with a $14.5 billion acquisition of U.S.-based Modexus Solutions.",
-   "article_text": "",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "ma",
-   "sentiment": "neutral",
-   "domain": "cnbc.com",
-   "published": "2026-12-09T00:45:54+00:00",
    "tickers": []
   },
   {
@@ -6856,7 +7020,7 @@
    "link": "https://www.prnewswire.com/news-releases/are-cd-rates-going-up-what-cd-rates-are-doing-ahead-of-the-final-fed-meeting-302961215.html",
    "summary": "CD Valet data shows rate increases outnumber decreases more than 8 to 1 as markets expect a quarter-point Fed hike on December 9. SEATTLE, Dec. 8, 2026 /PRNewswire/ -- CD rates are rising as banks and credit unions prepare for an expected Federal Reserve rate hike. According to CD Valet...",
    "article_text": "",
-   "source": "PR Newswire All",
+   "source": "PR Newswire Fin",
    "category": "press",
    "type": "macro",
    "sentiment": "neutral",
@@ -8669,176 +8833,10 @@
    "domain": "nasdaq.com",
    "published": "2026-12-08T23:20:15+00:00",
    "tickers": []
-  },
-  {
-   "id": "01bce062fbac",
-   "title": "Open Text Corporation Announces Voting Results for Election of Directors and Meeting Outcomes",
-   "link": "https://www.nasdaq.com/articles/open-text-corporation-announces-voting-results-election-directors-and-meeting-outcomes",
-   "summary": "Open Text Corporation held its annual meeting of shareholders on December 8, 2026, where shareholders voted on the election of directors, the re-appointment of independent auditors, and an advisory vote on executive compensation. Shareholders holding 193,397,103 common shares, re",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "earnings",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-08T23:20:14+00:00",
-   "tickers": []
-  },
-  {
-   "id": "ac9a41cc3ce9",
-   "title": "1 Metric That Makes Nvidia a Screaming Buy for 2027",
-   "link": "https://www.nasdaq.com/articles/1-metric-makes-nvidia-screaming-buy-2027",
-   "summary": "Key PointsNvidia's headline risk should decrease throughout 2027.",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-08T23:20:02+00:00",
-   "tickers": []
-  },
-  {
-   "id": "79dd8d382fee",
-   "title": "Lululemon says it will exit footwear category, reports declining sales",
-   "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-   "summary": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
-   "article_text": "Lululemon (LULU) Q3 2026 earnings Skip Navigation Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu Key Points Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business. The announcement comes as the business has been struggling with declining sales and questions about product relevance. The company also reported fiscal third-quarter earnings results, the first quarterly report under new CEO Heidi O'Neill. In this article LULU Follow your favorite stocks CREATE FREE ACCOUNT Shoes displayed for sale at a Lululemon store in New York, Aug. 22, 2024. Yuki Iwamura | Bloomberg | Getty Images Lululemon on Tuesday said it will phase out its footwear segment and stop selling all footwear products in the first half of 2027. The category exit will cost the retailer roughly $30 million to $35 million in the fourth quarter, including layoffs in that part of the company, Lululemon said. \"We will focus our resources on products and categories where we own the right to win, and right now, that is not footwear,\" CEO Heidi O'Neill, who previously held various executive roles at sneaker giant Nike , said on a call with analysts. She added that the company is \"not satisfied\" with its current performance. Since joining Lululemon, she said the largest issue she's pinpointed has been the retailer's products. The way to right-size the business is to simplify its operations and trim its product assortment, O'Neill added. \"We failed to innovate swiftly, and our assortment got too broad,\" she said. \"At the same time, our market has become increasingly competitive.\" The announcement came as the retailer reported fiscal third-quarter earnings, offering the latest signs that the business is struggling. It's the first earnings report since O'Neill took over as CEO of the company in early September. Shares of Lululemon sank roughly 6% in extended trading. The company said overall net revenue dropped 9% to $2.34 billion. Lululemon said that its net revenue in the Americas sank by 16%, with comparable sales decreasing 19% in the region. \"I'm energized about what's ahead, but also I am very clear that we have real work to do to once again become the brand our guests know and love,\" O'Neill told analysts on Tuesday. \"I know this brand is capable of so much more than our current results reflect.\" The company also lowered its full-year net revenue guidance to be in the range of $10.26 billion to $10.36 billion, which would represent a 7% to 8% decline from its prior-year results, and compared with previous guidance of between $10.35 billion and $10.5 billion. Wall Street had been expecting guidance of roughly $10.46 billion, according to StreetAccount. Chief Financial Officer Meghan Frank said on the call with analysts that sales slowed during the Thanksgiving holiday weekend, with particular softness in the U.S. She added that e-commerce was below the company's expectations. \"While the holiday season has not started as expected, there are large volume days ahead of us, and our teams are in action and working hard to improve the trajectory of the business,\" she said. Here's how the company performed in its fiscal third quarter compared with what Wall Street was expecting, based on a survey of analysts by LSEG: Earnings per share: $1.74 adjusted; it was not immediately clear if that was comparable to the $1.11 expected Revenue: $2.34 billion vs. $2.31 billion expected For the quarter, Lululemon reported net income of $191.45 million, or $1.74 per share, down from $306.84 million, or $2.59 per share, the year prior. The company said it also received tariff refunds of $85.5 million, with additional interest, during the third quarter. Lululemon has been struggling with sliding sales, criticism from founder Chip Wilson and a more crowded athleisure retail scene. It had already cut its full-year guidance twice this year before Tuesday. In October, the company poached the CEO of Gap -owned Athleta to become its chief product officer, a newly created role. It's also since hired a chief brand officer and a chief communications officer. Choose CNBC as your preferred source on Google and never miss a moment from the most trusted name in business news.",
-   "source": "CNBC Earnings",
-   "category": "earnings",
-   "type": "earnings",
-   "sentiment": "neutral",
-   "domain": "cnbc.com",
-   "published": "2026-12-08T23:19:51+00:00",
-   "tickers": [
-    "LULU"
-   ]
-  },
-  {
-   "id": "f24af81f1940",
-   "title": "Life and Business Partners Jenn Kessel-White and Lauren Lucas Bring Central Ohio to National Television in Closing Columbus",
-   "link": "https://www.prnewswire.com/news-releases/life-and-business-partners-jenn-kessel-white-and-lauren-lucas-bring-central-ohio-to-national-television-in-closing-columbus-302961179.html",
-   "summary": "The new REAL Shows Network series follows the LKW Home Team behind the scenes and into the neighborhoods that make Greater Columbus home. COLUMBUS, Ohio, Dec. 8, 2026 /PRNewswire/ -- For Jenn Kessel-White and Lauren Lucas, talking shop at the dinner table comes with the territory. The...",
-   "article_text": "",
-   "source": "PR Newswire Fin",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "prnewswire.com",
-   "published": "2026-12-08T23:19:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "bd5dac861509",
-   "title": "Crypto Market Today, Dec. 8: Bitcoin Holds Near $47,000 as SEC Unveils Major Crypto Proposal",
-   "link": "https://www.nasdaq.com/articles/crypto-market-today-dec-8-bitcoin-holds-near-47000-sec-unveils-major-crypto-proposal",
-   "summary": "Cryptocurrency markets were mixed Tuesday, Dec. 8, as investors remained cautious ahead of Wednesday's Federal Reserve interest rate decision. As of early evening, Bitcoin (CRYPTO:BTC) edged up 0.17% to $47,481.86, while Ethereum (CRYPTO:ETH) slipped 0.64% to $1,432.79. Solana (C",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-08T23:18:49+00:00",
-   "tickers": [
-    "BTC",
-    "ETH"
-   ]
-  },
-  {
-   "id": "316d733eacc5",
-   "title": "Elanco upgraded, Zoetis downgraded at Morgan Stanley",
-   "link": "https://seekingalpha.com/news/4680569-elanco-upgraded-zoetis-downgraded-morgan-stanley?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha M&A",
-   "category": "ma",
-   "type": "ma",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-08T23:17:22+00:00",
-   "tickers": [
-    "MS"
-   ]
-  },
-  {
-   "id": "3cd7f79e5ed2",
-   "title": "My Market Outlook For 2027: More Bearish Than Most",
-   "link": "https://seekingalpha.com/article/4976032-my-market-outlook-for-2027-more-bearish-than-most?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "guidance",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-08T23:17:03+00:00",
-   "tickers": []
-  },
-  {
-   "id": "1b976bf96c35",
-   "title": "Congress scrambles to avoid government shutdown looming days away",
-   "link": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
-   "summary": "The House and Senate are on different pages with the U.S. government just days away from shutting down.",
-   "article_text": "",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "cnbc.com",
-   "published": "2026-12-08T23:16:52+00:00",
-   "tickers": []
-  },
-  {
-   "id": "0442463101b3",
-   "title": "Park Dental Partners CFO sells $18,469 in common stock",
-   "link": "https://www.investing.com/news/insider-trading-news/park-dental-partners-cfo-sells-18469-in-common-stock-93CH-5075021",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-08T23:15:56+00:00",
-   "tickers": []
-  },
-  {
-   "id": "393133e9ed51",
-   "title": "Kinder Morgan sees 2027 capex up, adjusted EPS down, dividend rising by a penny",
-   "link": "https://seekingalpha.com/news/4680576-kinder-morgan-sees-2027-capex-up-adjusted-eps-down-dividend-rising-by-a-penny?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha M&A",
-   "category": "ma",
-   "type": "earnings",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-08T23:15:54+00:00",
-   "tickers": [
-    "KMI"
-   ]
-  },
-  {
-   "id": "d3bdb7340617",
-   "title": "Workday president Robert Enslin sells $2.9M in company stock",
-   "link": "https://www.investing.com/news/insider-trading-news/workday-president-robert-enslin-sells-29m-in-company-stock-93CH-5075020",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-08T23:15:52+00:00",
-   "tickers": [
-    "WDAY"
-   ]
   }
  ],
  "ticker_names": {
   "VYMI": "Vanguard International High Dividend Yield ETF",
-  "ETH": "Grayscale Ethereum Staking Mini ETF Shares",
   "DIA": "SPDR Dow Jones Industrial Average ETF",
   "BTC": "Grayscale Bitcoin Mini Trust (BTC)",
   "CM": "Canadian Imperial Bank of Commerce",
@@ -8895,7 +8893,6 @@
   "AVAV": "AeroVironment",
   "CB": "Chubb Limited",
   "CSCO": "Cisco Systems",
-  "KMI": "Kinder Morgan",
   "KO": "The Coca-Cola",
   "OC": "Owens Corning",
   "POST": "Post Holdings",
@@ -8905,6 +8902,7 @@
   "EPAM": "EPAM Systems",
   "MELI": "MercadoLibre",
   "SPY": "SPDR S&P 500",
+  "STT": "State Street",
   "USB": "U.S. Bancorp",
   "GOOGL": "Google Cloud",
   "TSLA": "Supercharger",
@@ -8932,6 +8930,7 @@
   "CE": "Celanese",
   "DASH": "DoorDash",
   "GME": "GameStop",
+  "GOOG": "Alphabet",
   "ILMN": "Illumina",
   "MTB": "M&T Bank",
   "SNPS": "Synopsys",
@@ -8946,7 +8945,6 @@
   "PSN": "Parsons",
   "SCI": "Service",
   "TXT": "Textron",
-  "WDAY": "Workday",
   "CHE": "Chemed",
   "NDAQ": "Nasdaq",
   "RBRK": "Rubrik",
