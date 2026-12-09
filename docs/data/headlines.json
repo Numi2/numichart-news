@@ -1,8 +1,25 @@
 {
- "generated": "2026-12-09T04:53:05.880391+00:00",
+ "generated": "2026-12-09T04:59:39.805440+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "4f9aac8e67db",
+   "title": "KKR and Blackstone in lead running to become Tepco strategic partner- Reuters",
+   "link": "https://www.investing.com/news/stock-market-news/kkr-and-blackstone-in-lead-running-to-become-tepco-strategic-partner-reuters-93CH-5075370",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-09T04:51:26+00:00",
+   "tickers": [
+    "KKR",
+    "BX"
+   ]
+  },
   {
    "id": "e0d4cc80eccf",
    "title": "Ørsted: The Recovery Is Real, But The Valuation Isn't Attractive (Rating Downgrade)",
@@ -146,6 +163,20 @@
    "tickers": []
   },
   {
+   "id": "bed65eeaea41",
+   "title": "China CPI inflation cools as expected in Nov, PPI growth slows",
+   "link": "https://www.investing.com/news/economic-indicators/china-cpi-inflation-cools-as-expected-in-nov-ppi-growth-slows-5075201",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "macro",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-09T04:40:05+00:00",
+   "tickers": []
+  },
+  {
    "id": "a771d2bf1520",
    "title": "Virtus Westchester Credit Event Fund Q3 2026 Commentary",
    "link": "https://seekingalpha.com/article/4976108-virtus-westchester-credit-event-fund-q3-2026-commentary?source=feed_all_articles",
@@ -157,6 +188,34 @@
    "sentiment": "neutral",
    "domain": "seekingalpha.com",
    "published": "2026-12-09T04:40:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "0b0ff2933796",
+   "title": "Corn Faces Tuesday Pressure",
+   "link": "https://www.nasdaq.com/articles/corn-faces-tuesday-pressure",
+   "summary": "Corn futures closed the Tuesday session on a weaker note, with contracts down 3 ½ to 6 ¼ cents on the day and near session lows. The CmdtyView national average Cash Corn price was down 3 1/2 cents at $4.15 3/4. Census data was released this morning, with a total...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T04:40:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "e6622b00633c",
+   "title": "Oil prices inch up amid shipping risks, even as US crude stocks rise",
+   "link": "https://www.investing.com/news/commodities-news/oil-edges-lower-as-us-crude-and-fuel-inventories-rise-5075188",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2026-12-09T04:36:25+00:00",
    "tickers": []
   },
   {
@@ -191,6 +250,20 @@
     "OKE",
     "WFC"
    ]
+  },
+  {
+   "id": "619dc44a07b0",
+   "title": "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About Where the S&P 500 Is Headed Next",
+   "link": "https://www.nasdaq.com/articles/stock-market-just-flashed-warning-only-6th-time-156-years-and-history-clear-about-where-sp",
+   "summary": "Key PointsThe S&P 500's Shiller P/E ratio is hovering near historically elevated levels that have often preceded market downturns.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T04:35:01+00:00",
+   "tickers": []
   },
   {
    "id": "6706643479f5",
@@ -567,20 +640,6 @@
    "tickers": [
     "AMD"
    ]
-  },
-  {
-   "id": "0b0ff2933796",
-   "title": "Corn Faces Tuesday Pressure",
-   "link": "https://www.nasdaq.com/articles/corn-faces-tuesday-pressure",
-   "summary": "Corn futures closed the Tuesday session on a weaker note, with contracts down 3 ½ to 6 ¼ cents on the day and near session lows. The CmdtyView national average Cash Corn price was down 3 1/2 cents at $4.15 3/4. Census data was released this morning, with a total...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T04:21:22+00:00",
-   "tickers": []
   },
   {
    "id": "908c27048985",
@@ -4845,30 +4904,16 @@
   },
   {
    "id": "c36d8b30db5d",
-   "title": "Samsung takes over US data centre cooling group in record $14.5bn swoop",
+   "title": "Samsung seals record $14.5bn data centre cooling deal",
    "link": "https://www.ft.com/content/b91733b0-5c3b-46a9-aadc-2ee6ba90993a?syn-25a6b1a6=1",
    "summary": "Modexus purchase set to be largest takeover by a South Korean company",
    "article_text": "",
    "source": "FT Companies",
    "category": "stocks",
-   "type": "stocks",
+   "type": "ma",
    "sentiment": "neutral",
    "domain": "ft.com",
    "published": "2026-12-09T01:49:33+00:00",
-   "tickers": []
-  },
-  {
-   "id": "bed65eeaea41",
-   "title": "China CPI inflation cools as expected in Nov, PPI growth slows",
-   "link": "https://www.investing.com/news/economic-indicators/china-cpi-inflation-cools-as-expected-in-nov-ppi-growth-slows-5075201",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "macro",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-09T01:49:30+00:00",
    "tickers": []
   },
   {
@@ -8794,50 +8839,6 @@
    "sentiment": "neutral",
    "domain": "biztoc.com",
    "published": "2026-12-08T23:54:26+00:00",
-   "tickers": []
-  },
-  {
-   "id": "464377bdd2cb",
-   "title": "\"Because You're A Knucklehead\": Meet The Psyop Veteran Behind The WH Office That Tracked Tucker Carlson",
-   "link": "https://biztoc.com/x/ab2ca10c3271d78e?ref=rss",
-   "summary": "\"Because You're A Knucklehead\": Meet The Psyop Veteran Behind The WH Office That Tracked Tucker Carlson The White House office behind a study that tracked nine American commentators, Tucker Carlson and Megyn Kelly among them, and put a dollar figure on what foreign amplification is worth to…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-08T23:54:24+00:00",
-   "tickers": [
-    "WH"
-   ]
-  },
-  {
-   "id": "eb8f17f8c557",
-   "title": "Has inflation peaked? This bond giant says yes",
-   "link": "https://biztoc.com/x/d13f7d395f82890c?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "macro",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-08T23:54:20+00:00",
-   "tickers": []
-  },
-  {
-   "id": "b62719188df9",
-   "title": "South Korean won remains undervalued despite rally to a two-year high, S&P economist says",
-   "link": "https://www.investing.com/news/economy-news/south-korean-won-remains-undervalued-despite-rally-to-a-twoyear-high-sp-economist-says-5075056",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "positive",
-   "domain": "investing.com",
-   "published": "2026-12-08T23:54:20+00:00",
    "tickers": []
   }
  ],
