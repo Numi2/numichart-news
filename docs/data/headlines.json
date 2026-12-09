@@ -1,8 +1,261 @@
 {
- "generated": "2026-12-09T03:46:23.202047+00:00",
+ "generated": "2026-12-09T03:54:33.608215+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "6640b350076e",
+   "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates",
+   "link": "https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html",
+   "summary": "President Trump reached out to members of the Federal Reserve’s Board of Governors on Saturday evening, according to people familiar with the matter.",
+   "article_text": "",
+   "source": "NYT Business",
+   "category": "macro",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nytimes.com",
+   "published": "2026-12-09T03:51:51+00:00",
+   "tickers": []
+  },
+  {
+   "id": "2dc7d8438f1c",
+   "title": "Opendoor: Better Execution, Same Structural Challenges",
+   "link": "https://seekingalpha.com/article/4976084-opendoor-stock-better-execution-same-structural-challenges?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-09T03:48:58+00:00",
+   "tickers": [
+    "OPEN"
+   ]
+  },
+  {
+   "id": "efb1f269234a",
+   "title": "Sugar Prices Retreat on Brazil Real Weakness and Increased Supplies",
+   "link": "https://www.nasdaq.com/articles/sugar-prices-retreat-brazil-real-weakness-and-increased-supplies",
+   "summary": "March NY world sugar #11 (SBH27 ) is down -0.11 (-0.62%) today, and March London ICE white sugar #5 (SWH27 ) is down -1.10 (-0.22%). Sugar prices tumbled to 2-week lows today after the Brazilian real (^USDBRL ) fell to a 1.5-week low against the dollar. The weaker real encourages...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T03:45:36+00:00",
+   "tickers": [
+    "ICE"
+   ]
+  },
+  {
+   "id": "c2360dbd8a60",
+   "title": "Lincoln International, Inc. (LCLN) Presents at Goldman Sachs 2026 U.S. Financial Services Conference Transcript",
+   "link": "https://seekingalpha.com/article/4976088-lincoln-international-inc-lcln-presents-at-goldman-sachs-2026-u-s-financial-services?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-09T03:45:21+00:00",
+   "tickers": [
+    "GS"
+   ]
+  },
+  {
+   "id": "4efa1c3924b1",
+   "title": "IonQ, Inc. (IONQ) Presents at 10th Annual Wells Fargo TMT Summit Transcript",
+   "link": "https://seekingalpha.com/article/4976054-ionq-inc-ionq-presents-at-10th-annual-wells-fargo-tmt-summit-transcript?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-09T03:45:17+00:00",
+   "tickers": [
+    "IONQ",
+    "WFC"
+   ]
+  },
+  {
+   "id": "93b588c358af",
+   "title": "Argument over extra sauce led to deadly DeKalb Popeyes shooting",
+   "link": "https://biztoc.com/x/7cbab4ebf99efb06?ref=rss",
+   "summary": "DEKALB COUNTY, Ga. - A 59-year-old DeKalb County Popeyes drive-thru worker died over the weekend after an argument over food orders and sauce escalated into a fatal shooting along Memorial Drive. DeKalb County shooting investigation What we know: DeKalb County police officers responded around…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-09T03:41:43+00:00",
+   "tickers": []
+  },
+  {
+   "id": "08ae1f1407e3",
+   "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+   "link": "https://biztoc.com/x/c8720c6851e1d03a?ref=rss",
+   "summary": "Natalie Harp, an aide to President Donald Trump, emailed members of the Federal Reserve's Board of Governors over the weekend to convey a message from Trump demanding that the Fed lower interest rates, two people familiar with the email said. The unusual direct email to members of the Fed's top…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "biztoc.com",
+   "published": "2026-12-09T03:41:40+00:00",
+   "tickers": []
+  },
+  {
+   "id": "4f768b42632a",
+   "title": "Indonesia's First IPO Since MSCI Threat Pops 25% in Rare Debut",
+   "link": "https://biztoc.com/x/0d7ff7172d3b2217?ref=rss",
+   "summary": "",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "offering",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-09T03:41:40+00:00",
+   "tickers": [
+    "MSCI"
+   ]
+  },
+  {
+   "id": "8ff62e6a992c",
+   "title": "Ford recalls more than 56,000 vehicles due to a risk of engine fires",
+   "link": "https://biztoc.com/x/ff35b542b083d086?ref=rss",
+   "summary": "Ford is recalling more than 56,000 vehicles over a defect that could cause a fire under the hood or increase the risk of a crash, according to federal regulators. The automaker issued the recall for 56,384 vehicles, including certain 2020-2027 Explorer and 2023-2027 Transit models. A connecting…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "negative",
+   "domain": "biztoc.com",
+   "published": "2026-12-09T03:41:40+00:00",
+   "tickers": [
+    "F"
+   ]
+  },
+  {
+   "id": "9dac7d758e32",
+   "title": "Lawmakers propose $12.5 billion in new funding for FAA air traffic control",
+   "link": "https://biztoc.com/x/0cfe4b69ecf3f8e3?ref=rss",
+   "summary": "",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-09T03:41:37+00:00",
+   "tickers": []
+  },
+  {
+   "id": "d877d98ba3b6",
+   "title": "CFTC Chair Selig signals more crypto regulation ahead, pledges protections for software developers",
+   "link": "https://biztoc.com/x/9af5e90bf3ca14ae?ref=rss",
+   "summary": "CFTC Chair Michael Selig said the agency plans to finalize ongoing rules while also putting in place a software developer framework.",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-09T03:41:35+00:00",
+   "tickers": []
+  },
+  {
+   "id": "999c4f8a2965",
+   "title": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
+   "link": "https://biztoc.com/x/33eccbc21fb87930?ref=rss",
+   "summary": "Multiple Megaspeed executives were in contact with China's top intelligence agency, the Ministry of State Security, The New York Times reported Tuesday, citing U.S. officials familiar with American intelligence reports. The report came the same day the Justice Department unsealed charges against…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "legal",
+   "sentiment": "negative",
+   "domain": "biztoc.com",
+   "published": "2026-12-09T03:41:26+00:00",
+   "tickers": [
+    "NYT"
+   ]
+  },
+  {
+   "id": "8c772183c267",
+   "title": "Trump aide emails Fed board members seeking rate cuts, CNBC reports",
+   "link": "https://biztoc.com/x/7659c0e52f96b787?ref=rss",
+   "summary": "",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "biztoc.com",
+   "published": "2026-12-09T03:41:25+00:00",
+   "tickers": []
+  },
+  {
+   "id": "0b94f8f710ac",
+   "title": "Saudi Arabia’s Kingdom Tower hit by Houthi attack",
+   "link": "https://biztoc.com/x/0537ea1b42bcb835?ref=rss",
+   "summary": "",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-09T03:41:24+00:00",
+   "tickers": []
+  },
+  {
+   "id": "f24ed2746bf6",
+   "title": "Private Lenders Push Neocloud to Drop Chinese Client Xiaohongshu",
+   "link": "https://biztoc.com/x/ebb90c11d530a1c8?ref=rss",
+   "summary": "",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "negative",
+   "domain": "biztoc.com",
+   "published": "2026-12-09T03:41:19+00:00",
+   "tickers": []
+  },
+  {
+   "id": "52e9b3cdcc10",
+   "title": "Kevin Warsh’s Longtime Partner Stanley Druckenmiller Said Paul Volcker’s Rate Hikes Gave America ’20 Years of Prosperity.’ The Fed Is Set to Raise Rates Tomorrow. Here’s What Volcker’s Hikes Did to a 66-Year-Old With $500,000 in Stocks",
+   "link": "https://biztoc.com/x/2a92bd49362f3bda?ref=rss",
+   "summary": "Kevin Warsh’s Longtime Partner Stanley Druckenmiller Said Paul Volcker’s Rate Hikes Gave America ’20 Years of Prosperity.’ The Fed Is Set to Raise Rates Tomorrow. Here’s What Volcker’s Hikes Did to a 66-Year-Old With $500,000 in Stocks Stanley Druckenmiller, the 73-year-old billionaire investor…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "biztoc.com",
+   "published": "2026-12-09T03:41:19+00:00",
+   "tickers": []
+  },
+  {
+   "id": "76b691384793",
+   "title": "Canada's First Economic Espionage Case Collapses As Hydro-Québec Researcher Is Acquitted Of Spying For China",
+   "link": "https://biztoc.com/x/ff9cc3d1275b97f4?ref=rss",
+   "summary": "Canada's First Economic Espionage Case Collapses As Hydro-Québec Researcher Is Acquitted Of Spying For China Authored by Paul Rowan Brian via The Epoch Times, Chinese national Yuesheng Wang, who became the first person charged with economic espionage under Canada's Security of Information Act in…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-09T03:41:17+00:00",
+   "tickers": []
+  },
   {
    "id": "c757a5d7c446",
    "title": "ECAT: NAV Erosion Will Continue In 2027 (Rating Downgrade)",
@@ -15,6 +268,83 @@
    "sentiment": "negative",
    "domain": "seekingalpha.com",
    "published": "2026-12-09T03:39:51+00:00",
+   "tickers": []
+  },
+  {
+   "id": "908c27048985",
+   "title": "Soybeans Close Tuesday on a High Note",
+   "link": "https://www.nasdaq.com/articles/soybeans-close-tuesday-high-note",
+   "summary": "Soybeans posted 1 ¼ to 7 ¾ cent gains on Tuesday, closing near the highs across the front months. The cmdtyView national average Cash Bean price was up 11 cents at $12.11. Soymeal futures slipped into the close, down 70 cents to $2.10, with Soy Oil futures 47 to 53...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T03:39:26+00:00",
+   "tickers": []
+  },
+  {
+   "id": "7edcb68e01df",
+   "title": "Stock Indexes Rebound as Software and Cybersecurity Stocks Rally",
+   "link": "https://www.nasdaq.com/articles/stock-indexes-rebound-software-and-cybersecurity-stocks-rally",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed up +0.48% on Tuesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.63%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +0.90%. December E-mini S&P futures (ESZ26 ) rose +0.38%, and December E-mini Nasdaq futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T03:39:25+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
+  },
+  {
+   "id": "bf9ab441565f",
+   "title": "X4 Pharmaceuticals, Inc. Amends Employment Agreement with Executive Chairman Adam R. Craig",
+   "link": "https://www.nasdaq.com/articles/x4-pharmaceuticals-inc-amends-employment-agreement-executive-chairman-adam-r-craig",
+   "summary": "Actelis Networks, Inc. reports that on December 2, 2026, the Board of Directors of X4 Pharmaceuticals, Inc. approved an amendment to the Executive Employment Agreement, dated August 11, 2025, between the company and Adam R. Craig, M.D., the company's Executive Chairman.",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T03:38:43+00:00",
+   "tickers": []
+  },
+  {
+   "id": "084946ab9846",
+   "title": "CEL-SCI Corporation Closes $3,850,000 Public Offering of Common Stock",
+   "link": "https://www.nasdaq.com/articles/cel-sci-corporation-closes-3850000-public-offering-common-stock",
+   "summary": "On December 6, 2026, CEL-SCI Corporation entered into a Placement Agency Agreement with ThinkEquity LLC relating to the sale and issuance of 3,850,000 shares of the Company’s common stock, at an offering price of $1.00 per share. The offering closed on December 8, 2026, wit",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "offering",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T03:38:33+00:00",
+   "tickers": [
+    "SCI"
+   ]
+  },
+  {
+   "id": "2e8dffc83ac0",
+   "title": "Global Medical REIT Inc. Closes $365 million Acquisition of Harmony Portfolio and Amends Credit Facilities",
+   "link": "https://www.nasdaq.com/articles/global-medical-reit-inc-closes-365-million-acquisition-harmony-portfolio-and-amends-credit",
+   "summary": "Global Medical REIT Inc., reporting as Chiron Real Estate Inc., announced that on December 7, 2026, the Company closed on the acquisition of a portfolio of three purpose-built senior living communities located in the Nashville, Tennessee metropolitan area, collectively the Harmon",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T03:38:33+00:00",
    "tickers": []
   },
   {
@@ -60,6 +390,48 @@
    "sentiment": "neutral",
    "domain": "seekingalpha.com",
    "published": "2026-12-09T03:33:34+00:00",
+   "tickers": []
+  },
+  {
+   "id": "c33e8902dced",
+   "title": "Cotton Closes Mixed on Tuesday",
+   "link": "https://www.nasdaq.com/articles/cotton-closes-mixed-tuesday-0",
+   "summary": "Cotton futures held firm on Tuesday, with contracts closing 6 points lower in some nearbys to 60 points higher in some deferreds. December expired at the clsoe. Crude oil was up 69 cents per barrel on the session to $82.28, with the US dollar index $0.075 higher on the day....",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T03:33:05+00:00",
+   "tickers": []
+  },
+  {
+   "id": "0b0ff2933796",
+   "title": "Corn Faces Tuesday Pressure",
+   "link": "https://www.nasdaq.com/articles/corn-faces-tuesday-pressure",
+   "summary": "Corn futures closed the Tuesday session on a weaker note, with contracts down 3 ½ to 6 ¼ cents on the day and near session lows. The CmdtyView national average Cash Corn price was down 3 1/2 cents at $4.15 3/4. Census data was released this morning, with a total...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T03:33:05+00:00",
+   "tickers": []
+  },
+  {
+   "id": "8a389822994d",
+   "title": "Soybeans Posting Midday Gains on Tuesday",
+   "link": "https://www.nasdaq.com/articles/soybeans-posting-midday-gains-tuesday-0",
+   "summary": "Soybeans are trading with contracts 1 to 4 ¼ cents higher in the front months and lower in the deferreds. The cmdtyView national average Cash Bean price is up 4 3/4 cents at $12.05 3/4. Soymeal futures are down $1.00 to $1.30, with Soy Oil futures 20 to 24 points...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T03:33:05+00:00",
    "tickers": []
   },
   {
@@ -134,6 +506,62 @@
    "sentiment": "negative",
    "domain": "cnbc.com",
    "published": "2026-12-09T03:29:16+00:00",
+   "tickers": []
+  },
+  {
+   "id": "7ae2a31c946f",
+   "title": "TETRA Technologies, Inc. Announces Officer Resignation",
+   "link": "https://www.nasdaq.com/articles/tetra-technologies-inc-announces-officer-resignation",
+   "summary": "On December 2, 2026, Roy E. McNiven notified TETRA Technologies, Inc. of his resignation from the position of Senior Vice President - Energy Services Operations, effective December 2, 2026, to pursue another opportunity.",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T03:28:53+00:00",
+   "tickers": []
+  },
+  {
+   "id": "ce62ee6fb4e9",
+   "title": "SUNation Energy, Inc. Provides Update on Pending Merger SUNation Board of Directors Sets Record Date for Special Meeting of Stockholders",
+   "link": "https://www.nasdaq.com/articles/sunation-energy-inc-provides-update-pending-merger-sunation-board-directors-sets-record",
+   "summary": "SUNation Energy, Inc. provided an update regarding its pending merger with Suniva, Inc. SUNation announced that its Board of Directors fixed the close of business on December 7, 2026 as the record date for determining stockholders entitled to notice of and eligible to vote at the",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T03:28:41+00:00",
+   "tickers": []
+  },
+  {
+   "id": "f8f249c150d9",
+   "title": "Boqii Holding Limited Reports Share and Diluted Share Information as of November 9, 2026 and December 7, 2026",
+   "link": "https://www.nasdaq.com/articles/boqii-holding-limited-reports-share-and-diluted-share-information-november-9-2026-and",
+   "summary": "Boqii Holding Limited disclosed that as of November 9, 2026 and December 7, 2026, its issued and outstanding ordinary shares comprised 14,288,128 Class A ordinary shares with a par value of $0.0000001, 81,486 Class B ordinary shares with a par value of $0.0000001, and 500,000 Cla",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T03:28:41+00:00",
+   "tickers": []
+  },
+  {
+   "id": "a4e395c1cda5",
+   "title": "Australian Market Maintains Early Losses In Mid-market",
+   "link": "https://www.nasdaq.com/articles/australian-market-maintains-early-losses-mid-market-3",
+   "summary": "(RTTNews) - The Australian stock market is maintaining its early losses in mid-market moves on Wednesday, extending the losses in the previous two sessions, with the benchmark S&P/ASX 200 falling to near the 9,100 level, despite the broadly positive cues from Wall Street overnigh",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "analyst",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T03:27:01+00:00",
    "tickers": []
   },
   {
@@ -393,6 +821,34 @@
    "tickers": []
   },
   {
+   "id": "b494f725741a",
+   "title": "TOMI Environmental Solutions, Inc. Dismisses Independent Accounting Firm and Engages BPM LLP",
+   "link": "https://www.nasdaq.com/articles/tomi-environmental-solutions-inc-dismisses-independent-accounting-firm-and-engages-bpm-llp",
+   "summary": "On December 3, 2026, the Audit Committee of the Board of Directors of TOMI Environmental Solutions, Inc. approved a resolution to dismiss Rosenberg Rich Baker Berman P.A. as the Company’s independent registered public accounting firm, effective as of December 3, 2026. The r",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T03:18:42+00:00",
+   "tickers": []
+  },
+  {
+   "id": "947d5e896600",
+   "title": "AmBase Corporation Secures Additional $1,500,000 in Litigation Funding from CEO Richard A. Bianco",
+   "link": "https://www.nasdaq.com/articles/ambase-corporation-secures-additional-1500000-litigation-funding-ceo-richard-bianco",
+   "summary": "On December 8, 2026, AmBase Corporation entered into an additional letter agreement with Mr. Richard A. Bianco, the Company’s Chairman, President and Chief Executive Officer, pursuant to which Mr. Bianco paid the Company an additional $1,500,000. This funding is intended fo",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T03:18:41+00:00",
+   "tickers": []
+  },
+  {
    "id": "274d61dff96d",
    "title": "Trump aide emails Fed board members seeking rate cuts, CNBC reports",
    "link": "https://www.investing.com/news/economy-news/trump-aide-emails-fed-board-members-seeking-rate-cuts-cnbc-reports-5075298",
@@ -405,6 +861,22 @@
    "domain": "investing.com",
    "published": "2026-12-09T03:18:32+00:00",
    "tickers": []
+  },
+  {
+   "id": "3d49956522e2",
+   "title": "Nu Holdings Authorizes New Share Repurchase Program of up to US$2.0 Billion",
+   "link": "https://www.nasdaq.com/articles/nu-holdings-authorizes-new-share-repurchase-program-us-20-billion",
+   "summary": "Nu Holdings Ltd. announced that its board of directors has approved a new share repurchase program permitting Nu or any of its affiliates to repurchase up to US$2.0 Billion of its outstanding Class A ordinary shares. Repurchases may be executed in the open market based on prevail",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "dividend",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T03:18:31+00:00",
+   "tickers": [
+    "NU"
+   ]
   },
   {
    "id": "b9d245ace2da",
@@ -491,34 +963,6 @@
    "tickers": [
     "GME"
    ]
-  },
-  {
-   "id": "c33e8902dced",
-   "title": "Cotton Closes Mixed on Tuesday",
-   "link": "https://www.nasdaq.com/articles/cotton-closes-mixed-tuesday-0",
-   "summary": "Cotton futures held firm on Tuesday, with contracts closing 6 points lower in some nearbys to 60 points higher in some deferreds. December expired at the clsoe. Crude oil was up 69 cents per barrel on the session to $82.28, with the US dollar index $0.075 higher on the day....",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T03:14:04+00:00",
-   "tickers": []
-  },
-  {
-   "id": "908c27048985",
-   "title": "Soybeans Close Tuesday on a High Note",
-   "link": "https://www.nasdaq.com/articles/soybeans-close-tuesday-high-note",
-   "summary": "Soybeans posted 1 ¼ to 7 ¾ cent gains on Tuesday, closing near the highs across the front months. The cmdtyView national average Cash Bean price was up 11 cents at $12.11. Soymeal futures slipped into the close, down 70 cents to $2.10, with Soy Oil futures 47 to 53...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T03:14:04+00:00",
-   "tickers": []
   },
   {
    "id": "d43edbebcbf9",
@@ -745,20 +1189,6 @@
    ]
   },
   {
-   "id": "6640b350076e",
-   "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates",
-   "link": "https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html",
-   "summary": "President Trump reached out to members of the Federal Reserve’s Board of Governors on Saturday evening, according to people familiar with the matter.",
-   "article_text": "",
-   "source": "NYT Business",
-   "category": "macro",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "nytimes.com",
-   "published": "2026-12-09T03:09:29+00:00",
-   "tickers": []
-  },
-  {
    "id": "e2050dcd5a44",
    "title": "Tenaris S.A. Completes Acquisition of Artrom Steel Tubes in Romania",
    "link": "https://www.nasdaq.com/articles/tenaris-sa-completes-acquisition-artrom-steel-tubes-romania",
@@ -801,39 +1231,6 @@
    "tickers": [
     "ICE"
    ]
-  },
-  {
-   "id": "7edcb68e01df",
-   "title": "Stock Indexes Rebound as Software and Cybersecurity Stocks Rally",
-   "link": "https://www.nasdaq.com/articles/stock-indexes-rebound-software-and-cybersecurity-stocks-rally",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed up +0.48% on Tuesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.63%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +0.90%. December E-mini S&P futures (ESZ26 ) rose +0.38%, and December E-mini Nasdaq futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T03:08:53+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
-   ]
-  },
-  {
-   "id": "0b0ff2933796",
-   "title": "Corn Faces Tuesday Pressure",
-   "link": "https://www.nasdaq.com/articles/corn-faces-tuesday-pressure",
-   "summary": "Corn futures closed the Tuesday session on a weaker note, with contracts down 3 ½ to 6 ¼ cents on the day and near session lows. The CmdtyView national average Cash Corn price was down 3 1/2 cents at $4.15 3/4. Census data was released this morning, with a total...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T03:08:53+00:00",
-   "tickers": []
   },
   {
    "id": "6e5492e5949a",
@@ -1070,22 +1467,6 @@
    "domain": "nasdaq.com",
    "published": "2026-12-09T02:56:12+00:00",
    "tickers": []
-  },
-  {
-   "id": "efb1f269234a",
-   "title": "Sugar Prices Retreat on Brazil Real Weakness and Increased Supplies",
-   "link": "https://www.nasdaq.com/articles/sugar-prices-retreat-brazil-real-weakness-and-increased-supplies",
-   "summary": "March NY world sugar #11 (SBH27 ) is down -0.11 (-0.62%) today, and March London ICE white sugar #5 (SWH27 ) is down -1.10 (-0.22%). Sugar prices tumbled to 2-week lows today after the Brazilian real (^USDBRL ) fell to a 1.5-week low against the dollar. The weaker real encourages...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T02:56:12+00:00",
-   "tickers": [
-    "ICE"
-   ]
   },
   {
    "id": "6119e27518b7",
@@ -2235,20 +2616,6 @@
    "tickers": []
   },
   {
-   "id": "8a389822994d",
-   "title": "Soybeans Posting Midday Gains on Tuesday",
-   "link": "https://www.nasdaq.com/articles/soybeans-posting-midday-gains-tuesday-0",
-   "summary": "Soybeans are trading with contracts 1 to 4 ¼ cents higher in the front months and lower in the deferreds. The cmdtyView national average Cash Bean price is up 4 3/4 cents at $12.05 3/4. Soymeal futures are down $1.00 to $1.30, with Soy Oil futures 20 to 24 points...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T02:19:17+00:00",
-   "tickers": []
-  },
-  {
    "id": "f4a04722158c",
    "title": "Canadian Imperial Bank of Commerce Announces Strategy for Next Phase of Growth at 2026 Investor Day on December 9, 2026",
    "link": "https://www.nasdaq.com/articles/canadian-imperial-bank-commerce-announces-strategy-next-phase-growth-2026-investor-day",
@@ -3198,13 +3565,13 @@
   },
   {
    "id": "c36d8b30db5d",
-   "title": "Samsung seals record $14.5bn data centre cooling deal",
+   "title": "Samsung takes over US data centre cooling group in record $14.5bn swoop",
    "link": "https://www.ft.com/content/b91733b0-5c3b-46a9-aadc-2ee6ba90993a?syn-25a6b1a6=1",
    "summary": "Modexus purchase set to be largest takeover by a South Korean company",
    "article_text": "",
    "source": "FT Companies",
    "category": "stocks",
-   "type": "ma",
+   "type": "stocks",
    "sentiment": "neutral",
    "domain": "ft.com",
    "published": "2026-12-09T01:49:33+00:00",
@@ -8467,376 +8834,6 @@
    "tickers": [
     "WDAY"
    ]
-  },
-  {
-   "id": "e2e3e01604a4",
-   "title": "Zeff Capital sells $139,132 of Butler National stock",
-   "link": "https://www.investing.com/news/insider-trading-news/zeff-capital-sells-139132-of-butler-national-stock-93CH-5075019",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-08T23:15:49+00:00",
-   "tickers": []
-  },
-  {
-   "id": "b00987c073b0",
-   "title": "Everpure, Inc. (P) Presents at 10th Annual Wells Fargo TMT Summit Transcript",
-   "link": "https://seekingalpha.com/article/4976015-everpure-inc-p-presents-at-10th-annual-wells-fargo-tmt-summit-transcript?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-08T23:15:08+00:00",
-   "tickers": [
-    "WFC"
-   ]
-  },
-  {
-   "id": "67f37931e0bb",
-   "title": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
-   "link": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories",
-   "summary": "Tesla has shed more than $180 billion in market cap since talks with SpaceX were called off.",
-   "article_text": "",
-   "source": "MarketWatch",
-   "category": "markets",
-   "type": "ma",
-   "sentiment": "negative",
-   "domain": "marketwatch.com",
-   "published": "2026-12-08T23:15:00+00:00",
-   "tickers": [
-    "SPCX",
-    "TSLA"
-   ]
-  },
-  {
-   "id": "3abcc9400568",
-   "title": "Japan Stock Market May Add To Its Winnings On Wednesday",
-   "link": "https://www.nasdaq.com/articles/japan-stock-market-may-add-its-winnings-wednesday",
-   "summary": "(RTTNews) - The Japan stock market on Tuesday ended the two-day losing streak in which it had dropped almost 2,000 points or 3.2 percent. The Nikkei 225 now sits just above the 60,000-point plateau and it's likely to open in the green again on Wednesday.",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-08T23:14:51+00:00",
-   "tickers": []
-  },
-  {
-   "id": "0ce0a76fb69f",
-   "title": "Pour un approvisionnement en chaleur plus efficace et plus fiable : Bilfinger fournira une installation de stockage de chaleur à Mainova",
-   "link": "https://www.prnewswire.com/news-releases/pour-un-approvisionnement-en-chaleur-plus-efficace-et-plus-fiable--bilfinger-fournira-une-installation-de-stockage-de-chaleur-a-mainova-302961177.html",
-   "summary": "Contrat d'ingénierie, de préfabrication et d'installation, ainsi que de mise en service d'une installation de stockage de chaleur pour le réseau de chauffage urbain L'objectif est d'accroître l'efficacité, la fiabilité et la durabilité de l'approvisionnement, en réduisant les émissions...",
-   "article_text": "",
-   "source": "PR Newswire All",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "prnewswire.com",
-   "published": "2026-12-08T23:14:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "31a38fce4fed",
-   "title": "Canton Strategic Holdings Issues Statement on Post-Quantum Cryptographic Signing on the Canton Network",
-   "link": "https://www.prnewswire.com/news-releases/canton-strategic-holdings-issues-statement-on-post-quantum-cryptographic-signing-on-the-canton-network-302961174.html",
-   "summary": "MainNet Activation Set for December 19, with Immediate Post-Quantum Protection Accelerated Timeline for PQC Rollout Validates Canton Network Governance Model NEW YORK, Dec. 8, 2026 /PRNewswire/ -- Canton Strategic Holdings, Inc. (NASDAQ: CNTN) (\"Canton Strategic Holdings\" or the...",
-   "article_text": "",
-   "source": "PR Newswire Fin",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "prnewswire.com",
-   "published": "2026-12-08T23:13:00+00:00",
-   "tickers": [
-    "POST"
-   ]
-  },
-  {
-   "id": "d4a0a77185d8",
-   "title": "Earnings call transcript: Navan tops Q3 2026 estimates, shares jump after hours",
-   "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-navan-tops-q3-2026-estimates-shares-jump-after-hours-93CH-5075009",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "earnings",
-   "sentiment": "positive",
-   "domain": "investing.com",
-   "published": "2026-12-08T23:12:52+00:00",
-   "tickers": []
-  },
-  {
-   "id": "87edadf12932",
-   "title": "Earnings call transcript: Synopsys tops Q4 2026 forecasts, shares jump after hours",
-   "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-synopsys-tops-q4-2026-forecasts-shares-jump-after-hours-93CH-5075008",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "earnings",
-   "sentiment": "positive",
-   "domain": "investing.com",
-   "published": "2026-12-08T23:12:33+00:00",
-   "tickers": [
-    "SNPS"
-   ]
-  },
-  {
-   "id": "368f9bed7022",
-   "title": "Stocks Edge Higher as Nvidia Stabilizes",
-   "link": "https://www.nasdaq.com/articles/stocks-edge-higher-nvidia-stabilizes",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) is up +0.63% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up +0.34%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +1.19%. December E-mini S&P futures (ESZ26 ) are up +0.55%, and December E-mini Nasdaq futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-08T23:10:54+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
-   ]
-  },
-  {
-   "id": "8d7860d77c41",
-   "title": "Robusta Coffee Sinks on Robust Global Supplies",
-   "link": "https://www.nasdaq.com/articles/robusta-coffee-sinks-robust-global-supplies",
-   "summary": "March arabica coffee (KCH26 ) closed up +0.55 (+0.20%) on Tuesday, and January ICE robusta coffee (RMF27 ) closed down -68 (-2.44%). Coffee prices settled mixed on Tuesday, with robusta falling sharply to a 3-year low. Robusta coffee is selling off on signs of robust supplies from Vietnam, the world’s...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-08T23:10:54+00:00",
-   "tickers": [
-    "ICE"
-   ]
-  },
-  {
-   "id": "36dccf77702d",
-   "title": "Crude Oil Prices Pressured by Dollar Strength and Risk-Off Sentiment",
-   "link": "https://www.nasdaq.com/articles/crude-oil-prices-pressured-dollar-strength-and-risk-sentiment",
-   "summary": "January WTI crude oil (CLF27 ) is down -0.25 (-0.31%) today, and January RBOB gasoline (RBF27 ) is up +0.0228 (+0.94%). Crude oil and gasoline prices gave up an early advance today and are mixed. Crude prices erased early gains and moved lower as the dollar strengthened and after stocks...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-08T23:10:54+00:00",
-   "tickers": []
-  },
-  {
-   "id": "cd5dc2a93048",
-   "title": "White Christmas Chances: Major US Cities Ranked as Super El Niño Hits",
-   "link": "https://biztoc.com/x/a520751e5ce8f8dc?ref=rss",
-   "summary": "Americans dreaming of a White Christmas may have better luck in some cities than others this year, as a powerful El Niño threatens to reshape snowfall patterns across the United States ahead of the holiday. A new analysis from AccuWeather ranks major U.S. cities by their historical chances of…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-08T23:10:24+00:00",
-   "tickers": []
-  },
-  {
-   "id": "dd58edac090f",
-   "title": "Cembra Money Bank AG (CMBNF) Analyst/Investor Day - Slideshow",
-   "link": "https://seekingalpha.com/article/4976047-cembra-money-bank-ag-cmbnf-analyst-investor-day-slideshow?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-08T23:10:19+00:00",
-   "tickers": []
-  },
-  {
-   "id": "7e91bd2352e4",
-   "title": "S. Korea's economy growth revised up to 1.1% in Q",
-   "link": "https://biztoc.com/x/a600413b850eb264?ref=rss",
-   "summary": "South Korea's gross domestic product (GDP) increased by 1.1% in the third quarter of 2026 compared with the previous three-month period, according to revised data released by the Bank of Korea (BOK) o...",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-08T23:10:17+00:00",
-   "tickers": []
-  },
-  {
-   "id": "a4c923aacf7a",
-   "title": "Immaculate Conception: Why Pope Leo XIV Honored the Virgin Mary",
-   "link": "https://biztoc.com/x/d25fedbd05fc4d94?ref=rss",
-   "summary": "In his Angelus address on the Solemnity of the Immaculate Conception on Tuesday, Pope Leo XIV encouraged the faithful to “reflect on God’s loving plan for each one of us.” Later that day, he paid tribute to the Virgin Mary at the Column of the Immaculate Conception in Rome. The Catholic Church…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-08T23:10:11+00:00",
-   "tickers": []
-  },
-  {
-   "id": "fc536c55c9f0",
-   "title": "Stran & Company, Inc. (SWAG) Discusses Acquisition of Harte Hanks and Combined Company Benefits - Slideshow",
-   "link": "https://seekingalpha.com/article/4976046-stran-and-company-inc-swag-discusses-acquisition-of-harte-hanks-and-combined-company-benefits?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "ma",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-08T23:09:43+00:00",
-   "tickers": []
-  },
-  {
-   "id": "8e37bba4d057",
-   "title": "Oil-Dri: 3 Key Takeaways for Long-Term Investors",
-   "link": "https://www.nasdaq.com/articles/oil-dri-3-key-takeaways-long-term-investors",
-   "summary": "Key PointsGross profit dollars fell 2% despite 6% sales growth.",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-08T23:09:30+00:00",
-   "tickers": []
-  },
-  {
-   "id": "c85a3e028555",
-   "title": "How China's AI headwinds could reshape the race",
-   "link": "https://biztoc.com/x/20b9a7ad222e374e?ref=rss",
-   "summary": "As the AI rivalry between China and the US heats up, the waters of policy, safety and risk are getting murkier. On Tuesday, the AI Security Institute unveiled findings claiming that Kimi K3.1 Pro, th...",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-08T23:09:17+00:00",
-   "tickers": []
-  },
-  {
-   "id": "9f6b87591c90",
-   "title": "Hakeem Jeffries backs committee term limits",
-   "link": "https://biztoc.com/x/b9a2aae70ee852f0?ref=rss",
-   "summary": "Likely incoming speaker Hakeem Jeffries said Tuesday he supports a proposal to restrict for the first time how long House Democrats can lead committees, delivering instant credibility to the hotly contested proposal. Jeffries praised longtime panel leaders in a letter to colleagues as…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-08T23:09:10+00:00",
-   "tickers": []
-  },
-  {
-   "id": "de7e6d23d49d",
-   "title": "Jenoptik AG (JNPKF) Analyst/Investor Day - Slideshow",
-   "link": "https://seekingalpha.com/article/4976045-jenoptik-ag-jnpkf-analyst-investor-day-slideshow?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-08T23:09:03+00:00",
-   "tickers": []
-  },
-  {
-   "id": "3c3c96315464",
-   "title": "Credo: Time To Buy The Fear In The AI Crash",
-   "link": "https://seekingalpha.com/article/4976026-credo-time-to-buy-the-fear-in-the-ai-crash?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "ma",
-   "sentiment": "negative",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-08T23:09:00+00:00",
-   "tickers": [
-    "CRDO"
-   ]
-  },
-  {
-   "id": "c8f3a5cc6c17",
-   "title": "Citi Is Still on the Hook for Sloppy Internal Controls After 6 Years",
-   "link": "https://biztoc.com/x/45c2c0d0cf374ab8?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-08T23:08:57+00:00",
-   "tickers": [
-    "C"
-   ]
-  },
-  {
-   "id": "51cd23d62d96",
-   "title": "There is a term for the fatigue people of color feel over persistent racism in the U.S",
-   "link": "https://biztoc.com/x/2e2e19fa935436f8?ref=rss",
-   "summary": "\"Racial battle fatigue\" is a cumulative mental, emotional and physical toll of encountering racism repeatedly, researchers say.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-08T23:08:56+00:00",
-   "tickers": []
-  },
-  {
-   "id": "44520d095c34",
-   "title": "Jen Warns AI Puts China on Path Toward $3 Trillion Trade Surplus",
-   "link": "https://biztoc.com/x/979cd7e7c07d0561?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-12-08T23:08:52+00:00",
-   "tickers": []
-  },
-  {
-   "id": "74e1d8c34a3d",
-   "title": "Mamdani Assures Wealthy New Yorkers Aren’t Flight Risk Amid Proposed Tax Hikes",
-   "link": "https://biztoc.com/x/a3ed6b56ff8cba0b?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "upgrade",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-08T23:08:50+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8847,7 +8844,6 @@
   "CM": "Canadian Imperial Bank of Commerce",
   "OLLI": "Ollie's Bargain Outlet Holdings",
   "BR": "Broadridge Financial Solutions",
-  "CRDO": "Credo Technology Group Holding",
   "SEI": "Solaris Energy Infrastructure",
   "VGT": "Vanguard Information Tech ETF",
   "WST": "West Pharmaceutical Services",
@@ -8865,6 +8861,7 @@
   "ACWI": "iShares MSCI ACWI ETF",
   "KEYS": "Keysight Technologies",
   "LHX": "L3Harris Technologies",
+  "OPEN": "Opendoor Technologies",
   "CRWD": "CrowdStrike Holdings",
   "EW": "Edwards Lifesciences",
   "IMO": "Imperial Oil Limited",
@@ -8914,6 +8911,7 @@
   "RACE": "Ferrari N.V.",
   "BYD": "Boyd Gaming",
   "CNM": "Core & Main",
+  "NU": "Nu Holdings",
   "AAPL": "Apple Watch",
   "AMZN": "Whole Foods",
   "BA": "The Boeing",
@@ -8957,6 +8955,7 @@
   "BRZE": "Braze",
   "NE": "Noble",
   "DAVE": "Dave",
+  "IONQ": "IonQ",
   "MSCI": "MSCI",
   "OLN": "Olin",
   "POOL": "Pool",
