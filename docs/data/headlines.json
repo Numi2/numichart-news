@@ -1,8 +1,36 @@
 {
- "generated": "2026-12-10T20:46:10.663436+00:00",
+ "generated": "2026-12-10T20:53:11.769024+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "73fb75a5fd50",
+   "title": "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu",
+   "link": "https://www.cnbc.com/2026/12/10/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu.html",
+   "summary": "Gadi Eisenkot, a retired general, will be the next Israeli prime minister after winning a confidence vote in parliament to form a new government.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "positive",
+   "domain": "cnbc.com",
+   "published": "2026-12-10T20:49:16+00:00",
+   "tickers": []
+  },
+  {
+   "id": "02dfb8051b79",
+   "title": "The Credit Markets Will Really Start To Bite In 2027",
+   "link": "https://seekingalpha.com/article/4976871-credit-markets-will-really-start-to-bite-in-2027?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-10T20:48:25+00:00",
+   "tickers": []
+  },
   {
    "id": "58ff28a7c596",
    "title": "Lecornu: Spending cuts for 2027 raised to €58B",
@@ -16,6 +44,22 @@
    "domain": "biztoc.com",
    "published": "2026-12-10T20:45:11+00:00",
    "tickers": []
+  },
+  {
+   "id": "350252b4a9f7",
+   "title": "Restaurant Expert Colm O'Connor Compares Bourbon vs. Rye Whiskey by Grain and Flavor",
+   "link": "https://www.prnewswire.com/news-releases/restaurant-expert-colm-oconnor-compares-bourbon-vs-rye-whiskey-by-grain-and-flavor-302963904.html",
+   "summary": "Colm O'Connor explains how grain recipes, barrel aging, and production methods shape the taste of American whiskey and classic cocktails. KEY HIGHLIGHTS Bourbon must contain at least 51 percent corn, while American rye whiskey must contain at least 51 percent rye. Bourbon often has...",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "press",
+   "sentiment": "neutral",
+   "domain": "prnewswire.com",
+   "published": "2026-12-10T20:45:00+00:00",
+   "tickers": [
+    "QSR"
+   ]
   },
   {
    "id": "c65422cd4aa0",
@@ -150,6 +194,20 @@
    "tickers": [
     "SMR"
    ]
+  },
+  {
+   "id": "6ce9f95994b0",
+   "title": "Insight Partners erweitert seine globale Präsenz im Nahen Osten mit einem neuen ADGM-Büro",
+   "link": "https://www.prnewswire.com/news-releases/insight-partners-erweitert-seine-globale-prasenz-im-nahen-osten-mit-einem-neuen-adgm-buro-302963903.html",
+   "summary": "ABU DHABI, VAE, 10. Dezember 2026 /PRNewswire/ -- Insight Partners, ein führender Investor im Bereich KI und Software, gab heute die Eröffnung eines Büros im ADGM, dem internationalen Finanzzentrum von Abu Dhabi, der Hauptstadt der VAE, bekannt. Das Büro positioniert Insight im Zentrum...",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "press",
+   "sentiment": "neutral",
+   "domain": "prnewswire.com",
+   "published": "2026-12-10T20:44:00+00:00",
+   "tickers": []
   },
   {
    "id": "a2a4851f3ae8",
@@ -460,15 +518,105 @@
    "link": "https://www.nasdaq.com/articles/first-horizons-preferred-stock-series-f-crosses-above-8-yield-territory",
    "summary": "In trading on Thursday, shares of First Horizon Corp's 4.70% Dep Shares Non-Cumulative Preferred Stock, Series F (Symbol: FHN.PRF) were yielding above the 8% mark based on its quarterly dividend (annualized to $1.175), with shares changing hands as low as $14.50 on the day. T",
    "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
    "sentiment": "neutral",
    "domain": "nasdaq.com",
    "published": "2026-12-10T20:38:48+00:00",
    "tickers": [
     "FHN"
    ]
+  },
+  {
+   "id": "c6a1e2a39dec",
+   "title": "Corn Fading Lower After USDA Export Cut",
+   "link": "https://www.nasdaq.com/articles/corn-fading-lower-after-usda-export-cut",
+   "summary": "Corn futures are extending lower on Thursday, with contracts down 3 to 6 ½ cents across most months at midday. The CmdtyView national average Cash Corn price is down 6 1/2 cents at $4.10 6/4. USDA reported a private export sale of 130,000 MT of corn to unknown destinations this...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-10T20:38:43+00:00",
+   "tickers": [
+    "MT"
+   ]
+  },
+  {
+   "id": "3f63b9fc03d3",
+   "title": "Wheat Holding onto Thursday Gains, Despite US Carryout Increase",
+   "link": "https://www.nasdaq.com/articles/wheat-holding-thursday-gains-despite-us-carryout-increase",
+   "summary": "The wheat complex is getting a bounce on Thursday’s midday. Chicago SRW futures are up 2 to 6 cents across most contracts. There were 10 deliveries issued against December CBT wheat overnight. KC wheat futures are up 4 to 6 cents at midday, with nearby December down 12 ¾. MPLS...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-10T20:38:43+00:00",
+   "tickers": []
+  },
+  {
+   "id": "93055acdc153",
+   "title": "Cocoa Prices Sink on Abundant Supplies and Dollar Strength",
+   "link": "https://www.nasdaq.com/articles/cocoa-prices-sink-abundant-supplies-and-dollar-strength",
+   "summary": "March ICE NY cocoa (CCH27 ) is down -178 (-3.30%) today, and March ICE London cocoa #7 (CAH27 ) is down -127 (-2.88%). Cocoa prices are falling sharply today and posted 1-week lows. Abundant cocoa supplies are pressuring prices. ICE cocoa inventories have steadily increased since the start of the...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-10T20:38:43+00:00",
+   "tickers": [
+    "ICE"
+   ]
+  },
+  {
+   "id": "e442bcf2a9d8",
+   "title": "Coffee Prices Slip on Dollar Strength and Robust Brazil Exports",
+   "link": "https://www.nasdaq.com/articles/coffee-prices-slip-dollar-strength-and-robust-brazil-exports",
+   "summary": "March arabica coffee (KCH26 ) is down -1.60 (-0.58%) today, and January ICE robusta coffee (RMF27 ) is down -41 (-1.47%). Coffee prices gave up early gains today and turned lower, with arabica falling from a 1.5-week high. Today’s rally in the dollar index ($DXY ) to a 1.75-year high...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-10T20:38:43+00:00",
+   "tickers": [
+    "ICE"
+   ]
+  },
+  {
+   "id": "76f1f7a50601",
+   "title": "Soybeans Holding onto Thursday Gains, as Export Business Continues",
+   "link": "https://www.nasdaq.com/articles/soybeans-holding-thursday-gains-export-business-continues",
+   "summary": "Soybeans are trading with contracts 4 to 8 ¼ cents in the green so far on Thursday. The cmdtyView national average Cash Bean price is up 5 3/4 cents at $12.23 ¾. Soymeal futures are down $3.30 to $4.40, withSoy Oil futures 85 to 95 points higher. There were 257...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-10T20:38:43+00:00",
+   "tickers": []
+  },
+  {
+   "id": "851d949db41b",
+   "title": "Soybeans Rallying Early on Thursday",
+   "link": "https://www.nasdaq.com/articles/soybeans-rallying-early-thursday",
+   "summary": "Soybeans are showing early strength of 6 to 9 cents higher so far on Thursday. Futures were well off the intraday highs, but still closed with contracts fractionally to 5 ¼ cents in the green. Open interest was up 8,950 contracts, suggesting net new buying. The cmdtyView national average Cash...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-10T20:38:42+00:00",
+   "tickers": []
   },
   {
    "id": "59bba3130879",
@@ -490,9 +638,9 @@
    "link": "https://www.nasdaq.com/articles/kkrs-series-d-preferred-stock-crosses-above-8-yield-territory",
    "summary": "In trading on Thursday, shares of KKR & CO Inc's 6.25% Series D Mandatory Convertible Preferred Stock (Symbol: KKR.PRD) were yielding above the 8% mark based on its quarterly dividend (annualized to $3.125), with shares changing hands as low as $38.19 on the day. This com",
    "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
    "sentiment": "neutral",
    "domain": "nasdaq.com",
    "published": "2026-12-10T20:38:18+00:00",
@@ -643,6 +791,20 @@
    "tickers": []
   },
   {
+   "id": "6880df7d95e3",
+   "title": "Wheat Rallying Early on Thursday",
+   "link": "https://www.nasdaq.com/articles/wheat-rallying-early-thursday",
+   "summary": "Wheat us higher across the three exchanges on Thursday morning. The wheat complex pushed the weakness to the midweek session. Chicago SRW futures closed the Wednesday session with contracts down 8 to 14 ¼ cents across the board on the session. There were 10 deliveries issued against December CBT wheat...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-10T20:32:25+00:00",
+   "tickers": []
+  },
+  {
    "id": "e628ccc2318c",
    "title": "Yeti stock hits 52-week low at 34.9 USD",
    "link": "https://www.investing.com/news/company-news/yeti-stock-hits-52week-low-at-349-usd-93CH-5080274",
@@ -779,9 +941,9 @@
    "link": "https://www.nasdaq.com/articles/noteworthy-thursday-option-activity-birk-dks-riot",
    "summary": "Among the underlying components of the Russell 3000 index, we saw noteworthy options trading volume today in Birkenstock Holding PLC (Symbol: BIRK), where a total of 36,081 contracts have traded so far, representing approximately 3.6 million underlying shares. That amounts to a",
    "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
    "sentiment": "neutral",
    "domain": "nasdaq.com",
    "published": "2026-12-10T20:29:12+00:00",
@@ -797,9 +959,9 @@
    "link": "https://www.nasdaq.com/articles/notable-thursday-option-activity-figr-tmdx-tbch",
    "summary": "Among the underlying components of the Russell 3000 index, we saw noteworthy options trading volume today in Figure Technology Solutions Inc - Class A Common (Symbol: FIGR), where a total of 33,446 contracts have traded so far, representing approximately 3.3 million underlying s",
    "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
    "sentiment": "neutral",
    "domain": "nasdaq.com",
    "published": "2026-12-10T20:29:01+00:00",
@@ -814,9 +976,9 @@
    "link": "https://www.nasdaq.com/articles/notable-thursday-option-activity-grmn-cme-vlo",
    "summary": "Looking at options trading activity among components of the Russell 3000 index, there is noteworthy activity today in Garmin Ltd (Symbol: GRMN), where a total volume of 4,290 contracts has been traded thus far today, a contract volume which is representative of approximately 429",
    "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
    "sentiment": "neutral",
    "domain": "nasdaq.com",
    "published": "2026-12-10T20:28:57+00:00",
@@ -880,9 +1042,9 @@
    "link": "https://www.nasdaq.com/articles/notable-thursday-option-activity-huck-amc-osur",
    "summary": "Among the underlying components of the Russell 3000 index, we saw noteworthy options trading volume today in Huckleberry.ai Inc (Symbol: HUCK), where a total of 12,002 contracts have traded so far, representing approximately 1.2 million underlying shares. That amounts to about",
    "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
    "sentiment": "neutral",
    "domain": "nasdaq.com",
    "published": "2026-12-10T20:28:48+00:00",
@@ -910,9 +1072,9 @@
    "link": "https://www.nasdaq.com/articles/notable-thursday-option-activity-burl-dar-bio",
    "summary": "Among the underlying components of the Russell 3000 index, we saw noteworthy options trading volume today in Burlington Stores Inc (Symbol: BURL), where a total of 14,165 contracts have traded so far, representing approximately 1.4 million underlying shares. That amounts to abo",
    "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
    "sentiment": "neutral",
    "domain": "nasdaq.com",
    "published": "2026-12-10T20:28:47+00:00",
@@ -1546,36 +1708,6 @@
    ]
   },
   {
-   "id": "c6a1e2a39dec",
-   "title": "Corn Fading Lower After USDA Export Cut",
-   "link": "https://www.nasdaq.com/articles/corn-fading-lower-after-usda-export-cut",
-   "summary": "Corn futures are extending lower on Thursday, with contracts down 3 to 6 ½ cents across most months at midday. The CmdtyView national average Cash Corn price is down 6 1/2 cents at $4.10 6/4. USDA reported a private export sale of 130,000 MT of corn to unknown destinations this...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-10T20:16:06+00:00",
-   "tickers": [
-    "MT"
-   ]
-  },
-  {
-   "id": "3f63b9fc03d3",
-   "title": "Wheat Holding onto Thursday Gains, Despite US Carryout Increase",
-   "link": "https://www.nasdaq.com/articles/wheat-holding-thursday-gains-despite-us-carryout-increase",
-   "summary": "The wheat complex is getting a bounce on Thursday’s midday. Chicago SRW futures are up 2 to 6 cents across most contracts. There were 10 deliveries issued against December CBT wheat overnight. KC wheat futures are up 4 to 6 cents at midday, with nearby December down 12 ¾. MPLS...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-10T20:16:06+00:00",
-   "tickers": []
-  },
-  {
    "id": "a04e119de3ee",
    "title": "Birkenstock earnings analysis: questions answered and next catalysts",
    "link": "https://www.investing.com/news/stock-market-news/birkenstock-earnings-analysis-questions-answered-and-next-catalysts-93CH-5080245",
@@ -1589,22 +1721,6 @@
    "published": "2026-12-10T20:16:05+00:00",
    "tickers": [
     "BIRK"
-   ]
-  },
-  {
-   "id": "93055acdc153",
-   "title": "Cocoa Prices Sink on Abundant Supplies and Dollar Strength",
-   "link": "https://www.nasdaq.com/articles/cocoa-prices-sink-abundant-supplies-and-dollar-strength",
-   "summary": "March ICE NY cocoa (CCH27 ) is down -178 (-3.30%) today, and March ICE London cocoa #7 (CAH27 ) is down -127 (-2.88%). Cocoa prices are falling sharply today and posted 1-week lows. Abundant cocoa supplies are pressuring prices. ICE cocoa inventories have steadily increased since the start of the...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-10T20:16:05+00:00",
-   "tickers": [
-    "ICE"
    ]
   },
   {
@@ -1624,54 +1740,10 @@
    ]
   },
   {
-   "id": "e442bcf2a9d8",
-   "title": "Coffee Prices Slip on Dollar Strength and Robust Brazil Exports",
-   "link": "https://www.nasdaq.com/articles/coffee-prices-slip-dollar-strength-and-robust-brazil-exports",
-   "summary": "March arabica coffee (KCH26 ) is down -1.60 (-0.58%) today, and January ICE robusta coffee (RMF27 ) is down -41 (-1.47%). Coffee prices gave up early gains today and turned lower, with arabica falling from a 1.5-week high. Today’s rally in the dollar index ($DXY ) to a 1.75-year high...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-10T20:16:05+00:00",
-   "tickers": [
-    "ICE"
-   ]
-  },
-  {
-   "id": "6880df7d95e3",
-   "title": "Wheat Rallying Early on Thursday",
-   "link": "https://www.nasdaq.com/articles/wheat-rallying-early-thursday",
-   "summary": "Wheat us higher across the three exchanges on Thursday morning. The wheat complex pushed the weakness to the midweek session. Chicago SRW futures closed the Wednesday session with contracts down 8 to 14 ¼ cents across the board on the session. There were 10 deliveries issued against December CBT wheat...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-10T20:16:05+00:00",
-   "tickers": []
-  },
-  {
    "id": "67f62f02ecf6",
    "title": "Corn Showing Steady Trade on Thursday Morning",
    "link": "https://www.nasdaq.com/articles/corn-showing-steady-trade-thursday-morning-0",
    "summary": "Corn prices are steady to a penny lower across the front months on Thursday morning. Futures closed the Wednesday session off the early session highs, but still posted gains of fractionally to 2 ¼ cents. Open interest was up 3,664 contracts on Wednesday. The CmdtyView national average Cash Corn price...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-10T20:16:04+00:00",
-   "tickers": []
-  },
-  {
-   "id": "851d949db41b",
-   "title": "Soybeans Rallying Early on Thursday",
-   "link": "https://www.nasdaq.com/articles/soybeans-rallying-early-thursday",
-   "summary": "Soybeans are showing early strength of 6 to 9 cents higher so far on Thursday. Futures were well off the intraday highs, but still closed with contracts fractionally to 5 ¼ cents in the green. Open interest was up 8,950 contracts, suggesting net new buying. The cmdtyView national average Cash...",
    "article_text": "",
    "source": "NASDAQ Stocks",
    "category": "stocks",
@@ -2969,20 +3041,6 @@
    "title": "Cattle Posting Thursday Gains",
    "link": "https://www.nasdaq.com/articles/cattle-posting-thursday-gains",
    "summary": "Live cattle futures are showing 27 to 77 cent gains across most contracts at midday. Cash trade saw some light $335 dressed trade in the north, shy of the $345 reported last week. Light Northern action at $208-212 has also taken place. The Thursday morning Fed Cattle Exchange online auction...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-10T19:49:43+00:00",
-   "tickers": []
-  },
-  {
-   "id": "76f1f7a50601",
-   "title": "Soybeans Holding onto Thursday Gains, as Export Business Continues",
-   "link": "https://www.nasdaq.com/articles/soybeans-holding-thursday-gains-export-business-continues",
-   "summary": "Soybeans are trading with contracts 4 to 8 ¼ cents in the green so far on Thursday. The cmdtyView national average Cash Bean price is up 5 3/4 cents at $12.23 ¾. Soymeal futures are down $3.30 to $4.40, withSoy Oil futures 85 to 95 points higher. There were 257...",
    "article_text": "",
    "source": "NASDAQ Stocks",
    "category": "stocks",
@@ -8303,7 +8361,7 @@
    "title": "Stocks making the biggest moves Thursday: Caterpillar, Ciena, Strategy, Broadcom & more",
    "link": "https://www.cnbc.com/2026/12/10/stocks-moving-the-most-today-live-updates.html",
    "summary": "Follow along as CNBC highlights the biggest moves in the stock market.",
-   "article_text": "Stocks moving the most today: Live updates Skip Navigation Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu An aerial view shows Caterpillar equipment at an equipment rental store on April 7, 2026 in Naperville, Illinois. Scott Olson | Getty Images Caterpillar shares tumbled on Thursday and went negative on the year as fears around the artificial intelligence buildout picked up following a report that Nscale has halted work on a West Virginia data center. Broadcom was a rare bright spot in the tech world, rising on an earnings beat and higher AI revenue guidance. Follow along as CNBC highlights the biggest moves in the stock market. 3 Hours Ago Humana rises on adjusted earnings outlook Shares of the health insurance company were up nearly 2% after Humana said it sees fiscal year 2027 adjusted earnings of at least $20 a share. That surpassed the FactSet consensus estimate of $19.41 a share. Humana in Thursday's trading The company also said that it sees member growth of roughly 400,000 in 2027. -- Darla Mercado 3 Hours Ago Caterpillar is negative in 2026 as AI sell-off intensifies The sell-off in stocks tied to the artificial intelligence build-out worsened in Thursday's midday trading. Caterpillar , a supplier of equipment key to the data center build-out, dropped more than 6%. The stock is now down about 6% year to date. Caterpillar in 2026 Neoclouds CoreWeave and Nebius declined 4% and nearly 8%, respectively. Memory stock Sandisk tumbled more than 5%. The AI trade took another hit on Thursday after The Wall Street Journal reported that Nscale, which is backed by Nvidia, halted work on a West Virginia data center for Anthropic. -- Darla Mercado, Tom Rotunno 3 Hours Ago Ciena declines after earnings miss Ciena Corporation declined more than 11% on Thursday after its quarterly earnings disappointed. Ciena Corporation 1-day. The network technology company reported non-GAAP earnings of $1.89 per share in the fourth quarter. Analysts polled by FactSet were estimating earnings of $2.08 per share. However, the company beat on revenue, and guidance for the current quarter broadly beat or matched estimates. — Davis Giangiulio 3 Hours Ago UPS slips after JPMorgan downgrades the stock Shares of UPS were lower by 3% in midday trading after JPMorgan downgraded the stock to underweight from neutral. Analysts at the bank said the company is facing various headwinds. Those include higher wages and potential lost volume in the second half of 2027, as well as looming 2028 negotiations with the Teamsters which will hang over the stock, the analysts said. — Davis Giangiulio 4 Hours Ago Beauty stock Coty falls after Goldman Sachs downgrade Covergirl makeup, owned by Coty Inc., is seen for sale in Manhattan, New York City, U.S., February 7, 2022. Andrew Kelly | Reuters Shares of parent beauty company Coty fell 13% after Goldman Sachs downgraded the stock to sell from neutral Thursday. The firm also expects \"COTY's path forward remains challenged as underlying weakness will likely be further exacerbated by the exit of the Gucci license\" by June 2027. Still, the company's beauty brands include many well-known names like CoverGirl, Sally Hansen, and Vera Wang as well as prestige brands like Burberry, Calvin Klein, and Kylie Cosmetics by Kylie Jenner. Yet, Goldman analyst Bonnie Herzog expects that to weigh on Coty's top and bottom-line growth over the next few years. Another issue Herzog mentioned was Coty's aggregate market share loss from calendar year 2019 through 2025 \"despite operating in a growth-advantaged beauty industry, which points to persistent execution issues,\" she wrote. — Paulina Likos 5 Hours Ago Caterpillar falls after Nscale pauses data center project Caterpillar fell more than 6.5% after Nscale paused work on a West Virginia data center campus with ties to Anthropic. The construction company made a partnership with Nscale to supply natural gas power to the campus. Caterpillar 1-day. — Davis Giangiulio 7 Hours Ago Neoclouds decline after Nscale pauses Anthropic data center project Shares of neocloud companies were lower on Thursday after privately-owned Nscale announced it was pausing work on a data center to support Anthropic as it addresses securing full financing for the project. Nscale said \"current market conditions are causing it to take more time\" to secure the funds. CoreWeave declined more than 2.5%, as did Nebius Group and Iren Limited . The Roundhill Neocloud ETF (NCLD) was off 2%. CoreWeave 1-day. — Davis Giangiulio 7 Hours Ago Deutsche Bank downgrades transport stocks XPO and CSX A train at the CSX Intermodal Terminals rail yard in Fairburn, Georgia, on Oct. 10, 2024. Megan Varner | Bloomberg | Getty Images Deutsche Bank downgraded freight transportation stocks XPO and CSX to hold from buy Thursday. XPO stock fell 2.3%, while CSX slipped 0.4% following the report. Analyst Richa Harnain said that, heading into 2027, the transportation landscape remains more \"nuanced\" than simply bucketing it in the bull or bear bucket. That compels her to favor stock selection over a broad sector call. The firm's case for rerating XPO lower is \"a more measured view of the pace of further outsized profitability improvement,\" Harnain wrote. With pricing gains and cost cuts already in the books, further margin improvement may be difficult to come by, particularly again the stock's premium valuation, according to Deutsche Bank. For CSX, Harnain sees incrementally better earnings, although its elevated stock valuation leaves little room for disappointment. The iShares U.S. Transportation ETF (IYT) has gained 9.8% year to date, ahead of the S&P 500's 6% gain in 2026. — Paulina Likos 8 Hours Ago Birkenstock sinks on guidance misses U.S.-listed shares of German shoe brand Birkenstock sank 18% after the company delivered disappointing guidance in its fiscal fourth-quarter earnings result. The company's fiscal year 2027 forecasts underwhelmed on both adjusted earnings and revenue, according to estimates from analysts polled by FactSet. However, Birkenstock delivered earnings and revenue beats for the fourth quarter. Birkenstock 1-day. — Davis Giangiulio 8 Hours Ago Crypto-exposed stocks fall again as Bitcoin sell-off resumes BItcoin tumbled briefly below $48,000 on Thursday, as a sell-off resumed following the cryptocurrency's ability to cross $50,000 on Wednesday. Bitcoin 5-day. Shares of crypto-exposed stocks tumbled in response. Trading platforms Coinbase and Robinhood fell 2.5% and 2%, respectively. Meanwhile, crypto treasury company Strategy declined 3.5%. — Davis Giangiulio 8 Hours Ago Adobe falls as fiscal year revenue projections disappoint The software giant lost 6.5% before the bell after disappointing revenue projections for the fiscal year overshadowed beats in the latest quarter. Adobe sees revenue in a range of $27.90 billion to $28.10 billion for the fiscal year ending November 2027, falling short of the LSEG consensus estimate of $29.02 billion. Adobe 1-day. In the fourth quarter, adjusted earnings of $6.38 per share on revenue of $6.87 billion came in ahead of the LSEG consensus estimate of $6.33 per share and $6.83 billion. — Darla Mercado 8 Hours Ago Broadcom shares tick higher as chipmaker beats on earnings Shares of Broadcom advanced about 1% in premarket trading after results for the fiscal fourth quarter topped Wall Street's estimates. The chipmaker earned $3.91 per share on an adjusted basis on revenue of $35.44 billion. Analysts surveyed by LSEG were looking for $3.81 per share and $34.88 billion. — Darla Mercado 8 Hours Ago Target falls after Goldman downgrade Target shares were down more than 2% after Goldman Sachs downgraded them to sell from neutral . \"While Target continues to execute on new merchandising ideas, the competitive landscape remains challenging,\" analyst Kate McShane said in a note. \"Moreover, negative consumer perception, including depressed social media sentiment …",
+   "article_text": "Stocks moving the most today: Live updates Skip Navigation Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu An aerial view shows Caterpillar equipment at an equipment rental store on April 7, 2026 in Naperville, Illinois. Scott Olson | Getty Images Caterpillar shares tumbled on Thursday and went negative on the year as fears around the artificial intelligence buildout picked up following a report that Nscale has halted work on a West Virginia data center. Broadcom was a rare bright spot in the tech world, rising on an earnings beat and higher AI revenue guidance. Follow along as CNBC highlights the biggest moves in the stock market. 3 Hours Ago Humana rises on adjusted earnings outlook Shares of the health insurance company were up nearly 2% after Humana said it sees fiscal year 2027 adjusted earnings of at least $20 a share. That surpassed the FactSet consensus estimate of $19.41 a share. Humana in Thursday's trading The company also said that it sees member growth of roughly 400,000 in 2027. -- Darla Mercado 3 Hours Ago Caterpillar is negative in 2026 as AI sell-off intensifies The sell-off in stocks tied to the artificial intelligence build-out worsened in Thursday's midday trading. Caterpillar , a supplier of equipment key to the data center build-out, dropped more than 6%. The stock is now down about 6% year to date. Caterpillar in 2026 Neoclouds CoreWeave and Nebius declined 4% and nearly 8%, respectively. Memory stock Sandisk tumbled more than 5%. The AI trade took another hit on Thursday after The Wall Street Journal reported that Nscale, which is backed by Nvidia, halted work on a West Virginia data center for Anthropic. -- Darla Mercado, Tom Rotunno 3 Hours Ago Ciena declines after earnings miss Ciena Corporation declined more than 11% on Thursday after its quarterly earnings disappointed. Ciena Corporation 1-day. The network technology company reported non-GAAP earnings of $1.89 per share in the fourth quarter. Analysts polled by FactSet were estimating earnings of $2.08 per share. However, the company beat on revenue, and guidance for the current quarter broadly beat or matched estimates. — Davis Giangiulio 3 Hours Ago UPS slips after JPMorgan downgrades the stock Shares of UPS were lower by 3% in midday trading after JPMorgan downgraded the stock to underweight from neutral. Analysts at the bank said the company is facing various headwinds. Those include higher wages and potential lost volume in the second half of 2027, as well as looming 2028 negotiations with the Teamsters which will hang over the stock, the analysts said. — Davis Giangiulio 4 Hours Ago Beauty stock Coty falls after Goldman Sachs downgrade Covergirl makeup, owned by Coty Inc., is seen for sale in Manhattan, New York City, U.S., February 7, 2022. Andrew Kelly | Reuters Shares of parent beauty company Coty fell 13% after Goldman Sachs downgraded the stock to sell from neutral Thursday. The firm also expects \"COTY's path forward remains challenged as underlying weakness will likely be further exacerbated by the exit of the Gucci license\" by June 2027. Still, the company's beauty brands include many well-known names like CoverGirl, Sally Hansen, and Vera Wang as well as prestige brands like Burberry, Calvin Klein, and Kylie Cosmetics by Kylie Jenner. Yet, Goldman analyst Bonnie Herzog expects that to weigh on Coty's top and bottom-line growth over the next few years. Another issue Herzog mentioned was Coty's aggregate market share loss from calendar year 2019 through 2025 \"despite operating in a growth-advantaged beauty industry, which points to persistent execution issues,\" she wrote. — Paulina Likos 6 Hours Ago Caterpillar falls after Nscale pauses data center project Caterpillar fell more than 6.5% after Nscale paused work on a West Virginia data center campus with ties to Anthropic. The construction company made a partnership with Nscale to supply natural gas power to the campus. Caterpillar 1-day. — Davis Giangiulio 7 Hours Ago Neoclouds decline after Nscale pauses Anthropic data center project Shares of neocloud companies were lower on Thursday after privately-owned Nscale announced it was pausing work on a data center to support Anthropic as it addresses securing full financing for the project. Nscale said \"current market conditions are causing it to take more time\" to secure the funds. CoreWeave declined more than 2.5%, as did Nebius Group and Iren Limited . The Roundhill Neocloud ETF (NCLD) was off 2%. CoreWeave 1-day. — Davis Giangiulio 8 Hours Ago Deutsche Bank downgrades transport stocks XPO and CSX A train at the CSX Intermodal Terminals rail yard in Fairburn, Georgia, on Oct. 10, 2024. Megan Varner | Bloomberg | Getty Images Deutsche Bank downgraded freight transportation stocks XPO and CSX to hold from buy Thursday. XPO stock fell 2.3%, while CSX slipped 0.4% following the report. Analyst Richa Harnain said that, heading into 2027, the transportation landscape remains more \"nuanced\" than simply bucketing it in the bull or bear bucket. That compels her to favor stock selection over a broad sector call. The firm's case for rerating XPO lower is \"a more measured view of the pace of further outsized profitability improvement,\" Harnain wrote. With pricing gains and cost cuts already in the books, further margin improvement may be difficult to come by, particularly again the stock's premium valuation, according to Deutsche Bank. For CSX, Harnain sees incrementally better earnings, although its elevated stock valuation leaves little room for disappointment. The iShares U.S. Transportation ETF (IYT) has gained 9.8% year to date, ahead of the S&P 500's 6% gain in 2026. — Paulina Likos 8 Hours Ago Birkenstock sinks on guidance misses U.S.-listed shares of German shoe brand Birkenstock sank 18% after the company delivered disappointing guidance in its fiscal fourth-quarter earnings result. The company's fiscal year 2027 forecasts underwhelmed on both adjusted earnings and revenue, according to estimates from analysts polled by FactSet. However, Birkenstock delivered earnings and revenue beats for the fourth quarter. Birkenstock 1-day. — Davis Giangiulio 8 Hours Ago Crypto-exposed stocks fall again as Bitcoin sell-off resumes BItcoin tumbled briefly below $48,000 on Thursday, as a sell-off resumed following the cryptocurrency's ability to cross $50,000 on Wednesday. Bitcoin 5-day. Shares of crypto-exposed stocks tumbled in response. Trading platforms Coinbase and Robinhood fell 2.5% and 2%, respectively. Meanwhile, crypto treasury company Strategy declined 3.5%. — Davis Giangiulio 9 Hours Ago Adobe falls as fiscal year revenue projections disappoint The software giant lost 6.5% before the bell after disappointing revenue projections for the fiscal year overshadowed beats in the latest quarter. Adobe sees revenue in a range of $27.90 billion to $28.10 billion for the fiscal year ending November 2027, falling short of the LSEG consensus estimate of $29.02 billion. Adobe 1-day. In the fourth quarter, adjusted earnings of $6.38 per share on revenue of $6.87 billion came in ahead of the LSEG consensus estimate of $6.33 per share and $6.83 billion. — Darla Mercado 9 Hours Ago Broadcom shares tick higher as chipmaker beats on earnings Shares of Broadcom advanced about 1% in premarket trading after results for the fiscal fourth quarter topped Wall Street's estimates. The chipmaker earned $3.91 per share on an adjusted basis on revenue of $35.44 billion. Analysts surveyed by LSEG were looking for $3.81 per share and $34.88 billion. — Darla Mercado 9 Hours Ago Target falls after Goldman downgrade Target shares were down more than 2% after Goldman Sachs downgraded them to sell from neutral . \"While Target continues to execute on new merchandising ideas, the competitive landscape remains challenging,\" analyst Kate McShane said in a note. \"Moreover, negative consumer perception, including depressed social media sentiment …",
    "source": "CNBC Top",
    "category": "markets",
    "type": "markets",
@@ -8789,65 +8847,6 @@
    "domain": "seekingalpha.com",
    "published": "2026-12-10T18:11:48+00:00",
    "tickers": []
-  },
-  {
-   "id": "d1c119caea8a",
-   "title": "Incoming White House press secretary Mike Waltz’s anti-Trump past comes into focus",
-   "link": "https://biztoc.com/x/dbe06cb5b5f190f8?ref=rss",
-   "summary": "Incoming White House press secretary Mike Waltz has managed to impress Donald Trump despite an unfortunate record of failing in a variety of roles, which has nevertheless led to promotions and additional responsibilities. What’s less clear, however, is whether the president remembers what Waltz…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-10T18:11:34+00:00",
-   "tickers": []
-  },
-  {
-   "id": "529116162ebb",
-   "title": "Ilhan Omar Grand Jury: 5 Major Legal Questions Explained",
-   "link": "https://biztoc.com/x/08e8ebb66e8ee755?ref=rss",
-   "summary": "Federal prosecutors investigating Democratic Minnesota Representative Ilhan Omar's immigration history face significant legal hurdles, including proving that she knowingly committed fraud, establishing whether alleged discrepancies affected her citizenship, and overcoming statutes of limitations,…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-10T18:11:32+00:00",
-   "tickers": []
-  },
-  {
-   "id": "059026937483",
-   "title": "Republicans Get Bad 2028 News in Latest Presidential Election Poll",
-   "link": "https://biztoc.com/x/79347cb8c397bfa9?ref=rss",
-   "summary": "Republicans took another polling blow in the 2028 presidential race on Thursday, as an Emerson College survey showed Vice President JD Vance and Secretary of State Marco Rubio trailing potential Democratic candidates by double digits after major midterm losses. Vance and Rubio are seen as two of…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-10T18:11:31+00:00",
-   "tickers": [
-    "EMR",
-    "NWSA"
-   ]
-  },
-  {
-   "id": "8e8324728f22",
-   "title": "How the Trump family's crypto venture became lender, borrower and depositor all at once",
-   "link": "https://biztoc.com/x/76a3c4bf13446ec2?ref=rss",
-   "summary": "Vercel Security Checkpoint cle1::1796926258-vhqEz8TJRQralKyG1NbwNeddF74k7x2x-1b974312ff89",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-10T18:11:19+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8856,6 +8855,7 @@
   "DIA": "SPDR Dow Jones Industrial Average ETF",
   "BTC": "Grayscale Bitcoin Mini Trust (BTC)",
   "IBM": "International Business Machines",
+  "QSR": "Restaurant Brands International",
   "WST": "West Pharmaceutical Services",
   "CHH": "Choice Hotels International",
   "FIGR": "Figure Technology Solutions",
@@ -8899,7 +8899,6 @@
   "ALK": "Alaska Air Group",
   "BKNG": "Booking Holdings",
   "COST": "Costco Wholesale",
-  "EMR": "Emerson Electric",
   "GLD": "SPDR Gold Shares",
   "J": "Jacobs Solutions",
   "LOW": "Lowe's Companies",
