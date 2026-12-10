@@ -1,8 +1,53 @@
 {
- "generated": "2026-12-10T01:48:13.340691+00:00",
+ "generated": "2026-12-10T01:56:28.151087+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "9ba926d7e64f",
+   "title": "Target: The Easy Money Has Already Been Made",
+   "link": "https://seekingalpha.com/article/4976539-target-the-easy-money-has-already-been-made?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-10T01:47:49+00:00",
+   "tickers": []
+  },
+  {
+   "id": "55cc614c6043",
+   "title": "Fortinet, Inc. (FTNT) Presents at Barclays 24th Annual Global Technology Conference Transcript",
+   "link": "https://seekingalpha.com/article/4976474-fortinet-inc-ftnt-presents-at-barclays-24th-annual-global-technology-conference-transcript?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-10T01:45:21+00:00",
+   "tickers": [
+    "FTNT",
+    "BCS"
+   ]
+  },
+  {
+   "id": "a2232ce0ed07",
+   "title": "Nscale halts construction of $45bn Anthropic data centre",
+   "link": "https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1",
+   "summary": "Pause comes as UK start-up races to secure financing for flagship project",
+   "article_text": "",
+   "source": "FT Companies",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "ft.com",
+   "published": "2026-12-10T01:44:48+00:00",
+   "tickers": []
+  },
   {
    "id": "c36248450002",
    "title": "Pacific Mind Health Provides Advice on Supporting Caregivers Before, During and After the Holidays",
@@ -15,6 +60,20 @@
    "sentiment": "neutral",
    "domain": "prnewswire.com",
    "published": "2026-12-10T01:42:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "195576145fa6",
+   "title": "Stock futures tick higher after Fed rate forecast sends equities on roller-coaster ride: Live updates",
+   "link": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+   "summary": "The Fed hiked its overnight benchmark rate by a quarter-percentage point, as was expected.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "guidance",
+   "sentiment": "neutral",
+   "domain": "cnbc.com",
+   "published": "2026-12-10T01:38:25+00:00",
    "tickers": []
   },
   {
@@ -1315,6 +1374,22 @@
    "domain": "investing.com",
    "published": "2026-12-10T01:00:13+00:00",
    "tickers": []
+  },
+  {
+   "id": "a2ca528febbd",
+   "title": "Bristol Myers Squibb nears $2bn deal for blood cancer biotech",
+   "link": "https://www.ft.com/content/01f8637e-e2c2-489d-b184-bc0f3f7af974?syn-25a6b1a6=1",
+   "summary": "US pharmaceutical group closes in on purchase of Halia Therapeutics as it seeks to replenish drug pipeline",
+   "article_text": "",
+   "source": "FT Companies",
+   "category": "stocks",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "ft.com",
+   "published": "2026-12-10T01:00:01+00:00",
+   "tickers": [
+    "BMY"
+   ]
   },
   {
    "id": "d4d3fa1df1e5",
@@ -3304,6 +3379,34 @@
    "sentiment": "neutral",
    "domain": "biztoc.com",
    "published": "2026-12-10T00:04:05+00:00",
+   "tickers": []
+  },
+  {
+   "id": "1a6cf3361366",
+   "title": "Brompton slides to biggest-ever loss as bike industry hits the skids",
+   "link": "https://www.ft.com/content/467ef001-2d9e-4a0e-9b33-0b32ea8db3e8",
+   "summary": "Fold-up bike maker also forced to restate past accounts after finding accounting errors",
+   "article_text": "",
+   "source": "FT Companies",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "ft.com",
+   "published": "2026-12-10T00:01:01+00:00",
+   "tickers": []
+  },
+  {
+   "id": "3fe1ddd1f516",
+   "title": "Fall in UK house prices is most widespread since 2023",
+   "link": "https://www.ft.com/content/300e35bc-0bfa-4aab-8737-960aaed589d4?syn-25a6b1a6=1",
+   "summary": "Latest surveyors’ data shows high mortgage rates are hitting demand",
+   "article_text": "",
+   "source": "FT Companies",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "ft.com",
+   "published": "2026-12-10T00:01:01+00:00",
    "tickers": []
   },
   {
@@ -8738,106 +8841,6 @@
     "VZ",
     "SPCX"
    ]
-  },
-  {
-   "id": "dd8bc545e2f1",
-   "title": "Nvidia Files Its Delayed Quarterly Financial Report",
-   "link": "https://biztoc.com/x/a7a2c3f1f4ce25f0?ref=rss",
-   "summary": "The company released its earnings statement after a five-day delay over concerns about internal controls.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "earnings",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-09T22:07:07+00:00",
-   "tickers": []
-  },
-  {
-   "id": "e8e3dabb16e7",
-   "title": "Israel's Eisenkot Faces West Bank Crisis Amid Settler Attacks On Palestinians",
-   "link": "https://biztoc.com/x/6c1a11149fd0715a?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-09T22:07:03+00:00",
-   "tickers": [
-    "WST"
-   ]
-  },
-  {
-   "id": "3e97d5cda690",
-   "title": "So Much For Trying to Influence the Fed",
-   "link": "https://biztoc.com/x/8f25c99e22b41fc6?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "macro",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-09T22:07:01+00:00",
-   "tickers": []
-  },
-  {
-   "id": "85c9c3e3072e",
-   "title": "Brazil Keeps Selic at 13.75% as Inflation, Lula Fiscal Fears Linger",
-   "link": "https://biztoc.com/x/7511feef14156364?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "macro",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-09T22:06:59+00:00",
-   "tickers": []
-  },
-  {
-   "id": "78c60443348d",
-   "title": "Australia's Pension Funds Are Fretting Over Rates, Recession Risks in 2027",
-   "link": "https://biztoc.com/x/d607ae98cf1f9919?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "macro",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-09T22:06:59+00:00",
-   "tickers": []
-  },
-  {
-   "id": "e31d050a8830",
-   "title": "Trading Day: Fed fires up the engines",
-   "link": "https://www.investing.com/news/economy-news/trading-day-fed-fires-up-the-engines-5077642",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "macro",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-09T22:06:43+00:00",
-   "tickers": []
-  },
-  {
-   "id": "5f48f6938f98",
-   "title": "Ethos stock rises on Russell 3000 index inclusion news",
-   "link": "https://www.investing.com/news/stock-market-news/ethos-stock-rises-on-russell-3000-index-inclusion-news-5077641",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "investing.com",
-   "published": "2026-12-09T22:06:42+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8877,6 +8880,7 @@
   "PLTR": "Palantir Technologies",
   "PNW": "Pinnacle West Capital",
   "ASB": "Associated Banc-Corp",
+  "BMY": "Bristol-Myers Squibb",
   "CFR": "Cullen/Frost Bankers",
   "CORT": "Corcept Therapeutics",
   "MCHP": "Microchip Technology",
@@ -8957,6 +8961,7 @@
   "BCS": "Barclays",
   "COHR": "Coherent",
   "DASH": "DoorDash",
+  "FTNT": "Fortinet",
   "MTB": "M&T Bank",
   "SQ": "Cash App",
   "BLSH": "Bullish",
