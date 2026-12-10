@@ -1,8 +1,68 @@
 {
- "generated": "2026-12-09T23:53:49.583851+00:00",
+ "generated": "2026-12-10T00:00:14.310853+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "05d1a2943f0a",
+   "title": "Associated Banc-Corp Increases Prime Rate",
+   "link": "https://www.prnewswire.com/news-releases/associated-banc-corp-increases-prime-rate-302962593.html",
+   "summary": "GREEN BAY, Wis., Dec. 9, 2026 /PRNewswire/ -- Associated Banc-Corp (NYSE: ASB), the holding company for Associated Bank, N.A., announced today it has increased the bank's prime rate to 7.25 percent from 7.00 percent, effective December 10, 2025. ABOUT ASSOCIATED BANC-CORP Associated...",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "macro",
+   "sentiment": "neutral",
+   "domain": "prnewswire.com",
+   "published": "2026-12-09T23:57:00+00:00",
+   "tickers": [
+    "ASB"
+   ]
+  },
+  {
+   "id": "4d3de7818004",
+   "title": "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
+   "link": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
+   "summary": "Chip giant missed 10-Q filing deadline after flagging ‘material weaknesses’ following revelations of its CEO’s affairs",
+   "article_text": "",
+   "source": "FT Companies",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "ft.com",
+   "published": "2026-12-09T23:56:21+00:00",
+   "tickers": []
+  },
+  {
+   "id": "69f1ba01ee5e",
+   "title": "Broadcom raises fiscal 2027 AI revenue forecast on strong chip demand",
+   "link": "https://www.investing.com/news/stock-market-news/broadcom-forecasts-firstquarter-revenue-above-estimates-on-ai-demand-5077479",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2026-12-09T23:54:36+00:00",
+   "tickers": [
+    "AVGO"
+   ]
+  },
+  {
+   "id": "d00b9a43cb42",
+   "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+   "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+   "summary": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "8k",
+   "sentiment": "neutral",
+   "domain": "cnbc.com",
+   "published": "2026-12-09T23:53:13+00:00",
+   "tickers": []
+  },
   {
    "id": "82d0cc9a13f6",
    "title": "OpenAI Is Reportedly Shopping Around a Replacement for Sam Altman",
@@ -30,6 +90,23 @@
    "domain": "biztoc.com",
    "published": "2026-12-09T23:52:12+00:00",
    "tickers": [
+    "NDAQ"
+   ]
+  },
+  {
+   "id": "abce2125b34e",
+   "title": "Huntington Bancshares Incorporated Increases its Prime Rate to 7.25 Percent",
+   "link": "https://www.prnewswire.com/news-releases/huntington-bancshares-incorporated-increases-its-prime-rate-to-7-25-percent-302962604.html",
+   "summary": "COLUMBUS, Ohio, Dec. 9, 2026 /PRNewswire/ -- Huntington Bancshares Incorporated (Nasdaq:HBAN) announced that its prime rate is increasing from 7.00 percent to 7.25 percent. About Huntington Huntington Bancshares Incorporated is a $288 billion asset regional bank holding company...",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "macro",
+   "sentiment": "neutral",
+   "domain": "prnewswire.com",
+   "published": "2026-12-09T23:52:00+00:00",
+   "tickers": [
+    "HBAN",
     "NDAQ"
    ]
   },
@@ -239,6 +316,67 @@
    ]
   },
   {
+   "id": "82a7709d17e1",
+   "title": "Tenable at barclays tech conference: growth gains as threats widen",
+   "link": "https://www.investing.com/news/transcripts/tenable-at-barclays-tech-conference-growth-gains-as-threats-widen-93CH-5077852",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2026-12-09T23:48:45+00:00",
+   "tickers": []
+  },
+  {
+   "id": "ed12c73d4d9f",
+   "title": "Nvidia flags probes, lawsuits, possible export penalties in delayed filing",
+   "link": "https://www.investing.com/news/stock-market-news/nvidia-files-delayed-quarterly-report-as-governance-china-chip-scrutiny-mounts-5077582",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-09T23:48:17+00:00",
+   "tickers": []
+  },
+  {
+   "id": "83456160b986",
+   "title": "Impinj at Barclays global tech conference: margins brighten, growth broadens",
+   "link": "https://www.investing.com/news/transcripts/impinj-at-barclays-global-tech-conference-margins-brighten-growth-broadens-93CH-5077851",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-09T23:47:41+00:00",
+   "tickers": [
+    "BCS",
+    "PI"
+   ]
+  },
+  {
+   "id": "5de8d2ea6a1b",
+   "title": "DoorDash director Andy Fang sells $900,000 in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/doordash-director-andy-fang-sells-900000-in-stock-93CH-5077850",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-09T23:45:57+00:00",
+   "tickers": [
+    "DASH"
+   ]
+  },
+  {
    "id": "4bd372a5459c",
    "title": "Versant Media Group, Inc. (VSNT) Presents at 10th Annual Wells Fargo TMT Summit Transcript",
    "link": "https://seekingalpha.com/article/4976481-versant-media-group-inc-vsnt-presents-at-10th-annual-wells-fargo-tmt-summit-transcript?source=feed_all_articles",
@@ -301,6 +439,55 @@
    "tickers": []
   },
   {
+   "id": "b2f1b006db66",
+   "title": "Commodity Index Rebalancing Supportive for Coffee Prices",
+   "link": "https://www.nasdaq.com/articles/commodity-index-rebalancing-supportive-coffee-prices",
+   "summary": "March arabica coffee (KCH26 ) closed up +5.05 (+1.87%) on Wednesday, and January ICE robusta coffee (RMF27 ) closed up +63 (+2.32%). Coffee prices moved higher on Wednesday, with arabica posting a 1-week high. The outlook for additional buying by passive investment funds linked to an annual commodity index rebalancing...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T23:42:32+00:00",
+   "tickers": [
+    "ICE"
+   ]
+  },
+  {
+   "id": "f767e6debc6b",
+   "title": "Stocks Higher as FOMC Decision Awaited",
+   "link": "https://www.nasdaq.com/articles/stocks-higher-fomc-decision-awaited",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) is up +0.25%, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up +0.35%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +0.40%. December E-mini S&P futures (ESZ26 ) are up +0.32%, and December E-mini Nasdaq futures (NQZ26...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "macro",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T23:42:32+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
+  },
+  {
+   "id": "b85f8407c5d2",
+   "title": "Cotton Rallying on Wednesday",
+   "link": "https://www.nasdaq.com/articles/cotton-rallying-wednesday-2",
+   "summary": "Cotton futures are rally on Wednesday, with contracts 188 to 215 points higher at midday. Crude oil is down just 6 cents per barrel on the session to $82.23, with the US dollar index $0.010 lower on the day. The Seam reported 6,331 bales sold on December 8 at an...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T23:42:32+00:00",
+   "tickers": []
+  },
+  {
    "id": "47b9f8351e13",
    "title": "The Hyperscalers Are Not Nearly As Safe As You Think",
    "link": "https://seekingalpha.com/article/4976489-the-hyperscalers-are-not-nearly-as-safe-as-you-think?source=feed_all_articles",
@@ -312,6 +499,20 @@
    "sentiment": "neutral",
    "domain": "seekingalpha.com",
    "published": "2026-12-09T23:42:18+00:00",
+   "tickers": []
+  },
+  {
+   "id": "7326982f5d9a",
+   "title": "PKF accounting firms in US and UK in advanced talks to merge",
+   "link": "https://www.ft.com/content/1c1a266e-b087-4d2f-8f2a-b3aae820f065?syn-25a6b1a6=1",
+   "summary": "Expected deal involving PKF O’Connor Davies and PKF Littlejohn highlights how private equity is reshaping the industry",
+   "article_text": "",
+   "source": "FT Companies",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "ft.com",
+   "published": "2026-12-09T23:41:30+00:00",
    "tickers": []
   },
   {
@@ -329,20 +530,6 @@
    "tickers": [
     "AVGO"
    ]
-  },
-  {
-   "id": "d00b9a43cb42",
-   "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
-   "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
-   "summary": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
-   "article_text": "",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "8k",
-   "sentiment": "neutral",
-   "domain": "cnbc.com",
-   "published": "2026-12-09T23:40:32+00:00",
-   "tickers": []
   },
   {
    "id": "47dfe62b2e3c",
@@ -399,6 +586,23 @@
    "domain": "biztoc.com",
    "published": "2026-12-09T23:36:17+00:00",
    "tickers": []
+  },
+  {
+   "id": "862c2d5b285c",
+   "title": "Credo at Barclays tech conference: broadening beyond copper",
+   "link": "https://www.investing.com/news/transcripts/credo-at-barclays-tech-conference-broadening-beyond-copper-93CH-5077838",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-09T23:35:46+00:00",
+   "tickers": [
+    "BCS",
+    "CRDO"
+   ]
   },
   {
    "id": "93c73ccfd756",
@@ -740,6 +944,20 @@
    ]
   },
   {
+   "id": "40aca4b638d1",
+   "title": "Malaysia Stock Market May Halt Losing Streak",
+   "link": "https://www.nasdaq.com/articles/malaysia-stock-market-may-halt-losing-streak-0",
+   "summary": "(RTTNews) - The Malaysia stock market has moved lower in seven straight sessions, falling almost 80 points or 5 percent in that span. The Kuala Lumpur Composite Index now sits just beneath the 1,540-point plateau and it's overdue for support on Thursday.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T23:30:20+00:00",
+   "tickers": []
+  },
+  {
    "id": "b1d52cf5e353",
    "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
    "link": "https://www.investing.com/news/economy-news/fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-in-2027-5077188",
@@ -796,6 +1014,98 @@
    "tickers": []
   },
   {
+   "id": "b6914e8eb83f",
+   "title": "Fidelity Experts: Even if the AI Stock Boom Is Over, the Stock Market Might Be Fine.",
+   "link": "https://www.nasdaq.com/articles/fidelity-experts-even-if-ai-stock-boom-over-stock-market-might-be-fine",
+   "summary": "Key PointsInvestor concerns about AI stocks have driven a large decline in the tech-heavy Nasdaq-100 index, but other stocks and sectors are holding up well.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "legal",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T23:28:02+00:00",
+   "tickers": [
+    "NDAQ"
+   ]
+  },
+  {
+   "id": "0a8c0ab66a5c",
+   "title": "Why Bitcoin Is Gaining Again",
+   "link": "https://www.nasdaq.com/articles/why-bitcoin-gaining-again",
+   "summary": "Key PointsFears around quantum computing are easing somewhat.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T23:28:02+00:00",
+   "tickers": []
+  },
+  {
+   "id": "11ae1b1b2f5a",
+   "title": "Check Point: 3 Key Takeaways for Long-Term Investors",
+   "link": "https://www.nasdaq.com/articles/check-point-3-key-takeaways-long-term-investors",
+   "summary": "Key PointsEmail security annual recurring revenue passed $200 million in the quarter.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T23:28:02+00:00",
+   "tickers": []
+  },
+  {
+   "id": "96f539b2b954",
+   "title": "Why Micron Stock Just Jumped",
+   "link": "https://www.nasdaq.com/articles/why-micron-stock-just-jumped",
+   "summary": "Key PointsA two-year restriction on large share buybacks tied to Micron's CHIPS Act funding ended.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T23:28:02+00:00",
+   "tickers": [
+    "MU"
+   ]
+  },
+  {
+   "id": "3dcd03080e01",
+   "title": "Meet My Top 5 AI Stocks for 2027",
+   "link": "https://www.nasdaq.com/articles/meet-my-top-5-ai-stocks-2027",
+   "summary": "Key PointsNvidia and Broadcom are undervalued for their growth levels.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T23:28:02+00:00",
+   "tickers": [
+    "AVGO"
+   ]
+  },
+  {
+   "id": "573b5063073b",
+   "title": "$10,000 Split Between Altria and Realty Income Could Generate $550 in Dividends in 2027. Here's the Math.",
+   "link": "https://www.nasdaq.com/articles/10000-split-between-altria-and-realty-income-could-generate-550-dividends-2027-heres-math",
+   "summary": "Key PointsRealty Income is a large, boring, and high-yield real estate investment trust.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T23:28:02+00:00",
+   "tickers": [
+    "O"
+   ]
+  },
+  {
    "id": "0e9d003c01d4",
    "title": "Stocks Recover as Chipmakers Rally and Bond Yields Fall",
    "link": "https://www.nasdaq.com/articles/stocks-recover-chipmakers-rally-and-bond-yields-fall",
@@ -812,22 +1122,6 @@
     "NDAQ",
     "SPY",
     "DIA"
-   ]
-  },
-  {
-   "id": "b2f1b006db66",
-   "title": "Commodity Index Rebalancing Supportive for Coffee Prices",
-   "link": "https://www.nasdaq.com/articles/commodity-index-rebalancing-supportive-coffee-prices",
-   "summary": "March arabica coffee (KCH26 ) closed up +5.05 (+1.87%) on Wednesday, and January ICE robusta coffee (RMF27 ) closed up +63 (+2.32%). Coffee prices moved higher on Wednesday, with arabica posting a 1-week high. The outlook for additional buying by passive investment funds linked to an annual commodity index rebalancing...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T23:24:57+00:00",
-   "tickers": [
-    "ICE"
    ]
   },
   {
@@ -888,20 +1182,6 @@
     "ROL",
     "JBS"
    ]
-  },
-  {
-   "id": "ed12c73d4d9f",
-   "title": "Nvidia flags probes, lawsuits, possible export penalties in delayed filing",
-   "link": "https://www.investing.com/news/stock-market-news/nvidia-files-delayed-quarterly-report-as-governance-china-chip-scrutiny-mounts-5077582",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-09T23:24:17+00:00",
-   "tickers": []
   },
   {
    "id": "0ef61b8e434e",
@@ -1379,6 +1659,20 @@
    "tickers": [
     "ADM"
    ]
+  },
+  {
+   "id": "97eeaa013ac0",
+   "title": "Mild Upside Seen For Japan Stock Market",
+   "link": "https://www.nasdaq.com/articles/mild-upside-seen-japan-stock-market",
+   "summary": "(RTTNews) - The Japan stock market turned lower again on Wednesday, one day after ending the two-day losing streak in which it had dropped almost 2,000 points or 3.2 percent. The Nikkei 225 now sits just above the 59,350-point plateau and it figures to remain in that neighborhood",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T23:15:20+00:00",
+   "tickers": []
   },
   {
    "id": "c05ccb7da883",
@@ -2402,25 +2696,6 @@
    "tickers": []
   },
   {
-   "id": "f767e6debc6b",
-   "title": "Stocks Higher as FOMC Decision Awaited",
-   "link": "https://www.nasdaq.com/articles/stocks-higher-fomc-decision-awaited",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) is up +0.25%, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up +0.35%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +0.40%. December E-mini S&P futures (ESZ26 ) are up +0.32%, and December E-mini Nasdaq futures (NQZ26...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "macro",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T23:00:43+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
-   ]
-  },
-  {
    "id": "d515ac647814",
    "title": "Dollar Weakness Boosts Sugar Prices",
    "link": "https://www.nasdaq.com/articles/dollar-weakness-boosts-sugar-prices-1",
@@ -2448,6 +2723,20 @@
    "sentiment": "neutral",
    "domain": "seekingalpha.com",
    "published": "2026-12-09T23:00:42+00:00",
+   "tickers": []
+  },
+  {
+   "id": "af8ead6c3bc3",
+   "title": "Steady Start Eyed For South Korea Shares",
+   "link": "https://www.nasdaq.com/articles/steady-start-eyed-south-korea-shares",
+   "summary": "(RTTNews) - The South Korea stock headed south again on Wednesday, one day after ending the two-day slide in which it had given up almost 300 points or 5.3 percent. The KOSPI now sits just above the 5,260-point plateau although it may tick higher again on Thursday.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T23:00:31+00:00",
    "tickers": []
   },
   {
@@ -4060,20 +4349,6 @@
    "sentiment": "neutral",
    "domain": "prnewswire.com",
    "published": "2026-12-09T22:30:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "4d3de7818004",
-   "title": "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
-   "link": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
-   "summary": "Chip giant missed 10-Q filing deadline after flagging ‘material weaknesses’ following revelations of CEO Jensen Huang’s affairs",
-   "article_text": "",
-   "source": "FT Companies",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "ft.com",
-   "published": "2026-12-09T22:29:12+00:00",
    "tickers": []
   },
   {
@@ -6054,22 +6329,6 @@
    ]
   },
   {
-   "id": "69f1ba01ee5e",
-   "title": "Broadcom forecasts first-quarter revenue above estimates on AI demand",
-   "link": "https://www.investing.com/news/stock-market-news/broadcom-forecasts-firstquarter-revenue-above-estimates-on-ai-demand-5077479",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-09T22:01:00+00:00",
-   "tickers": [
-    "AVGO"
-   ]
-  },
-  {
    "id": "bd42b4e4f6d2",
    "title": "WEST FRASER ANNOUNCES 2027 GUIDANCE AND DECLARES DIVIDEND",
    "link": "https://www.prnewswire.com/news-releases/west-fraser-announces-2027-guidance-and-declares-dividend-302962487.html",
@@ -6974,7 +7233,7 @@
    "title": "Stocks making the biggest moves Wednesday: Micron surges on buyback hopes",
    "link": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html",
    "summary": "Follow along as CNBC covers the biggest stock market moves of the day.",
-   "article_text": "Stocks moving the most today: Live updates Skip Navigation Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu The Micron Technology Inc. booth at the Semicon India expo in New Delhi, India, on Thursday, Sept. 17, 2026. Prakash Singh | Bloomberg | Getty Images Shares of Micron Technology soared as a key buyback restriction window related to the CHIPS Act is set to expire on Wednesday, setting off speculation that the memory maker could be poised for hefty share repurchases. Follow along as CNBC covers the biggest stock market moves of the day. 2 Hours Ago Adobe falls as fiscal year revenue projections disappoint The software giant lost 4% in extended trading after disappointing revenue projections for the fiscal year overshadowed beats in the latest quarter. Adobe sees revenue in a range of $27.90 billion to $28.10 billion for the fiscal year ending November 2027, falling short of the LSEG consensus estimate of $29.02 billion. Adobe on Wednesday In the fourth quarter, adjusted earnings of $6.38 per share on revenue of $6.87 billion came in ahead of the LSEG consensus estimate of $6.33 per share and $6.83 billion. -- Darla Mercado 2 Hours Ago Broadcom shares tick higher as chipmaker beats on earnings Shares of Broadcom advanced about 1% in extended trading after results for the fiscal fourth quarter topped Wall Street's estimates. The chipmaker earned $3.91 per share on an adjusted basis on revenue of $35.44 billion. Analysts surveyed by LSEG were looking for $3.81 per share and $34.88 billion. — Darla Mercado 7 Hours Ago Micron shares surge as buyback restriction tied to federal funding is lifted Micron shares surged on speculation the memory chipmaker would embark on massive buybacks as a restriction on repurchases tied to federal funding it received is lifted. The company received $6.1 billion in funding from the CHIPS and Science Act in 2024. A condition of that funding was a restriction on stock repurchases that expires on December 9th, according to Melius Research. \"The CHIPS handcuffs come off December 9th for MU,\" wrote analyst Ben Reitzes. The analyst estimates Micron has the cash to \"buy back 15% of itself.\" Micron, 1 day Micron shares surged more than 10% on Wednesday. —John Melloy 7 Hours Ago Software stocks take a breather following solid gains Traders sold software stocks on Wednesday after the sector saw sizable gains in the prior session. The iShares Expanded Tech-Software Sector ETF (IGV) was last down almost 1%, taking back some of the 3.9% advance it saw on Tuesday. iShares Expanded Tech-Software Sector ETF (IGV) on Wednesday Microsoft and Adobe were both down more than 4%, while S alesforce lost 3%. Okta declined 5%. -- Darla Mercado 7 Hours Ago Modexus Solutions climbs more than 20% after Samsung says it will acquire the company Data center cooling systems company Modexus Solutions popped 23% in midday trading after Samsung Electronics said it would acquire the company. Modexus Solutions on Wednesday Samsung will buy the company for $14.5 billion. The deal is expected to close in mid 2027. -- Darla Mercado, Nick Wells 7 Hours Ago Traders snap up chip stocks, memory plays rise Semiconductors rose in midday trading, with the VanEck Semiconductor ETF (SMH ) up more than 2% on the day. Advanced Micro Devices added more than 4% and Qualcomm gained 1%. Broadcom was marginally higher ahead of its quarterly report due Wednesday afternoon. AMD on Wednesday Memory stocks also saw a lift, with Sandisk was last up 3% and so was Seagate Technology . — Darla Mercado 7 Hours Ago AeroVironment surges on higher guidance Shares of defense technology company AeroVironment were higher by more than 31% on Wednesday after the company raised its guidance in its fiscal second-quarter earnings report. AeroVironment is now estimating adjusted earnings of between $3.50 to $3.82 per share for the fiscal year ending April 2027, higher than the mid-point expectation of analysts polled by FactSet at $3.26 per share. The company also beat on earnings and revenue in the second quarter. AeroVironment 1-day. — Davis Giangiulio 7 Hours Ago Crypto stocks rise as bitcoin reclaims $50,000 level Crypto-linked names rose alongside bitcoin after a Google research published tempered worries about the digital currency's vulnerability to quantum computing . Strategy and Strive surged 9% and 11%, respectively. Coinbase jumped 10%, while Circle and Galaxy each gained more than 8%. Bitcoin also jumped more than 6% to trade back above $50,000. — Tanaya Macheel 8 Hours Ago Citi upgrades PulteGroup to Buy A contractor cuts wood while working at the PulteGroup Inc. Sage housing development under construction David Paul Morris | Bloomberg | Getty Images Residential construction company PulteGroup gained 1.5% after a Citi upgrade to buy from neutral. \"Our more bullish view is based on expectations for a volume & margin trough in '27, which will likely be the 6th consecutive year of negative Y/Y housing starts. Historically, the spring selling season (late Feb-late May) is critical period for the builders, but we see very low investor expectations heading into next year,\" analyst Anthony Pettinari wrote. The upgrade came as Treasury yields eased Wednesday ahead of a major Fed announcement. – Tobias Burns 9 Hours Ago ADP rises after JPMorgan upgrades the stock Shares of Automatic Data Processing were higher by 0.6% after JPMorgan upgraded the stock to neutral from underweight. Analysts at the bank said they have more faith in the labor market than in consumer spending figures, which makes them favor payroll processors over payment processing companies. The analysts added ADP's macroeconomic exposure makes them a beneficiary from higher interest rates. ADP 3-month. - Davis Giangiulio 11 Hours Ago Nvidia recovers earlier losses Nvidia rebounded to erase earlier losses Wednesday. As of 8:17 a.m. ET, the stock was up 1.9%. At one point in premarket trading, shares were down as much as 1.6%. — Fred Imbert 11 Hours Ago Synopsys pops after on strong fiscal fourth quarter Shares of specialized software company Synopsys advanced as much as 6% on fiscal fourth-quarter results that beat expectations. The company, known as one of the \"picks and shovels\" behind the chip industry, delivered revenue of $2.61 billion versus a FactSet consensus of $2.56 billion. Earnings per share of $4.42 also came in ahead FactSet's expected $4.12. Synopsys also delivered strong backlog performance, margin expansion and guidance for 2027 fiscal first quarter that was better than anticipated. — Paulina Likos 12 Hours Ago Nvidia falls on report it may need further delay regulatory filing Nvidia shares dropped 0.8% after Semafor reported , citing people familiar with the matter, that the chipmaker was mulling another delay to its 10-Q quarterly filing as it tries to address questions around revenue tied to Megaspeed and other financial risks. Nvidia missed the initial deadline to file its report. Semafor sources noted that the company expects to finalize the report on Wednesday. — Fred Imbert 12 Hours Ago Memory stocks fall after Chinese AI firm releases software to cut reliance on memory storage Justin Sullivan | Getty Images Volatility continued in the memory stock cohort early Wednesday. Shares of SanDisk and Micron fell 4.5% and nearly 2%, respectively. The pressure comes after Chinese artificial intelligence firm MiniMax released open-sourced MFlashKV, an open-source storage that lets long-context AI sessions store most of their memory data for cheap. This competition threatens the high bandwidth memory companies because, if hyperscalers running data centers reduce the need for high bandwidth memory, these top industry names have less pricing power and business. — Paulina Likos 12 Hours Ago GameStop slips on revenue miss GameStop shares dropped 6% after the company reported weaker-than-expected revenue for the third quarter. The video game retailer's top line",
+   "article_text": "Stocks moving the most today: Live updates Skip Navigation Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu The Micron Technology Inc. booth at the Semicon India expo in New Delhi, India, on Thursday, Sept. 17, 2026. Prakash Singh | Bloomberg | Getty Images Shares of Micron Technology soared as a key buyback restriction window related to the CHIPS Act is set to expire on Wednesday, setting off speculation that the memory maker could be poised for hefty share repurchases. Follow along as CNBC covers the biggest stock market moves of the day. 2 Hours Ago Adobe falls as fiscal year revenue projections disappoint The software giant lost 4% in extended trading after disappointing revenue projections for the fiscal year overshadowed beats in the latest quarter. Adobe sees revenue in a range of $27.90 billion to $28.10 billion for the fiscal year ending November 2027, falling short of the LSEG consensus estimate of $29.02 billion. Adobe on Wednesday In the fourth quarter, adjusted earnings of $6.38 per share on revenue of $6.87 billion came in ahead of the LSEG consensus estimate of $6.33 per share and $6.83 billion. -- Darla Mercado 2 Hours Ago Broadcom shares tick higher as chipmaker beats on earnings Shares of Broadcom advanced about 1% in extended trading after results for the fiscal fourth quarter topped Wall Street's estimates. The chipmaker earned $3.91 per share on an adjusted basis on revenue of $35.44 billion. Analysts surveyed by LSEG were looking for $3.81 per share and $34.88 billion. — Darla Mercado 7 Hours Ago Micron shares surge as buyback restriction tied to federal funding is lifted Micron shares surged on speculation the memory chipmaker would embark on massive buybacks as a restriction on repurchases tied to federal funding it received is lifted. The company received $6.1 billion in funding from the CHIPS and Science Act in 2024. A condition of that funding was a restriction on stock repurchases that expires on December 9th, according to Melius Research. \"The CHIPS handcuffs come off December 9th for MU,\" wrote analyst Ben Reitzes. The analyst estimates Micron has the cash to \"buy back 15% of itself.\" Micron, 1 day Micron shares surged more than 10% on Wednesday. —John Melloy 7 Hours Ago Software stocks take a breather following solid gains Traders sold software stocks on Wednesday after the sector saw sizable gains in the prior session. The iShares Expanded Tech-Software Sector ETF (IGV) was last down almost 1%, taking back some of the 3.9% advance it saw on Tuesday. iShares Expanded Tech-Software Sector ETF (IGV) on Wednesday Microsoft and Adobe were both down more than 4%, while S alesforce lost 3%. Okta declined 5%. -- Darla Mercado 7 Hours Ago Modexus Solutions climbs more than 20% after Samsung says it will acquire the company Data center cooling systems company Modexus Solutions popped 23% in midday trading after Samsung Electronics said it would acquire the company. Modexus Solutions on Wednesday Samsung will buy the company for $14.5 billion. The deal is expected to close in mid 2027. -- Darla Mercado, Nick Wells 7 Hours Ago Traders snap up chip stocks, memory plays rise Semiconductors rose in midday trading, with the VanEck Semiconductor ETF (SMH ) up more than 2% on the day. Advanced Micro Devices added more than 4% and Qualcomm gained 1%. Broadcom was marginally higher ahead of its quarterly report due Wednesday afternoon. AMD on Wednesday Memory stocks also saw a lift, with Sandisk was last up 3% and so was Seagate Technology . — Darla Mercado 7 Hours Ago AeroVironment surges on higher guidance Shares of defense technology company AeroVironment were higher by more than 31% on Wednesday after the company raised its guidance in its fiscal second-quarter earnings report. AeroVironment is now estimating adjusted earnings of between $3.50 to $3.82 per share for the fiscal year ending April 2027, higher than the mid-point expectation of analysts polled by FactSet at $3.26 per share. The company also beat on earnings and revenue in the second quarter. AeroVironment 1-day. — Davis Giangiulio 7 Hours Ago Crypto stocks rise as bitcoin reclaims $50,000 level Crypto-linked names rose alongside bitcoin after a Google research published tempered worries about the digital currency's vulnerability to quantum computing . Strategy and Strive surged 9% and 11%, respectively. Coinbase jumped 10%, while Circle and Galaxy each gained more than 8%. Bitcoin also jumped more than 6% to trade back above $50,000. — Tanaya Macheel 8 Hours Ago Citi upgrades PulteGroup to Buy A contractor cuts wood while working at the PulteGroup Inc. Sage housing development under construction David Paul Morris | Bloomberg | Getty Images Residential construction company PulteGroup gained 1.5% after a Citi upgrade to buy from neutral. \"Our more bullish view is based on expectations for a volume & margin trough in '27, which will likely be the 6th consecutive year of negative Y/Y housing starts. Historically, the spring selling season (late Feb-late May) is critical period for the builders, but we see very low investor expectations heading into next year,\" analyst Anthony Pettinari wrote. The upgrade came as Treasury yields eased Wednesday ahead of a major Fed announcement. – Tobias Burns 9 Hours Ago ADP rises after JPMorgan upgrades the stock Shares of Automatic Data Processing were higher by 0.6% after JPMorgan upgraded the stock to neutral from underweight. Analysts at the bank said they have more faith in the labor market than in consumer spending figures, which makes them favor payroll processors over payment processing companies. The analysts added ADP's macroeconomic exposure makes them a beneficiary from higher interest rates. ADP 3-month. - Davis Giangiulio 11 Hours Ago Nvidia recovers earlier losses Nvidia rebounded to erase earlier losses Wednesday. As of 8:17 a.m. ET, the stock was up 1.9%. At one point in premarket trading, shares were down as much as 1.6%. — Fred Imbert 12 Hours Ago Synopsys pops after on strong fiscal fourth quarter Shares of specialized software company Synopsys advanced as much as 6% on fiscal fourth-quarter results that beat expectations. The company, known as one of the \"picks and shovels\" behind the chip industry, delivered revenue of $2.61 billion versus a FactSet consensus of $2.56 billion. Earnings per share of $4.42 also came in ahead FactSet's expected $4.12. Synopsys also delivered strong backlog performance, margin expansion and guidance for 2027 fiscal first quarter that was better than anticipated. — Paulina Likos 12 Hours Ago Nvidia falls on report it may need further delay regulatory filing Nvidia shares dropped 0.8% after Semafor reported , citing people familiar with the matter, that the chipmaker was mulling another delay to its 10-Q quarterly filing as it tries to address questions around revenue tied to Megaspeed and other financial risks. Nvidia missed the initial deadline to file its report. Semafor sources noted that the company expects to finalize the report on Wednesday. — Fred Imbert 12 Hours Ago Memory stocks fall after Chinese AI firm releases software to cut reliance on memory storage Justin Sullivan | Getty Images Volatility continued in the memory stock cohort early Wednesday. Shares of SanDisk and Micron fell 4.5% and nearly 2%, respectively. The pressure comes after Chinese artificial intelligence firm MiniMax released open-sourced MFlashKV, an open-source storage that lets long-context AI sessions store most of their memory data for cheap. This competition threatens the high bandwidth memory companies because, if hyperscalers running data centers reduce the need for high bandwidth memory, these top industry names have less pricing power and business. — Paulina Likos 12 Hours Ago GameStop slips on revenue miss GameStop shares dropped 6% after the company reported weaker-than-expected revenue for the third quarter. The video game retailer's top line",
    "source": "CNBC Top",
    "category": "markets",
    "type": "dividend",
@@ -7678,20 +7937,6 @@
    "tickers": [
     "MU"
    ]
-  },
-  {
-   "id": "b85f8407c5d2",
-   "title": "Cotton Rallying on Wednesday",
-   "link": "https://www.nasdaq.com/articles/cotton-rallying-wednesday-2",
-   "summary": "Cotton futures are rally on Wednesday, with contracts 188 to 215 points higher at midday. Crude oil is down just 6 cents per barrel on the session to $82.23, with the US dollar index $0.010 lower on the day. The Seam reported 6,331 bales sold on December 8 at an...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T21:35:27+00:00",
-   "tickers": []
   },
   {
    "id": "17e540e639fb",
@@ -8624,244 +8869,6 @@
    "tickers": [
     "MSCI"
    ]
-  },
-  {
-   "id": "344eaadaba83",
-   "title": "ACRES Commercial Realty Corp. 7.875 CUM PFD D declares $0.4922 dividend",
-   "link": "https://seekingalpha.com/news/4680981-acres-commercial-realty-corp-7_875-cum-pfd-d-declares-0_4922-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha M&A",
-   "category": "ma",
-   "type": "dividend",
-   "sentiment": "positive",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-09T21:29:18+00:00",
-   "tickers": []
-  },
-  {
-   "id": "7b1d70f3d73b",
-   "title": "ACRES Commercial Realty Series C Cumulative Redeemable Preferred Stock raises quarterly dividend by 2.2% to $0.6243/share",
-   "link": "https://seekingalpha.com/news/4680980-acres-commercial-realty-series-c-cumulative-redeemable-preferred-stock-raises-quarterly-dividend-by-22-to-06243share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha M&A",
-   "category": "ma",
-   "type": "upgrade",
-   "sentiment": "positive",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-09T21:28:53+00:00",
-   "tickers": []
-  },
-  {
-   "id": "6fa959e85fd2",
-   "title": "Dianthus Therapeutics announces $300M underwritten public offering of shares",
-   "link": "https://seekingalpha.com/news/4680973-dianthus-therapeutics-announces-300m-underwritten-public-offering-of-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha M&A",
-   "category": "ma",
-   "type": "offering",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-09T21:28:52+00:00",
-   "tickers": []
-  },
-  {
-   "id": "bd7569f26b91",
-   "title": "Carnival: Improved Conditions Indicate Further Upside",
-   "link": "https://seekingalpha.com/article/4976452-carnival-improved-conditions-indicate-further-upside?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-09T21:28:47+00:00",
-   "tickers": [
-    "CCL"
-   ]
-  },
-  {
-   "id": "b9866e6fc0e5",
-   "title": "Fed chair Warsh outlines task force plans and comm changes",
-   "link": "https://www.investing.com/news/stock-market-news/fed-chair-warsh-outlines-task-force-plans-and-comm-changes-93CH-5077505",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "macro",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-09T21:28:22+00:00",
-   "tickers": []
-  },
-  {
-   "id": "574b3fef772d",
-   "title": "WisdomTree U.S. Total Dividend Fund Breaks Below 200-Day Moving Average - Notable for DTD",
-   "link": "https://www.nasdaq.com/articles/wisdomtree-us-total-dividend-fund-breaks-below-200-day-moving-average-notable-dtd",
-   "summary": "In trading on Wednesday, shares of the WisdomTree U.S. Total Dividend Fund ETF (Symbol: DTD) crossed below their 200 day moving average of $93.19, changing hands as low as $92.99 per share. WisdomTree U.S. Total Dividend Fund shares are currently trading off about 0.9% on the d",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "dividend",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T21:28:21+00:00",
-   "tickers": [
-    "WT"
-   ]
-  },
-  {
-   "id": "f1cb8fae0aac",
-   "title": "Canadian Stocks Advance As Traders Parse BoC, Fed Rate Hike Decisions",
-   "link": "https://www.nasdaq.com/articles/canadian-stocks-advance-traders-parse-boc-fed-rate-hike-decisions",
-   "summary": "(RTTNews) - Adding to the gains from yesterday's session, Canadian stocks moved higher on Wednesday as investors analyzed today's rate hike decisions by the central banks of Canada and the U.S.",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "upgrade",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T21:27:35+00:00",
-   "tickers": []
-  },
-  {
-   "id": "66436a453042",
-   "title": "Anthropic initiated with Outperform rating at Evercore",
-   "link": "https://seekingalpha.com/news/4680967-anthropic-initiated-with-outperform-rating-at-evercore?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha M&A",
-   "category": "ma",
-   "type": "ma",
-   "sentiment": "positive",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-09T21:26:41+00:00",
-   "tickers": [
-    "EVR"
-   ]
-  },
-  {
-   "id": "4cfcde26b9fc",
-   "title": "Oxford Industries Q3 Loss Narrows, Cuts FY26 Outlook",
-   "link": "https://www.nasdaq.com/articles/oxford-industries-q3-loss-narrows-cuts-fy26-outlook",
-   "summary": "(RTTNews) - Oxford Industries, Inc. (OXM), owner of apparel brands including Tommy Bahama, Lilly Pulitzer and Johnny Was, reported a narrower loss for the third quarter. However, sales for the quarter dropped, and adjusted loss widened, as cautious consumer spending and increased",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T21:25:36+00:00",
-   "tickers": [
-    "LLY"
-   ]
-  },
-  {
-   "id": "1a48d7d37757",
-   "title": "Bank of America CEO sees 10% drop in fourth-quarter investment banking fees",
-   "link": "https://www.investing.com/news/stock-market-news/bank-of-america-ceo-sees-10-drop-in-fourthquarter-investment-banking-fees-5077200",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "negative",
-   "domain": "investing.com",
-   "published": "2026-12-09T21:25:15+00:00",
-   "tickers": [
-    "BAC"
-   ]
-  },
-  {
-   "id": "00e2a60aa168",
-   "title": "Rivian Automotive, Inc. (RIVN) Autonomy and AI Day: Point-to-Point Driving and Driverless Vehicle Progress Prepared Remarks Transcript",
-   "link": "https://seekingalpha.com/article/4976454-rivian-automotive-inc-rivn-autonomy-and-ai-day-point-to-point-driving-and-driverless-vehicle?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-09T21:25:08+00:00",
-   "tickers": [
-    "RIVN"
-   ]
-  },
-  {
-   "id": "9a0d3c2e3168",
-   "title": "Colombia stocks higher at close of trade; COLCAP up 0.92%",
-   "link": "https://www.investing.com/news/stock-market-news/colombia-stocks-higher-at-close-of-trade-colcap-up-092-5077499",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-09T21:25:07+00:00",
-   "tickers": []
-  },
-  {
-   "id": "1b13ecf67e07",
-   "title": "US details proposed tariff relief for new Audi plant, Republican senator says",
-   "link": "https://www.investing.com/news/stock-market-news/us-details-proposed-tariff-relief-for-new-audi-plant-republican-senator-says-5077478",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "macro",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-09T21:24:26+00:00",
-   "tickers": []
-  },
-  {
-   "id": "3a23c90fb019",
-   "title": "For Airlines And Flyers, 2027 Looks Even Worse Than Brutal 2026",
-   "link": "https://biztoc.com/x/591c827ab534f891?ref=rss",
-   "summary": "The fallout from the Iran conflict will continue into next year, two new industry analyses suggest, with high jet fuel costs strangling ...",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-09T21:24:18+00:00",
-   "tickers": []
-  },
-  {
-   "id": "522772745138",
-   "title": "Apollo's Slok Calls Fed Rate Hike a Mistake",
-   "link": "https://biztoc.com/x/b8e8a2495784b360?ref=rss",
-   "summary": "Torsten Slok, Apollo chief economist, says the Federal Reserve interest rate hike is a mistake, warning that the the Fed may be ...",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "upgrade",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-09T21:24:18+00:00",
-   "tickers": [
-    "APO"
-   ]
-  },
-  {
-   "id": "5dcabcc6396b",
-   "title": "Warsh says he didn't receive the Trump email demanding lower interest rates",
-   "link": "https://biztoc.com/x/11609dc629a00644?ref=rss",
-   "summary": "Federal Reserve Chairman Kevin Warsh said that he did not receive an email from the Trump administration regarding the central ...",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-12-09T21:24:09+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8873,6 +8880,7 @@
   "PNC": "The PNC Financial Services Group",
   "RSP": "Invesco S&P 500 Equal Weight ETF",
   "BR": "Broadridge Financial Solutions",
+  "CRDO": "Credo Technology Group Holding",
   "JCI": "Johnson Controls International",
   "KBE": "State Street SPDR S&P Bank ETF",
   "WST": "West Pharmaceutical Services",
@@ -8894,9 +8902,11 @@
   "CMG": "Chipotle Mexican Grill",
   "VZ": "Verizon Communications",
   "DOCN": "DigitalOcean Holdings",
+  "HBAN": "Huntington Bancshares",
   "KEYS": "Keysight Technologies",
   "MMSI": "Merit Medical Systems",
   "PNW": "Pinnacle West Capital",
+  "ASB": "Associated Banc-Corp",
   "STZ": "Constellation Brands",
   "LULU": "lululemon athletica",
   "SYF": "Synchrony Financial",
@@ -8937,8 +8947,8 @@
   "NEE": "NextEra Energy",
   "NET": "Cloudflare Inc",
   "CSCO": "Cisco Systems",
-  "LLY": "Eli Lilly and",
   "MT": "ArcelorMittal",
+  "O": "Realty Income",
   "POST": "Post Holdings",
   "WFC": "Wells Fargo &",
   "MSTR": "MicroStrategy",
@@ -8982,9 +8992,8 @@
   "APH": "Amphenol",
   "AVGO": "Broadcom",
   "BCS": "Barclays",
-  "CCL": "Carnival",
   "COHR": "Coherent",
-  "EVR": "Evercore",
+  "DASH": "DoorDash",
   "MTB": "M&T Bank",
   "PLD": "Prologis",
   "BLSH": "Bullish",
@@ -9002,6 +9011,7 @@
   "NDAQ": "Nasdaq",
   "NTAP": "NetApp",
   "ORCL": "Oracle",
+  "PI": "Impinj",
   "SAP": "SAP SE",
   "SPCX": "SpaceX",
   "STE": "STERIS",
