@@ -1,8 +1,92 @@
 {
- "generated": "2026-12-11T19:52:59.437527+00:00",
+ "generated": "2026-12-11T19:59:24.086210+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "524287a7282e",
+   "title": "Ryanair reveals data breach affecting 500,000 customers",
+   "link": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1",
+   "summary": "Airline says incident occurred with payments processor Apexx and involved the names, addresses and booking numbers of customers",
+   "article_text": "",
+   "source": "FT Companies",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "ft.com",
+   "published": "2026-12-11T19:55:42+00:00",
+   "tickers": []
+  },
+  {
+   "id": "1abee0e6b592",
+   "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+   "link": "https://www.investing.com/news/stock-market-news/openai-unveils-gpt63-astra-as-it-seeks-to-keep-pace-with-anthropic-5082524",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-11T19:55:18+00:00",
+   "tickers": []
+  },
+  {
+   "id": "d29dc2a2a41d",
+   "title": "US Senate tees up vote to avert shutdown, but daylight saving time dispute threatens delay",
+   "link": "https://www.investing.com/news/economy-news/us-senate-poised-to-pass-spending-bill-to-avert-government-shutdown-5081632",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-11T19:55:02+00:00",
+   "tickers": []
+  },
+  {
+   "id": "596ae7366747",
+   "title": "Iran announces second shutdown on Saturday to face gas shortages, flu spread",
+   "link": "https://www.investing.com/news/commodities-news/iran-announces-second-shutdown-on-saturday-to-face-gas-shortages-flu-spread-5082567",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-11T19:54:45+00:00",
+   "tickers": []
+  },
+  {
+   "id": "6ec6aee7e139",
+   "title": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
+   "link": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
+   "summary": "The number of states affected grew to at least 25 and some attributed the attacks to artificial intelligence.",
+   "article_text": "",
+   "source": "NYT Economy",
+   "category": "macro",
+   "type": "macro",
+   "sentiment": "neutral",
+   "domain": "nytimes.com",
+   "published": "2026-12-11T19:53:47+00:00",
+   "tickers": []
+  },
+  {
+   "id": "5b5a3e9471b8",
+   "title": "Daylight saving push jeopardizes government funding deal",
+   "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+   "summary": "Sen. Rick Scott, R-Fla., wants a nationwide daylight saving time standard and said he won't agree to move government funding without a vote on his measure.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "cnbc.com",
+   "published": "2026-12-11T19:53:01+00:00",
+   "tickers": []
+  },
   {
    "id": "549f595e5c73",
    "title": "8-K/A - Federal Home Loan Bank of Indianapolis (0001331754) (Filer)",
@@ -32,6 +116,50 @@
    "tickers": []
   },
   {
+   "id": "ee91de3bf8fb",
+   "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+   "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+   "summary": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "cnbc.com",
+   "published": "2026-12-11T19:52:02+00:00",
+   "tickers": []
+  },
+  {
+   "id": "82182e38b711",
+   "title": "Netflix Is Said to Pay More Than $3.5 Billion for U.S. World Cup Rights",
+   "link": "https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html",
+   "summary": "The streaming giant has secured the rights to broadcast the 2030 and 2034 World Cups in the United States, besting Fox Sports.",
+   "article_text": "",
+   "source": "NYT Business",
+   "category": "macro",
+   "type": "macro",
+   "sentiment": "neutral",
+   "domain": "nytimes.com",
+   "published": "2026-12-11T19:51:52+00:00",
+   "tickers": [
+    "NFLX"
+   ]
+  },
+  {
+   "id": "3afed542d3d3",
+   "title": "ADARx Pharmaceuticals sheds 13%, extending recent slide",
+   "link": "https://seekingalpha.com/news/4681823-adarx-pharmaceuticals-sheds-13-extending-recent-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "ma",
+   "sentiment": "negative",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-11T19:51:51+00:00",
+   "tickers": []
+  },
+  {
    "id": "ee7ea37a5c21",
    "title": "AI's 'Soft Nationalization' Hits A Security Clearance Snag",
    "link": "https://biztoc.com/x/2514d5d34b6e73de?ref=rss",
@@ -46,6 +174,22 @@
    "tickers": []
   },
   {
+   "id": "aaa56b57ecea",
+   "title": "Intuitive Surgical a new short idea at Hedgeye",
+   "link": "https://seekingalpha.com/news/4681812-intuitive-surgical-a-new-short-idea-at-hedgeye?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-11T19:51:10+00:00",
+   "tickers": [
+    "ISRG"
+   ]
+  },
+  {
    "id": "40cfa759de2d",
    "title": "Beyond the Donation Button: Nonprofits Get Creative and Raise $25.6 Million in Giving Tuesday Donations on Givebutter",
    "link": "https://www.prnewswire.com/news-releases/beyond-the-donation-button-nonprofits-get-creative-and-raise-25-6-million-in-giving-tuesday-donations-on-givebutter-302964824.html",
@@ -57,6 +201,36 @@
    "sentiment": "positive",
    "domain": "prnewswire.com",
    "published": "2026-12-11T19:51:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "e3c88ab5f514",
+   "title": "Stay away from growth 'at any cost,' says PNC Asset Management's Amanda Agati",
+   "link": "https://seekingalpha.com/news/4681814-stay-away-from-growth-at-any-cost-says-pnc-asset-managements-amanda-agati?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-11T19:49:47+00:00",
+   "tickers": [
+    "PNC"
+   ]
+  },
+  {
+   "id": "3fd4d0e31886",
+   "title": "Fed policymakers express concerns about inflation path",
+   "link": "https://www.investing.com/news/economy-news/fed-policymakers-express-concerns-about-inflation-path-5082488",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "macro",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-11T19:48:37+00:00",
    "tickers": []
   },
   {
@@ -91,6 +265,20 @@
    "tickers": [
     "ADC"
    ]
+  },
+  {
+   "id": "4d32124f61ea",
+   "title": "Semiconductors could rally as analyst sees US-Iran war risk fading",
+   "link": "https://www.investing.com/news/stock-market-news/semiconductors-could-rally-as-analyst-sees-usiran-war-risk-fading-5082562",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2026-12-11T19:47:25+00:00",
+   "tickers": []
   },
   {
    "id": "5bf1b24abc36",
@@ -247,6 +435,20 @@
     "SPY",
     "GS"
    ]
+  },
+  {
+   "id": "0bca51d2ed14",
+   "title": "Wall St bounces back with pause in AI selling, decline in oil",
+   "link": "https://www.investing.com/news/economy-news/us-stock-futures-inch-lower-after-ai-ratehike-bets-drive-selloff-5081520",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-11T19:42:18+00:00",
+   "tickers": []
   },
   {
    "id": "4321eec7ffc2",
@@ -699,20 +901,6 @@
    "sentiment": "neutral",
    "domain": "globenewswire.com",
    "published": "2026-12-11T19:35:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "5b5a3e9471b8",
-   "title": "Congress gets closer to averting government shutdown after Senate vote",
-   "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-   "summary": "House and Senate Republicans had been at odds over whether to include additional priorities, like the NDAA and the farm bill, in the funding package.",
-   "article_text": "",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "cnbc.com",
-   "published": "2026-12-11T19:31:42+00:00",
    "tickers": []
   },
   {
@@ -2138,20 +2326,6 @@
    ]
   },
   {
-   "id": "1abee0e6b592",
-   "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
-   "link": "https://www.investing.com/news/stock-market-news/openai-unveils-gpt63-astra-as-it-seeks-to-keep-pace-with-anthropic-5082524",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-11T19:06:56+00:00",
-   "tickers": []
-  },
-  {
    "id": "b32412b7e573",
    "title": "Avago, Dell among market cap stock movers on Friday",
    "link": "https://www.investing.com/news/stock-market-news/avago-dell-among-market-cap-stock-movers-on-friday-93CH-5082525",
@@ -2536,20 +2710,6 @@
    ]
   },
   {
-   "id": "524287a7282e",
-   "title": "Ryanair reveals data breach affecting 500,000 customers",
-   "link": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1",
-   "summary": "Airline says breach focused on payments processor Apexx and involved the names, addresses and booking numbers of customers",
-   "article_text": "",
-   "source": "FT Companies",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "ft.com",
-   "published": "2026-12-11T18:57:01+00:00",
-   "tickers": []
-  },
-  {
    "id": "3950e16f45ff",
    "title": "Dubái reúne a más de 60 000 participantes de 140 países a través de la World Police Summit",
    "link": "https://www.prnewswire.com/news-releases/dubai-reune-a-mas-de-60-000-participantes-de-140-paises-a-traves-de-la-world-police-summit-302964788.html",
@@ -2757,20 +2917,6 @@
    "tickers": [
     "NYT"
    ]
-  },
-  {
-   "id": "d29dc2a2a41d",
-   "title": "US Senate tees up vote to avert shutdown, but daylight saving time dispute threatens delay",
-   "link": "https://www.investing.com/news/economy-news/us-senate-poised-to-pass-spending-bill-to-avert-government-shutdown-5081632",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-11T18:54:34+00:00",
-   "tickers": []
   },
   {
    "id": "fa2e3e52e420",
@@ -4541,7 +4687,7 @@
    "title": "Stocks making the biggest moves Friday: Broadcom, United Airlines, CoreWeave, Principal Financial & more",
    "link": "https://www.cnbc.com/2026/12/11/stocks-moving-the-most-today-live-updates.html",
    "summary": "Follow along as CNBC highlights the biggest stock market moves of the day.",
-   "article_text": "Stocks moving the most today: Live updates Skip Navigation Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu Mike Campbell | Nurphoto | Getty Images Broadcom extended its rally on Friday, heading for a fourth winning session. Earlier this week, the chipmaker posted a quarterly earnings beat and strong guidance. Falling oil prices also provided a tailwind to the likes of United Airlines and Royal Caribbean, while oil majors like Chevron and ExxonMobil came under pressure. Stitch Fix rallied Friday on the back of better-than-expected results for the fiscal first quarter. Follow along as CNBC highlights the biggest stock market moves of the day. 2 Hours Ago Principal Financial Group slides for a third day Shares for Principal Financial Group fell nearly 7%, marking a third day of declines. Principal Financial Group in the past five days On Monday, CNBC reported that the financial services company, which is one of the country's largest 401(k) providers, faced a multiday website outage. A July press release notes the company has served 83 million customers. — Ananya Chetia 2 Hours Ago Chevron, ExxonMobil slide alongside oil prices Oil majors saw their shares decline as the cost of the commodity also dropped. Chevron and ExxonMobil were each down more than 5%. APA lost 6% on Friday. APA in Friday's trading The declines for the stocks came as oil prices tumbled amid growing hopes for an end to the Iran war after the House of Representatives voted on Thursday in favor of passing a War Powers Resolution. -- Darla Mercado 2 Hours Ago Neoclouds sit out Friday's tech rally, sliding for a second day Shares of neocloud companies tumbled for a second day on Friday. CoreWeave dropped more than 5%, while Nebius Group declined 6%. Iren Limited fell 10%. Iren Limited on Friday Traders' fears over the artificial intelligence build-out ramped up on Thursday following reports that Nscale halted work on an Anthropic data center in West Virginia. -- Darla Mercado 2 Hours Ago Broadcom extends gains to a fourth day The chipmaker continued its climb this week, riding a wave after posting an earnings beat and strong guidance. On Friday, Broadcom was up more than 7%, its fourth positive day in a row. Shares are heading for a 9% advance on the week. Broadcom in the past five trading days Earlier this week, the company said that its fourth-quarter sales of artificial intelligence chips climbed 245% from a year earlier to $22.3 billion, topping the StreetAccount consensus estimate of $21.3 billion. -- Darla Mercado 3 Hours Ago Falling oil prices lift cruise operators, airlines Oil prices tumbled on Friday, offering a tailwind to shares of cruise operators and airlines. West Texas Intermediate crude futures were last down more than 5% at about $85.18 a barrel. Prices fell amid growing hopes of a de-escalation of the war in the Middle East. The U.S. House of Representatives passed a measure on Thursday, aiming to stop military involvement in the conflict with Iran. United Airlines in Friday's trading United Airlines gained 11%, while Southwest and American jumped more than 9%. Carnival and Royal Caribbean were up more than 3% on the day. -- Darla Mercado, Tom Rotunno 3 Hours Ago Birkenstock shares rebound after sharp losses Men's sandals inside Macy's department store. Jeff Greenberg | Universal Images Group | Getty Images Shares of the sandal company were up nearly 5% in midday trading, aiming to curtail the week's steep decline. Birkenstock cratered 23% on Thursday after issuing disappointing guidance for the fiscal year ending September 2027. Leadership also said that the holiday season has gotten off to a softer start than expected for the company's U.S. business. A slate of Wall Street firms rolled out downbeat reports on the stock in the wake of the outlook, with Piper Sandler slashing its rating to neutral from overweight and dialing back its price target to $30 from $50. UBS also cut its price target to $27 from $73, while Baird chopped its price target to $29 from $53. Birkenstock shares are still on pace for hefty weekly losses, down nearly 22%. Birkenstock in the past five trading days — Darla Mercado, Deena Zaidi 6 Hours Ago Planet Labs shares slide after company cuts revenue outlook Shares of Planet Labs fell about 12% in premarket trading after the satellite-imaging company lowered the top end of its fiscal 2027 revenue outlook to $435 million from $440 million. The company now expects revenue of $430 million to $435 million, representing 40% to 41% growth. It raised its full-year adjusted EBITDA guidance to $23 million to $28 million and forecast gross margins of 59% to 60%. Planet Labs - YTD — Deena Zaidi 7 Hours Ago GameStop shares drop after company proposes selling up to 600 million shares Cheng Xin | Getty Images GameStop fell about 13% after the company filed to sell as many as 600 million shares through an at-the-market offering. The proposed sale could more than double its current share count. GameStop said it may use some of the proceeds to help finance a proposed acquisition of eBay. Gamestop - YTD — Deena Zaidi 7 Hours Ago Airbnb shares up after JPMorgan’s upgrade People visit the AirBnB stand at the 2026 ITB tourism trade fair on March 04, 2026 in Berlin, Germany. Sean Gallup | Getty Images Airbnb shares were up 2% after JPMorgan upgraded the online travel and lodging marketplace to overweight. The bank expects continued AI-driven execution and multiple growth levels to drive growth in 2027. Better pricing results in more nights at lower prices is another reason for the bank's upgrade. Airbnb - YTD — Deena Zaidi 7 Hours Ago Shares of RH fall after the company slashes outlook Shares of the luxury home furnishings retailer and lifestyle brand, RH dropped nearly 10% after the company slashed its fourth-quarter outlook. RH- Stock price YTD The company said it sees revenue growth of 7%-9% in the fourth quarter, well below a previous guidance of 16.1%-21.2%. For the year, RH expects its top line to expand by 2.7%-3.2%. It previously guided for growth of 5.5%-7%. — Deena Zaidi 7 Hours Ago Stitch Fix shares rise after the company posts better-than-expected fiscal first-quarter results The Stitch Fix logo on a smartphone arranged in Hastings-on-Hudson, New York, U.S., on Saturday, June 5, 2021. Stitch Fix Inc. is scheduled to release earning on June 7. Tiffany Hagler-Geard | Bloomberg | Getty Images Shares of Stitch Fix rose 18% after the online personal styling company reported better-than-expected fiscal first-quarter results and issued second-quarter sales guidance above estimates. Stitch Fix- YTD The company reported quarterly losses of three cents per share and quarterly revenue of $329.41 million. Stitch Fix expects its full fiscal year 2027 gross margin to be between 43% and 44%. Stitch Fix also expects to generate positive free cash flow for the full year. — Deena Zaidi",
+   "article_text": "Stocks moving the most today: Live updates Skip Navigation Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu Mike Campbell | Nurphoto | Getty Images Broadcom extended its rally on Friday, heading for a fourth winning session. Earlier this week, the chipmaker posted a quarterly earnings beat and strong guidance. Falling oil prices also provided a tailwind to the likes of United Airlines and Royal Caribbean, while oil majors like Chevron and ExxonMobil came under pressure. Stitch Fix rallied Friday on the back of better-than-expected results for the fiscal first quarter. Follow along as CNBC highlights the biggest stock market moves of the day. 2 Hours Ago Principal Financial Group slides for a third day Shares for Principal Financial Group fell nearly 7%, marking a third day of declines. Principal Financial Group in the past five days On Monday, CNBC reported that the financial services company, which is one of the country's largest 401(k) providers, faced a multiday website outage. A July press release notes the company has served 83 million customers. — Ananya Chetia 2 Hours Ago Chevron, ExxonMobil slide alongside oil prices Oil majors saw their shares decline as the cost of the commodity also dropped. Chevron and ExxonMobil were each down more than 5%. APA lost 6% on Friday. APA in Friday's trading The declines for the stocks came as oil prices tumbled amid growing hopes for an end to the Iran war after the House of Representatives voted on Thursday in favor of passing a War Powers Resolution. -- Darla Mercado 2 Hours Ago Neoclouds sit out Friday's tech rally, sliding for a second day Shares of neocloud companies tumbled for a second day on Friday. CoreWeave dropped more than 5%, while Nebius Group declined 6%. Iren Limited fell 10%. Iren Limited on Friday Traders' fears over the artificial intelligence build-out ramped up on Thursday following reports that Nscale halted work on an Anthropic data center in West Virginia. -- Darla Mercado 3 Hours Ago Broadcom extends gains to a fourth day The chipmaker continued its climb this week, riding a wave after posting an earnings beat and strong guidance. On Friday, Broadcom was up more than 7%, its fourth positive day in a row. Shares are heading for a 9% advance on the week. Broadcom in the past five trading days Earlier this week, the company said that its fourth-quarter sales of artificial intelligence chips climbed 245% from a year earlier to $22.3 billion, topping the StreetAccount consensus estimate of $21.3 billion. -- Darla Mercado 3 Hours Ago Falling oil prices lift cruise operators, airlines Oil prices tumbled on Friday, offering a tailwind to shares of cruise operators and airlines. West Texas Intermediate crude futures were last down more than 5% at about $85.18 a barrel. Prices fell amid growing hopes of a de-escalation of the war in the Middle East. The U.S. House of Representatives passed a measure on Thursday, aiming to stop military involvement in the conflict with Iran. United Airlines in Friday's trading United Airlines gained 11%, while Southwest and American jumped more than 9%. Carnival and Royal Caribbean were up more than 3% on the day. -- Darla Mercado, Tom Rotunno 3 Hours Ago Birkenstock shares rebound after sharp losses Men's sandals inside Macy's department store. Jeff Greenberg | Universal Images Group | Getty Images Shares of the sandal company were up nearly 5% in midday trading, aiming to curtail the week's steep decline. Birkenstock cratered 23% on Thursday after issuing disappointing guidance for the fiscal year ending September 2027. Leadership also said that the holiday season has gotten off to a softer start than expected for the company's U.S. business. A slate of Wall Street firms rolled out downbeat reports on the stock in the wake of the outlook, with Piper Sandler slashing its rating to neutral from overweight and dialing back its price target to $30 from $50. UBS also cut its price target to $27 from $73, while Baird chopped its price target to $29 from $53. Birkenstock shares are still on pace for hefty weekly losses, down nearly 22%. Birkenstock in the past five trading days — Darla Mercado, Deena Zaidi 6 Hours Ago Planet Labs shares slide after company cuts revenue outlook Shares of Planet Labs fell about 12% in premarket trading after the satellite-imaging company lowered the top end of its fiscal 2027 revenue outlook to $435 million from $440 million. The company now expects revenue of $430 million to $435 million, representing 40% to 41% growth. It raised its full-year adjusted EBITDA guidance to $23 million to $28 million and forecast gross margins of 59% to 60%. Planet Labs - YTD — Deena Zaidi 7 Hours Ago GameStop shares drop after company proposes selling up to 600 million shares Cheng Xin | Getty Images GameStop fell about 13% after the company filed to sell as many as 600 million shares through an at-the-market offering. The proposed sale could more than double its current share count. GameStop said it may use some of the proceeds to help finance a proposed acquisition of eBay. Gamestop - YTD — Deena Zaidi 7 Hours Ago Airbnb shares up after JPMorgan’s upgrade People visit the AirBnB stand at the 2026 ITB tourism trade fair on March 04, 2026 in Berlin, Germany. Sean Gallup | Getty Images Airbnb shares were up 2% after JPMorgan upgraded the online travel and lodging marketplace to overweight. The bank expects continued AI-driven execution and multiple growth levels to drive growth in 2027. Better pricing results in more nights at lower prices is another reason for the bank's upgrade. Airbnb - YTD — Deena Zaidi 7 Hours Ago Shares of RH fall after the company slashes outlook Shares of the luxury home furnishings retailer and lifestyle brand, RH dropped nearly 10% after the company slashed its fourth-quarter outlook. RH- Stock price YTD The company said it sees revenue growth of 7%-9% in the fourth quarter, well below a previous guidance of 16.1%-21.2%. For the year, RH expects its top line to expand by 2.7%-3.2%. It previously guided for growth of 5.5%-7%. — Deena Zaidi 7 Hours Ago Stitch Fix shares rise after the company posts better-than-expected fiscal first-quarter results The Stitch Fix logo on a smartphone arranged in Hastings-on-Hudson, New York, U.S., on Saturday, June 5, 2021. Stitch Fix Inc. is scheduled to release earning on June 7. Tiffany Hagler-Geard | Bloomberg | Getty Images Shares of Stitch Fix rose 18% after the online personal styling company reported better-than-expected fiscal first-quarter results and issued second-quarter sales guidance above estimates. Stitch Fix- YTD The company reported quarterly losses of three cents per share and quarterly revenue of $329.41 million. Stitch Fix expects its full fiscal year 2027 gross margin to be between 43% and 44%. Stitch Fix also expects to generate positive free cash flow for the full year. — Deena Zaidi",
    "source": "CNBC Top",
    "category": "markets",
    "type": "markets",
@@ -5535,20 +5681,6 @@
    "tickers": []
   },
   {
-   "id": "3fd4d0e31886",
-   "title": "Fed policymakers express concerns about inflation path",
-   "link": "https://www.investing.com/news/economy-news/fed-policymakers-express-concerns-about-inflation-path-5082488",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "macro",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-11T18:06:40+00:00",
-   "tickers": []
-  },
-  {
    "id": "5821f54f4e9f",
    "title": "Madison Air Solutions Is A Great Firm At Just An Okay Price",
    "link": "https://seekingalpha.com/article/4977175-madison-air-solutions-is-a-great-firm-at-just-an-okay-price?source=feed_all_articles",
@@ -6004,22 +6136,6 @@
    "domain": "nytimes.com",
    "published": "2026-12-11T17:56:09+00:00",
    "tickers": []
-  },
-  {
-   "id": "82182e38b711",
-   "title": "Netflix Is Said to Pay More Than $3.5 Billion for U.S. World Cup Rights",
-   "link": "https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html",
-   "summary": "The streaming giant has secured the rights to broadcast the 2030 and 2034 World Cups in the United States, besting Fox and Univision.",
-   "article_text": "",
-   "source": "NYT Business",
-   "category": "macro",
-   "type": "macro",
-   "sentiment": "neutral",
-   "domain": "nytimes.com",
-   "published": "2026-12-11T17:56:02+00:00",
-   "tickers": [
-    "NFLX"
-   ]
   },
   {
    "id": "adb804d5560e",
@@ -7843,20 +7959,6 @@
    "tickers": []
   },
   {
-   "id": "0bca51d2ed14",
-   "title": "Wall St bounces back as oil price slump powers AI recovery",
-   "link": "https://www.investing.com/news/economy-news/us-stock-futures-inch-lower-after-ai-ratehike-bets-drive-selloff-5081520",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "negative",
-   "domain": "investing.com",
-   "published": "2026-12-11T17:30:21+00:00",
-   "tickers": []
-  },
-  {
    "id": "3c56bc3fb49b",
    "title": "I’m 68 and giving my grandkids money when they turn 25 — and the rest when I die. Here’s why.",
    "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
@@ -8838,109 +8940,6 @@
    "tickers": [
     "MU"
    ]
-  },
-  {
-   "id": "feb680d2a3fb",
-   "title": "Grandkids Home for the Holidays Borrowing Your Car? Here’s Whose Insurance Pays if They Crash",
-   "link": "https://biztoc.com/x/bc9b476e15dcd839?ref=rss",
-   "summary": "Grandkids Home for the Holidays Borrowing Your Car? Here’s Whose Insurance Pays if They Crash AAA expects nearly 121.5 million Americans to travel for the year-end holidays, according to a release dated December 9, 2026. Many of those trips end at a grandparent’s house. At some point a grandchild…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-12-11T17:12:52+00:00",
-   "tickers": []
-  },
-  {
-   "id": "19c4180ee683",
-   "title": "American States Water stock hits 52-week high at 91.97 USD",
-   "link": "https://www.investing.com/news/company-news/american-states-water-stock-hits-52week-high-at-9197-usd-93CH-5082457",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-11T17:12:41+00:00",
-   "tickers": []
-  },
-  {
-   "id": "38db2b64c5dd",
-   "title": "BoE to hike rates to 4.25% on December 17, majority view flips from hold: poll",
-   "link": "https://www.investing.com/news/economy-news/boe-to-hike-rates-to-425-on-december-17-majority-view-flips-from-hold-reuters-poll-5081891",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "upgrade",
-   "sentiment": "positive",
-   "domain": "investing.com",
-   "published": "2026-12-11T17:12:30+00:00",
-   "tickers": []
-  },
-  {
-   "id": "4bb97fdf07c2",
-   "title": "BJ’s Wholesale Club closes $1B unsecured revolving credit facility",
-   "link": "https://www.investing.com/news/company-news/bjs-wholesale-club-closes-1b-unsecured-revolving-credit-facility-93CH-5082456",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-11T17:12:29+00:00",
-   "tickers": [
-    "BJ"
-   ]
-  },
-  {
-   "id": "20b14224c258",
-   "title": "UK economy stalls in October but AI-linked sectors race ahead",
-   "link": "https://www.investing.com/news/economy-news/uk-economy-shows-no-growth-in-october-5081185",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-11T17:12:19+00:00",
-   "tickers": []
-  },
-  {
-   "id": "0a7f971533ed",
-   "title": "Penumbra/Boston Scientific set to get EC approval - report",
-   "link": "https://seekingalpha.com/news/4681744-penumbraboston-scientific-set-to-get-ec-approval---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha M&A",
-   "category": "ma",
-   "type": "fda",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-11T17:12:12+00:00",
-   "tickers": [
-    "BSX",
-    "PEN"
-   ]
-  },
-  {
-   "id": "e0a451637083",
-   "title": "Trump: Putin agreed to holiday ceasefire",
-   "link": "https://biztoc.com/x/afe251ff4a62b6e7?ref=rss",
-   "summary": "United States President Donald Trump announced on Friday that he spoke with his Russian counterpart, Vladimir Putin, over the telephone and that the latter leader agreed to a holiday ceasefire in Ukra...",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-11T17:11:39+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8960,6 +8959,7 @@
   "KWEB": "KraneShares CSI China Internet ETF",
   "AVDE": "Avantis International Equity ETF",
   "AVUV": "Avantis U.S. Small Cap Value ETF",
+  "PNC": "The PNC Financial Services Group",
   "XRT": "State Street SPDR S&P Retail ETF",
   "IBM": "International Business Machines",
   "MAGS": "Roundhill Magnificent Seven ETF",
@@ -8967,7 +8967,6 @@
   "IJR": "iShares Core S&P Small-Cap ETF",
   "MUB": "iShares National Muni Bond ETF",
   "SCHD": "Schwab US Dividend Equity ETF",
-  "BJ": "BJ's Wholesale Club Holdings",
   "RGA": "Reinsurance Group of America",
   "WST": "West Pharmaceutical Services",
   "IWR": "iShares Russell Mid-Cap ETF",
@@ -8996,12 +8995,12 @@
   "ACGL": "Arch Capital Group",
   "BEN": "Franklin Resources",
   "BRK-A": "Berkshire Hathaway",
+  "ISRG": "Intuitive Surgical",
   "LUV": "Southwest Airlines",
   "MRVL": "Marvell Technology",
   "NYT": "The New York Times",
   "TYL": "Tyler Technologies",
   "AU": "AngloGold Ashanti",
-  "BSX": "Boston Scientific",
   "CL": "Colgate-Palmolive",
   "DELL": "Dell Technologies",
   "HOOD": "Robinhood Markets",
@@ -9081,7 +9080,6 @@
   "GME": "GameStop",
   "GOOG": "Alphabet",
   "INOD": "Innodata",
-  "PEN": "Penumbra",
   "RS": "Reliance",
   "SNPS": "Synopsys",
   "SQ": "Cash App",
