@@ -1,8 +1,139 @@
 {
- "generated": "2026-12-11T05:51:08.001215+00:00",
+ "generated": "2026-12-11T05:56:53.463550+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "efb59dc81d66",
+   "title": "Standard Chartered says Bank of England to raise interest rates next week",
+   "link": "https://www.investing.com/news/economy-news/standard-chartered-says-bank-of-england-to-raise-interest-rates-next-week-5081076",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2026-12-11T05:54:23+00:00",
+   "tickers": []
+  },
+  {
+   "id": "47075aac2f72",
+   "title": "Nvidia shares test post-Huang departure lows as AI fears mount",
+   "link": "https://www.investing.com/news/stock-market-news/nvidia-shares-test-posthuang-departure-lows-as-ai-fears-mount-5081075",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-11T05:51:36+00:00",
+   "tickers": []
+  },
+  {
+   "id": "5d159ffce920",
+   "title": "MBX Biosciences prices $400M public offering at $76.00/share",
+   "link": "https://seekingalpha.com/news/4681474-mbx-biosciences-prices-400m-public-offering-at-7600share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "offering",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-11T05:51:09+00:00",
+   "tickers": []
+  },
+  {
+   "id": "6086c9728c31",
+   "title": "Dianthus Therapeutics prices 3.89M-share upsized offering at $90.00/share",
+   "link": "https://seekingalpha.com/news/4681469-dianthus-therapeutics-prices-389m-share-upsized-offering-at-9000share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "offering",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-11T05:48:38+00:00",
+   "tickers": []
+  },
+  {
+   "id": "582ae46df48b",
+   "title": "The PNC Financial Services Group, Inc. (PNC) Presents at Goldman Sachs 2026 U.S. Financial Services Conference Transcript",
+   "link": "https://seekingalpha.com/article/4976976-the-pnc-financial-services-group-inc-pnc-presents-at-goldman-sachs-2026-u-s-financial?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-11T05:48:15+00:00",
+   "tickers": [
+    "PNC",
+    "GS"
+   ]
+  },
+  {
+   "id": "240e7ecc31cd",
+   "title": "Simmons First National Corporation (SFNC) Analyst/Investor Day Transcript",
+   "link": "https://seekingalpha.com/article/4976877-simmons-first-national-corporation-sfnc-analyst-investor-day-transcript?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-11T05:48:12+00:00",
+   "tickers": []
+  },
+  {
+   "id": "ef910961dfd1",
+   "title": "Roblox legal chief sells $263,261 in class A common stock",
+   "link": "https://www.investing.com/news/insider-trading-news/roblox-legal-chief-sells-263261-in-class-a-common-stock-93CH-5081069",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-11T05:46:25+00:00",
+   "tickers": [
+    "RBLX"
+   ]
+  },
+  {
+   "id": "3f82bca986cf",
+   "title": "Riskified director Erez Shachar sells $538,165 in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/riskified-director-erez-shachar-sells-538165-in-company-stock-93CH-5081068",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-11T05:45:57+00:00",
+   "tickers": []
+  },
+  {
+   "id": "f6b91faba492",
+   "title": "Solus Alternative Asset Management sells $325,297 in Bristow Group",
+   "link": "https://www.investing.com/news/insider-trading-news/solus-alternative-asset-management-sells-325297-in-bristow-group-93CH-5081067",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-11T05:45:52+00:00",
+   "tickers": []
+  },
   {
    "id": "44ba926a7cab",
    "title": "Large Cap Growth Outlook: Positioning For Stabilization",
@@ -8700,142 +8831,6 @@
    "tickers": [
     "BEN"
    ]
-  },
-  {
-   "id": "6440a399f345",
-   "title": "From Rotation To Liquidation",
-   "link": "https://seekingalpha.com/article/4976934-from-rotation-to-liquidation?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-11T00:28:19+00:00",
-   "tickers": []
-  },
-  {
-   "id": "72ea6443255e",
-   "title": "First Eagle Real Estate Lending Fund Q3 2026 Commentary",
-   "link": "https://seekingalpha.com/article/4976939-first-eagle-real-estate-lending-fund-q3-2026-commentary?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "earnings",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-11T00:25:00+00:00",
-   "tickers": [
-    "EXP"
-   ]
-  },
-  {
-   "id": "9ce66441104c",
-   "title": "Arabica Coffee Supported by Prospects for Index Rebalance Buying",
-   "link": "https://www.nasdaq.com/articles/arabica-coffee-supported-prospects-index-rebalance-buying",
-   "summary": "March arabica coffee (KCH26 ) closed up +0.55 (+0.20%) on Thursday, and January ICE robusta coffee (RMF27 ) closed down -28 (-1.01%). Coffee prices settled mixed, with arabica posting a 1.5-week high. Coffee prices found support Thursday on the outlook for additional buying by passive investment funds linked to an...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-11T00:24:22+00:00",
-   "tickers": [
-    "ICE"
-   ]
-  },
-  {
-   "id": "b85cd87b3d4a",
-   "title": "UK’s Burnham must take stand against debt in 10-year plan, think tank says",
-   "link": "https://www.investing.com/news/economy-news/uks-burnham-must-take-stand-against-debt-in-10year-plan-think-tank-says-5080755",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-11T00:24:21+00:00",
-   "tickers": []
-  },
-  {
-   "id": "46b5a1eece68",
-   "title": "TEAMSTERS AT ALA ENERGY UNANIMOUSLY AUTHORIZE STRIKE",
-   "link": "https://www.prnewswire.com/news-releases/teamsters-at-ala-energy-unanimously-authorize-strike-302964023.html",
-   "summary": "Propane Terminal Workers in Washington Demand Fair Contract FERNDALE, Wash., Dec. 10, 2026 /PRNewswire/ -- Teamsters Local 231 members at ALA Energy, a subsidiary of AtlaGas, have unanimously voted to authorize a strike. The 34 workers are demanding a collective bargaining agreement that...",
-   "article_text": "",
-   "source": "PR Newswire All",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "prnewswire.com",
-   "published": "2026-12-11T00:24:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "ff2388956de8",
-   "title": "Franklin Electric Completes Acquisition of Challenge Pumps",
-   "link": "https://www.globenewswire.com/news-release/2026/12/11/3419708/11167/en/franklin-electric-completes-acquisition-of-challenge-pumps.html",
-   "summary": "Acquisition strengthens Franklin Electric's mineral extraction platform and expands its presence in mission-critical mine water-management applications.",
-   "article_text": "",
-   "source": "GlobeNewswire",
-   "category": "press",
-   "type": "ma",
-   "sentiment": "neutral",
-   "domain": "globenewswire.com",
-   "published": "2026-12-11T00:24:00+00:00",
-   "tickers": [
-    "BEN"
-   ]
-  },
-  {
-   "id": "4efd1cb4284b",
-   "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
-   "link": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
-   "summary": "Newly obtained correspondence shows the White House refusing to provide Fed Governor Lisa Cook with relevant evidence ahead of her Monday hearing.",
-   "article_text": "",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "cnbc.com",
-   "published": "2026-12-11T00:22:24+00:00",
-   "tickers": []
-  },
-  {
-   "id": "af52204e7a56",
-   "title": "Europe seeks to halt global US controls on AI hardware",
-   "link": "https://www.ft.com/content/a7889d28-94bf-4cbd-a622-0c0516730ba8?syn-25a6b1a6=1",
-   "summary": "Legislation proposed in Washington could stop the Netherlands’ ASML selling its chipmaking machines to China",
-   "article_text": "",
-   "source": "FT Companies",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "negative",
-   "domain": "ft.com",
-   "published": "2026-12-11T00:20:29+00:00",
-   "tickers": [
-    "ASML"
-   ]
-  },
-  {
-   "id": "11bb36c420af",
-   "title": "Warren Buffett's Favorite Tech Stock Was Apple. Here's What Berkshire's $76 Billion Stake Says Heading Into 2027.",
-   "link": "https://www.nasdaq.com/articles/warren-buffetts-favorite-tech-stock-was-apple-heres-what-berkshires-76-billion-stake-says",
-   "summary": "Key PointsApple is still Berkshire's largest holding.",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-11T00:20:02+00:00",
-   "tickers": [
-    "AAPL"
-   ]
   }
  ],
  "ticker_names": {
@@ -8844,6 +8839,7 @@
   "DIA": "SPDR Dow Jones Industrial Average ETF",
   "BTC": "Grayscale Bitcoin Mini Trust (BTC)",
   "TSM": "Taiwan Semiconductor Manufacturing",
+  "PNC": "The PNC Financial Services Group",
   "IBM": "International Business Machines",
   "SCHF": "Schwab International Equity ETF",
   "SEI": "Solaris Energy Infrastructure",
@@ -8875,6 +8871,7 @@
   "BEN": "Franklin Resources",
   "SCHW": "The Charles Schwab",
   "TKO": "TKO Group Holdings",
+  "RBLX": "Roblox Corporation",
   "AMAT": "Applied Materials",
   "JNJ": "Johnson & Johnson",
   "MU": "Micron Technology",
@@ -8906,7 +8903,6 @@
   "POST": "Post Holdings",
   "TLRY": "Tilray Brands",
   "MSTR": "MicroStrategy",
-  "ASML": "ASML Holding",
   "SPY": "SPDR S&P 500",
   "GOOGL": "Google Cloud",
   "TSLA": "Supercharger",
