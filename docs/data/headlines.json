@@ -1,8 +1,22 @@
 {
- "generated": "2026-12-12T17:46:09.351954+00:00",
+ "generated": "2026-12-12T17:52:31.609673+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "405fbda0ad6d",
+   "title": "Houthi-run news agency reports 55 killed in Saudi strikes on Yemen",
+   "link": "https://www.investing.com/news/commodities-news/houthirun-news-agency-reports-55-killed-in-saudi-strikes-on-yemen-5083620",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-12T17:42:25+00:00",
+   "tickers": []
+  },
   {
    "id": "2771595abdb7",
    "title": "Ingredion Incorporated déclare un dividende trimestriel de 0,83 $ par action",
@@ -34,6 +48,20 @@
    "tickers": [
     "INGR"
    ]
+  },
+  {
+   "id": "33db75959a78",
+   "title": "Trump presses Zelenskyy to ’go to Moscow’ for peace deal in tense call- FT",
+   "link": "https://www.investing.com/news/economy-news/ukrainian-drones-strike-russian-factory-as-crossborder-attacks-intensify-5069581",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-12T17:36:01+00:00",
+   "tickers": []
   },
   {
    "id": "b8b35ad39c4c",
@@ -255,6 +283,25 @@
    "published": "2026-12-12T17:27:00+00:00",
    "tickers": [
     "TYL"
+   ]
+  },
+  {
+   "id": "ffdcc7b4a41b",
+   "title": "Stocks Rebound as Oil Prices Plunge",
+   "link": "https://www.nasdaq.com/articles/stocks-rebound-oil-prices-plunge",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) rose +0.29% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) fell -0.22%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) rose +1.15%. December E-mini S&P futures (ESZ26 ) rose +0.19%, and December E-mini Nasdaq futures (NQZ26 ) roes...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-12T17:23:36+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
    ]
   },
   {
@@ -2286,25 +2333,6 @@
    "published": "2026-12-12T15:46:22+00:00",
    "tickers": [
     "KO"
-   ]
-  },
-  {
-   "id": "ffdcc7b4a41b",
-   "title": "Stocks Rebound as Oil Prices Plunge",
-   "link": "https://www.nasdaq.com/articles/stocks-rebound-oil-prices-plunge",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) rose +0.29% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) fell -0.22%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) rose +1.15%. December E-mini S&P futures (ESZ26 ) rose +0.19%, and December E-mini Nasdaq futures (NQZ26 ) roes...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-12T15:40:09+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
    ]
   },
   {
@@ -8889,36 +8917,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-12T10:57:27+00:00",
    "tickers": []
-  },
-  {
-   "id": "59b841468414",
-   "title": "Jet2 Joins Ryanair Flagging Third-Party Breach of Passenger Data",
-   "link": "https://biztoc.com/x/0b50c2821af2033d?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-12T10:57:26+00:00",
-   "tickers": []
-  },
-  {
-   "id": "2ddac53d7a3d",
-   "title": "Warren Buffett was a millionaire at 31 but made 99.9% of his $157.5 billion fortune after age 50",
-   "link": "https://biztoc.com/x/363a5803fb5a5070?ref=rss",
-   "summary": "Warren Buffett was a millionaire by 31, but he didn’t become a billionaire until his mid-50s. About 99.9% of his fortune came after he turned 50, according to Carson Group. By the time of his death on Dec. 1 at age 96, the “Oracle of Omaha” was worth an estimated $157.5 billion, according to…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-12T10:57:22+00:00",
-   "tickers": [
-    "ORCL"
-   ]
   }
  ],
  "ticker_names": {
