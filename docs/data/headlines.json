@@ -1,8 +1,50 @@
 {
- "generated": "2026-12-12T19:16:58.125415+00:00",
+ "generated": "2026-12-12T19:25:17.745867+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "114db768af2a",
+   "title": "Blasts at Serbian explosives plant kill 11, injure more than 1,700",
+   "link": "https://www.cnbc.com/2026/12/12/around-700-injured-others-killed-in-serbian-defense-facility-blast.html",
+   "summary": "The blast sent a ball of flame and a mushroom cloud high into the night sky, images on social media showed.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "cnbc.com",
+   "published": "2026-12-12T19:16:55+00:00",
+   "tickers": []
+  },
+  {
+   "id": "3afa6ea0f5cf",
+   "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
+   "link": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
+   "summary": "The case against converting disregards an expiring tax break and what tax rates may be in the future",
+   "article_text": "",
+   "source": "MarketWatch",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "marketwatch.com",
+   "published": "2026-12-12T19:16:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "69e7a0416ae0",
+   "title": "U.S. govt. shutdown averted as Trump signs short-term funding bill",
+   "link": "https://seekingalpha.com/news/4681914-trump-signs-short-term-funding-bill?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-12T19:15:37+00:00",
+   "tickers": []
+  },
   {
    "id": "d7459f5502fa",
    "title": "Forget 1% Tech Yields: 4 Stocks Quietly Collecting \"AI Rent\" From Data Centers in 2027",
@@ -206,6 +248,25 @@
    "domain": "seekingalpha.com",
    "published": "2026-12-12T19:04:47+00:00",
    "tickers": []
+  },
+  {
+   "id": "ffdcc7b4a41b",
+   "title": "Stocks Rebound as Oil Prices Plunge",
+   "link": "https://www.nasdaq.com/articles/stocks-rebound-oil-prices-plunge",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) rose +0.29% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) fell -0.22%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) rose +1.15%. December E-mini S&P futures (ESZ26 ) rose +0.19%, and December E-mini Nasdaq futures (NQZ26 ) roes...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-12T18:58:53+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
   },
   {
    "id": "6b310360410f",
@@ -1106,6 +1167,20 @@
    "tickers": []
   },
   {
+   "id": "08ad22191cf4",
+   "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+   "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+   "summary": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "cnbc.com",
+   "published": "2026-12-12T18:00:01+00:00",
+   "tickers": []
+  },
+  {
    "id": "6d3bd292b6dd",
    "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
    "link": "https://biztoc.com/x/bdba4894f856f46a?ref=rss",
@@ -1584,25 +1659,6 @@
    "published": "2026-12-12T17:27:00+00:00",
    "tickers": [
     "TYL"
-   ]
-  },
-  {
-   "id": "ffdcc7b4a41b",
-   "title": "Stocks Rebound as Oil Prices Plunge",
-   "link": "https://www.nasdaq.com/articles/stocks-rebound-oil-prices-plunge",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) rose +0.29% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) fell -0.22%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) rose +1.15%. December E-mini S&P futures (ESZ26 ) rose +0.19%, and December E-mini Nasdaq futures (NQZ26 ) roes...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-12T17:23:36+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
    ]
   },
   {
@@ -6659,20 +6715,6 @@
    "tickers": []
   },
   {
-   "id": "114db768af2a",
-   "title": "Blasts at Serbian defense facility kill seven, injure 1,300",
-   "link": "https://www.cnbc.com/2026/12/12/around-700-injured-others-killed-in-serbian-defense-facility-blast.html",
-   "summary": "The blast sent a ball of flame and a mushroom cloud high into the night sky, images on social media showed.",
-   "article_text": "",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "cnbc.com",
-   "published": "2026-12-12T13:27:24+00:00",
-   "tickers": []
-  },
-  {
    "id": "c708ca75c512",
    "title": "Why GameStop’s Collectibles Boom May Not Be Enough to Sustain Its Turnaround",
    "link": "https://www.nasdaq.com/articles/why-gamestops-collectibles-boom-may-not-be-enough-sustain-its-turnaround",
@@ -8887,50 +8929,6 @@
    "domain": "nasdaq.com",
    "published": "2026-12-12T12:07:02+00:00",
    "tickers": []
-  },
-  {
-   "id": "49fdf9d470b6",
-   "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
-   "link": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
-   "summary": "Cyber shortcomings appeared to allow a hacker access to passport scans, biometric data and travel records of dozens of high-profile people.",
-   "article_text": "",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "cnbc.com",
-   "published": "2026-12-12T12:06:27+00:00",
-   "tickers": []
-  },
-  {
-   "id": "8db92c0cfad7",
-   "title": "The Market Is Sleeping On A Major Catalyst For Energy Infrastructure Stocks",
-   "link": "https://seekingalpha.com/article/4977246-the-market-is-sleeping-on-a-major-catalyst-for-energy-infrastructure-stocks?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-12T12:05:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "c925bd2c8439",
-   "title": "Mondelez evp Gustavo Carlos Valle sells $989,849 in company stock",
-   "link": "https://www.investing.com/news/insider-trading-news/mondelez-evp-gustavo-carlos-valle-sells-989849-in-company-stock-93CH-5083505",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-12T12:01:24+00:00",
-   "tickers": [
-    "MDLZ"
-   ]
   }
  ],
  "ticker_names": {
@@ -8961,7 +8959,6 @@
   "CF": "CF Industries Holdings",
   "CHTR": "Charter Communications",
   "MAR": "Marriott International",
-  "MDLZ": "Mondelez International",
   "SWK": "Stanley Black & Decker",
   "VZ": "Verizon Communications",
   "WBD": "Warner Bros. Discovery",
