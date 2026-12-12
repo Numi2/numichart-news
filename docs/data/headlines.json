@@ -1,8 +1,22 @@
 {
- "generated": "2026-12-12T11:46:06.415029+00:00",
+ "generated": "2026-12-12T11:52:51.217701+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "5a228818aa74",
+   "title": "What Moved Markets This Week",
+   "link": "https://seekingalpha.com/article/4977362-what-moved-markets-this-week?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-12T11:45:51+00:00",
+   "tickers": []
+  },
   {
    "id": "63f6ae10bf08",
    "title": "Zentiva víta nové vedecké dôkazy, ktoré podporujú výzvu na pozastavenie pravidiel EÚ o financovaní čistenia odpadových vôd s cieľom ochrániť dostupnosť cenovo prijateľných liekov",
@@ -673,6 +687,20 @@
    "sentiment": "neutral",
    "domain": "nasdaq.com",
    "published": "2026-12-12T11:05:02+00:00",
+   "tickers": []
+  },
+  {
+   "id": "3bb98699b018",
+   "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
+   "link": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+   "summary": "CNBC analysis finds a large concentration of Kalshi block trades involved sports contracts as institutions use the platform to hedge event-specific risks.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "cnbc.com",
+   "published": "2026-12-12T11:05:01+00:00",
    "tickers": []
   },
   {
@@ -8754,36 +8782,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-12T01:13:01+00:00",
    "tickers": []
-  },
-  {
-   "id": "0ea2127209c6",
-   "title": "US to Open Texas Port for Mexican Cattle Despite Screwworm Cases",
-   "link": "https://biztoc.com/x/db4c59d7b18cbd2e?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-12T01:12:52+00:00",
-   "tickers": []
-  },
-  {
-   "id": "8cc07b1cf6cf",
-   "title": "The PNC Financial Services Group Sees Loan Growth, Holds Guidance as AI Payoff Nears",
-   "link": "https://www.nasdaq.com/articles/pnc-financial-services-group-sees-loan-growth-holds-guidance-ai-payoff-nears",
-   "summary": "Bank Earnings Are Mixed—These 2 ETFs Offer Very Different Paths to a RecoveryThe PNC Financial Services Group (NYSE:PNC) expects a healthy U.S. economy and continued loan growth heading into 2027, while keeping its fourth-quarter guidance unchanged, executives said at an investor",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "earnings",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-12T01:12:07+00:00",
-   "tickers": [
-    "PNC"
-   ]
   }
  ],
  "ticker_names": {
@@ -8791,7 +8789,6 @@
   "DIA": "SPDR Dow Jones Industrial Average ETF",
   "BTC": "Grayscale Bitcoin Mini Trust (BTC)",
   "CM": "Canadian Imperial Bank of Commerce",
-  "PNC": "The PNC Financial Services Group",
   "IBM": "International Business Machines",
   "QSR": "Restaurant Brands International",
   "CRDO": "Credo Technology Group Holding",
