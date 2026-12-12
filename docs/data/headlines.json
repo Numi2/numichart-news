@@ -1,8 +1,39 @@
 {
- "generated": "2026-12-12T07:49:10.373291+00:00",
+ "generated": "2026-12-12T07:56:01.650843+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "466532dfd438",
+   "title": "Buy 6 December Dividend Power Dogs While They Last",
+   "link": "https://seekingalpha.com/article/4977322-buy-6-december-dividend-power-dogs-while-they-last?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "dividend",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-12T07:52:50+00:00",
+   "tickers": []
+  },
+  {
+   "id": "b8182fbf4c8b",
+   "title": "Salesforce Is Back Near 2008 P/S Lows, And I'm Ultra Bullish",
+   "link": "https://seekingalpha.com/article/4977319-salesforce-back-near-2008-price-to-sales-lows-i-am-ultra-bullish?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-12T07:45:50+00:00",
+   "tickers": [
+    "CRM",
+    "BLSH"
+   ]
+  },
   {
    "id": "bde6ba9458e0",
    "title": "Mike Lee Leads Unanimous Senate Passage of Biosimilar Bill to Lower Drug Costs",
@@ -8777,36 +8808,6 @@
    "tickers": [
     "GOOGL"
    ]
-  },
-  {
-   "id": "8a4e9dae095e",
-   "title": "PeptiDream Inc. (PPTDF) R&D Strategy: Clinical Pipeline Expansion and Discovery Engine Investment - Slideshow",
-   "link": "https://seekingalpha.com/article/4977268-peptidream-inc-pptdf-r-and-d-strategy-clinical-pipeline-expansion-and-discovery-engine?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-11T23:26:20+00:00",
-   "tickers": [
-    "MSTR"
-   ]
-  },
-  {
-   "id": "b17af2d79b63",
-   "title": "Oculis Holding AG (OCS) R&D Day: Licaminlimab and Privosegtor Development Programs - Slideshow",
-   "link": "https://seekingalpha.com/article/4977267-oculis-holding-ag-ocs-r-and-d-day-licaminlimab-and-privosegtor-development-programs-slideshow?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-11T23:25:49+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8879,7 +8880,6 @@
   "POST": "Post Holdings",
   "WFC": "Wells Fargo &",
   "UNH": "United Health",
-  "MSTR": "MicroStrategy",
   "SPY": "SPDR S&P 500",
   "STT": "State Street",
   "UBS": "UBS Group AG",
@@ -8915,6 +8915,7 @@
   "GOOG": "Alphabet",
   "MTB": "M&T Bank",
   "NI": "NiSource",
+  "BLSH": "Bullish",
   "BPOP": "Popular",
   "IVZ": "Invesco",
   "MDLN": "Medline",
