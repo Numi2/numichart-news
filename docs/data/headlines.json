@@ -1,8 +1,24 @@
 {
- "generated": "2026-12-12T10:38:46.306218+00:00",
+ "generated": "2026-12-12T10:44:41.394871+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "96e5389b580e",
+   "title": "Ciena's AI Boom Is Already Priced In",
+   "link": "https://seekingalpha.com/article/4977352-cienas-ai-boom-is-already-priced-in?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-12T10:38:59+00:00",
+   "tickers": [
+    "CIEN"
+   ]
+  },
   {
    "id": "6789db6dbe0b",
    "title": "Extreme Networks director Charles Carinalli sells $43,297 in stock",
@@ -419,6 +435,24 @@
    "domain": "biztoc.com",
    "published": "2026-12-12T10:12:28+00:00",
    "tickers": []
+  },
+  {
+   "id": "77a0b4329ebd",
+   "title": "Applied Optoelectronics Races to Expand Output as Data Center Demand Outstrips Supply",
+   "link": "https://www.nasdaq.com/articles/applied-optoelectronics-races-expand-output-data-center-demand-outstrips-supply",
+   "summary": "Why Light Is the New AI Bottleneck—And 3 Photonics Stocks to Play ItApplied Optoelectronics (NASDAQ:AAOI) is working to expand production as its largest data center customers seek more optical products, Chief Financial Officer and Chief Strategy Officer Stefan Murry said at a Ray",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-12T10:12:11+00:00",
+   "tickers": [
+    "AAOI",
+    "MSTR",
+    "AMAT"
+   ]
   },
   {
    "id": "f0fec7b060a4",
@@ -8762,38 +8796,6 @@
    "domain": "prnewswire.com",
    "published": "2026-12-12T00:37:00+00:00",
    "tickers": []
-  },
-  {
-   "id": "25b75573b7b6",
-   "title": "Leidos Holdings subsidiary faces $185 million judgment in Arkansas court case",
-   "link": "https://www.investing.com/news/sec-filings/leidos-holdings-subsidiary-faces-185-million-judgment-in-arkansas-court-case-93CH-5083009",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-12T00:36:23+00:00",
-   "tickers": [
-    "LDOS"
-   ]
-  },
-  {
-   "id": "5ca7454736ca",
-   "title": "Coffee Prices Pressured by Report of Lagging Brazilian Selling",
-   "link": "https://www.nasdaq.com/articles/coffee-prices-pressured-report-lagging-brazilian-selling",
-   "summary": "March arabica coffee (KCH26 ) on Friday closed down -2.45 (-0.89%), and January ICE robusta coffee (RMF27 ) closed down -116 (-4.22%). March arabica coffee prices edged to a 2-week high Friday but then moved lower on pre-weekend selling a Brazilian coffee sales report from Safras & Mercado. Coffee prices...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-12T00:31:55+00:00",
-   "tickers": [
-    "ICE"
-   ]
   }
  ],
  "ticker_names": {
@@ -8817,6 +8819,7 @@
   "PFG": "Principal Financial Group",
   "APO": "Apollo Global Management",
   "CFG": "Citizens Financial Group",
+  "AAOI": "Applied Optoelectronics",
   "GS": "The Goldman Sachs Group",
   "SFM": "Sprouts Farmers Market",
   "BDX": "Becton, Dickinson and",
@@ -8837,6 +8840,7 @@
   "LUV": "Southwest Airlines",
   "MSI": "Motorola Solutions",
   "OCUL": "Ocular Therapeutix",
+  "AMAT": "Applied Materials",
   "AU": "AngloGold Ashanti",
   "MU": "Micron Technology",
   "OLED": "Universal Display",
@@ -8856,7 +8860,6 @@
   "COIN": "Coinbase Global",
   "DIS": "The Walt Disney",
   "GILD": "Gilead Sciences",
-  "LDOS": "Leidos Holdings",
   "LNG": "Cheniere Energy",
   "VIK": "Viking Holdings",
   "B": "Barrick Mining",
@@ -8874,6 +8877,7 @@
   "POST": "Post Holdings",
   "WFC": "Wells Fargo &",
   "UNH": "United Health",
+  "MSTR": "MicroStrategy",
   "SPY": "SPDR S&P 500",
   "STT": "State Street",
   "UBS": "UBS Group AG",
@@ -8924,6 +8928,7 @@
   "NTAP": "NetApp",
   "SPCX": "SpaceX",
   "AA": "Alcoa",
+  "CIEN": "Ciena",
   "INTC": "Intel",
   "KEX": "Kirby",
   "KKR": "KKR &",
