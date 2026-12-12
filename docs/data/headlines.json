@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T09:48:04.138587+00:00",
+ "generated": "2026-12-12T09:54:36.240756+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -400,6 +400,22 @@
    "domain": "biztoc.com",
    "published": "2026-12-12T09:12:22+00:00",
    "tickers": []
+  },
+  {
+   "id": "d6855be9ec65",
+   "title": "HubSpot’s Returning Founder Plans AI and Pricing Overhaul After Admitting Company Fell Behind",
+   "link": "https://www.nasdaq.com/articles/hubspots-returning-founder-plans-ai-and-pricing-overhaul-after-admitting-company-fell",
+   "summary": "Docusign: Another Beat, Another Selloff—Why the Analysts Are WrongHubSpot (NYSE:HUBS) CEO Brian Halligan said the company fell behind on artificial intelligence and is overhauling its products, pricing and sales strategy as it seeks to adapt to changes in how businesses buy softw",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-12T09:12:06+00:00",
+   "tickers": [
+    "HUBS"
+   ]
   },
   {
    "id": "c24d5b7982aa",
@@ -8812,20 +8828,6 @@
    "tickers": [
     "ACHR"
    ]
-  },
-  {
-   "id": "1acfb6836120",
-   "title": "Silo Pharma, Inc. files Form 8-K/A amendment regarding unregistered sales of equity securities",
-   "link": "https://www.nasdaq.com/articles/silo-pharma-inc-files-form-8-k-amendment-regarding-unregistered-sales-equity-securities",
-   "summary": "Silo Pharma, Inc. filed an amendment on Form 8-K/A to its Current Report on Form 8-K originally filed with the Securities and Exchange Commission on December 7, 2026. The amendment was filed to correct an inadvertent error in the number of shares reported as being issuable under",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "8k",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-12T00:09:49+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8947,6 +8949,7 @@
   "NI": "NiSource",
   "BLSH": "Bullish",
   "BPOP": "Popular",
+  "HUBS": "HubSpot",
   "IVZ": "Invesco",
   "MDLN": "Medline",
   "SCI": "Service",
