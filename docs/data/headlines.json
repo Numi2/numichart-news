@@ -1,8 +1,200 @@
 {
- "generated": "2026-12-12T21:16:52.136216+00:00",
+ "generated": "2026-12-12T21:26:03.896995+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "7eb9d04943ae",
+   "title": "The Electrical Grid That Couldn’t Stay Current",
+   "link": "https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html",
+   "summary": "Once on the cutting edge, PJM Interconnection, the country’s largest power network, is now stressed by the demands of data centers and failing to add new power sources. The result? Surging prices.",
+   "article_text": "",
+   "source": "NYT Business",
+   "category": "macro",
+   "type": "macro",
+   "sentiment": "neutral",
+   "domain": "nytimes.com",
+   "published": "2026-12-12T21:22:22+00:00",
+   "tickers": []
+  },
+  {
+   "id": "86de49438f13",
+   "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
+   "link": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5083691",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "investing.com",
+   "published": "2026-12-12T21:20:03+00:00",
+   "tickers": []
+  },
+  {
+   "id": "8cbeb0a4a1ad",
+   "title": "Peruvian Senate votes to end informal mining scheme despite protests",
+   "link": "https://www.investing.com/news/commodities-news/peruvian-senate-votes-to-end-informal-mining-scheme-despite-protests-5083690",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-12T21:18:20+00:00",
+   "tickers": []
+  },
+  {
+   "id": "a37418c4fcb8",
+   "title": "PepsiCo weighs CEO succession and strategic overhaul as stock, US sales lag - WSJ",
+   "link": "https://www.investing.com/news/stock-market-news/pepsico-weighs-ceo-succession-and-strategic-overhaul-as-stock-us-sales-lag--wsj-5083687",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-12T21:13:43+00:00",
+   "tickers": [
+    "PEP"
+   ]
+  },
+  {
+   "id": "b598ca6934e1",
+   "title": "Soccer-Netflix’s reported World Cup deal latest test of sport’s love affair with streaming",
+   "link": "https://www.investing.com/news/stock-market-news/soccernetflixs-reported-world-cup-deal-latest-test-of-sports-love-affair-with-streaming-5083649",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-12T21:12:20+00:00",
+   "tickers": [
+    "NFLX"
+   ]
+  },
+  {
+   "id": "244a56f10c07",
+   "title": "Wedbush sends a blunt signal to Nvidia stock investors",
+   "link": "https://biztoc.com/x/0657fadf5328d115?ref=rss",
+   "summary": "Washington's recent crackdown on chip routes into China is showing up in one very visible place: the black market price of Nvidia hardware. Media reports put the jump at nearly 80% after the new U.S. export controls. But Wedbush Securities believes that the real increase may be even larger. The…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-12T21:11:58+00:00",
+   "tickers": []
+  },
+  {
+   "id": "85710b12f015",
+   "title": "The era of NDAs is over’: Tech companies retrench under pressure",
+   "link": "https://biztoc.com/x/34c09007a2c9e8f9?ref=rss",
+   "summary": "Data center developers aggressively deployed nondisclosure agreements. The backlash has reverberated around the country.",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-12T21:11:42+00:00",
+   "tickers": []
+  },
+  {
+   "id": "11705ee04bf7",
+   "title": "Jake Dickert’s Predecessor Has Some Big Feelings About Coach’s Departure",
+   "link": "https://biztoc.com/x/b80cc4cf51499c72?ref=rss",
+   "summary": "Everyone in the NCAA world has an opinion about head coach Jake Dickert departing Wake Forest in favor of Michigan. After Dickert agreed to a deal to lead the Wolverines college football program on Thursday, the Demon Deacons announced that he would not coach Wake in the College Football Playoff…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-12T21:11:35+00:00",
+   "tickers": []
+  },
+  {
+   "id": "f7f9d2680220",
+   "title": "Hostile To Americans? Think Illegals Are Owed Welfare? Trump Just Made That A Visa Red Flag",
+   "link": "https://biztoc.com/x/c5a01c7c789e6f80?ref=rss",
+   "summary": "Hostile To Americans? Think Illegals Are Owed Welfare? Trump Just Made That A Visa Red Flag President Trump has signed an executive order telling US consular officers to weigh not just what visa applicants have done, but what they believe: whether they harbor \"hostility to Americans as a group,…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-12T21:11:34+00:00",
+   "tickers": [
+    "V"
+   ]
+  },
+  {
+   "id": "416264fce7a4",
+   "title": "Peru Ends Informal Miners' Permit With One-Year Grace Period",
+   "link": "https://biztoc.com/x/f47d5aad78b82440?ref=rss",
+   "summary": "",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-12T21:11:34+00:00",
+   "tickers": []
+  },
+  {
+   "id": "2145556f6f8e",
+   "title": "Attack at Milwaukee mosque caps a year of both trauma and triumph for Muslim Americans",
+   "link": "https://biztoc.com/x/dbc48f0c15fd9948?ref=rss",
+   "summary": "Police say it was a \"targeted attack\" on the Muslim community, carried out by a 19-year-old man armed with multiple weapons and wearing ballistic armor with a swastika on it.",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-12T21:11:25+00:00",
+   "tickers": []
+  },
+  {
+   "id": "6c767a8d8094",
+   "title": "PepsiCo’s Board Considers Replacements for CEO Ramon Laguarta",
+   "link": "https://biztoc.com/x/86dfe4cd9d7bdfb7?ref=rss",
+   "summary": "",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-12T21:11:21+00:00",
+   "tickers": [
+    "PEP"
+   ]
+  },
+  {
+   "id": "479417d60242",
+   "title": "PepsiCo board considers replacements for CEO Laguarta, WSJ reports",
+   "link": "https://www.investing.com/news/stock-market-news/pepsico-board-considers-replacements-for-ceo-laguarta-wsj-reports-5083675",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-12T21:06:20+00:00",
+   "tickers": [
+    "PEP"
+   ]
+  },
   {
    "id": "4ad04712fadd",
    "title": "First Financial Bancorp executive sells $198k in stock",
@@ -92,6 +284,36 @@
    "tickers": []
   },
   {
+   "id": "e296e37ec218",
+   "title": "Projected Neocloud Spending Was Just Slashed by 40%. These 3 AI Stocks Are the Biggest Winners.",
+   "link": "https://www.nasdaq.com/articles/projected-neocloud-spending-was-just-slashed-40-these-3-ai-stocks-are-biggest-winners",
+   "summary": "Key PointsSpace Exploration Technologies should benefit from less neocloud capacity, as it would keep short-term GPU rental prices high.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-12T20:54:02+00:00",
+   "tickers": []
+  },
+  {
+   "id": "551e396b8fe9",
+   "title": "Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them",
+   "link": "https://www.nasdaq.com/articles/strategys-853000-bitcoins-are-worth-37-less-what-it-paid-them",
+   "summary": "Key PointsMost of the recent stock sale's proceeds went to buying back preferred shares.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-12T20:54:02+00:00",
+   "tickers": [
+    "MSTR"
+   ]
+  },
+  {
    "id": "e243d0211bdf",
    "title": "Festi hf.: Ásta S. Fjeldsted to Step Down as CEO of Festi in April 2027",
    "link": "https://www.globenewswire.com/news-release/2026/12/12/3420330/0/en/festi-hf-%C3%A1sta-s-fjeldsted-to-step-down-as-ceo-of-festi-in-april-2027.html",
@@ -118,22 +340,6 @@
    "domain": "globenewswire.com",
    "published": "2026-12-12T20:51:00+00:00",
    "tickers": []
-  },
-  {
-   "id": "479417d60242",
-   "title": "PepsiCo board considers replacements for CEO Laguarta, WSJ reports",
-   "link": "https://www.investing.com/news/stock-market-news/pepsico-board-considers-replacements-for-ceo-laguarta-wsj-reports-5083675",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-12T20:42:21+00:00",
-   "tickers": [
-    "PEP"
-   ]
   },
   {
    "id": "d2d210d6c59f",
@@ -1112,22 +1318,6 @@
    "domain": "investing.com",
    "published": "2026-12-12T19:48:36+00:00",
    "tickers": []
-  },
-  {
-   "id": "b598ca6934e1",
-   "title": "Soccer-Netflix’s reported World Cup deal latest test of sport’s love affair with streaming",
-   "link": "https://www.investing.com/news/stock-market-news/soccernetflixs-reported-world-cup-deal-latest-test-of-sports-love-affair-with-streaming-5083649",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "earnings",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-12T19:48:21+00:00",
-   "tickers": [
-    "NFLX"
-   ]
   },
   {
    "id": "afcd7966057f",
@@ -8719,210 +8909,15 @@
    "domain": "biztoc.com",
    "published": "2026-12-12T13:18:54+00:00",
    "tickers": []
-  },
-  {
-   "id": "3b2dadd0c3b9",
-   "title": "A24's Hollywood Expansion Will Test Its Appetite for Creative Risks",
-   "link": "https://biztoc.com/x/3504621cfea3c8d2?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-12T13:18:50+00:00",
-   "tickers": []
-  },
-  {
-   "id": "9df26b65c0c7",
-   "title": "Democrats Anti-Corruption Efforts Can't Exclude Judges or Supreme Court",
-   "link": "https://biztoc.com/x/25586c2028313dce?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-12T13:18:49+00:00",
-   "tickers": []
-  },
-  {
-   "id": "1c13021ec52b",
-   "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
-   "link": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
-   "summary": "Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and Coinbase.",
-   "article_text": "",
-   "source": "MarketWatch",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "negative",
-   "domain": "marketwatch.com",
-   "published": "2026-12-12T13:17:00+00:00",
-   "tickers": [
-    "META",
-    "AVGO",
-    "COIN"
-   ]
-  },
-  {
-   "id": "5093cdacd7f9",
-   "title": "Pete O’Heeron sells $2,784 in Liberty Star Uranium & Metals stock",
-   "link": "https://www.investing.com/news/insider-trading-news/pete-oheeron-sells-2784-in-liberty-star-uranium--metals-stock-93CH-5083559",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-12T13:15:55+00:00",
-   "tickers": []
-  },
-  {
-   "id": "623f38423805",
-   "title": "Westinghouse Air Brake executive sells $382,357 in stock",
-   "link": "https://www.investing.com/news/insider-trading-news/westinghouse-air-brake-executive-sells-382357-in-stock-93CH-5083558",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-12T13:15:53+00:00",
-   "tickers": [
-    "WAB"
-   ]
-  },
-  {
-   "id": "c63d3ac2844e",
-   "title": "ATN International major owner sells $28,350 in company stock",
-   "link": "https://www.investing.com/news/insider-trading-news/atn-international-major-owner-sells-28350-in-company-stock-93CH-5083557",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-12T13:15:51+00:00",
-   "tickers": []
-  },
-  {
-   "id": "52dda09377bb",
-   "title": "Frequency Electronics: Another Earnings Beat, Another Rally, And Another Hold (Rating Downgrade)",
-   "link": "https://seekingalpha.com/article/4977370-frequency-electronics-another-earnings-beat-another-rally-and-another-hold?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-12T13:13:50+00:00",
-   "tickers": []
-  },
-  {
-   "id": "716c0aa200b6",
-   "title": "L3Harris Technologies Sees Missile Growth, but CEO Flags Risks to 2028 Goals",
-   "link": "https://www.nasdaq.com/articles/l3harris-technologies-sees-missile-growth-ceo-flags-risks-2028-goals",
-   "summary": "L3Harris Stock Took a Beating—Is a 20% Rebound Next?L3Harris Technologies (NYSE:LHX) sees a multiyear opportunity in missiles, communications and space systems, but a prolonged federal budget impasse or execution problems could disrupt its financial goals, CEO Sam Mehta said duri",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-12T13:12:11+00:00",
-   "tickers": [
-    "LHX"
-   ]
-  },
-  {
-   "id": "2f66ba3adc2c",
-   "title": "Capital Southwest: Priced As If Credit Losses Don't Exist",
-   "link": "https://seekingalpha.com/article/4977369-capital-southwest-priced-as-if-credit-losses-dont-exist?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "negative",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-12T13:12:08+00:00",
-   "tickers": []
-  },
-  {
-   "id": "97dc3295d2e4",
-   "title": "1 Brilliant Growth ETF to Buy Before It Soars 31%, According to Wall Street Analysts",
-   "link": "https://www.nasdaq.com/articles/1-brilliant-growth-etf-buy-it-soars-31-according-wall-street-analysts",
-   "summary": "Key PointsThe Vanguard Growth ETF sits about 13% below its 52-week high.",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "ma",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-12T13:12:02+00:00",
-   "tickers": [
-    "VUG",
-    "VYMI"
-   ]
-  },
-  {
-   "id": "666e1ac3b12d",
-   "title": "Seven killed, 1,300 injured in Serbian plant blast",
-   "link": "https://biztoc.com/x/fa00cb9366b4db1f?ref=rss",
-   "summary": "Seven people have died after the explosion that rocked a factory in Serbia's Baric on Saturday, while the number of those reported injured has climbed to 1,300.Among the fatalities is one firefighter,...",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-12T13:05:40+00:00",
-   "tickers": []
-  },
-  {
-   "id": "1e6060d24207",
-   "title": "Time to get back into Fortnite",
-   "link": "https://biztoc.com/x/fc21c2aa2441606e?ref=rss",
-   "summary": "Hi, friends! Welcome to Installer No. 155, your guide to the best and Verge-iest stuff in the world. (If you’re new here, welcome, happy 12-12, and also you can read all the old editions at the Installer homepage.) Time to get back into Fortnite Plus, in this week’s Installer: GTA’s epic score, a…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-12T13:05:11+00:00",
-   "tickers": []
-  },
-  {
-   "id": "703474a66eab",
-   "title": "How This Biotech, Up 47% In 2026, Took On Chemo And Won",
-   "link": "https://biztoc.com/x/c77bf935ec15fb45?ref=rss",
-   "summary": "BeOne Medicines said Saturday its blockbuster drug, Brukinsa, outperformed chemotherapy in patients with a rare form of lymphoma. The post How This Biotech, Up 47% In 2026, Took On Chemo And Won appeared first on Investor's Business Daily.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-12T13:05:10+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
   "JIRE": "JPMorgan International Research Enhanced Equity ETF",
   "DFAI": "Dimensional International Core Equity Market ETF",
-  "VYMI": "Vanguard International High Dividend Yield ETF",
   "REMX": "VanEck Rare Earth and Strategic Metals ETF",
   "IAGG": "iShares International Aggregate Bond Fund",
   "DIA": "SPDR Dow Jones Industrial Average ETF",
   "KTOS": "Kratos Defense & Security Solutions",
-  "WAB": "Westinghouse Air Brake Technologies",
   "BTC": "Grayscale Bitcoin Mini Trust (BTC)",
   "IBM": "International Business Machines",
   "SCHF": "Schwab International Equity ETF",
@@ -8947,12 +8942,10 @@
   "VZ": "Verizon Communications",
   "WBD": "Warner Bros. Discovery",
   "HBAN": "Huntington Bancshares",
-  "LHX": "L3Harris Technologies",
   "LSCC": "Lattice Semiconductor",
   "PLTR": "Palantir Technologies",
   "CRWD": "CrowdStrike Holdings",
   "BIRK": "Birkenstock Holding",
-  "VUG": "Vanguard Growth ETF",
   "ACGL": "Arch Capital Group",
   "ARKK": "ARK Innovation ETF",
   "BRK-A": "Berkshire Hathaway",
@@ -8982,7 +8975,6 @@
   "AGNC": "AGNC Investment",
   "ARES": "Ares Management",
   "BAC": "Bank of America",
-  "COIN": "Coinbase Global",
   "DIS": "The Walt Disney",
   "LMT": "Lockheed Martin",
   "PL": "Planet Labs PBC",
@@ -9055,6 +9047,7 @@
   "KKR": "KKR &",
   "RHHBY": "Roche",
   "BALL": "Ball",
-  "IONQ": "IonQ"
+  "IONQ": "IonQ",
+  "V": "Visa"
  }
 }
