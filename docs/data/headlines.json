@@ -1,8 +1,22 @@
 {
- "generated": "2026-12-13T13:22:05.728300+00:00",
+ "generated": "2026-12-13T13:29:52.136613+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "5fbbad89aabf",
+   "title": "Serbia seeks cause of arms factory explosions as death toll rises",
+   "link": "https://www.ft.com/content/5a81f058-c7b0-444c-86d3-c5d6a9ad548a?syn-25a6b1a6=1",
+   "summary": "Thirteen people confirmed dead as a result of blasts outside Belgrade, with almost 2,000 injured",
+   "article_text": "",
+   "source": "FT Companies",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "ft.com",
+   "published": "2026-12-13T13:26:28+00:00",
+   "tickers": []
+  },
   {
    "id": "5cccfbaf76a1",
    "title": "Costco is making a big change to the shopping experience",
@@ -225,20 +239,6 @@
    ]
   },
   {
-   "id": "4687e21d55f6",
-   "title": "Sypris Solutions director sells $15,826 in common stock",
-   "link": "https://www.investing.com/news/insider-trading-news/sypris-solutions-director-sells-15826-in-common-stock-93CH-5083964",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-13T13:01:06+00:00",
-   "tickers": []
-  },
-  {
    "id": "41bf4b586694",
    "title": "Hogs Rally into the Weekend",
    "link": "https://www.nasdaq.com/articles/hogs-rally-weekend-1",
@@ -249,7 +249,7 @@
    "type": "stocks",
    "sentiment": "positive",
    "domain": "nasdaq.com",
-   "published": "2026-12-13T13:00:24+00:00",
+   "published": "2026-12-13T13:05:55+00:00",
    "tickers": [
     "CME"
    ]
@@ -265,21 +265,7 @@
    "type": "stocks",
    "sentiment": "negative",
    "domain": "nasdaq.com",
-   "published": "2026-12-13T13:00:24+00:00",
-   "tickers": []
-  },
-  {
-   "id": "a4ecbb01b3fa",
-   "title": "Canada, India clinch trade deal with farm tariff concessions, investment pledges",
-   "link": "https://www.investing.com/news/economy-news/canada-clinches-india-trade-deal-with-farm-tariff-concessions-investment-pledges-5083762",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "ma",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-13T13:00:24+00:00",
+   "published": "2026-12-13T13:05:54+00:00",
    "tickers": []
   },
   {
@@ -293,7 +279,7 @@
    "type": "stocks",
    "sentiment": "neutral",
    "domain": "nasdaq.com",
-   "published": "2026-12-13T13:00:23+00:00",
+   "published": "2026-12-13T13:05:54+00:00",
    "tickers": [
     "CME"
    ]
@@ -309,7 +295,49 @@
    "type": "stocks",
    "sentiment": "neutral",
    "domain": "nasdaq.com",
-   "published": "2026-12-13T13:00:23+00:00",
+   "published": "2026-12-13T13:05:54+00:00",
+   "tickers": []
+  },
+  {
+   "id": "4687e21d55f6",
+   "title": "Sypris Solutions director sells $15,826 in common stock",
+   "link": "https://www.investing.com/news/insider-trading-news/sypris-solutions-director-sells-15826-in-common-stock-93CH-5083964",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-13T13:01:06+00:00",
+   "tickers": []
+  },
+  {
+   "id": "3e2bc44735d1",
+   "title": "President Trump's &quot;Big, Beautiful Bill&quot; Pushed Social Security Benefit Cuts Closer to 2032. Here's What That Could Cost the Average Retiree Every Year.",
+   "link": "https://www.nasdaq.com/articles/president-trumps-big-beautiful-bill-pushed-social-security-benefit-cuts-closer-2032-heres",
+   "summary": "Key PointsThe One Big Beautiful Bill Act provided a tax reduction for seniors that cut into the tax revenue flowing into Social Security.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-13T13:01:02+00:00",
+   "tickers": []
+  },
+  {
+   "id": "a4ecbb01b3fa",
+   "title": "Canada, India clinch trade deal with farm tariff concessions, investment pledges",
+   "link": "https://www.investing.com/news/economy-news/canada-clinches-india-trade-deal-with-farm-tariff-concessions-investment-pledges-5083762",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-13T13:00:24+00:00",
    "tickers": []
   },
   {
@@ -1412,9 +1440,9 @@
    "link": "https://www.ft.com/content/e44536f2-3a66-4dc3-8a68-210b30a03fdf?syn-25a6b1a6=1",
    "summary": "Investments in Mozambique and Papua New Guinea to come as industry diversifies production away from Middle East",
    "article_text": "",
-   "source": "FT Markets",
-   "category": "markets",
-   "type": "markets",
+   "source": "FT Companies",
+   "category": "stocks",
+   "type": "stocks",
    "sentiment": "positive",
    "domain": "ft.com",
    "published": "2026-12-13T12:00:08+00:00",
@@ -8843,36 +8871,6 @@
    "tickers": [
     "SPHR"
    ]
-  },
-  {
-   "id": "247d7065b524",
-   "title": "Why hotel investors remain bullish on Asia despite surging fuel costs",
-   "link": "https://biztoc.com/x/cdd33d013c61f862?ref=rss",
-   "summary": "Hotel and hospitality operators are seeing more opportunities in Asia despite higher travel costs amid the US-Israel war on Iran, which has sent fuel prices surging. From Hong Kong-based Swire Hotels, Marriott International and Minor Hotels to Bangkok Dusit Medical Services (BDMS), the region’s…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-13T00:03:15+00:00",
-   "tickers": [
-    "MAR"
-   ]
-  },
-  {
-   "id": "c3fdd24e359b",
-   "title": "Mamdani reveals plans to transform bustling NYC avenue into a single-lane road",
-   "link": "https://biztoc.com/x/2e59933be6fac302?ref=rss",
-   "summary": "New York City Mayor Zohran Mamdani amped up his war on cars this week by unveiling plans to turn Midtown’s bustling Fifth Avenue into a backroad with a single lane for motorists and more space for cyclists, buses and pedestrians. Hizzoner on Thursday announced an updated redesign for a mile-long…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-13T00:03:13+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8896,7 +8894,6 @@
   "PFG": "Principal Financial Group",
   "RXRX": "Recursion Pharmaceuticals",
   "CMG": "Chipotle Mexican Grill",
-  "MAR": "Marriott International",
   "RYTM": "Rhythm Pharmaceuticals",
   "TECK": "Teck Resources Limited",
   "CRCL": "Circle Internet Group",
