@@ -1,8 +1,24 @@
 {
- "generated": "2026-12-13T19:33:10.720278+00:00",
+ "generated": "2026-12-13T19:39:47.578509+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "dff756e9df08",
+   "title": "Gabelli Comstock Capital Value Fund Q3 2026 Commentary",
+   "link": "https://seekingalpha.com/article/4977464-gabelli-comstock-capital-value-fund-q3-2026-commentary?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-13T19:32:00+00:00",
+   "tickers": [
+    "CRK"
+   ]
+  },
   {
    "id": "03c2f23ff2cf",
    "title": "Scientology Network to Premiere An Evening with Mark Isham Featuring Diane Warren",
@@ -161,6 +177,20 @@
    "sentiment": "neutral",
    "domain": "prnewswire.com",
    "published": "2026-12-13T19:17:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "2a28cfc86f9d",
+   "title": "Sensus Healthcare director buys $89,783 in common stock",
+   "link": "https://www.investing.com/news/insider-trading-news/sensus-healthcare-director-buys-89783-in-common-stock-93CH-5084072",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-13T19:15:53+00:00",
    "tickers": []
   },
   {
@@ -8883,39 +8913,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-13T12:12:51+00:00",
    "tickers": []
-  },
-  {
-   "id": "a4ce28efb027",
-   "title": "I Thought My Drinking Was Normal. One Morning Made Me Question Everything",
-   "link": "https://biztoc.com/x/b2391f20431937db?ref=rss",
-   "summary": "One morning in May 2021, I woke up and could not remember whether I had given my children their bath the night before. My kids were fine. I was not. I tried to piece the evening together and couldn't, and lying there in that fog of red wine and dread, I finally asked myself the question I had been…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-13T12:12:47+00:00",
-   "tickers": []
-  },
-  {
-   "id": "9cd0c81215a3",
-   "title": "BCE Targets $500 Million in Annual AI Campus Revenue, Lower Debt by 2027",
-   "link": "https://www.nasdaq.com/articles/bce-targets-500-million-annual-ai-campus-revenue-lower-debt-2027",
-   "summary": "AST SpaceMobile Gets FCC Green Light for Direct-to-Device Service After Launch SetbackBCE (NYSE:BCE) is targeting a lower leverage ratio and the opening of a major Saskatchewan data center campus in 2027, CEO and President Mirko Bibic said at a UBS communications event. Bibic sa",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-13T12:12:13+00:00",
-   "tickers": [
-    "BCE",
-    "ASTS",
-    "SCI",
-    "UBS"
-   ]
   }
  ],
  "ticker_names": {
@@ -8949,6 +8946,7 @@
   "ANF": "Abercrombie & Fitch",
   "VKTX": "Viking Therapeutics",
   "ARRY": "Array Technologies",
+  "CRK": "Comstock Resources",
   "NXPI": "NXP Semiconductors",
   "NYT": "The New York Times",
   "PANW": "Palo Alto Networks",
@@ -8998,7 +8996,6 @@
   "PINS": "Pinterest Inc",
   "RBC": "RBC Bearings",
   "SPY": "SPDR S&P 500",
-  "UBS": "UBS Group AG",
   "GOOGL": "Google Cloud",
   "TSLA": "Supercharger",
   "NVDA": "Grace Hopper",
