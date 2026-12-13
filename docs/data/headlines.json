@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-13T21:40:15.003263+00:00",
+ "generated": "2026-12-13T21:46:27.467367+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "5ca7454736ca",
+   "title": "Coffee Prices Pressured by Report of Lagging Brazilian Selling",
+   "link": "https://www.nasdaq.com/articles/coffee-prices-pressured-report-lagging-brazilian-selling",
+   "summary": "March arabica coffee (KCH26 ) on Friday closed down -2.45 (-0.89%), and January ICE robusta coffee (RMF27 ) closed down -116 (-4.22%). March arabica coffee prices edged to a 2-week high Friday but then moved lower on pre-weekend selling a Brazilian coffee sales report from Safras & Mercado. Coffee prices...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-13T21:36:51+00:00",
+   "tickers": [
+    "ICE"
+   ]
+  },
+  {
+   "id": "a25cc5af66d4",
+   "title": "Cotton Shrugging Off Outside Pressure for Midday Gains",
+   "link": "https://www.nasdaq.com/articles/cotton-shrugging-outside-pressure-midday-gains",
+   "summary": "Cotton futures are trading with contracts 80 to 100 points higher on the session, shrugging off some outside pressure. Crude oil is down $4.65 per barrel on the session to $77.27, with the US dollar index $0.110 lower on the day. Crop Production data showed yield down 32 lbs/ac to...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-13T21:36:51+00:00",
+   "tickers": []
+  },
   {
    "id": "d9e57a107b66",
    "title": "What Does 23/5 Stock Trading Mean for Your Investments? Not Much -- Unless You're Using This Risky Strategy",
@@ -415,6 +445,22 @@
    "domain": "cnbc.com",
    "published": "2026-12-13T21:13:06+00:00",
    "tickers": []
+  },
+  {
+   "id": "8908a5adb22e",
+   "title": "Synchrony Financial Sees Path to Double-Digit EPS Growth in 2027 as Consumers Hold Up",
+   "link": "https://www.nasdaq.com/articles/synchrony-financial-sees-path-double-digit-eps-growth-2027-consumers-hold",
+   "summary": "Synchrony Faces a Renewed 10% Rate-Cap Threat—Is the Risk Already Priced In?Synchrony Financial (NYSE:SYF) executives said consumer spending and credit performance remain resilient, while outlining a path to double-digit earnings-per-share growth in 2027 that depends partly on th",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-13T21:12:10+00:00",
+   "tickers": [
+    "SYF"
+   ]
   },
   {
    "id": "27e1f490f724",
@@ -8895,53 +8941,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-13T13:45:23+00:00",
    "tickers": []
-  },
-  {
-   "id": "e5dacb196dd1",
-   "title": "These Are The 10 Least Reliable Cars For 2027 According To Consumer Reports' Predictions",
-   "link": "https://biztoc.com/x/2f704a96b247c08a?ref=rss",
-   "summary": "These Are The 10 Least Reliable Cars For 2027 According To Consumer Reports' Predictions Owning a car that's reliable is more important than ever for many Americans, especially now that so many things in life have become exorbitantly expensive. The average price of a new car is higher than ever…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-13T13:45:16+00:00",
-   "tickers": []
-  },
-  {
-   "id": "9a280ea695e6",
-   "title": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
-   "link": "https://biztoc.com/x/6f50193ef077d325?ref=rss",
-   "summary": "Three oil tankers struck naval mines and caught fire in the Strait of Hormuz, Iran's Islamic Revolutionary Guard Corps Navy said Sunday, adding that the U.S. military lost another drone. The IRGC Navy said in a statement published by Iran's Sepah News agency that the incidents on Saturday night in…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-13T13:45:13+00:00",
-   "tickers": [
-    "NWSA"
-   ]
-  },
-  {
-   "id": "588b6d5aef46",
-   "title": "Exxon Mobil set to reportedly approve $45 billion LNG projects in Mozambique, PNG",
-   "link": "https://www.investing.com/news/company-news/exxon-mobil-set-to-reportedly-approve-45-billion-lng-projects-in-mozambique-png-5083971",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "positive",
-   "domain": "investing.com",
-   "published": "2026-12-13T13:42:35+00:00",
-   "tickers": [
-    "XOM",
-    "LNG"
-   ]
   }
  ],
  "ticker_names": {
@@ -8976,6 +8975,7 @@
   "PG": "The Procter & Gamble",
   "ABT": "Abbott Laboratories",
   "ANF": "Abercrombie & Fitch",
+  "SYF": "Synchrony Financial",
   "VKTX": "Viking Therapeutics",
   "ARRY": "Array Technologies",
   "BEN": "Franklin Resources",
