@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T16:52:46.458601+00:00",
+ "generated": "2026-12-13T16:59:49.205114+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -176,6 +176,36 @@
    "domain": "ft.com",
    "published": "2026-12-13T16:50:11+00:00",
    "tickers": []
+  },
+  {
+   "id": "e05f48224133",
+   "title": "Fed’s Kashkari says he is not seeing signs AI industry is a bubble",
+   "link": "https://www.investing.com/news/economy-news/feds-kashkari-says-he-is-not-seeing-signs-ai-industry-is-a-bubble-5084027",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "macro",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-13T16:48:22+00:00",
+   "tickers": []
+  },
+  {
+   "id": "7fd758d58a29",
+   "title": "RBC Bearings VP John Feeney sells $78,771 in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/rbc-bearings-vp-john-feeney-sells-78771-in-company-stock-93CH-5084026",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-13T16:45:58+00:00",
+   "tickers": [
+    "RBC"
+   ]
   },
   {
    "id": "1db58066fbbb",
@@ -8852,34 +8882,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-13T09:06:38+00:00",
    "tickers": []
-  },
-  {
-   "id": "50915a0f3122",
-   "title": "Using AI to Grade the Best and Worst Predictions of 2026",
-   "link": "https://biztoc.com/x/00481dfdd9462b6e?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-13T09:06:34+00:00",
-   "tickers": []
-  },
-  {
-   "id": "5f4ea98ab027",
-   "title": "Jacky Liang GoFundMe Donations Paused As Rallies Held Nationwide",
-   "link": "https://biztoc.com/x/710e3f91d6057a7a?ref=rss",
-   "summary": "Donations for New York subway attack victim Liang Jie Cai have been paused as rallies, marches and vigils erupted nationwide honoring the Chinese immigrant and demanding accountability. The GoFundMe page, which is the site’s largest fundraiser this year after surpassing $12 million, is currently…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-13T09:06:19+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8954,6 +8956,7 @@
   "MSTR": "MicroStrategy",
   "MELI": "MercadoLibre",
   "MP": "MP Materials",
+  "RBC": "RBC Bearings",
   "SPY": "SPDR S&P 500",
   "UBS": "UBS Group AG",
   "GOOGL": "Google Cloud",
