@@ -1,8 +1,36 @@
 {
- "generated": "2026-12-13T17:36:51.978935+00:00",
+ "generated": "2026-12-13T17:42:54.781648+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "ba16d367d8df",
+   "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
+   "link": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
+   "summary": "Democrats have homed in on Trump and his family's financial dealings, including the president's unprecedented volume of stock trades.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "cnbc.com",
+   "published": "2026-12-13T17:39:45+00:00",
+   "tickers": []
+  },
+  {
+   "id": "0befa71c9a4a",
+   "title": "Warsh killed the Fed put. Here's how that changes our approach to stocks",
+   "link": "https://www.cnbc.com/investingclub/2026/12/13/cramer-warsh-killed-the-fed-put-how-that-changes-our-approach-to-stocks.html",
+   "summary": "There may be pain ahead, but there are too many reasons to stay the course.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "macro",
+   "sentiment": "neutral",
+   "domain": "cnbc.com",
+   "published": "2026-12-13T17:35:20+00:00",
+   "tickers": []
+  },
   {
    "id": "a4e46025c862",
    "title": "Bitcoin trades below $48k as $30bn wallet migration reshapes crypto holdings",
@@ -269,6 +297,22 @@
    "domain": "investing.com",
    "published": "2026-12-13T17:15:48+00:00",
    "tickers": []
+  },
+  {
+   "id": "6cf7cedd2261",
+   "title": "Franco-Nevada Bets $2.75 Billion on Rio Tinto's Utah Silver Stream",
+   "link": "https://www.nasdaq.com/articles/franco-nevada-bets-275-billion-rio-tintos-utah-silver-stream",
+   "summary": "Why Rising Rates Could Break the Bull Market Before AI Spending Can Save ItFranco-Nevada (NYSE:FNV) plans to pay Rio Tinto $2.75 billion upfront for a silver stream tied to the Kennecott Copper operation in Utah, adding a long-term source of precious metals exposure to its portfo",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-13T17:12:21+00:00",
+   "tickers": [
+    "FNV"
+   ]
   },
   {
    "id": "52741d14471a",
@@ -5693,20 +5737,6 @@
    ]
   },
   {
-   "id": "ba16d367d8df",
-   "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
-   "link": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
-   "summary": "Democrats have homed in on Trump and his family's financial dealings, including the president's unprecedented volume of stock trades.",
-   "article_text": "",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "cnbc.com",
-   "published": "2026-12-13T13:00:01+00:00",
-   "tickers": []
-  },
-  {
    "id": "bd5b03d12435",
    "title": "AI is changing how shoppers find gifts this holiday season",
    "link": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
@@ -8868,36 +8898,6 @@
    "domain": "nytimes.com",
    "published": "2026-12-13T10:00:34+00:00",
    "tickers": []
-  },
-  {
-   "id": "9e2348f298f3",
-   "title": "Scammers Use A.I. to Turn Holiday Shopping Into Big Paydays",
-   "link": "https://www.nytimes.com/2026/12/13/business/holiday-shopping-fraud-ai.html",
-   "summary": "Visa blocked 15 percent more fraud attempts on Black Friday as criminals use artificial intelligence tools to supercharge their tactics.",
-   "article_text": "",
-   "source": "NYT Business",
-   "category": "macro",
-   "type": "macro",
-   "sentiment": "neutral",
-   "domain": "nytimes.com",
-   "published": "2026-12-13T10:00:29+00:00",
-   "tickers": [
-    "V"
-   ]
-  },
-  {
-   "id": "d763ca66154e",
-   "title": "Street Calls of the Week",
-   "link": "https://www.investing.com/news/stock-market-news/street-calls-of-the-week-93CH-5082327",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-13T10:00:03+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8963,6 +8963,7 @@
   "GM": "General Motors",
   "META": "Meta Platforms",
   "MS": "Morgan Stanley",
+  "FNV": "Franco-Nevada",
   "GIS": "General Mills",
   "HSBC": "HSBC Holdings",
   "KO": "The Coca-Cola",
