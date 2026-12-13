@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-13T09:44:22.983637+00:00",
+ "generated": "2026-12-13T09:51:23.983693+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "8c94c1b209b4",
+   "title": "HiTHIUM definiert den Wert von Energieanlagen neu - mit integrierten PV-Speicher- und groß angelegten LDES-Lösungen auf dem vierten Eco-Day",
+   "link": "https://www.prnewswire.com/news-releases/hithium-definiert-den-wert-von-energieanlagen-neu--mit-integrierten-pv-speicher--und-groW-angelegten-ldes-losungen-auf-dem-vierten-eco-day-302966101.html",
+   "summary": "SHENZHEN, China, 13. Dezember 2026 /PRNewswire/ -- Am 12. Dezember veranstaltete HiTHIUM, ein weltweit führendes Unternehmen im Bereich Energiespeichertechnologie, seinen vierten Eco-Day unter dem Motto „Energie-Evolution: Eine Reise in die Zukunft. Nachhaltige Energie. Wegweisend für die...",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "press",
+   "sentiment": "neutral",
+   "domain": "prnewswire.com",
+   "published": "2026-12-13T09:47:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "ab5c4662f67e",
+   "title": "Datadog: My DCF Points To $154 As Its Largest AI Customer Cuts Back",
+   "link": "https://seekingalpha.com/article/4977433-datadog-my-dcf-points-to-154-as-its-largest-ai-customer-cuts-back?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-13T09:44:06+00:00",
+   "tickers": [
+    "DDOG"
+   ]
+  },
   {
    "id": "a72dd9a6b48f",
    "title": "Drone hits Iranian Kurdish opposition camp near Erbil",
@@ -8832,36 +8862,6 @@
    "tickers": [
     "UBS"
    ]
-  },
-  {
-   "id": "7aceadb5c8e3",
-   "title": "Obama pushes back on claims AI executives hype 'doomer scenarios' to drive up stock prices",
-   "link": "https://biztoc.com/x/bc8a32c3520b16c1?ref=rss",
-   "summary": "Don't count President Obama among those who believe AI executives are hyping the existential risks connected to their frontier models to crank up share prices. In an interview with New York Times podcast host Ezra Klein, Obama recalled his first meeting with Anthropic CEO Dario Amodei. Without…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-12T19:08:15+00:00",
-   "tickers": [
-    "NYT"
-   ]
-  },
-  {
-   "id": "e878fb22bce4",
-   "title": "Rams Hire Recently Fired Defensive Coordinator for Playoff Push: Report",
-   "link": "https://biztoc.com/x/ce732a31994d289f?ref=rss",
-   "summary": "The Los Angeles Rams added to their brain trust this season as they fight to make the postseason after making several notable moves in the offseason for a Super Bowl run. Per Tom Pelissero, the Rams hired former Carolina Panthers defensive coordinator Ejiro Evero as a consultant, similar to what…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-12-12T19:08:13+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8907,7 +8907,6 @@
   "BRK-A": "Berkshire Hathaway",
   "MPC": "Marathon Petroleum",
   "MSI": "Motorola Solutions",
-  "NYT": "The New York Times",
   "PANW": "Palo Alto Networks",
   "SPOT": "Spotify Technology",
   "RBLX": "Roblox Corporation",
@@ -8962,6 +8961,7 @@
   "AAPL": "Apple Watch",
   "AMZN": "Whole Foods",
   "AZN": "AstraZeneca",
+  "DDOG": "Datadog Inc",
   "BROS": "Dutch Bros",
   "CMS": "CMS Energy",
   "CRM": "Salesforce",
