@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T05:39:58.480358+00:00",
+ "generated": "2026-12-13T05:46:36.622998+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -46,6 +46,22 @@
    "domain": "biztoc.com",
    "published": "2026-12-13T05:29:31+00:00",
    "tickers": []
+  },
+  {
+   "id": "9214e8d8c249",
+   "title": "An NSA Warning Just Rattled Crypto. 2 Cybersecurity Stocks Poised to Profit From the Fear Heading Into 2027",
+   "link": "https://www.nasdaq.com/articles/nsa-warning-just-rattled-crypto-2-cybersecurity-stocks-poised-profit-fear-heading-2027",
+   "summary": "Key PointsQuantum-resistant security could drive a multiyear cybersecurity spending cycle.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-13T05:20:02+00:00",
+   "tickers": [
+    "NSA"
+   ]
   },
   {
    "id": "26680851e212",
@@ -207,6 +223,24 @@
    "domain": "biztoc.com",
    "published": "2026-12-13T05:13:35+00:00",
    "tickers": []
+  },
+  {
+   "id": "3ec1675b01bf",
+   "title": "Sanofi Bets on Insmed and R&D Reset to Drive Growth Beyond Dupixent",
+   "link": "https://www.nasdaq.com/articles/sanofi-bets-insmed-and-rd-reset-drive-growth-beyond-dupixent",
+   "summary": "Giants Costco, Sanofi, and SAP Raise Dividends by Over 10%Sanofi (NASDAQ:SNY) outlined plans to concentrate investment on immunology, rare diseases and vaccines, while overhauling its research operations and relying on its pending acquisition of Insmed to help sustain growth beyo",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-13T05:12:11+00:00",
+   "tickers": [
+    "INSM",
+    "COST",
+    "SAP"
+   ]
   },
   {
    "id": "187be801ff89",
@@ -8827,34 +8861,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-12T17:04:17+00:00",
    "tickers": []
-  },
-  {
-   "id": "36009ee38ad3",
-   "title": "A series of sordid scandals discredits American sports betting",
-   "link": "https://biztoc.com/x/cc1521d994e0266e?ref=rss",
-   "summary": "They are making clear the social cost of increased gambling",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-12T17:04:13+00:00",
-   "tickers": []
-  },
-  {
-   "id": "78cbe30ee0f3",
-   "title": "Andy Burnham promised to end rough sleeping by Christmas",
-   "link": "https://biztoc.com/x/d8ae7cb53eb93b15?ref=rss",
-   "summary": "How’s that going?",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-12T17:04:13+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8981,11 +8987,13 @@
   "SNDK": "Sandisk",
   "NFLX": "Netflix",
   "ABBV": "AbbVie",
+  "INSM": "Insmed",
   "LRN": "Stride",
   "NDAQ": "Nasdaq",
   "NTAP": "NetApp",
   "ORCL": "Oracle",
   "PFE": "Pfizer",
+  "SAP": "SAP SE",
   "SPCX": "SpaceX",
   "VSAT": "Viasat",
   "ACM": "AECOM",
