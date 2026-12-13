@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-13T22:42:57.292064+00:00",
+ "generated": "2026-12-13T22:49:12.012366+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "60c3f4e48495",
+   "title": "PRU Capital Reduction and Special Dividend",
+   "link": "https://www.globenewswire.com/news-release/2026/12/13/3420385/0/en/pru-capital-reduction-and-special-dividend.html",
+   "summary": "Perth, Western Auustrlia, Dec. 14, 2026 (GLOBE NEWSWIRE) -- capital reduction and special dividend",
+   "article_text": "",
+   "source": "GlobeNewswire",
+   "category": "press",
+   "type": "dividend",
+   "sentiment": "positive",
+   "domain": "globenewswire.com",
+   "published": "2026-12-13T22:46:00+00:00",
+   "tickers": [
+    "PRU"
+   ]
+  },
+  {
+   "id": "759a63a8b58d",
+   "title": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
+   "link": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
+   "summary": "Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced chips.",
+   "article_text": "",
+   "source": "NYT Business",
+   "category": "macro",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "nytimes.com",
+   "published": "2026-12-13T22:44:25+00:00",
+   "tickers": []
+  },
   {
    "id": "0a60900cb386",
    "title": "Dave & Buster's Q3 2026 Earnings Preview",
@@ -8925,36 +8955,6 @@
     "WMT",
     "LOW"
    ]
-  },
-  {
-   "id": "6bf8899bb7fd",
-   "title": "New 2027 WA laws hit paychecks, overtime, single-use plastics",
-   "link": "https://biztoc.com/x/6503114a06948454?ref=rss",
-   "summary": "WASHINGTON - The end of 2026 is approaching quickly, and as the calendar switches to 2027, Washingtonians should start preparing for the new laws that take effect on Jan. 1. These changes range in topics from updates to Apple Health, an increase in the state's minimum wage and new driver's…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-13T14:31:55+00:00",
-   "tickers": [
-    "AAPL"
-   ]
-  },
-  {
-   "id": "036ab30cb52c",
-   "title": "Investors seek balm in tech earnings after bruising week",
-   "link": "https://biztoc.com/x/07ec40c5fe460763?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-13T14:31:55+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8990,6 +8990,7 @@
   "KBWB": "Invesco KBW Bank ETF",
   "MCHP": "Microchip Technology",
   "PG": "The Procter & Gamble",
+  "PRU": "Prudential Financial",
   "ABT": "Abbott Laboratories",
   "ANF": "Abercrombie & Fitch",
   "SYF": "Synchrony Financial",
