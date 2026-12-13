@@ -1,8 +1,41 @@
 {
- "generated": "2026-12-13T14:43:18.430055+00:00",
+ "generated": "2026-12-13T14:49:24.041062+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "ffdcc7b4a41b",
+   "title": "Stocks Rebound as Oil Prices Plunge",
+   "link": "https://www.nasdaq.com/articles/stocks-rebound-oil-prices-plunge",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) rose +0.29% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) fell -0.22%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) rose +1.15%. December E-mini S&P futures (ESZ26 ) rose +0.19%, and December E-mini Nasdaq futures (NQZ26 ) roes...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-13T14:42:50+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
+  },
+  {
+   "id": "6c3d83c5746f",
+   "title": "France's Lisnard Fans Laud 'Pragmatic' Candidate at First Rally",
+   "link": "https://biztoc.com/x/1778f772e7c0dcb1?ref=rss",
+   "summary": "",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "positive",
+   "domain": "biztoc.com",
+   "published": "2026-12-13T14:38:36+00:00",
+   "tickers": []
+  },
   {
    "id": "137e045c0b9d",
    "title": "Ecovyst: Gradually Building Confidence In The Story And Its Risk-Reward",
@@ -78,6 +111,22 @@
    "published": "2026-12-13T14:32:33+00:00",
    "tickers": [
     "BROS"
+   ]
+  },
+  {
+   "id": "88f200e64e9b",
+   "title": "'Just getting out of the way': Investors sell AI trade as Nvidia touches 2026 lows",
+   "link": "https://biztoc.com/x/ab3a1d770a18cdb1?ref=rss",
+   "summary": "Wall Street's hottest trade appears to be buckling as investors head into the final stretch of 2026, with rising borrowing costs and the prospect of further Federal Reserve rate hikes weighing on the AI trade. Its biggest star, Nvidia (NVDA), has struggled to quell mounting investor fears. The…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-13T14:32:33+00:00",
+   "tickers": [
+    "NVDA"
    ]
   },
   {
@@ -6233,25 +6282,6 @@
    ]
   },
   {
-   "id": "ffdcc7b4a41b",
-   "title": "Stocks Rebound as Oil Prices Plunge",
-   "link": "https://www.nasdaq.com/articles/stocks-rebound-oil-prices-plunge",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) rose +0.29% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) fell -0.22%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) rose +1.15%. December E-mini S&P futures (ESZ26 ) rose +0.19%, and December E-mini Nasdaq futures (NQZ26 ) roes...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-13T08:41:07+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
-   ]
-  },
-  {
    "id": "8f32b24c1e26",
    "title": "A slow ride through southern Japan",
    "link": "https://biztoc.com/x/f4239f85c017313e?ref=rss",
@@ -8853,34 +8883,6 @@
    "sentiment": "neutral",
    "domain": "investing.com",
    "published": "2026-12-13T03:51:11+00:00",
-   "tickers": []
-  },
-  {
-   "id": "410e2d258ab3",
-   "title": "Capital Southwest: Insufficient Dividend Coverage And Huge Premium (Rating Downgrade)",
-   "link": "https://seekingalpha.com/article/4977414-capital-southwest-insufficient-dividend-coverage-and-huge-premium?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-13T03:45:40+00:00",
-   "tickers": []
-  },
-  {
-   "id": "e0c05973e439",
-   "title": "Elizabeth Warren Takes Aim at Trump's 'Billions' in Presidential Profits: 'End This Reign of Corruption'",
-   "link": "https://biztoc.com/x/7d2f4b76063ca4e9?ref=rss",
-   "summary": "Warren accused Trump of making billions from the presidency, citing meme coins, Mar-a-Lago events and Qatar's luxury jet while invoking Jimmy Carter.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-13T03:40:50+00:00",
    "tickers": []
   }
  ],
