@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-15T02:36:33.046794+00:00",
+ "generated": "2026-12-15T02:46:34.588727+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "0d3cccc432da",
+   "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
+   "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+   "summary": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
+   "article_text": "",
+   "source": "CNBC Economy",
+   "category": "macro",
+   "type": "macro",
+   "sentiment": "negative",
+   "domain": "cnbc.com",
+   "published": "2026-12-15T02:37:41+00:00",
+   "tickers": []
+  },
+  {
+   "id": "bfd0cf8f35ca",
+   "title": "Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will",
+   "link": "https://www.nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html",
+   "summary": "Most of the billionaire’s wealth — and all of his Berkshire Hathaway stock — went to charity. But his will also spells out a range of beneficiaries.",
+   "article_text": "",
+   "source": "NYT Business",
+   "category": "macro",
+   "type": "macro",
+   "sentiment": "neutral",
+   "domain": "nytimes.com",
+   "published": "2026-12-15T02:36:30+00:00",
+   "tickers": [
+    "BRK-A"
+   ]
+  },
   {
    "id": "b7cdc1627613",
    "title": "Household Net Worth Q3 2026: The 'Real' Story",
@@ -62,6 +92,48 @@
    "tickers": [
     "BRK-A"
    ]
+  },
+  {
+   "id": "6a3602a0d202",
+   "title": "Wheat Falls on Monday, as Dollar Adds Pressure",
+   "link": "https://www.nasdaq.com/articles/wheat-falls-monday-dollar-adds-pressure",
+   "summary": "The wheat complex extended is showing weakness as the market pushes through the Monday session. Chicago SRW futures closed with losses of 3 ¾ to 6 cents. KC wheat futures were 2 ½ to 4 ½ cents in the red at the close. MPLS Spring wheat futures were down 6...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-15T02:31:17+00:00",
+   "tickers": []
+  },
+  {
+   "id": "cb8cea5ab925",
+   "title": "Cotton Corrects Lower on Monday",
+   "link": "https://www.nasdaq.com/articles/cotton-corrects-lower-monday",
+   "summary": "Cotton futures posted a Monday pullback of 17 to 140 points across the board. Crude oil was up 11 cents per barrel on the session to $77.31, with the US dollar index $0.412 higher on the day. The Seam reported 10,755 bales sold on December 11 at an average of...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-15T02:31:17+00:00",
+   "tickers": []
+  },
+  {
+   "id": "7cc703346d36",
+   "title": "Soybeans Fall on Monday",
+   "link": "https://www.nasdaq.com/articles/soybeans-fall-monday-0",
+   "summary": "Soybeans closed the Monday session with contracts down 4 to 10 ¾ cents at the final bell. The cmdtyView national average Cash Bean price was down 14 cents at $11.97 3/4. Soymeal futures posted losses of 40 cents to $2.80 on the day, with Soy Oil futures down 99 to...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-15T02:31:17+00:00",
+   "tickers": []
   },
   {
    "id": "5f68f149a037",
@@ -125,6 +197,20 @@
     "GOOGL",
     "META"
    ]
+  },
+  {
+   "id": "a5ece5fd4c8d",
+   "title": "China’s economy limps towards year-end as trade risks mount",
+   "link": "https://www.investing.com/news/economy-news/chinas-factory-output-slows-in-november-retail-sales-pick-up-slightly-5086103",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-15T02:30:22+00:00",
+   "tickers": []
   },
   {
    "id": "cb26d541d500",
@@ -339,6 +425,20 @@
    "tickers": []
   },
   {
+   "id": "9db51faccb38",
+   "title": "AI reality check shifts Asia 2027 IPO spotlight to safer bets",
+   "link": "https://www.investing.com/news/economy-news/ai-reality-check-shifts-asia-2027-ipo-spotlight-to-safer-bets-5086105",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "offering",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-15T02:24:24+00:00",
+   "tickers": []
+  },
+  {
    "id": "0fcf7364a089",
    "title": "What Should NVIDIA Corporation Investors Know After 4.34% Stock Drop? The Law Offices of Frank R. Cruz Outlines Securities Fraud Class Action Lead Plaintiff Deadline",
    "link": "https://www.prnewswire.com/news-releases/what-should-nvidia-corporation-investors-know-after-4-34-stock-drop-the-law-offices-of-frank-r-cruz-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302967099.html",
@@ -401,17 +501,31 @@
    ]
   },
   {
-   "id": "0d3cccc432da",
-   "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
-   "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
-   "summary": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
+   "id": "ea3140b94e0a",
+   "title": "Enlight Renewable Energy: 3 Key Takeaways for Long-Term Investors",
+   "link": "https://www.nasdaq.com/articles/enlight-renewable-energy-3-key-takeaways-long-term-investors",
+   "summary": "Key PointsFull-year 2026 revenue guidance increased to $810 million to $830 million.",
    "article_text": "",
-   "source": "CNBC Economy",
-   "category": "macro",
-   "type": "macro",
-   "sentiment": "negative",
-   "domain": "cnbc.com",
-   "published": "2026-12-15T02:20:01+00:00",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-15T02:20:02+00:00",
+   "tickers": []
+  },
+  {
+   "id": "2e13e6193f53",
+   "title": "Camping World: 3 Key Takeaways for Long-Term Investors",
+   "link": "https://www.nasdaq.com/articles/camping-world-3-key-takeaways-long-term-investors",
+   "summary": "Key PointsCamping World reduced headcount by nearly 15% between August and September.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-15T02:20:02+00:00",
    "tickers": []
   },
   {
@@ -445,20 +559,6 @@
    ]
   },
   {
-   "id": "6a3602a0d202",
-   "title": "Wheat Falls on Monday, as Dollar Adds Pressure",
-   "link": "https://www.nasdaq.com/articles/wheat-falls-monday-dollar-adds-pressure",
-   "summary": "The wheat complex extended is showing weakness as the market pushes through the Monday session. Chicago SRW futures closed with losses of 3 ¾ to 6 cents. KC wheat futures were 2 ½ to 4 ½ cents in the red at the close. MPLS Spring wheat futures were down 6...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-15T02:18:31+00:00",
-   "tickers": []
-  },
-  {
    "id": "3deae3e5fc39",
    "title": "Corn Firms into Monday’s Close",
    "link": "https://www.nasdaq.com/articles/corn-firms-mondays-close",
@@ -470,6 +570,20 @@
    "sentiment": "neutral",
    "domain": "nasdaq.com",
    "published": "2026-12-15T02:18:31+00:00",
+   "tickers": []
+  },
+  {
+   "id": "8802c8ab8adc",
+   "title": "Colombia announces further spending cuts to tackle widening fiscal deficit",
+   "link": "https://www.investing.com/news/economic-indicators/colombia-announces-further-spending-cuts-to-tackle-widening-fiscal-deficit-5086107",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "investing.com",
+   "published": "2026-12-15T02:18:21+00:00",
    "tickers": []
   },
   {
@@ -759,76 +873,6 @@
    "sentiment": "neutral",
    "domain": "investing.com",
    "published": "2026-12-15T02:13:23+00:00",
-   "tickers": []
-  },
-  {
-   "id": "8802c8ab8adc",
-   "title": "Colombia announces further spending cuts to tackle widening fiscal deficit",
-   "link": "https://www.investing.com/news/economic-indicators/colombia-announces-further-spending-cuts-to-tackle-widening-fiscal-deficit-5086107",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "investing.com",
-   "published": "2026-12-15T02:12:57+00:00",
-   "tickers": []
-  },
-  {
-   "id": "a5ece5fd4c8d",
-   "title": "China’s factory output slows in November, retail sales pick up slightly",
-   "link": "https://www.investing.com/news/economy-news/chinas-factory-output-slows-in-november-retail-sales-pick-up-slightly-5086103",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-15T02:12:44+00:00",
-   "tickers": []
-  },
-  {
-   "id": "cb8cea5ab925",
-   "title": "Cotton Corrects Lower on Monday",
-   "link": "https://www.nasdaq.com/articles/cotton-corrects-lower-monday",
-   "summary": "Cotton futures posted a Monday pullback of 17 to 140 points across the board. Crude oil was up 11 cents per barrel on the session to $77.31, with the US dollar index $0.412 higher on the day. The Seam reported 10,755 bales sold on December 11 at an average of...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-15T02:12:27+00:00",
-   "tickers": []
-  },
-  {
-   "id": "7cc703346d36",
-   "title": "Soybeans Fall on Monday",
-   "link": "https://www.nasdaq.com/articles/soybeans-fall-monday-0",
-   "summary": "Soybeans closed the Monday session with contracts down 4 to 10 ¾ cents at the final bell. The cmdtyView national average Cash Bean price was down 14 cents at $11.97 3/4. Soymeal futures posted losses of 40 cents to $2.80 on the day, with Soy Oil futures down 99 to...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-15T02:12:27+00:00",
-   "tickers": []
-  },
-  {
-   "id": "9db51faccb38",
-   "title": "AI reality check shifts Asia 2027 IPO spotlight to safer bets",
-   "link": "https://www.investing.com/news/economy-news/ai-reality-check-shifts-asia-2027-ipo-spotlight-to-safer-bets-5086105",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "offering",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-15T02:12:22+00:00",
    "tickers": []
   },
   {
@@ -8832,48 +8876,6 @@
    "sentiment": "neutral",
    "domain": "seekingalpha.com",
    "published": "2026-12-14T22:35:33+00:00",
-   "tickers": []
-  },
-  {
-   "id": "9ae72c8e46cb",
-   "title": "Trump Shuts Turnpike For G20 Convoy But Skips The Drive Himself",
-   "link": "https://biztoc.com/x/322fa8b3a22330e2?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-14T22:35:33+00:00",
-   "tickers": []
-  },
-  {
-   "id": "22653b0d1151",
-   "title": "Let Jensen Huang Win the AI Race",
-   "link": "https://biztoc.com/x/c0aa23b7a5d4603a?ref=rss",
-   "summary": "If Sen. Elizabeth Warren wants to control Nvidia, she should buy shares and seek a seat on the board.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-14T22:35:30+00:00",
-   "tickers": []
-  },
-  {
-   "id": "e02d95d246ec",
-   "title": "Why Nvidia Stock Will Be Nursing Its Scandal Hangover for a Long Time",
-   "link": "https://biztoc.com/x/5683976c7c532269?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-12-14T22:35:29+00:00",
    "tickers": []
   }
  ],
