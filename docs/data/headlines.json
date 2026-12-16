@@ -1,14 +1,480 @@
 {
- "generated": "2026-12-16T02:00:30.502433+00:00",
+ "generated": "2026-12-16T02:16:00.704958+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "e91807434625",
+   "title": "SEALSQ Announces $150.0 Million Registered Direct Offering",
+   "link": "https://www.globenewswire.com/news-release/2026/12/16/3422310/0/en/sealsq-announces-150-0-million-registered-direct-offering.html",
+   "summary": "Offering to be led by an affiliate of Heights Capital Management, Inc., and will consist of ordinary shares sold at $3.00 per share. Offering to be led by an affiliate of Heights Capital Management, Inc., and will consist of ordinary shares sold at $3.00 per share.",
+   "article_text": "",
+   "source": "GlobeNewswire",
+   "category": "press",
+   "type": "offering",
+   "sentiment": "neutral",
+   "domain": "globenewswire.com",
+   "published": "2026-12-16T02:10:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "c6cedc60c25b",
+   "title": "Assembly Biosciences Looks Cheap Ahead Of Its HDV Results",
+   "link": "https://seekingalpha.com/article/4978126-assembly-biosciences-looks-cheap-ahead-of-its-hdv-results?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-16T02:04:53+00:00",
+   "tickers": [
+    "HDV"
+   ]
+  },
+  {
+   "id": "2cfdbf2de0ae",
+   "title": "Absci Corporation (ABSI) Discusses Interim HEADLINE Trial Data for ABS-201 in Pattern Hair Loss - Slideshow",
+   "link": "https://seekingalpha.com/article/4978131-absci-corporation-absi-discusses-interim-headline-trial-data-for-absminus-201-in-pattern-hair?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-16T02:03:22+00:00",
+   "tickers": []
+  },
+  {
+   "id": "e92214cbe678",
+   "title": "Albany Innovative Materials, Inc. (AIN) Albany International Corp. - Analyst/Investor Day - Slideshow",
+   "link": "https://seekingalpha.com/article/4978130-albany-innovative-materials-inc-ain-albany-international-corp-analyst-investor-day-slideshow?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-16T02:02:49+00:00",
+   "tickers": []
+  },
+  {
+   "id": "decf84b01a5d",
+   "title": "Hogs Falls Back on Tuesday with Pork Pressure",
+   "link": "https://www.nasdaq.com/articles/hogs-falls-back-tuesday-pork-pressure",
+   "summary": "Lean hog futures are reverted back from the recent bounce, as contracts were down 47 cents to $1.45 on the session. USDA’s national base hog price was reported at $34.20 in the Tuesday PM report, up 40 cents from the day prior. The CME Lean Hog Index was up 84...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-16T02:02:48+00:00",
+   "tickers": [
+    "CME"
+   ]
+  },
+  {
+   "id": "1c62081831a4",
+   "title": "Corn Post Tuesday Weakness, as CONAB Trims Brazil Production",
+   "link": "https://www.nasdaq.com/articles/corn-post-tuesday-weakness-conab-trims-brazil-production",
+   "summary": "Corn futures closed the Tuesday session pulling off the session lows as contracts closed fractionally to 1 ½ cents lower. The CmdtyView national average Cash Corn price was down 1 cent at $4.07 1/2. CONAB estimates the Brazilian corn crop at 147.6 MMT, down 0.4 MMT from last month. Much...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-16T02:02:47+00:00",
+   "tickers": [
+    "POST"
+   ]
+  },
+  {
+   "id": "2c074459fd24",
+   "title": "Wheat Gets a Tuesday Bounce",
+   "link": "https://www.nasdaq.com/articles/wheat-gets-tuesday-bounce",
+   "summary": "The wheat complex posted modest gains across the three markets on Tuesday. Chicago SRW futures were fractionally to 6 ¼ cents higher on the day. KC wheat futures were 1 ½ to 5 ¼ cents higher across the board. MPLS Spring wheat futures were 4 1/2 to 7 cents in...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-16T02:02:47+00:00",
+   "tickers": []
+  },
+  {
+   "id": "01197416759b",
+   "title": "Stronger Brazil Output Undercuts Sugar Prices",
+   "link": "https://www.nasdaq.com/articles/stronger-brazil-output-undercuts-sugar-prices",
+   "summary": "March NY world sugar #11 (SBH27 ) closed down -0.32 (-1.80%) on Tuesday, and March London ICE white sugar #5 (SWH27 ) closed down -4.30 (-0.85%). Signs of stronger sugar production in Brazil weighed on prices Tuesday. Late Monday, Brazil’s Agriculture Ministry reported Brazil produced 1.86 MMT of sugar in...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-16T02:02:47+00:00",
+   "tickers": [
+    "ICE"
+   ]
+  },
+  {
+   "id": "945e48e49c05",
+   "title": "Cattle Fades Lower on Tuesday, Despite Beef Strength",
+   "link": "https://www.nasdaq.com/articles/cattle-fades-lower-tuesday-despite-beef-strength",
+   "summary": "Live cattle futures closed Tuesday with front month losses of 10 to 32 cents. There were 2 deliveries retendered at 2 cents against December live cattle on Tuesday. Cash trade from last week was near $212 in the North, with Southern sales at $216. Monday was mostly compiling showlists. Feeder...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-16T02:02:47+00:00",
+   "tickers": []
+  },
+  {
+   "id": "fa9d0b6222c0",
+   "title": "Hogs Posting Tuesday Weakness",
+   "link": "https://www.nasdaq.com/articles/hogs-posting-tuesday-weakness",
+   "summary": "Lean hog futures are reverting back lower on Tuesday, with contracts down $1.37 to $1.50 at midday. USDA’s national base hog price was reported at $33.74 in the Tuesday AM report. The CME Lean Hog Index was up 84 cents on December 11 at $55.20. USDA’s pork carcass cutout value...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-16T02:02:46+00:00",
+   "tickers": [
+    "CME"
+   ]
+  },
+  {
+   "id": "3d15eee6c3b5",
+   "title": "Cattle Fading Lower on Tuesday",
+   "link": "https://www.nasdaq.com/articles/cattle-fading-lower-tuesday-0",
+   "summary": "Live cattle futures are down 92 cents to $1.10 in the front months on Tuesday. Cash trade from last week was near $212 in the North, with Southern sales at $216. Monday was mostly compiling showlists. Feeder Cattle futures are falling $2.97 to $3.15 at midday. The CME Feeder Cattle...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-16T02:02:46+00:00",
+   "tickers": [
+    "CME"
+   ]
+  },
+  {
+   "id": "e559144d06de",
+   "title": "Hunt for Mystery ‘Blue Goo’ in Small Planes Grips Pilots and Regulators",
+   "link": "https://biztoc.com/x/faaa22514eae3406?ref=rss",
+   "summary": "A Wall Street Journal investigation linked the residue to potential power loss in roughly 8,000 planes.",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-16T02:02:40+00:00",
+   "tickers": []
+  },
+  {
+   "id": "29475d9ed5a1",
+   "title": "LaGuardia Air-Traffic Controllers Fired After Leaving Work Early Before Collision",
+   "link": "https://biztoc.com/x/4dafc3f42bc6eb96?ref=rss",
+   "summary": "Transportation Secretary Sean Duffy has requested an audit of air-traffic controller timekeeping practices.",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "negative",
+   "domain": "biztoc.com",
+   "published": "2026-12-16T02:02:24+00:00",
+   "tickers": []
+  },
+  {
+   "id": "a3630305e7cb",
+   "title": "Lower Open Expected For Thai Stock Market",
+   "link": "https://www.nasdaq.com/articles/lower-open-expected-thai-stock-market",
+   "summary": "(RTTNews) - The Thai stock market turned lower again on Tuesday, one day after ending the two-day slide in which it had dropped more than 30 points or 2 percent. The Stock Exchange of Thailand now sits just above the 1,440-point plateau and it may sin its wheels again on Wednesda",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-16T02:01:39+00:00",
+   "tickers": []
+  },
+  {
+   "id": "fe4d45aaf352",
+   "title": "Natera director Rowan Chapman sells $99,739 in common stock",
+   "link": "https://www.investing.com/news/insider-trading-news/natera-director-rowan-chapman-sells-99739-in-common-stock-93CH-5088733",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-16T02:01:14+00:00",
+   "tickers": [
+    "NTRA"
+   ]
+  },
+  {
+   "id": "d30ddc9df8be",
+   "title": "Yemen says carried out 695 attacks against Houthis",
+   "link": "https://biztoc.com/x/e868346866fa9822?ref=rss",
+   "summary": "Yemen's armed forces said they carried out 695 attacks against Houthi positions across multiple fronts in recent hours, neutralizing 313 Houthi fighters and destroying or damaging 86 military vehicles...",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-16T02:01:12+00:00",
+   "tickers": []
+  },
+  {
+   "id": "735400b78a88",
+   "title": "TSMC selects Texas for $22.6B chip campus",
+   "link": "https://biztoc.com/x/4a156cc6ddd13051?ref=rss",
+   "summary": "Texas Governor Greg Abbott announced that Taiwan Semiconductor Manufacturing Company (TSMC) selected Brazos County in Texas, near College Station, for a $22.6 billion semiconductor campus.\"This transf...",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-16T02:01:12+00:00",
+   "tickers": [
+    "TSM",
+    "ABT"
+   ]
+  },
+  {
+   "id": "f5eb8c24c6c4",
+   "title": "House GOP leaders defy odds, pass revised college sports bill",
+   "link": "https://biztoc.com/x/4b80a7064fe0f800?ref=rss",
+   "summary": "House GOP leaders managed to eke out a victory Tuesday evening when enough Republicans voted to pass a bipartisan sports bill backed by President Donald Trump. But getting the bill back through the Senate before the end of this Congress is no sure bet. The 218-205 outcome in the House was no small…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-16T02:01:05+00:00",
+   "tickers": []
+  },
+  {
+   "id": "b4cbce101bc6",
+   "title": "Goldman Sachs sees $900 billion catch in Anthropic stock",
+   "link": "https://biztoc.com/x/5a473254f39ed3d6?ref=rss",
+   "summary": "Wall Street effectively rolled out the red carpet for Anthropic (ANT) investors this week as its post-IPO period expired, showering the AI powerhouse with Buy ratings and lofty targets. Needless to say, investors needed that boost. Anthropic stock swung sharply on Monday, Dec. 14, dropping 3.9%…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-16T02:00:59+00:00",
+   "tickers": [
+    "GS"
+   ]
+  },
+  {
+   "id": "c92372d212c0",
+   "title": "Japan Unicorn's 80% Valuation Cut Is a Lesson in the Power of AI",
+   "link": "https://biztoc.com/x/4e2fc8c19b6678c0?ref=rss",
+   "summary": "",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "biztoc.com",
+   "published": "2026-12-16T02:00:54+00:00",
+   "tickers": []
+  },
+  {
+   "id": "e84869c367fd",
+   "title": "SHFE Intervenes in Copper Again as Shanghai Fog Disrupts Imports",
+   "link": "https://biztoc.com/x/8b2fa1c3651759cf?ref=rss",
+   "summary": "",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-16T02:00:53+00:00",
+   "tickers": []
+  },
+  {
+   "id": "0ffd17b22771",
+   "title": "Cuba Pardons More Than 700 Political Prisoners as US Ramps Up Pressure",
+   "link": "https://biztoc.com/x/f0553d650f370a2b?ref=rss",
+   "summary": "",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-16T02:00:52+00:00",
+   "tickers": []
+  },
+  {
+   "id": "39c011ba4321",
+   "title": "House Passes College Sports Bill Capping Coach Buyouts",
+   "link": "https://biztoc.com/x/2ddb5bf3fa2fe95d?ref=rss",
+   "summary": "",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-16T02:00:51+00:00",
+   "tickers": []
+  },
+  {
+   "id": "15c6046cf211",
+   "title": "Army general in command during attack in Kuwait won’t get a vote on his promotion this year",
+   "link": "https://biztoc.com/x/59b9726defc465be?ref=rss",
+   "summary": "The Senate Armed Services Committee will not vote this year on Lt. Gen. Patrick Frank’s nomination to lead U.S. Northern Command, according to written confirmation from the committee reviewed by MS NOW. The decision comes days after senators from both parties questioned Frank at a Dec. 10 hearing…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "positive",
+   "domain": "biztoc.com",
+   "published": "2026-12-16T02:00:50+00:00",
+   "tickers": [
+    "MS"
+   ]
+  },
+  {
+   "id": "e013773b2e7b",
+   "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
+   "link": "https://www.investing.com/news/stock-market-news/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-reports-5088665",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-16T02:00:21+00:00",
+   "tickers": []
+  },
+  {
+   "id": "6bc800742585",
+   "title": "Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will",
+   "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
+   "summary": "The final tally of his estate reads much like his investment decisions.",
+   "article_text": "",
+   "source": "MarketWatch",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "marketwatch.com",
+   "published": "2026-12-16T02:00:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "620157906000",
+   "title": "Royal Bank of Canada completes acquisition of Yarra Capital Management",
+   "link": "https://www.prnewswire.com/news-releases/royal-bank-of-canada-completes-acquisition-of-yarra-capital-management-831350342.html",
+   "summary": "Deal expands RBC Global Asset Management's presence in Australia and the Asia-Pacific region TORONTO, Dec. 15, 2026 /CNW/ -- Royal Bank of Canada (RBC) (TSX:RY) (NYSE:RY) today announced it has completed the acquisition of Yarra Capital Management Limited (Yarra), an award-winning1 active...",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "prnewswire.com",
+   "published": "2026-12-16T02:00:00+00:00",
+   "tickers": [
+    "RY",
+    "RBC"
+   ]
+  },
+  {
+   "id": "7a95e650a8f5",
+   "title": "Royal Bank of Canada completes acquisition of Yarra Capital Management",
+   "link": "https://www.prnewswire.com/news-releases/royal-bank-of-canada-completes-acquisition-of-yarra-capital-management-302968550.html",
+   "summary": "Deal expands RBC Global Asset Management's presence in Australia and the Asia-Pacific region TORONTO, Dec. 15, 2026 /PRNewswire/ -- Royal Bank of Canada (RBC) (TSX:RY) (NYSE:RY) today announced it has completed the acquisition of Yarra Capital Management Limited (Yarra), an award-winning1...",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "prnewswire.com",
+   "published": "2026-12-16T02:00:00+00:00",
+   "tickers": [
+    "RY",
+    "RBC"
+   ]
+  },
+  {
+   "id": "a3d373f2fa11",
+   "title": "Royal Bank of Canada completes acquisition of Yarra Capital Management",
+   "link": "https://www.prnewswire.com/news-releases/royal-bank-of-canada-completes-acquisition-of-yarra-capital-management-302968569.html",
+   "summary": "Deal expands RBC Global Asset Management's presence in Australia and the Asia-Pacific region TORONTO, Dec. 16, 2026 /PRNewswire/ -- Royal Bank of Canada (RBC) (TSX:RY) (NYSE:RY) today announced it has completed the acquisition of Yarra Capital Management Limited (Yarra), an award-winning1...",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "prnewswire.com",
+   "published": "2026-12-16T02:00:00+00:00",
+   "tickers": [
+    "RY",
+    "RBC"
+   ]
+  },
+  {
+   "id": "e98bf5c930ba",
+   "title": "Underrated Travel in Asia Set to Boom, as Trip.com Group Unveils 2027 Travel Forecast",
+   "link": "https://www.prnewswire.com/news-releases/underrated-travel-in-asia-set-to-boom-as-tripcom-group-unveils-2027-travel-forecast-302967588.html",
+   "summary": "Tokyo, Seoul and Bangkok are top travel picks for next year, while Vietnam sees rising demand for its underrated destinations Travel to China continues to surge, with double-digit growth in multiple cities like Guangzhou, Harbin, Beijing and Chengdu SINGAPORE, Dec. 15, 2026 /PRNewswire/...",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "guidance",
+   "sentiment": "neutral",
+   "domain": "prnewswire.com",
+   "published": "2026-12-16T02:00:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "6995f23cd64c",
+   "title": "Casey's Q2: The Best Pizza Business On The Market Isn't Domino's",
+   "link": "https://seekingalpha.com/article/4978125-caseys-q2-the-best-pizza-business-on-the-market-isnt-dominos?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-16T01:58:38+00:00",
+   "tickers": [
+    "DPZ"
+   ]
+  },
   {
    "id": "ec9a2a3a6552",
    "title": "Stock futures fall as S&P 500 teeters on brink of losing gains for 2026: Live updates",
    "link": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html",
    "summary": "The Dow Jones Industrial Average and Nasdaq Composite lost their 2026 gains in Tuesday's trading session.",
-   "article_text": "Stock market today: Live updates Skip Navigation Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu Traders work on the floor of the New York Stock Exchange during morning trading on July 30, 2026 in New York City. Michael M. Santiago | Getty Images U.S. equity futures were lower on Tuesday evening, after the major averages faced another negative session that sent two of the indexes into the red for 2026. Futures tied to the Dow Jones Industrial Average slipped 116 points, 0.2%. S&P 500 futures slid 0.2%, and Nasdaq-100 futures were down 0.4%. In Asia, Japan's Nikkei 225 declined over 2%, while South Korea's Kospi fell 1.82% on Wednesday local time. Hong Kong's Hang Seng Index dropped 1.56%, while mainland China's CSI 300 fell 0.52%. Australia's S&P/ASX 200 was down 1.54%. In Tuesday's trading, the major U.S. averages gave up early gains and finished down once more. The moves resulted in the Dow giving up its entire advance for the year, with the blue-chip index now off 0.7% in 2026. The Nasdaq Composite also is now in negative territory for 2026, down 0.6%. The S&P 500 remains in the green, but just barely: The broad index is only higher by 0.7% in 2026 as of Tuesday's close. When the S&P 500 reached its closing high in early October, it was up more than 14% on the year. While shares of semiconductor giant Nvidia tumbled to a new low for 2026, tech wasn't the laggard in Tuesday's trading. Despite it being the main victim of the market's recent sell-off, the S&P Information Technology sector only down about 1%. Oracle ended the day up almost 10% after reporting earnings on Monday, while chipmakers Broadcom and Micron Technology were both higher by 0.5%. Instead, leading the declines were the energy — as U.S. oil prices hit their lowest levels since early August — materials and industrials sectors. Still, investors will likely continue to focus on whether tech can stop falling , despite the sector's relative outperformance on Tuesday. Some traders worry the bottom has yet to be reached. \"I do think there's more downside in the AI trade,\" said Liz Thomas, chief market strategist at SoFi, in an appearance on CNBC's \" Closing Bell .\" \"I don't think everybody has sold yet. But I still think there's a chance this is a pullback in a continuing upward market, it's just that the margin for error is very narrow right now.\" On the economic front, traders will be watching for retail sales data for November, due Wednesday. 53 Min Ago Asia chip stocks fall as Wall Street tech sell-off spills over Asian semiconductor stocks fell Wednesday, tracking overnight losses in U.S. technology shares as investors continued to retreat from artificial intelligence-related stocks. South Korean chip heavyweight SK Hynix fell 1.99%, while Samsung Electronics shed 0.64%. In Japan, chip-testing equipment maker Advantest declined 2.49%, while Lasertec dropped 3.97% and memory chipmaker Kioxia slid 4.8%. Tokyo Electron edged 0.19% lower. SoftBank Group bucked the broader trend, rising 2.28%. The broad declines come after Nvidia shares dropped more than 3% overnight, following a Reuters report that the chip giant was suspending shipments to China, including those that comply with U.S. export restrictions. — Lee Ying Shan 1 Hour Ago Japan exports growth in November sharply misses estimates Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations, as shipments to North America and Western Europe slowed. The growth last month was sharply lower than Reuters-polled analysts' average estimate of 15.1%, and was down from the 20.5% jump seen in October. Exports growth to North America fell to 6.8% from 24% in the prior month, while shipments to Western Europe saw a 2.5% rise compared with the 21.9% growth in October. Japan's export performance continues to be bolstered by semiconductor shipments on the back of the artificial intelligence boom. Chips posted a strong growth in November, jumping 47.2%. Weighing on the country's trade deficit, Japan's imports surged 27.5%, against Reuters estimates of a 25.7% growth. Japan's trade deficit last month widened to 1.21 trillion yen ($7.48 billion), the most since January 2025. — Lim Hui Jie 2 Hours Ago Japan's Nikkei 225 and South Korea's Kospi slide as Asia markets open lower Asia-Pacific markets fell on Wednesday. Japan's Nikkei 225 declined 1.9%, while the Topix lost more than 2%. South Korea's Kospi fell 2.42% while the small-cap Kosdaq was 1.36% lower. Australia's S&P/ASX 200 fell 1.39%. — Lee Ying Shan 2 Hours Ago Asia-Pacific markets set to fall after Dow wipes out 2026 gains, Fed rate hike fears mount Asia-Pacific markets were set to fall Wednesday, tracking losses on Wall Street as a hotter-than-expected reading of core U.S. wholesale inflation stoked fears of further Federal Reserve rate hikes next year. Investors also grappled with renewed concerns over the sustainability of artificial intelligence spending, as Nvidia shares slid more than 3% overnight to hit a fresh low for the year. Futures for Japan's Nikkei 225 in Chicago were at 57,800 while in Osaka they were last at 57,710. The index had closed at 58,198.21 on Tuesday. Futures for Hong Kong's Hang Seng index last traded at 21,882 compared with the index's last close of 22,126.36. Australia's S&P/ASX 200 was down 1.13%. — Lee Ying Shan 2 Hours Ago Trump blames election results for stock market performance President Donald Trump on Tuesday said that the decline in the U.S. stock market are due to Democratic victories in the midterm elections last month. Asked by a reporter at a press conference his reaction to",
+   "article_text": "Stock market today: Live updates Skip Navigation Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu Traders work on the floor of the New York Stock Exchange during morning trading on July 30, 2026 in New York City. Michael M. Santiago | Getty Images U.S. equity futures were lower on Tuesday evening, after the major averages faced another negative session that sent two of the indexes into the red for 2026. Futures tied to the Dow Jones Industrial Average slipped 116 points, 0.2%. S&P 500 futures slid 0.2%, and Nasdaq-100 futures were down 0.4%. In Asia, Japan's Nikkei 225 declined over 2%, while South Korea's Kospi fell 1.82% on Wednesday local time. Hong Kong's Hang Seng Index dropped 1.56%, while mainland China's CSI 300 fell 0.52%. Australia's S&P/ASX 200 was down 1.54%. In Tuesday's trading, the major U.S. averages gave up early gains and finished down once more. The moves resulted in the Dow giving up its entire advance for the year, with the blue-chip index now off 0.7% in 2026. The Nasdaq Composite also is now in negative territory for 2026, down 0.6%. The S&P 500 remains in the green, but just barely: The broad index is only higher by 0.7% in 2026 as of Tuesday's close. When the S&P 500 reached its closing high in early October, it was up more than 14% on the year. While shares of semiconductor giant Nvidia tumbled to a new low for 2026, tech wasn't the laggard in Tuesday's trading. Despite it being the main victim of the market's recent sell-off, the S&P Information Technology sector only down about 1%. Oracle ended the day up almost 10% after reporting earnings on Monday, while chipmakers Broadcom and Micron Technology were both higher by 0.5%. Instead, leading the declines were the energy — as U.S. oil prices hit their lowest levels since early August — materials and industrials sectors. Still, investors will likely continue to focus on whether tech can stop falling , despite the sector's relative outperformance on Tuesday. Some traders worry the bottom has yet to be reached. \"I do think there's more downside in the AI trade,\" said Liz Thomas, chief market strategist at SoFi, in an appearance on CNBC's \" Closing Bell .\" \"I don't think everybody has sold yet. But I still think there's a chance this is a pullback in a continuing upward market, it's just that the margin for error is very narrow right now.\" On the economic front, traders will be watching for retail sales data for November, due Wednesday. 1 Hour Ago Asia chip stocks fall as Wall Street tech sell-off spills over Asian semiconductor stocks fell Wednesday, tracking overnight losses in U.S. technology shares as investors continued to retreat from artificial intelligence-related stocks. South Korean chip heavyweight SK Hynix fell 1.99%, while Samsung Electronics shed 0.64%. In Japan, chip-testing equipment maker Advantest declined 2.49%, while Lasertec dropped 3.97% and memory chipmaker Kioxia slid 4.8%. Tokyo Electron edged 0.19% lower. SoftBank Group bucked the broader trend, rising 2.28%. The broad declines come after Nvidia shares dropped more than 3% overnight, following a Reuters report that the chip giant was suspending shipments to China, including those that comply with U.S. export restrictions. — Lee Ying Shan 2 Hours Ago Japan exports growth in November sharply misses estimates Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations, as shipments to North America and Western Europe slowed. The growth last month was sharply lower than Reuters-polled analysts' average estimate of 15.1%, and was down from the 20.5% jump seen in October. Exports growth to North America fell to 6.8% from 24% in the prior month, while shipments to Western Europe saw a 2.5% rise compared with the 21.9% growth in October. Japan's export performance continues to be bolstered by semiconductor shipments on the back of the artificial intelligence boom. Chips posted a strong growth in November, jumping 47.2%. Weighing on the country's trade deficit, Japan's imports surged 27.5%, against Reuters estimates of a 25.7% growth. Japan's trade deficit last month widened to 1.21 trillion yen ($7.48 billion), the most since January 2025. — Lim Hui Jie 2 Hours Ago Japan's Nikkei 225 and South Korea's Kospi slide as Asia markets open lower Asia-Pacific markets fell on Wednesday. Japan's Nikkei 225 declined 1.9%, while the Topix lost more than 2%. South Korea's Kospi fell 2.42% while the small-cap Kosdaq was 1.36% lower. Australia's S&P/ASX 200 fell 1.39%. — Lee Ying Shan 3 Hours Ago Asia-Pacific markets set to fall after Dow wipes out 2026 gains, Fed rate hike fears mount Asia-Pacific markets were set to fall Wednesday, tracking losses on Wall Street as a hotter-than-expected reading of core U.S. wholesale inflation stoked fears of further Federal Reserve rate hikes next year. Investors also grappled with renewed concerns over the sustainability of artificial intelligence spending, as Nvidia shares slid more than 3% overnight to hit a fresh low for the year. Futures for Japan's Nikkei 225 in Chicago were at 57,800 while in Osaka they were last at 57,710. The index had closed at 58,198.21 on Tuesday. Futures for Hong Kong's Hang Seng index last traded at 21,882 compared with the index's last close of 22,126.36. Australia's S&P/ASX 200 was down 1.13%. — Lee Ying Shan 3 Hours Ago Trump blames election results for stock market performance President Donald Trump on Tuesday said that the decline in the U.S. stock market are due to Democratic victories in the midterm elections last month. Asked by a reporter at a press conference his reaction t",
    "source": "CNBC Top",
    "category": "markets",
    "type": "markets",
@@ -64,6 +530,92 @@
    "sentiment": "neutral",
    "domain": "prnewswire.com",
    "published": "2026-12-16T01:51:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "215a5f56a34c",
+   "title": "Japan’s November export growth misses forecasts, energy costs widen trade deficit",
+   "link": "https://www.investing.com/news/economy-news/japans-exports-rise-in-november-but-surging-imports-weigh-on-trade-balance-5088637",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "negative",
+   "domain": "investing.com",
+   "published": "2026-12-16T01:49:13+00:00",
+   "tickers": []
+  },
+  {
+   "id": "2c82362ff3cc",
+   "title": "IMF approves release of $900 million for Argentina, urges global debt market return",
+   "link": "https://www.investing.com/news/economy-news/imf-clears-900-million-for-argentina-5088614",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2026-12-16T01:48:54+00:00",
+   "tickers": []
+  },
+  {
+   "id": "e965e5aa72eb",
+   "title": "Dave Inc. Appoints Joseph A. DePaulo, Jr. to Board of Directors",
+   "link": "https://www.nasdaq.com/articles/dave-inc-appoints-joseph-depaulo-jr-board-directors",
+   "summary": "On December 14, 2026, the Board of Directors of Dave Inc. increased the size of the Board from five to six directors and appointed Joseph A. DePaulo, Jr. to fill the resulting vacancy, effective January 1, 2027. Mr. DePaulo will serve as a Class I director with a term expiring at",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-16T01:48:50+00:00",
+   "tickers": [
+    "DAVE"
+   ]
+  },
+  {
+   "id": "9d2c5febfe75",
+   "title": "IDT Corporation Reports Voting Results from its 2026 Annual Meeting of Stockholders",
+   "link": "https://www.nasdaq.com/articles/idt-corporation-reports-voting-results-its-2026-annual-meeting-stockholders",
+   "summary": "IDT Corporation held its 2026 Annual Meeting of Stockholders on December 10, 2026, where stockholders voted on the election of directors and an equity incentive plan amendment. A majority of the votes cast at the meeting were voted in favor of the election of each of the Board of",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-16T01:48:50+00:00",
+   "tickers": []
+  },
+  {
+   "id": "a07ad32351da",
+   "title": "Banco Santander (Brasil) S.A. Issues Notice to Shareholders on December 15, 2026 Regarding Proposed Voluntary Exchange Tender Offer",
+   "link": "https://www.nasdaq.com/articles/banco-santander-brasil-sa-issues-notice-shareholders-december-15-2026-regarding-proposed",
+   "summary": "Banco Santander (Brasil) S.A. has issued a notice to its shareholders regarding the proposed voluntary exchange tender offer by Banco Santander, S.A. to exchange Santander Brasil shares and Units for BDRs backed by Banco Santander ordinary shares. The notice follows previous mate",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-16T01:48:49+00:00",
+   "tickers": []
+  },
+  {
+   "id": "0df0e18a23db",
+   "title": "Axt director Jesse Chen sells $114,880 in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/axt-director-jesse-chen-sells-114880-in-company-stock-93CH-5088719",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-16T01:48:07+00:00",
    "tickers": []
   },
   {
@@ -145,6 +697,20 @@
    "tickers": [
     "APH"
    ]
+  },
+  {
+   "id": "228002e1804e",
+   "title": "NextNav general counsel sells $16,376 in common stock",
+   "link": "https://www.investing.com/news/insider-trading-news/nextnav-general-counsel-sells-16376-in-common-stock-93CH-5088718",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-16T01:45:48+00:00",
+   "tickers": []
   },
   {
    "id": "fadf99d07f72",
@@ -252,20 +818,6 @@
    "tickers": []
   },
   {
-   "id": "e013773b2e7b",
-   "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
-   "link": "https://www.investing.com/news/stock-market-news/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-reports-5088665",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-16T01:42:16+00:00",
-   "tickers": []
-  },
-  {
    "id": "ff5e6d92d81f",
    "title": "First Community Bankshares, Inc. Reports End of Regulation BTR Blackout Period",
    "link": "https://www.nasdaq.com/articles/first-community-bankshares-inc-reports-end-regulation-btr-blackout-period",
@@ -325,20 +877,6 @@
    "tickers": []
   },
   {
-   "id": "2c82362ff3cc",
-   "title": "IMF approves release of $900 million for Argentina, urges global debt market return",
-   "link": "https://www.investing.com/news/economy-news/imf-clears-900-million-for-argentina-5088614",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "positive",
-   "domain": "investing.com",
-   "published": "2026-12-16T01:36:37+00:00",
-   "tickers": []
-  },
-  {
    "id": "c67b5bc497e3",
    "title": "Soybeans Falls on Tuesday Despite Strong NOPA Crush, as Traders Await Trump/Xi Meeting",
    "link": "https://www.nasdaq.com/articles/soybeans-falls-tuesday-despite-strong-nopa-crush-traders-await-trump-xi-meeting",
@@ -365,22 +903,6 @@
    "domain": "marketwatch.com",
    "published": "2026-12-16T01:35:00+00:00",
    "tickers": []
-  },
-  {
-   "id": "1c62081831a4",
-   "title": "Corn Post Tuesday Weakness, as CONAB Trims Brazil Production",
-   "link": "https://www.nasdaq.com/articles/corn-post-tuesday-weakness-conab-trims-brazil-production",
-   "summary": "Corn futures closed the Tuesday session pulling off the session lows as contracts closed fractionally to 1 ½ cents lower. The CmdtyView national average Cash Corn price was down 1 cent at $4.07 1/2. CONAB estimates the Brazilian corn crop at 147.6 MMT, down 0.4 MMT from last month. Much...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-16T01:35:00+00:00",
-   "tickers": [
-    "POST"
-   ]
   },
   {
    "id": "29ef88296df0",
@@ -700,20 +1222,6 @@
    "category": "stocks",
    "type": "downgrade",
    "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-16T01:28:28+00:00",
-   "tickers": []
-  },
-  {
-   "id": "2c074459fd24",
-   "title": "Wheat Gets a Tuesday Bounce",
-   "link": "https://www.nasdaq.com/articles/wheat-gets-tuesday-bounce",
-   "summary": "The wheat complex posted modest gains across the three markets on Tuesday. Chicago SRW futures were fractionally to 6 ¼ cents higher on the day. KC wheat futures were 1 ½ to 5 ¼ cents higher across the board. MPLS Spring wheat futures were 4 1/2 to 7 cents in...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
    "domain": "nasdaq.com",
    "published": "2026-12-16T01:28:28+00:00",
    "tickers": []
@@ -1343,22 +1851,6 @@
    "tickers": []
   },
   {
-   "id": "01197416759b",
-   "title": "Stronger Brazil Output Undercuts Sugar Prices",
-   "link": "https://www.nasdaq.com/articles/stronger-brazil-output-undercuts-sugar-prices",
-   "summary": "March NY world sugar #11 (SBH27 ) closed down -0.32 (-1.80%) on Tuesday, and March London ICE white sugar #5 (SWH27 ) closed down -4.30 (-0.85%). Signs of stronger sugar production in Brazil weighed on prices Tuesday. Late Monday, Brazil’s Agriculture Ministry reported Brazil produced 1.86 MMT of sugar in...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-16T01:04:17+00:00",
-   "tickers": [
-    "ICE"
-   ]
-  },
-  {
    "id": "7bbd57b920af",
    "title": "Napier Port Holdings Limited (NPRPF) Shareholder/Analyst Call Transcript",
    "link": "https://seekingalpha.com/article/4978117-napier-port-holdings-limited-nprpf-shareholder-analyst-call-transcript?source=feed_all_articles",
@@ -1779,36 +2271,6 @@
    "sentiment": "neutral",
    "domain": "seekingalpha.com",
    "published": "2026-12-16T00:55:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "decf84b01a5d",
-   "title": "Hogs Falls Back on Tuesday with Pork Pressure",
-   "link": "https://www.nasdaq.com/articles/hogs-falls-back-tuesday-pork-pressure",
-   "summary": "Lean hog futures are reverted back from the recent bounce, as contracts were down 47 cents to $1.45 on the session. USDA’s national base hog price was reported at $34.20 in the Tuesday PM report, up 40 cents from the day prior. The CME Lean Hog Index was up 84...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-16T00:54:09+00:00",
-   "tickers": [
-    "CME"
-   ]
-  },
-  {
-   "id": "945e48e49c05",
-   "title": "Cattle Fades Lower on Tuesday, Despite Beef Strength",
-   "link": "https://www.nasdaq.com/articles/cattle-fades-lower-tuesday-despite-beef-strength",
-   "summary": "Live cattle futures closed Tuesday with front month losses of 10 to 32 cents. There were 2 deliveries retendered at 2 cents against December live cattle on Tuesday. Cash trade from last week was near $212 in the North, with Southern sales at $216. Monday was mostly compiling showlists. Feeder...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-16T00:54:09+00:00",
    "tickers": []
   },
   {
@@ -2830,20 +3292,6 @@
    "tickers": []
   },
   {
-   "id": "215a5f56a34c",
-   "title": "Japan’s exports rise in November, but surging imports weigh on trade balance",
-   "link": "https://www.investing.com/news/economy-news/japans-exports-rise-in-november-but-surging-imports-weigh-on-trade-balance-5088637",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "positive",
-   "domain": "investing.com",
-   "published": "2026-12-16T00:24:45+00:00",
-   "tickers": []
-  },
-  {
    "id": "f6b95df5c136",
    "title": "LIS Technologies prices IPO at $6 per share on Nasdaq",
    "link": "https://www.investing.com/news/company-news/lis-technologies-prices-ipo-at-6-per-share-on-nasdaq-93CH-5088636",
@@ -3546,22 +3994,6 @@
    ]
   },
   {
-   "id": "fa9d0b6222c0",
-   "title": "Hogs Posting Tuesday Weakness",
-   "link": "https://www.nasdaq.com/articles/hogs-posting-tuesday-weakness",
-   "summary": "Lean hog futures are reverting back lower on Tuesday, with contracts down $1.37 to $1.50 at midday. USDA’s national base hog price was reported at $33.74 in the Tuesday AM report. The CME Lean Hog Index was up 84 cents on December 11 at $55.20. USDA’s pork carcass cutout value...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-16T00:01:14+00:00",
-   "tickers": [
-    "CME"
-   ]
-  },
-  {
    "id": "d884cf0527c3",
    "title": "Stocks fall with energy shares, US Treasury yields dip",
    "link": "https://www.investing.com/news/economy-news/asia-stocks-near-3week-low-as-oracle-offers-little-relief-to-ai-worries-5086102",
@@ -4133,20 +4565,6 @@
    "tickers": [
     "CNH"
    ]
-  },
-  {
-   "id": "6bc800742585",
-   "title": "Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will",
-   "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
-   "summary": "The final tally of his estate reads much like his investment decisions.",
-   "article_text": "",
-   "source": "MarketWatch",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "marketwatch.com",
-   "published": "2026-12-15T23:45:00+00:00",
-   "tickers": []
   },
   {
    "id": "e40336c0d210",
@@ -6926,7 +7344,7 @@
    "title": "Stocks making the biggest moves Tuesday: Nvidia, Oracle, Cloudflare, Kodiak Sciences & more",
    "link": "https://www.cnbc.com/2026/12/15/stocks-moving-the-most-today-live-updates.html",
    "summary": "Follow along as CNBC highlights the biggest moves on Wall Street.",
-   "article_text": "Stocks moving the most today: Live updates Skip Navigation Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu Samuel Boivin | Nurphoto | Getty Images On Tuesday, Oracle rose on stronger-than-expected quarterly earnings, while Cloudflare jumped on the back of a seven-year agreement for more than $8.6 billion with a U.S.-based artificial intelligence company. Cybersecurity companies as a cohort rose alongside Cloudflare, putting the Global X Cybersecurity ETF (BUG) on pace to end a four-day slide. Nvidia unwound earlier gains and dropped to a 52-week low. Follow along as CNBC highlights the biggest moves on Wall Street. 3 Hours Ago Allstate discloses that it’s investigating suspected AI-driven cyberattacks Shares of Allstate slid after the insurer disclosed that it's investigating what it believes were cyberattacks driven by artificial intelligence. The company said that starting Nov. 18 it identified periods of suspicious activity in its technology environment. Allstate took applications offline as part of its response process, which temporarily disrupted customer service and new business sales functions, the insurer said. Allstate said that its investigation is ongoing, but it doesn't believe that the incident is likely to have a material impact on its financial condition. Shares were last down about 1%. -- Darla Mercado 4 Hours Ago Trimble rises on sale of business segment, stock buyback plan Construction technology company Trimble rose almost 2% in extended trading after the company announced a $2.2 billion sale of its transportation and logistics segment. The sale will take place over two transactions, and is subject to certain closing agreements, Trimble said in a news release. Trimble's board also authorized a new $1.7 billion stock buyback program as part of the announcement. Trimble 1-day. — Davis Giangiulio 4 Hours Ago Worthington Enterprises surges after earnings Shares of Worthington Enterprises jumped more than 12% after it delivered better-than-expected results in its fiscal second-quarter earnings report. Worthington Enterprises 1-day. Adjusted earnings for the industrial manufacturing company came in at 90 cents per share, compared to analysts polled by FactSet's estimates for 71 cents. Revenue also topped expectations. — Davis Giangiulio 8 Hours Ago Jack Henry & Associates drops on downgrade from Barclays Shares of the fintech company slid 4% on the back of a downgrade and price target cut from Barclays. The firm lowered its rating on Jack Henry to equal weight from overweight. Analyst Nik Cremo also dialed back his price target to $155 per share from $190, suggesting just 1% upside from Monday's close. Jack Henry & Associates on Tuesday -- Darla Mercado 8 Hours Ago Kodiak Sciences rises on eye treatment’s positive results in Phase 3 trial Shares rose after the biotech reported that its experimental eye drug Keyzelody met its primary and secondary endpoints in a Phase 3 trial to treat patients with macular edema secondary to inflammation. Kodiak was last up 9% on the day. Kodiak Sciences in Tuesday's trading --Darla Mercado, Nick Wells 8 Hours Ago Insurance company Lemonade jumps on insider purchase Shares of Lemonade were last up 7% after president and director Shai Wininger disclosed the purchase of 28,000 shares at an average price of $36.08 each. In all, the transaction is valued at just over $1 million. Lemonade on Tuesday The year has been rocky for the stock, with Lemonade down almost 48% in 2026. -- Darla Mercado, Nick Wells 8 Hours Ago Cybersecurity stocks stage a rebound The Global X Cybersecurity ETF (BUG) jumped more than 3% on Tuesday, poised to snap a four-day slide. Global X Cybersecurity ETF (BUG) in the past five days Cloudflare led the cohort, rising 11% after signing a seven-year deal worth more than $8.6 billion with an unnamed U.S. artificial intelligence company. Other cybersecurity plays on an upswing include Rubrik , up nearly 10%, and Okta , up about 5%. -- Darla Mercado, Nick Wells 8 Hours Ago Nvidia slips to fresh 52-week low Shares of the embattled chipmaker slumped to a new 52-week low on Tuesday, tumbling to $119.76. Nvidia on Tuesday The stock was last down more than 2% on the day. Nvidia is off 35% in 2026. -- Darla Mercado 11 Hours Ago Comcast shares rise after upgrade Comcast shares rose 2.4% after JPMorgan upgraded the stock to overweight from neutral ahead of its mid-2027 separation into two businesses, including the spin off of NBCUniversal. Analyst is Sebastiano Petti raised his price target to $34, from $29, implying 30% upside from Monday's close for the stock. \"Separation provides a near-term catalyst to unlock embedded NBCU value. We believe Comcast's consolidated valuation primarily reflects investor concerns around structural broadband share losses and pressured cable earnings, obscuring the strategic value of NBCU's differentiated media and entertainment assets,\" read a note from the firm. \"The planned mid-2027 separation should allow investors to value the two businesses independently, potentially driving meaningful multiple expansion and price discovery for [Content and Experiences].\" — Sarah Min 13 Hours Ago Nvidia shares tick higher Nvidia shares gained 0.8%, one day after falling to its lowest close going back to May 2005. On Monday, it erased all its gains since Jensen Huang was reinstated as CEO. — Sarah Min , Hugh Leask 13 Hours Ago Tesla shares rise Signage at a Tesla store in Colma, California, US, on Tuesday, Oct. 20, 2026. David Paul Morris | Bloomberg | Getty Images Tesla shares gained 2.5% after the electric vehicle maker said the European Union had voted to approve the roll-out of its Assisted Driving technology across the bloc. \"Rollout will begin once the European Commission publishes approval – the software is ready to go,\" Tesla said in a post on X on Tuesday. — Sarah Min , Kai Nicol-Schwarz 13 Hours Ago Oracle shares jump The New York Stock Exchange welcomes executives and guests of Oracle (NYSE: ORCL) to the podium on Sept. 9th, 2026. NYSE Oracle shares jumped 4% after the enterprise software vendor posted second quarter earnings of $2.04 per share, excluding items, on revenues of $22.09 billion. That topped analysts' expectations for per-share earnings of $1.89 on revenues of $21.32 billion, according to consensus estimates from LSEG. — Sarah Min 13 Hours Ago Cloudflare shares rally after deal Cloudflare shares rallied 6% after the cybersecurity cloud company said it made an $8.6 billion infrastructure deal with an unnamed U.S.-based AI company, in a seven-year agreement. — Sarah Min 13 Hours Ago Pfizer shares tick higher after guidance Pfizer Inc. signage on the floor of the New York Stock Exchange (NYSE) in New York, US, on Wednesday, March 4, 2026. Michael Nagle | Bloomberg | Getty Images Pfizer shares ticked higher by 0.3% on Tuesday after the pharmaceutical giant forecast 2027 guidance that largely came in weaker than expected, signaling another transition year as patent expirations for older drugs and other headwinds pull total revenue down despite the growth of newer products. — Annika Kim Constantino, Sarah Min",
+   "article_text": "Stocks moving the most today: Live updates Skip Navigation Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu Samuel Boivin | Nurphoto | Getty Images On Tuesday, Oracle rose on stronger-than-expected quarterly earnings, while Cloudflare jumped on the back of a seven-year agreement for more than $8.6 billion with a U.S.-based artificial intelligence company. Cybersecurity companies as a cohort rose alongside Cloudflare, putting the Global X Cybersecurity ETF (BUG) on pace to end a four-day slide. Nvidia unwound earlier gains and dropped to a 52-week low. Follow along as CNBC highlights the biggest moves on Wall Street. 4 Hours Ago Allstate discloses that it’s investigating suspected AI-driven cyberattacks Shares of Allstate slid after the insurer disclosed that it's investigating what it believes were cyberattacks driven by artificial intelligence. The company said that starting Nov. 18 it identified periods of suspicious activity in its technology environment. Allstate took applications offline as part of its response process, which temporarily disrupted customer service and new business sales functions, the insurer said. Allstate said that its investigation is ongoing, but it doesn't believe that the incident is likely to have a material impact on its financial condition. Shares were last down about 1%. -- Darla Mercado 4 Hours Ago Trimble rises on sale of business segment, stock buyback plan Construction technology company Trimble rose almost 2% in extended trading after the company announced a $2.2 billion sale of its transportation and logistics segment. The sale will take place over two transactions, and is subject to certain closing agreements, Trimble said in a news release. Trimble's board also authorized a new $1.7 billion stock buyback program as part of the announcement. Trimble 1-day. — Davis Giangiulio 5 Hours Ago Worthington Enterprises surges after earnings Shares of Worthington Enterprises jumped more than 12% after it delivered better-than-expected results in its fiscal second-quarter earnings report. Worthington Enterprises 1-day. Adjusted earnings for the industrial manufacturing company came in at 90 cents per share, compared to analysts polled by FactSet's estimates for 71 cents. Revenue also topped expectations. — Davis Giangiulio 8 Hours Ago Jack Henry & Associates drops on downgrade from Barclays Shares of the fintech company slid 4% on the back of a downgrade and price target cut from Barclays. The firm lowered its rating on Jack Henry to equal weight from overweight. Analyst Nik Cremo also dialed back his price target to $155 per share from $190, suggesting just 1% upside from Monday's close. Jack Henry & Associates on Tuesday -- Darla Mercado 8 Hours Ago Kodiak Sciences rises on eye treatment’s positive results in Phase 3 trial Shares rose after the biotech reported that its experimental eye drug Keyzelody met its primary and secondary endpoints in a Phase 3 trial to treat patients with macular edema secondary to inflammation. Kodiak was last up 9% on the day. Kodiak Sciences in Tuesday's trading --Darla Mercado, Nick Wells 8 Hours Ago Insurance company Lemonade jumps on insider purchase Shares of Lemonade were last up 7% after president and director Shai Wininger disclosed the purchase of 28,000 shares at an average price of $36.08 each. In all, the transaction is valued at just over $1 million. Lemonade on Tuesday The year has been rocky for the stock, with Lemonade down almost 48% in 2026. -- Darla Mercado, Nick Wells 8 Hours Ago Cybersecurity stocks stage a rebound The Global X Cybersecurity ETF (BUG) jumped more than 3% on Tuesday, poised to snap a four-day slide. Global X Cybersecurity ETF (BUG) in the past five days Cloudflare led the cohort, rising 11% after signing a seven-year deal worth more than $8.6 billion with an unnamed U.S. artificial intelligence company. Other cybersecurity plays on an upswing include Rubrik , up nearly 10%, and Okta , up about 5%. -- Darla Mercado, Nick Wells 9 Hours Ago Nvidia slips to fresh 52-week low Shares of the embattled chipmaker slumped to a new 52-week low on Tuesday, tumbling to $119.76. Nvidia on Tuesday The stock was last down more than 2% on the day. Nvidia is off 35% in 2026. -- Darla Mercado 12 Hours Ago Comcast shares rise after upgrade Comcast shares rose 2.4% after JPMorgan upgraded the stock to overweight from neutral ahead of its mid-2027 separation into two businesses, including the spin off of NBCUniversal. Analyst is Sebastiano Petti raised his price target to $34, from $29, implying 30% upside from Monday's close for the stock. \"Separation provides a near-term catalyst to unlock embedded NBCU value. We believe Comcast's consolidated valuation primarily reflects investor concerns around structural broadband share losses and pressured cable earnings, obscuring the strategic value of NBCU's differentiated media and entertainment assets,\" read a note from the firm. \"The planned mid-2027 separation should allow investors to value the two businesses independently, potentially driving meaningful multiple expansion and price discovery for [Content and Experiences].\" — Sarah Min 13 Hours Ago Nvidia shares tick higher Nvidia shares gained 0.8%, one day after falling to its lowest close going back to May 2005. On Monday, it erased all its gains since Jensen Huang was reinstated as CEO. — Sarah Min , Hugh Leask 13 Hours Ago Tesla shares rise Signage at a Tesla store in Colma, California, US, on Tuesday, Oct. 20, 2026. David Paul Morris | Bloomberg | Getty Images Tesla shares gained 2.5% after the electric vehicle maker said the European Union had voted to approve the roll-out of its Assisted Driving technology across the bloc. \"Rollout will begin once the European Commission publishes approval – the software is ready to go,\" Tesla said in a post on X on Tuesday. — Sarah Min , Kai Nicol-Schwarz 13 Hours Ago Oracle shares jump The New York Stock Exchange welcomes executives and guests of Oracle (NYSE: ORCL) to the podium on Sept. 9th, 2026. NYSE Oracle shares jumped 4% after the enterprise software vendor posted second quarter earnings of $2.04 per share, excluding items, on revenues of $22.09 billion. That topped analysts' expectations for per-share earnings of $1.89 on revenues of $21.32 billion, according to consensus estimates from LSEG. — Sarah Min 13 Hours Ago Cloudflare shares rally after deal Cloudflare shares rallied 6% after the cybersecurity cloud company said it made an $8.6 billion infrastructure deal with an unnamed U.S.-based AI company, in a seven-year agreement. — Sarah Min 13 Hours Ago Pfizer shares tick higher after guidance Pfizer Inc. signage on the floor of the New York Stock Exchange (NYSE) in New York, US, on Wednesday, March 4, 2026. Michael Nagle | Bloomberg | Getty Images Pfizer shares ticked higher by 0.3% on Tuesday after the pharmaceutical giant forecast 2027 guidance that largely came in weaker than expected, signaling another transition year as patent expirations for older drugs and other headwinds pull total revenue down despite the growth of newer products. — Annika Kim Constantino, Sarah Min",
    "source": "CNBC Top",
    "category": "markets",
    "type": "markets",
@@ -8416,412 +8834,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-15T22:06:50+00:00",
    "tickers": []
-  },
-  {
-   "id": "edf467184aad",
-   "title": "Organigram and Aurora Shareholders are Reminded to Vote FOR the Arrangement by December 21; Egan-Jones is Third Proxy Advisory Firm to Recommend in Favour of Organigram and Aurora Transaction",
-   "link": "https://biztoc.com/x/b6e35c2cac162d18?ref=rss",
-   "summary": "Organigram and Aurora shareholders are reminded to vote in advance of the December 21 proxy voting deadlines. Your vote is important no matter how many",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-15T22:06:49+00:00",
-   "tickers": []
-  },
-  {
-   "id": "3aff601316dd",
-   "title": "UnitedHealth issues mixed 2027 outlook as it cuts costs",
-   "link": "https://biztoc.com/x/512de98cb60180bf?ref=rss",
-   "summary": "UnitedHealth Group on Tuesday issued positive guidance for the final quarter of the year, but also offered a mixed outlook for 2027. The healthcare giant raised its adjusted profit outlook for 2026 to $20.75 per share. That compares to previous guidance of $20.50 per share. UnitedHealth also…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-12-15T22:06:49+00:00",
-   "tickers": [
-    "UNH"
-   ]
-  },
-  {
-   "id": "774f441c1d19",
-   "title": "1 ‘Picks-and-Shovels’ Play on AI Data Centers That Yields 2.3%",
-   "link": "https://biztoc.com/x/37aee74dafa780e4?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-15T22:06:44+00:00",
-   "tickers": []
-  },
-  {
-   "id": "d04014b303fe",
-   "title": "L'Oréal Bets Big on Botox Alternatives and Injectables Like Kysse and Sculptra",
-   "link": "https://biztoc.com/x/d56cd2f1f80f08de?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-15T22:06:43+00:00",
-   "tickers": []
-  },
-  {
-   "id": "fe35aac89415",
-   "title": "Nvidia provided Oracle’s $15.7 billion equipment financing, Semafor reports",
-   "link": "https://www.investing.com/news/stock-market-news/nvidia-provided-oracles-157-billion-equipment-financing-semafor-reports-5088386",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-15T22:06:43+00:00",
-   "tickers": [
-    "ORCL"
-   ]
-  },
-  {
-   "id": "4eddb62278ef",
-   "title": "Hyperliquid's Open Playbook Unnerves DRW Founder Don Wilson",
-   "link": "https://biztoc.com/x/dd78229066462d78?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-15T22:06:42+00:00",
-   "tickers": []
-  },
-  {
-   "id": "9bd4cc76f7ea",
-   "title": "Meet the leaders of every G20 member. Only 4 are women",
-   "link": "https://biztoc.com/x/e4dad064bbc772d9?ref=rss",
-   "summary": "The 2026 G20 Leaders' Summit is at the Trump National Doral Miami. Anna Moneymaker/Getty Images The G20 Leaders' Summit is an annual forum to discuss global issues, politics, and the economy. Summit participants include presidents, chancellors, prime ministers, and other leaders. Only four leaders…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-15T22:06:42+00:00",
-   "tickers": []
-  },
-  {
-   "id": "585508d0caae",
-   "title": "RBA Sells Gold, Woolworths, Home Values Plunge: Australia Briefing",
-   "link": "https://biztoc.com/x/6a13eaa3c41811cd?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-12-15T22:06:41+00:00",
-   "tickers": [
-    "RBA"
-   ]
-  },
-  {
-   "id": "5c4fa8b9606d",
-   "title": "Bitcoin Holders Move Tokens to Reduce Exposure to Quantum Attack",
-   "link": "https://biztoc.com/x/6dfe141e7e4420a6?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-12-15T22:06:41+00:00",
-   "tickers": []
-  },
-  {
-   "id": "4057ef01991a",
-   "title": "Capital Power Announces Closing of US$350 Million of Junior Subordinated Notes",
-   "link": "https://biztoc.com/x/c2dab2734b92fd38?ref=rss",
-   "summary": "EDMONTON, Alberta, Dec. 15, 2026 (GLOBE NEWSWIRE) -- Capital Power Corporation (TSX:CPX) (“Capital Power” or the “Company”) announced today the closing of",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-15T22:06:41+00:00",
-   "tickers": []
-  },
-  {
-   "id": "c00647dd27cb",
-   "title": "Heico Earnings Didn’t Calm Investors Worried About ‘Peak Aftermarket’",
-   "link": "https://biztoc.com/x/d2f6b54ef2c5831a?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-15T22:06:38+00:00",
-   "tickers": []
-  },
-  {
-   "id": "1252f7e94c06",
-   "title": "Edesa Biotech Reports Fiscal Year 2026 Results",
-   "link": "https://biztoc.com/x/18cf1fa69ac2131d?ref=rss",
-   "summary": "TORONTO, Dec. 15, 2026 (GLOBE NEWSWIRE) -- Edesa Biotech, Inc. (Nasdaq:EDSA), a clinical-stage biopharmaceutical company focused on developing",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "earnings",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-15T22:06:37+00:00",
-   "tickers": [
-    "NDAQ"
-   ]
-  },
-  {
-   "id": "dd92ff715eab",
-   "title": "Taking Your First RMD? Why Delaying to April 1 Triggers a Double Tax Hit",
-   "link": "https://biztoc.com/x/1d0bb1b2428390e8?ref=rss",
-   "summary": "Taking Your First RMD? Why Delaying to April 1 Triggers a Double Tax Hit When you finally reach the age when the IRS requires you to start tapping your traditional retirement account, the tax code offers what sounds like a generous grace period. Required minimum distributions, or RMDs, are…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-15T22:06:32+00:00",
-   "tickers": [
-    "RMD"
-   ]
-  },
-  {
-   "id": "ee3437f392ae",
-   "title": "Anthropic details safety risks of unreleased Model 7 after CEO says no current models are too risky to release",
-   "link": "https://biztoc.com/x/b4678cbcc4f38ea3?ref=rss",
-   "summary": "Anthropic CEO Dario Amodei said in a \"60 Minutes\" interview taped last week and broadcast Sunday that none of the artificial intelligence company's current models are too dangerous or unpredictable to release to the public, one day before Anthropic published an internal safety assessment detailing…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-15T22:06:32+00:00",
-   "tickers": []
-  },
-  {
-   "id": "3e0f3bf9cd75",
-   "title": "Closed-End Funds Can Trade for Less Than What They Own. What $300,000 Across Four of Them Pays a Month, and the Catch Behind the Discount",
-   "link": "https://biztoc.com/x/cf824ab388a4068e?ref=rss",
-   "summary": "Closed-End Funds Can Trade for Less Than What They Own. What $300,000 Across Four of Them Pays a Month, and the Catch Behind the Discount You spot a fund that pays a big check every month, and its share price sits below what its holdings are worth. It feels like a store selling dollar bills for 90…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-15T22:06:27+00:00",
-   "tickers": []
-  },
-  {
-   "id": "8a451ea0a726",
-   "title": "8-K - JELD-WEN Holding, Inc. (0001674335) (Filer)",
-   "link": "https://www.sec.gov/Archives/edgar/data/1674335/000167433526000149/0001674335-26-000149-index.htm",
-   "summary": "Filed: 2026-12-15 AccNo: 0001674335-26-000149 Size: 745 KB Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
-   "article_text": "",
-   "source": "SEC 8-K Filings",
-   "category": "filings",
-   "type": "8k",
-   "sentiment": "neutral",
-   "domain": "sec.gov",
-   "published": "2026-12-15T22:06:27+00:00",
-   "tickers": []
-  },
-  {
-   "id": "518cb7dfea6c",
-   "title": "Why Minnesota’s prosecution of Alex Pretti’s killer faces such long odds",
-   "link": "https://biztoc.com/x/4a891bd0e7dde029?ref=rss",
-   "summary": "Prosecutors in Minnesota charged a Border Patrol agent with murder in the death of Alex Pretti. | Bridget Bennett/MinnPost/CatchLight via Getty Images On Tuesday, prosecutors in Hennepin County, Minnesota announced that they are charging Jesus Ochoa, the US Border Patrol agent who fatally shot…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-15T22:06:27+00:00",
-   "tickers": []
-  },
-  {
-   "id": "ff7c5c95eaec",
-   "title": "For Leftists Like Mamdani, Bigotry Is A One-Way Street",
-   "link": "https://biztoc.com/x/fd8b4d6801b5a0b7?ref=rss",
-   "summary": "By Issues & Insights Editorial Board | December 15, 2026 Question: When does bigotry and “violent” rhetoric lead to violence? Answer: Only when it’s coming out of a conservative’s mouth. That, at least, is the message New York Mayor Zohran Mamdani delivered, albeit inadvertently, over the…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-15T22:06:25+00:00",
-   "tickers": []
-  },
-  {
-   "id": "fe8e50bc6bb6",
-   "title": "Government faces rash of cyberattacks fueled by \"dirt cheap\" AI",
-   "link": "https://biztoc.com/x/bcee746909d4044f?ref=rss",
-   "summary": "A wave of artificial intelligence-linked cyberattacks is hitting government agencies across the U.S., paralyzing state jobless aid systems, hindering Affordable Care Act plan enrollment and causing other service disruptions. Luke Abrams, co-founder of identity verification platform FaceSign, said…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-15T22:06:25+00:00",
-   "tickers": []
-  },
-  {
-   "id": "742565894d5f",
-   "title": "Chinese-Labeled Pesticides, $1 Million Cash, 385,000 Plants: Inside California's Massive Pot Bust",
-   "link": "https://biztoc.com/x/ad73f450deb4bfda?ref=rss",
-   "summary": "Chinese-Labeled Pesticides, $1 Million Cash, 385,000 Plants: Inside California's Massive Pot Bust Authored by Naveen Athrappully via The Epoch Times, More than 400 officers raided one of the largest illegal marijuana sites in the country - with the capacity to grow some $3.5 billion worth per…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-15T22:06:19+00:00",
-   "tickers": []
-  },
-  {
-   "id": "a22470087b9c",
-   "title": "Trinity Biotech Announces Transition from Nasdaq to OTC Market",
-   "link": "https://www.globenewswire.com/news-release/2026/12/15/3422206/8624/en/trinity-biotech-announces-transition-from-nasdaq-to-otc-market.html",
-   "summary": "– Decision reflects broader strategy to align capital structure with established diagnostics and high-growth focused Precision Health businesses – – Decision reflects broader strategy to align capital structure with established diagnostics and high-growth focused Precision Health businesses –",
-   "article_text": "",
-   "source": "GlobeNewswire",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "globenewswire.com",
-   "published": "2026-12-15T22:06:00+00:00",
-   "tickers": [
-    "NDAQ"
-   ]
-  },
-  {
-   "id": "bdfec91e74b6",
-   "title": "8-K - Allarity Therapeutics, Inc. (0001860657) (Filer)",
-   "link": "https://www.sec.gov/Archives/edgar/data/1860657/000121390026129780/0001213900-26-129780-index.htm",
-   "summary": "Filed: 2026-12-15 AccNo: 0001213900-26-129780 Size: 185 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
-   "article_text": "",
-   "source": "SEC 8-K Filings",
-   "category": "filings",
-   "type": "8k",
-   "sentiment": "neutral",
-   "domain": "sec.gov",
-   "published": "2026-12-15T22:05:14+00:00",
-   "tickers": []
-  },
-  {
-   "id": "5b077538cec0",
-   "title": "Fulton Financial boosts dividend and announces $200M stock buyback program",
-   "link": "https://seekingalpha.com/news/4683078-fulton-financial-boosts-dividend-and-announces-200m-stock-buyback-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha M&A",
-   "category": "ma",
-   "type": "upgrade",
-   "sentiment": "positive",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-15T22:05:11+00:00",
-   "tickers": []
-  },
-  {
-   "id": "d71594564ff7",
-   "title": "Naked Wines plc (MJWNY) Q2 2027 Earnings Call Transcript",
-   "link": "https://seekingalpha.com/article/4978103-naked-wines-plc-mjwny-q2-2027-earnings-call-transcript?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "earnings",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-15T22:04:23+00:00",
-   "tickers": []
-  },
-  {
-   "id": "3ad459af1d77",
-   "title": "Kura Oncology, Inc. (KURA) Discusses Ziftomenib FLT3 Inhibitor Combination Data in AML Transcript",
-   "link": "https://seekingalpha.com/article/4978102-kura-oncology-inc-kura-discusses-ziftomenib-flt3-inhibitor-combination-data-in-aml-transcript?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-15T22:04:21+00:00",
-   "tickers": []
-  },
-  {
-   "id": "2ad255f037d2",
-   "title": "Cotton Fading Lower on Tuesday",
-   "link": "https://www.nasdaq.com/articles/cotton-fading-lower-tuesday-1",
-   "summary": "Cotton futures are trading with midday losses of 76 to 87 points across the front months on Tuesday. Crude oil is down $1.52 per barrel on the session to $76.00, with the US dollar index $0.224 lower on the day. The Seam reported 5,766 bales sold on 12/14 at an...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-15T22:04:20+00:00",
-   "tickers": []
-  },
-  {
-   "id": "d245bfca6b8a",
-   "title": "Hon Hai Technology Group (Foxconn) erhält erstmals A2-Rating von Moody's Ratings; Ausblick „stabil\"",
-   "link": "https://www.prnewswire.com/news-releases/hon-hai-technology-group-foxconn--erhalt-erstmals-a2-rating-von-moodys-ratings-ausblick-stabil-302968438.html",
-   "summary": "TAIPEI, 15. Dez. 2026 /PRNewswire/ -- Die Hon Hai Technology Group (Foxconn) (TWSE:2317), der weltweit größte Elektronikhersteller und Anbieter von KI-Servern, hat von Moody's Ratings erstmals ein Emittentenrating von „A2\" erhalten. Der Ausblick für die Ratings, die unter dem offiziellen...",
-   "article_text": "",
-   "source": "PR Newswire All",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "prnewswire.com",
-   "published": "2026-12-15T22:04:00+00:00",
-   "tickers": [
-    "MCO"
-   ]
-  },
-  {
-   "id": "8b08271e88ce",
-   "title": "8-K - DeFi Capital Markets, Inc. (0000102109) (Filer)",
-   "link": "https://www.sec.gov/Archives/edgar/data/102109/000110465926137400/0001104659-26-137400-index.htm",
-   "summary": "Filed: 2026-12-15 AccNo: 0001104659-26-137400 Size: 259 KB Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year Item 9.01: Financial Statements and Exhibits",
-   "article_text": "",
-   "source": "SEC 8-K Filings",
-   "category": "filings",
-   "type": "8k",
-   "sentiment": "neutral",
-   "domain": "sec.gov",
-   "published": "2026-12-15T22:03:57+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8832,6 +8844,7 @@
   "PNC": "The PNC Financial Services Group",
   "CTSH": "Cognizant Technology Solutions",
   "DJT": "Trump Media & Technology Group",
+  "HDV": "iShares Core High Dividend ETF",
   "HII": "Huntington Ingalls Industries",
   "BAM": "Brookfield Asset Management",
   "CHH": "Choice Hotels International",
@@ -8851,6 +8864,7 @@
   "WBD": "Warner Bros. Discovery",
   "CRWD": "CrowdStrike Holdings",
   "PG": "The Procter & Gamble",
+  "RY": "Royal Bank of Canada",
   "ABT": "Abbott Laboratories",
   "ACGL": "Arch Capital Group",
   "BEN": "Franklin Resources",
@@ -8869,6 +8883,7 @@
   "THO": "THOR Industries",
   "BTU": "Peabody Energy",
   "CNH": "CNH Industrial",
+  "DPZ": "Domino's Pizza",
   "FLNC": "Fluence Energy",
   "GLXY": "Galaxy Digital",
   "GM": "General Motors",
@@ -8882,6 +8897,7 @@
   "UNH": "United Health",
   "MSTR": "MicroStrategy",
   "DTM": "DT Midstream",
+  "RBC": "RBC Bearings",
   "SPY": "SPDR S&P 500",
   "STT": "State Street",
   "GOOGL": "Google Cloud",
@@ -8906,7 +8922,6 @@
   "DT": "Dynatrace",
   "FRO": "Frontline",
   "HRB": "H&R Block",
-  "RBA": "RB Global",
   "SBUX": "Starbucks",
   "NWSA": "News Corp",
   "APH": "Amphenol",
@@ -8932,6 +8947,7 @@
   "LEN": "Lennar",
   "M": "Macy's",
   "NDAQ": "Nasdaq",
+  "NTRA": "Natera",
   "ORCL": "Oracle",
   "PFE": "Pfizer",
   "RDDT": "Reddit",
