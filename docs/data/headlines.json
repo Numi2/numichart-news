@@ -1,8 +1,24 @@
 {
- "generated": "2026-12-17T09:25:14.812981+00:00",
+ "generated": "2026-12-17T09:32:07.312505+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "3e8fac67bd33",
+   "title": "SSO: AI Sell-Off Overshoots, Positioning For A Year-End Rebound",
+   "link": "https://seekingalpha.com/article/4978546-sso-ai-sell-off-overshoots-positioning-for-a-year-end-rebound?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-17T09:28:52+00:00",
+   "tickers": [
+    "SSO"
+   ]
+  },
   {
    "id": "0b47fc4bc196",
    "title": "Stock futures climb as S&P 500 fights to maintain 2026 gains: Live updates",
@@ -15,6 +31,20 @@
    "sentiment": "positive",
    "domain": "cnbc.com",
    "published": "2026-12-17T09:23:25+00:00",
+   "tickers": []
+  },
+  {
+   "id": "577a50b6bfb4",
+   "title": "Stock futures gain as Wall Street looks to sustain rebound",
+   "link": "https://seekingalpha.com/news/4683725-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "ma",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-17T09:22:46+00:00",
    "tickers": []
   },
   {
@@ -8699,36 +8729,6 @@
    "domain": "ft.com",
    "published": "2026-12-17T05:00:16+00:00",
    "tickers": []
-  },
-  {
-   "id": "a53e87ddf3f1",
-   "title": "BP just made itself a more attractive takeover target",
-   "link": "https://www.ft.com/content/582fcaaa-c875-46a4-bd55-05f9d0c257d3?syn-25a6b1a6=1",
-   "summary": "It may not quite have caught up with its rivals, but that’s hardly surprising given its past strategic blunders",
-   "article_text": "",
-   "source": "FT Companies",
-   "category": "stocks",
-   "type": "ma",
-   "sentiment": "neutral",
-   "domain": "ft.com",
-   "published": "2026-12-17T05:00:16+00:00",
-   "tickers": [
-    "BP"
-   ]
-  },
-  {
-   "id": "3912cb0a7ef3",
-   "title": "The ghosts of corrections past",
-   "link": "https://www.ft.com/content/4ee03488-a81c-4dad-91e3-bf3e5d8b79a3?syn-25a6b1a6=1",
-   "summary": "If things get worse for stocks, the Fed won’t be able to save us",
-   "article_text": "",
-   "source": "FT Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "ft.com",
-   "published": "2026-12-17T05:00:16+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8745,6 +8745,7 @@
   "GS": "The Goldman Sachs Group",
   "AMD": "Advanced Micro Devices",
   "SH": "ProShares Short S&P500",
+  "SSO": "ProShares Ultra S&P500",
   "EIX": "Edison International",
   "RY": "Royal Bank of Canada",
   "SPHR": "Sphere Entertainment",
