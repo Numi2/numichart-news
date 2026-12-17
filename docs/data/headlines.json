@@ -1,8 +1,277 @@
 {
- "generated": "2026-12-17T19:37:39.749025+00:00",
+ "generated": "2026-12-17T19:44:06.744347+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "9e3d7fe27c41",
+   "title": "Wave Life Sciences advances 13% as biotech peers rally",
+   "link": "https://seekingalpha.com/news/4684057-wave-life-sciences-advances-13-percent-as-biotech-peers-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "ma",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-17T19:41:31+00:00",
+   "tickers": [
+    "WVE"
+   ]
+  },
+  {
+   "id": "10fb4a57f609",
+   "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+   "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+   "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "macro",
+   "sentiment": "negative",
+   "domain": "cnbc.com",
+   "published": "2026-12-17T19:40:59+00:00",
+   "tickers": []
+  },
+  {
+   "id": "90b18ef7e7f4",
+   "title": "Cattle Showing Mixed Midday Trade, as Beef Falls",
+   "link": "https://www.nasdaq.com/articles/cattle-showing-mixed-midday-trade-beef-falls",
+   "summary": "Live cattle futures are mixed, with nearby contracts within 15 cents of unchanged. Cash trade has seen very light $210 sale in the North, with dressed trade at $325-328. The Thursday morning Fed Cattle Exchange online auction showed $315 dressed sales on 80 of the 1,880 head offered, with other...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-17T19:40:23+00:00",
+   "tickers": []
+  },
+  {
+   "id": "d6ce0d75610d",
+   "title": "Wheat Posting Mixed Midday Trade",
+   "link": "https://www.nasdaq.com/articles/wheat-posting-mixed-midday-trade-1",
+   "summary": "The wheat complex is coming back from early day session weakness, with contracts mixed at midday. Chicago SRW futures are 2 to 4 cents higher at the midday part of the session. KC wheat futures are up fractionally to a penny in the nearbys. MPLS Spring wheat futures were down...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-17T19:40:23+00:00",
+   "tickers": []
+  },
+  {
+   "id": "282b8509f674",
+   "title": "Soybean Bulls Rallying Back on Thursday",
+   "link": "https://www.nasdaq.com/articles/soybean-bulls-rallying-back-thursday",
+   "summary": "Soybeans are posting Thursday gains of 13 to 16 ½ cents across the front months a midday. The cmdtyView national average Cash Bean price is up 14 3/4 cents at $12.00. Soymeal futures are within a dollar of unchanged, with Soy Oil futures 160 to 165 points higher. USDA released...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-17T19:40:23+00:00",
+   "tickers": []
+  },
+  {
+   "id": "42611e4b675e",
+   "title": "Crude Prices Soar as Iranian Attacks Threaten Middle Eastern Oil Exports",
+   "link": "https://www.nasdaq.com/articles/crude-prices-soar-iranian-attacks-threaten-middle-eastern-oil-exports",
+   "summary": "January WTI crude oil (CLF27 ) is up +3.07 (+3.92%) today, and January RBOB gasoline (RBF27 ) is up +0.0369 (+1.53%). Crude oil and gasoline prices are moving sharply higher for a second day today as Iran intensifies its attacks on merchant shipping in the Persian Gulf, threatening to disrupt...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-17T19:40:22+00:00",
+   "tickers": []
+  },
+  {
+   "id": "325edfe79396",
+   "title": "Higher India Sugar Imports Boost Prices",
+   "link": "https://www.nasdaq.com/articles/higher-india-sugar-imports-boost-prices",
+   "summary": "March NY world sugar #11 (SBH27 ) is up +0.13 (+0.74%) today, and March London ICE white sugar #5 (SWH27 ) is up +6.40 (+1.27%). Sugar prices are moving higher today after the Indian government said it may boost its sugar imports. Indian Food Secretary Chopra said today that India’s...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-17T19:40:22+00:00",
+   "tickers": [
+    "ICE"
+   ]
+  },
+  {
+   "id": "03d10b92a153",
+   "title": "Cocoa Prices Jump as Dryness in West Africa Threatens Cocoa Crops",
+   "link": "https://www.nasdaq.com/articles/cocoa-prices-jump-dryness-west-africa-threatens-cocoa-crops",
+   "summary": "March ICE NY cocoa (CCH27 ) is up +209 (+4.02%) today, and March ICE London cocoa #7 (CAH27 ) is up +165 (+3.77%). Cocoa prices are sharply higher today on West African crop concerns, amid reports that seasonal Harmattan winds are creating excessive dryness that could imperil the West African...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-17T19:40:22+00:00",
+   "tickers": [
+    "WST",
+    "ICE"
+   ]
+  },
+  {
+   "id": "3cad05792e94",
+   "title": "Corn Pulling Off Early Lows to Post Midday Gains",
+   "link": "https://www.nasdaq.com/articles/corn-pulling-early-lows-post-midday-gains",
+   "summary": "Corn prices are showing midday gains of fractional to 1 ½ cents on Thursday. Outside factors are supportive today, with US dollar index down $0.458 and crude oil up $2.67. The CmdtyView national average Cash Corn price is up 2 ¾ cents at $4.04 1/4. Export Sales data from this...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-17T19:40:22+00:00",
+   "tickers": [
+    "POST"
+   ]
+  },
+  {
+   "id": "2dcbb22c1085",
+   "title": "Stocks Rally on Strength in Chipmakers",
+   "link": "https://www.nasdaq.com/articles/stocks-rally-strength-chipmakers",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) is up +1.72% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up +0.86%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +2.43%. December E-mini S&P futures (ESZ26 ) are up +1.75%, and December E-mini Nasdaq futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-17T19:40:21+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
+  },
+  {
+   "id": "4ddfba33e4bf",
+   "title": "Dollar Falls as Stocks Surge",
+   "link": "https://www.nasdaq.com/articles/dollar-falls-stocks-surge",
+   "summary": "The dollar index (DXY00 ) is down by -0.29% today, falling back from Wednesday’s 1.75-year high. The dollar is under pressure today as a sharp stock rally curbs liquidity demand for the dollar. Also, a stronger euro is weighing on the dollar after the ECB hiked interest rates and raised...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-17T19:40:21+00:00",
+   "tickers": []
+  },
+  {
+   "id": "9a52a14f5f4f",
+   "title": "Soybeans Bouncing Higher on Thursday Morning",
+   "link": "https://www.nasdaq.com/articles/soybeans-bouncing-higher-thursday-morning-0",
+   "summary": "Soybeans are trading with gains of 9 to 12 cents on Thursday morning. Futures faded off early gains on Wednesday, as contracts closed mixed, down 2 cents to 2 cents higher. Open interest suggested some short covering, down 19.176 contracts on Wednesday. The cmdtyView national average Cash Bean price was...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-17T19:40:21+00:00",
+   "tickers": []
+  },
+  {
+   "id": "87216d5af28f",
+   "title": "What Should Alibaba Group Holding Limited Investors Know After 7.05% Stock Drop? The Law Offices of Frank R. Cruz Outlines Securities Fraud Class Action Lead Plaintiff Deadline",
+   "link": "https://www.prnewswire.com/news-releases/what-should-alibaba-group-holding-limited-investors-know-after-7-05-stock-drop-the-law-offices-of-frank-r-cruz-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302970471.html",
+   "summary": "Lawsuit alleges Alibaba Group Holding Limited made misleading statements to investors from May 23, 2024 to November 11, 2026; lead plaintiff motions are due January 19, 2027 LOS ANGELES, Dec. 17, 2026 /PRNewswire/ -- The Law Offices of Frank R. Cruz today announced a class action lawsuit...",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "legal",
+   "sentiment": "negative",
+   "domain": "prnewswire.com",
+   "published": "2026-12-17T19:40:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "ef2162228432",
+   "title": "Seven Striking Comparisons of Pre-Retiree Expectations and Retiree Realities",
+   "link": "https://www.prnewswire.com/news-releases/seven-striking-comparisons-of-pre-retiree-expectations-and-retiree-realities-302971182.html",
+   "summary": "New report examines the retirement preparedness and vulnerabilities of pre-retirees and retirees LOS ANGELES, Dec. 17, 2026 /PRNewswire/ -- Pre-retirees and retirees are planning to live long lives to age 90 (median). One in 10 are planning to live to age 100 or older (11%, 12%,...",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "press",
+   "sentiment": "neutral",
+   "domain": "prnewswire.com",
+   "published": "2026-12-17T19:40:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "69567e59c729",
+   "title": "Array Technologies raised ahead of Shoals merger, Solar Edge cut at Morgan Stanley",
+   "link": "https://seekingalpha.com/news/4684049-array-technologies-raised-ahead-of-shoals-merger-solar-edge-cut-at-morgan-stanley?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-17T19:39:46+00:00",
+   "tickers": [
+    "ARRY",
+    "MS"
+   ]
+  },
+  {
+   "id": "8d021f197e1c",
+   "title": "SK hynix: Samsung May Be Catching Up At The Worst Possible Time",
+   "link": "https://seekingalpha.com/article/4978750-sk-hynix-samsung-may-be-catching-up-at-the-worst-possible-time?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-17T19:39:02+00:00",
+   "tickers": []
+  },
+  {
+   "id": "ccd8a5333523",
+   "title": "wan AIChef Unveils ultra at CES 2027, Putting a Private Chef on the Kitchen Countertop",
+   "link": "https://www.prnewswire.com/news-releases/wan-aichef-unveils-ultra-at-ces-2027-putting-a-private-chef-on-the-kitchen-countertop-302971181.html",
+   "summary": "Built for North American kitchens, ultra cooks on its own from start to finish. CES attendees can watch it cook live at the Venetian Expo, January 6 to 9. LAS VEGAS, Dec. 17, 2026 /PRNewswire/ -- wan AIChef, a pioneering smart kitchen appliance brand, will present wan AIChef ultra at CES...",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "press",
+   "sentiment": "neutral",
+   "domain": "prnewswire.com",
+   "published": "2026-12-17T19:39:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "523a52675d66",
+   "title": "Skydance Corporation advances 10% amid theatrical strategy spotlight",
+   "link": "https://seekingalpha.com/news/4684060-skydance-corporation-advances-10-percent-amid-theatrical-strategy-spotlight?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-17T19:36:43+00:00",
+   "tickers": []
+  },
   {
    "id": "2c922e660021",
    "title": "Yeni Araştırmaya Göre BD Programı Hastanelerde Kan Numuneleriyle İlgili Hataların Azaltılmasına ve Tanı Süreçlerinin Güvenilirliğinin Artırılmasına Yardımcı Oluyor",
@@ -32,6 +301,22 @@
    "tickers": []
   },
   {
+   "id": "32fe6f07706d",
+   "title": "8-K - COMMUNITY BANCORP /VT (0000718413) (Filer)",
+   "link": "https://www.sec.gov/Archives/edgar/data/718413/000165495426010632/0001654954-26-010632-index.htm",
+   "summary": "Filed: 2026-12-17 AccNo: 0001654954-26-010632 Size: 260 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+   "article_text": "",
+   "source": "SEC 8-K Filings",
+   "category": "filings",
+   "type": "8k",
+   "sentiment": "neutral",
+   "domain": "sec.gov",
+   "published": "2026-12-17T19:35:59+00:00",
+   "tickers": [
+    "VT"
+   ]
+  },
+  {
    "id": "d3f07d6df937",
    "title": "SEGG Media Relaunches Sports.com, Putting All Three Business Lines in Operation",
    "link": "https://www.globenewswire.com/news-release/2026/12/17/3424009/0/en/segg-media-relaunches-sports-com-putting-all-three-business-lines-in-operation.html",
@@ -43,6 +328,20 @@
    "sentiment": "neutral",
    "domain": "globenewswire.com",
    "published": "2026-12-17T19:35:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "187271321a08",
+   "title": "8-K - VAIL RESORTS INC (0000812011) (Filer)",
+   "link": "https://www.sec.gov/Archives/edgar/data/812011/000081201126000186/0000812011-26-000186-index.htm",
+   "summary": "Filed: 2026-12-17 AccNo: 0000812011-26-000186 Size: 265 KB Item 5.07: Submission of Matters to a Vote of Security Holders Item 9.01: Financial Statements and Exhibits",
+   "article_text": "",
+   "source": "SEC 8-K Filings",
+   "category": "filings",
+   "type": "8k",
+   "sentiment": "neutral",
+   "domain": "sec.gov",
+   "published": "2026-12-17T19:33:56+00:00",
    "tickers": []
   },
   {
@@ -566,6 +865,41 @@
    ]
   },
   {
+   "id": "bc6493225a01",
+   "title": "Stocks Surge as AI Optimism Lifts Chipmakers",
+   "link": "https://www.nasdaq.com/articles/stocks-surge-ai-optimism-lifts-chipmakers",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) is up +2.28% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up +1.54%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +3.17%. December E-mini S&P futures (ESZ26 ) are up +2.35%, and December E-mini Nasdaq futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-17T19:29:31+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
+  },
+  {
+   "id": "05148a3532b2",
+   "title": "Hogs Look to Thursday Trade, as Pork Weakens",
+   "link": "https://www.nasdaq.com/articles/hogs-look-thursday-trade-pork-weakens",
+   "summary": "Lean hog futures were down 97 cents to $1.50 at the close, with renewed pork pressure coming into play. Open interest was up 2,468 contracts, suggesting new selling. USDA’s national base hog price was reported at $32.92 in the Wednesday PM report, down $1.28 from the day prior. The CME...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-17T19:29:30+00:00",
+   "tickers": [
+    "CME"
+   ]
+  },
+  {
    "id": "860c76ec1c2c",
    "title": "Moderna retreats as analysts curb expectations for cancer shot in bladder cancer",
    "link": "https://seekingalpha.com/news/4684052-moderna-retreats-cancer-shot-data-bladder-cance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
@@ -829,6 +1163,20 @@
    ]
   },
   {
+   "id": "28eabca61ada",
+   "title": "Wheat Showing Modest Buying on Thursday Morning",
+   "link": "https://www.nasdaq.com/articles/wheat-showing-modest-buying-thursday-morning",
+   "summary": "Wheat is 3 to 5 cents higher so far on Thursday am Trade. The wheat complex fell lower on Wednesday with pressure from a stronger dollar, up $0.91 to $106.295. Chicago SRW futures were down 12 3/4 to 16 1/2 cents on the day. Open interest was up 7,752 contracts,...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-17T19:20:28+00:00",
+   "tickers": []
+  },
+  {
    "id": "b17f189e1fb9",
    "title": "Ascentage Pharma Group International (AAPG) ASH Highlights: APG-5918 Phase I Data and Hematologic Malignancy Pipeline Transcript",
    "link": "https://seekingalpha.com/article/4978762-ascentage-pharma-group-international-aapg-ash-highlights-apgminus-5918-phase-i-data-and?source=feed_all_articles",
@@ -905,6 +1253,20 @@
     "WFC",
     "MU"
    ]
+  },
+  {
+   "id": "5ccf0fcf24df",
+   "title": "Renasant Corporation Appoints Christian Bockhop as Chief Accounting Officer Effective January 1, 2027",
+   "link": "https://www.nasdaq.com/articles/renasant-corporation-appoints-christian-bockhop-chief-accounting-officer-effective-january",
+   "summary": "On December 15, 2026, the Board of Directors of Renasant Corporation appointed Christian Bockhop as Chief Accounting Officer, effective as of January 1, 2027. On the same date, the Board of Directors of Renasant Bank also appointed Mr. Bockhop as the bank's Chief Accounting Offic",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-17T19:19:13+00:00",
+   "tickers": []
   },
   {
    "id": "26ee60edd45d",
@@ -1492,22 +1854,6 @@
    "tickers": []
   },
   {
-   "id": "05148a3532b2",
-   "title": "Hogs Look to Thursday Trade, as Pork Weakens",
-   "link": "https://www.nasdaq.com/articles/hogs-look-thursday-trade-pork-weakens",
-   "summary": "Lean hog futures were down 97 cents to $1.50 at the close, with renewed pork pressure coming into play. Open interest was up 2,468 contracts, suggesting new selling. USDA’s national base hog price was reported at $32.92 in the Wednesday PM report, down $1.28 from the day prior. The CME...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-17T19:10:57+00:00",
-   "tickers": [
-    "CME"
-   ]
-  },
-  {
    "id": "43c0cdd0917c",
    "title": "Dollar Weakness Spurs Short Covering in Coffee Futures",
    "link": "https://www.nasdaq.com/articles/dollar-weakness-spurs-short-covering-coffee-futures-2",
@@ -1522,20 +1868,6 @@
    "tickers": [
     "ICE"
    ]
-  },
-  {
-   "id": "42611e4b675e",
-   "title": "Crude Prices Soar as Iranian Attacks Threaten Middle Eastern Oil Exports",
-   "link": "https://www.nasdaq.com/articles/crude-prices-soar-iranian-attacks-threaten-middle-eastern-oil-exports",
-   "summary": "January WTI crude oil (CLF27 ) is up +3.07 (+3.92%) today, and January RBOB gasoline (RBF27 ) is up +0.0369 (+1.53%). Crude oil and gasoline prices are moving sharply higher for a second day today as Iran intensifies its attacks on merchant shipping in the Persian Gulf, threatening to disrupt...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-17T19:10:57+00:00",
-   "tickers": []
   },
   {
    "id": "2f13543e5f35",
@@ -1760,7 +2092,7 @@
    "link": "https://www.prnewswire.com/news-releases/hyde-park-capital-advises-clearobject-on-the-sale-of-its-engineering-services-business-unit-to-sodiuswillert-302971162.html",
    "summary": "NASHVILLE, Tenn., Dec. 17, 2026 /PRNewswire/ -- Hyde Park Capital announced today that its client, ClearObject, Inc. (\"ClearObject\"), a portfolio company of ABS Capital Partners and Egis Capital Partners, has completed the sale of its Engineering Services business unit to SodiusWillert....",
    "article_text": "",
-   "source": "PR Newswire All",
+   "source": "PR Newswire Fin",
    "category": "press",
    "type": "press",
    "sentiment": "neutral",
@@ -1984,41 +2316,6 @@
    "published": "2026-12-17T19:04:57+00:00",
    "tickers": [
     "BLK"
-   ]
-  },
-  {
-   "id": "325edfe79396",
-   "title": "Higher India Sugar Imports Boost Prices",
-   "link": "https://www.nasdaq.com/articles/higher-india-sugar-imports-boost-prices",
-   "summary": "March NY world sugar #11 (SBH27 ) is up +0.13 (+0.74%) today, and March London ICE white sugar #5 (SWH27 ) is up +6.40 (+1.27%). Sugar prices are moving higher today after the Indian government said it may boost its sugar imports. Indian Food Secretary Chopra said today that India’s...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "upgrade",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-17T19:04:37+00:00",
-   "tickers": [
-    "ICE"
-   ]
-  },
-  {
-   "id": "2dcbb22c1085",
-   "title": "Stocks Rally on Strength in Chipmakers",
-   "link": "https://www.nasdaq.com/articles/stocks-rally-strength-chipmakers",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) is up +1.72% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up +0.86%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +2.43%. December E-mini S&P futures (ESZ26 ) are up +1.75%, and December E-mini Nasdaq futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-17T19:04:37+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
    ]
   },
   {
@@ -3319,37 +3616,6 @@
    "tickers": []
   },
   {
-   "id": "03d10b92a153",
-   "title": "Cocoa Prices Jump as Dryness in West Africa Threatens Cocoa Crops",
-   "link": "https://www.nasdaq.com/articles/cocoa-prices-jump-dryness-west-africa-threatens-cocoa-crops",
-   "summary": "March ICE NY cocoa (CCH27 ) is up +209 (+4.02%) today, and March ICE London cocoa #7 (CAH27 ) is up +165 (+3.77%). Cocoa prices are sharply higher today on West African crop concerns, amid reports that seasonal Harmattan winds are creating excessive dryness that could imperil the West African...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-17T18:46:13+00:00",
-   "tickers": [
-    "WST",
-    "ICE"
-   ]
-  },
-  {
-   "id": "4ddfba33e4bf",
-   "title": "Dollar Falls as Stocks Surge",
-   "link": "https://www.nasdaq.com/articles/dollar-falls-stocks-surge",
-   "summary": "The dollar index (DXY00 ) is down by -0.29% today, falling back from Wednesday’s 1.75-year high. The dollar is under pressure today as a sharp stock rally curbs liquidity demand for the dollar. Also, a stronger euro is weighing on the dollar after the ECB hiked interest rates and raised...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-17T18:46:12+00:00",
-   "tickers": []
-  },
-  {
    "id": "1a2a66225e4e",
    "title": "Lions WR Amon-Ra St Brown Makes NFL History Yet Again",
    "link": "https://biztoc.com/x/e2bf567416ac9c36?ref=rss",
@@ -4088,25 +4354,6 @@
    "published": "2026-12-17T18:35:02+00:00",
    "tickers": [
     "STZ"
-   ]
-  },
-  {
-   "id": "bc6493225a01",
-   "title": "Stocks Surge as AI Optimism Lifts Chipmakers",
-   "link": "https://www.nasdaq.com/articles/stocks-surge-ai-optimism-lifts-chipmakers",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) is up +2.28% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up +1.54%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +3.17%. December E-mini S&P futures (ESZ26 ) are up +2.35%, and December E-mini Nasdaq futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-17T18:34:20+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
    ]
   },
   {
@@ -4961,25 +5208,11 @@
    "tickers": []
   },
   {
-   "id": "28eabca61ada",
-   "title": "Wheat Showing Modest Buying on Thursday Morning",
-   "link": "https://www.nasdaq.com/articles/wheat-showing-modest-buying-thursday-morning",
-   "summary": "Wheat is 3 to 5 cents higher so far on Thursday am Trade. The wheat complex fell lower on Wednesday with pressure from a stronger dollar, up $0.91 to $106.295. Chicago SRW futures were down 12 3/4 to 16 1/2 cents on the day. Open interest was up 7,752 contracts,...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-17T18:23:11+00:00",
-   "tickers": []
-  },
-  {
    "id": "64de7ad15ae8",
    "title": "Stocks making the biggest moves Thursday: Wolfspeed, Nvidia, Moderna, Micron, Bloom Energy & more",
    "link": "https://www.cnbc.com/2026/12/17/stocks-moving-the-most-today-live-updates.html",
    "summary": "Follow along as CNBC highlights the biggest moves of the day.",
-   "article_text": "Stocks moving the most today: Live updates Skip Navigation Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu Jim Watson | Afp | Getty Images Silicon carbide power solutions player Wolfspeed and Micron Technology rose on Thursday after the companies announced a $600 million chip packaging collaboration. Nvidia gained in the wake of Commerce Secretary Howard Lutnick's testimony before the Senate Banking Committee regarding export controls on advanced artificial intelligence chips. Moderna and Merck both climbed after the companies announced promising early results in a bladder cancer trial. The trial is ongoing. Follow along as CNBC highlights the biggest moves of the day. 2 Hours Ago AI trade revives for now, driving up Bloom Energy, Astera Labs, CoreWeave and others Astera Labs on Thursday Investments in stocks benefiting from the buildout of artificial intelligence networks rebounded again on Thursday, sending Astera Labs 13% higher, Arm Holdings ahead by 12%, Bloom Energy up 11% and Nvidia 10%, Nebius Group 9% and CoreWeave 8%. — Scott Schnipper 2 Hours Ago Wolfspeed soars on announced collaboration with Micron Wolfspeed and Micron Technology announced a $600 million collaboration , which focuses on developing 300mm silicon carbide solutions for advanced packaging. Micron will also lease some of the existing cleanroom space in Wolfspeed's Mohawk Valley facility in upstate New York to accelerate development of Micron's U.S. memory advanced packaging capabilities starting in 2028. Shares of Wolfspeed surged about 37%, while Micron gained more than 4%. Wolfspeed on Thursday — Darla Mercado, Nick Wells 2 Hours Ago Harley-Davidson rises on Wells Fargo upgrade The motorcycle manufacturer advanced 4% on the back of an upgrade from Wells Fargo. The firm lifted its rating to equal weight and hiked its price target to $28 from $25, pointing to improving sales trends and upcoming entry-level motorcycle launches. Harley-Davidson in 2026 Harley-Davidson shares have been on a tear this year, up 43%. — Darla Mercado, Nick Wells 2 Hours Ago Steel producer Nucor rises on strong guidance for fourth quarter Shares of Nucor advanced about 3% after the company issued an outlook for the fourth quarter that surpassed estimates. Nucor in Thursday's trading The company sees earnings in a range of $6.70 to $6.80 per share, trouncing the FactSet consensus estimate of $6.30. Nucor pointed to higher earnings in its steel mills segment as a driver for the outlook. — Darla Mercado 2 Hours Ago Meatpackers Pilgrim’s Pride, JBS fall on House probe after Trump donation Pavlo Gonchar | SOPA Images | Lightrocket | Getty Images Shares of poultry processing company, Pilgrim's Pride , are down more than 4% Thursday following news that the incoming House Judiciary Committee is set to investigate its parent company and meatpacker JBS , after making the largest contribution to President Trump's inauguration, according to a Wall Street Journal report . Shares of JBS fell 5% Thursday. Pilgrim's Pride contributed $5 million to Trump's second inauguration, making it the largest donor. The committee will look into whether Pilgrim's Pride's donation protected Pilgrim's Pride and JBS from tariffs. — Paulina Likos 4 Hours Ago Nvidia shares jump as Commerce Secretary Lutnick testifies before the Senate Nvidia shares jumped more than 8% as Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on Thursday morning about export controls and Nvidia's advanced artificial intelligence chips being diverted to China. Nvidia first came under fire in late October after CEO Jensen Huang was reported to have had an affair with Megaspeed executive Alice Huang, who is suspected by U.S. intelligence agencies of acting as a Chinese spy. Nvidia is surging on Thursday — Ananya Chetia 6 Hours Ago Array Technologies upgraded at Morgan Stanley Morgan Stanley upgraded Array Technologies to overweight from equal weight, sending shares 6% higher in early trading. The solar company's proposed merger with Shoals Technologies will make the combined company more competitive, analyst David Arcaro said in a note Thursday. Array Technologies is also well positioned to benefit from a number of tailwinds for utility-scale solar into 2027, the analyst said. — Michelle Fox 6 Hours Ago Pair of REIT stocks tick up on JPMorgan upgrade Two real estate investment trusts rose in early trading after rating upgrades from JPMorgan. Vivmark Residential ticked up more than 1% premarket Thursday. SmartStop Self Storage REIT was last up more than 1% as well. The investment bank upgraded Vivmark Residential to overweight from neutral, citing \"improving core growth and merger ... benefits,\" according to a note from analyst Anthony Paolone dated Thursday. The analyst also upgraded SmartStop to neutral from underweight. Paolone pointed to the REIT's \"return to external growth for the company via some interesting investments in Canada and the U.S.\" and \"continued fundamental improvement in 2026\" for the self-storage sector as a whole, \"which adds visibility [for] core growth continuing to improve into 2027.\" —Liz Napolitano 6 Hours Ago Nasdaq shares rise after upgrade People walk past the Nasdaq MarketSite at 4 Times Square, Nov. 30, 2026, in New York City. Spencer Platt | Getty Images Shares of Nasdaq are up 1% after the stock was upgraded to outperform at Keefe, Bruyette and Woods. The \"accelerating adoption of NDAQ's financial technology solutions and multiple structural growth opportunities reinforce confidence in the outlook going forward,\" analysts told clients in a Wednesday note. — Spencer Kimball 6 Hours Ago CarMax higher on big earnings beat In an aerial view, vehicles are displayed for sale on a lot at a CarMax dealership on April 15, 2026 in Austin, Texas. Brandon Bell | Getty Images The used auto retailer jumped 7.5% after its third-quarter earnings blew past expectations. CarMax reported earnings of 76 cents per share, versus the 42 cents expected from analysts polled by FactSet. Revenue, however, came up slightly short at $6.68 billion. Analysts had been expecting revenue of $6.69 billion. CEO Keith Barr said the company is \"well-positioned\" to deliver its financial targets. — Michelle Fox 6 Hours Ago FactSet beats on earnings, shares rise Shares gained 6% in premarket trading after FactSet Research Systems reported fiscal first-quarter adjusted earnings of $5.25 per share, topping the $5.01 a share FactSet consensus estimate. Revenue also came in slightly above estimates at $643.8 million. Analysts were anticipating revenue of $643.5 million. FactSet reaffirmed its full-year adjusted earnings guidance of $19.25 to $19.65 per share, below the $19.68 consensus estimate. It anticipates full-year revenue to come between $2.6 billion and 2.625 billion, versus analyst expectations of $2.62 billion. — Michelle Fox 6 Hours Ago Accenture shares jump after earnings beat The logo of Accenture is displayed on a building, on the first day of the annual meeting in Davos, Switzerland, Jan. 15, 2024. Denis Balibouse | Reuters Accenture is up nearly 7% in pre-market trading, after the consulting firm beat fiscal first-quarter estimates . The company earned $4.06 per share on $19.44 billion in revenue, topping the FactSet estimates of $3.94 per share and $19.33 billion, respectively. ACN - YTD Accenture forecast second-quarter revenue of $17.85 billion to $18.50 billion, below the $18.67 billion FactSet consensus. However, the company lowered its full-year earnings outlook to $14.11 to $14.53 per share due to currency effects. Excluding those effects, it maintained its forecast of $14.39 to $14.81 per share. — Deena Zaidi 7 Hours Ago Steel Dynamics falls on earnings guidance The industrial metals company issued soft guidance for its fourth quarter, sending shares 1.5% lower in premarket trading. Steel Dynamics expects quarterly earnings to come between $5.51 per share and",
+   "article_text": "Stocks moving the most today: Live updates Skip Navigation Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu Jim Watson | Afp | Getty Images Silicon carbide power solutions player Wolfspeed and Micron Technology rose on Thursday after the companies announced a $600 million chip packaging collaboration. Nvidia gained in the wake of Commerce Secretary Howard Lutnick's testimony before the Senate Banking Committee regarding export controls on advanced artificial intelligence chips. Moderna and Merck both climbed after the companies announced promising early results in a bladder cancer trial. The trial is ongoing. Follow along as CNBC highlights the biggest moves of the day. 2 Hours Ago AI trade revives for now, driving up Bloom Energy, Astera Labs, CoreWeave and others Astera Labs on Thursday Investments in stocks benefiting from the buildout of artificial intelligence networks rebounded again on Thursday, sending Astera Labs 13% higher, Arm Holdings ahead by 12%, Bloom Energy up 11% and Nvidia 10%, Nebius Group 9% and CoreWeave 8%. — Scott Schnipper 2 Hours Ago Wolfspeed soars on announced collaboration with Micron Wolfspeed and Micron Technology announced a $600 million collaboration , which focuses on developing 300mm silicon carbide solutions for advanced packaging. Micron will also lease some of the existing cleanroom space in Wolfspeed's Mohawk Valley facility in upstate New York to accelerate development of Micron's U.S. memory advanced packaging capabilities starting in 2028. Shares of Wolfspeed surged about 37%, while Micron gained more than 4%. Wolfspeed on Thursday — Darla Mercado, Nick Wells 2 Hours Ago Harley-Davidson rises on Wells Fargo upgrade The motorcycle manufacturer advanced 4% on the back of an upgrade from Wells Fargo. The firm lifted its rating to equal weight and hiked its price target to $28 from $25, pointing to improving sales trends and upcoming entry-level motorcycle launches. Harley-Davidson in 2026 Harley-Davidson shares have been on a tear this year, up 43%. — Darla Mercado, Nick Wells 2 Hours Ago Steel producer Nucor rises on strong guidance for fourth quarter Shares of Nucor advanced about 3% after the company issued an outlook for the fourth quarter that surpassed estimates. Nucor in Thursday's trading The company sees earnings in a range of $6.70 to $6.80 per share, trouncing the FactSet consensus estimate of $6.30. Nucor pointed to higher earnings in its steel mills segment as a driver for the outlook. — Darla Mercado 3 Hours Ago Meatpackers Pilgrim’s Pride, JBS fall on House probe after Trump donation Pavlo Gonchar | SOPA Images | Lightrocket | Getty Images Shares of poultry processing company, Pilgrim's Pride , are down more than 4% Thursday following news that the incoming House Judiciary Committee is set to investigate its parent company and meatpacker JBS , after making the largest contribution to President Trump's inauguration, according to a Wall Street Journal report . Shares of JBS fell 5% Thursday. Pilgrim's Pride contributed $5 million to Trump's second inauguration, making it the largest donor. The committee will look into whether Pilgrim's Pride's donation protected Pilgrim's Pride and JBS from tariffs. — Paulina Likos 4 Hours Ago Nvidia shares jump as Commerce Secretary Lutnick testifies before the Senate Nvidia shares jumped more than 8% as Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on Thursday morning about export controls and Nvidia's advanced artificial intelligence chips being diverted to China. Nvidia first came under fire in late October after CEO Jensen Huang was reported to have had an affair with Megaspeed executive Alice Huang, who is suspected by U.S. intelligence agencies of acting as a Chinese spy. Nvidia is surging on Thursday — Ananya Chetia 6 Hours Ago Array Technologies upgraded at Morgan Stanley Morgan Stanley upgraded Array Technologies to overweight from equal weight, sending shares 6% higher in early trading. The solar company's proposed merger with Shoals Technologies will make the combined company more competitive, analyst David Arcaro said in a note Thursday. Array Technologies is also well positioned to benefit from a number of tailwinds for utility-scale solar into 2027, the analyst said. — Michelle Fox 6 Hours Ago Pair of REIT stocks tick up on JPMorgan upgrade Two real estate investment trusts rose in early trading after rating upgrades from JPMorgan. Vivmark Residential ticked up more than 1% premarket Thursday. SmartStop Self Storage REIT was last up more than 1% as well. The investment bank upgraded Vivmark Residential to overweight from neutral, citing \"improving core growth and merger ... benefits,\" according to a note from analyst Anthony Paolone dated Thursday. The analyst also upgraded SmartStop to neutral from underweight. Paolone pointed to the REIT's \"return to external growth for the company via some interesting investments in Canada and the U.S.\" and \"continued fundamental improvement in 2026\" for the self-storage sector as a whole, \"which adds visibility [for] core growth continuing to improve into 2027.\" —Liz Napolitano 6 Hours Ago Nasdaq shares rise after upgrade People walk past the Nasdaq MarketSite at 4 Times Square, Nov. 30, 2026, in New York City. Spencer Platt | Getty Images Shares of Nasdaq are up 1% after the stock was upgraded to outperform at Keefe, Bruyette and Woods. The \"accelerating adoption of NDAQ's financial technology solutions and multiple structural growth opportunities reinforce confidence in the outlook going forward,\" analysts told clients in a Wednesday note. — Spencer Kimball 6 Hours Ago CarMax higher on big earnings beat In an aerial view, vehicles are displayed for sale on a lot at a CarMax dealership on April 15, 2026 in Austin, Texas. Brandon Bell | Getty Images The used auto retailer jumped 7.5% after its third-quarter earnings blew past expectations. CarMax reported earnings of 76 cents per share, versus the 42 cents expected from analysts polled by FactSet. Revenue, however, came up slightly short at $6.68 billion. Analysts had been expecting revenue of $6.69 billion. CEO Keith Barr said the company is \"well-positioned\" to deliver its financial targets. — Michelle Fox 6 Hours Ago FactSet beats on earnings, shares rise Shares gained 6% in premarket trading after FactSet Research Systems reported fiscal first-quarter adjusted earnings of $5.25 per share, topping the $5.01 a share FactSet consensus estimate. Revenue also came in slightly above estimates at $643.8 million. Analysts were anticipating revenue of $643.5 million. FactSet reaffirmed its full-year adjusted earnings guidance of $19.25 to $19.65 per share, below the $19.68 consensus estimate. It anticipates full-year revenue to come between $2.6 billion and 2.625 billion, versus analyst expectations of $2.62 billion. — Michelle Fox 7 Hours Ago Accenture shares jump after earnings beat The logo of Accenture is displayed on a building, on the first day of the annual meeting in Davos, Switzerland, Jan. 15, 2024. Denis Balibouse | Reuters Accenture is up nearly 7% in pre-market trading, after the consulting firm beat fiscal first-quarter estimates . The company earned $4.06 per share on $19.44 billion in revenue, topping the FactSet estimates of $3.94 per share and $19.33 billion, respectively. ACN - YTD Accenture forecast second-quarter revenue of $17.85 billion to $18.50 billion, below the $18.67 billion FactSet consensus. However, the company lowered its full-year earnings outlook to $14.11 to $14.53 per share due to currency effects. Excluding those effects, it maintained its forecast of $14.39 to $14.81 per share. — Deena Zaidi 7 Hours Ago Steel Dynamics falls on earnings guidance The industrial metals company issued soft guidance for its fourth quarter, sending shares 1.5% lower in premarket trading. Steel Dynamics expects quarterly earnings to come between $5.51 per share and",
    "source": "CNBC Top",
    "category": "markets",
    "type": "markets",
@@ -7212,20 +7445,6 @@
    "tickers": []
   },
   {
-   "id": "9a52a14f5f4f",
-   "title": "Soybeans Bouncing Higher on Thursday Morning",
-   "link": "https://www.nasdaq.com/articles/soybeans-bouncing-higher-thursday-morning-0",
-   "summary": "Soybeans are trading with gains of 9 to 12 cents on Thursday morning. Futures faded off early gains on Wednesday, as contracts closed mixed, down 2 cents to 2 cents higher. Open interest suggested some short covering, down 19.176 contracts on Wednesday. The cmdtyView national average Cash Bean price was...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-17T17:57:50+00:00",
-   "tickers": []
-  },
-  {
    "id": "66417955f73e",
    "title": "Thursday's ETF Movers: SOXQ, GII",
    "link": "https://www.nasdaq.com/articles/thursdays-etf-movers-soxq-gii",
@@ -8702,235 +8921,13 @@
    "tickers": [
     "STLA"
    ]
-  },
-  {
-   "id": "be47a9474130",
-   "title": "Exxon Mobil’s $20 Billion Buyback Plan Could Face More Pressure Than Its Dividend as Oil Prices Fall",
-   "link": "https://biztoc.com/x/e8fc12bd75c4c9a8?ref=rss",
-   "summary": "Exxon Mobil’s $20 Billion Buyback Plan Could Face More Pressure Than Its Dividend as Oil Prices Fall Exxon Mobil (NYSE:XOM | XOM Price Prediction) raised its quarterly dividend to $1.07 from $1.03. Exxon called the 4%[1] increase its 44th consecutive year of annual dividend growth. The raise…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "dividend",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-12-17T17:31:46+00:00",
-   "tickers": [
-    "XOM"
-   ]
-  },
-  {
-   "id": "bd1a5787ed91",
-   "title": "Cathie Wood’s ARK Sees $46 Trillion in SpaceX Profit by 2036. What It Means for Tesla Shareholders",
-   "link": "https://biztoc.com/x/f7405e67976ae5d8?ref=rss",
-   "summary": "Cathie Wood’s ARK Sees $46 Trillion in SpaceX Profit by 2036. What It Means for Tesla Shareholders Tesla (NASDAQ:TSLA | TSLA Price Prediction) shareholders have had two SpaceX stories to weigh this month. Cathie Wood’s ARK Invest keeps building out its long-range bull case for Elon Musk’s rocket…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-17T17:31:40+00:00",
-   "tickers": [
-    "TSLA",
-    "SPCX"
-   ]
-  },
-  {
-   "id": "0f0ff4b1d2d0",
-   "title": "No Paycheck, No IRA? Not for a Married Retiree. If Her Husband Still Works, a Spousal IRA Lets Her Contribute on His Earnings",
-   "link": "https://biztoc.com/x/d0e16106e4ef83b8?ref=rss",
-   "summary": "No Paycheck, No IRA? Not for a Married Retiree. If Her Husband Still Works, a Spousal IRA Lets Her Contribute on His Earnings You’ve cleaned out your desk and driven home thinking your savings years ended with your last paycheck. Your husband still has a few working years left, so it’s easy to…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-17T17:31:39+00:00",
-   "tickers": []
-  },
-  {
-   "id": "7499463101a9",
-   "title": "JPMorgan's list of top growth stock picks for 2027 looks well beyond AI",
-   "link": "https://seekingalpha.com/news/4683998-jpmorgans-list-of-top-growth-stock-picks-for-2027-looks-well-beyond-ai?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha M&A",
-   "category": "ma",
-   "type": "ma",
-   "sentiment": "positive",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-17T17:31:33+00:00",
-   "tickers": [
-    "JIRE"
-   ]
-  },
-  {
-   "id": "a30b7ba31f85",
-   "title": "AppLovin Is Buying Into Ad Tech With a $1.5 Billion Offer for Criteo",
-   "link": "https://biztoc.com/x/0b4004481d559f7b?ref=rss",
-   "summary": "AppLovin Is Buying Into Ad Tech With a $1.5 Billion Offer for Criteo Criteo (NASDAQ:CRTO) shares closed at $26.52 on Dec. 16, 2026, a gain of 5.91%, after touching $26.73 intraday, the top of their 52-week range. The stock still finished about 3.6% below the $27.50 a share in cash that AppLovin…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-17T17:31:32+00:00",
-   "tickers": [
-    "APP"
-   ]
-  },
-  {
-   "id": "a3469aa03b21",
-   "title": "Brazil tax cut on low-cost imports a boon for online vendors amid EU, US curbs",
-   "link": "https://www.investing.com/news/stock-market-news/brazil-tax-cut-on-lowcost-imports-a-boon-for-online-vendors-amid-eu-us-curbs-5091912",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "investing.com",
-   "published": "2026-12-17T17:31:19+00:00",
-   "tickers": []
-  },
-  {
-   "id": "af421aa21e7a",
-   "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
-   "link": "https://biztoc.com/x/47ff8e3a1abe52fe?ref=rss",
-   "summary": "The European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “addictive design” and ordered the social media company to make changes to its app. The EU executive body said the Chinese-owned platform had neglected the harmful impact of its “addictive design” on users, especially…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "legal",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-12-17T17:30:47+00:00",
-   "tickers": []
-  },
-  {
-   "id": "115f759ce12e",
-   "title": "European Central Bank Raises Rates for Third Time This Year",
-   "link": "https://biztoc.com/x/313da49755a314ef?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "upgrade",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-17T17:30:43+00:00",
-   "tickers": []
-  },
-  {
-   "id": "6772344b1a7a",
-   "title": "Pending Home Sales Fall to a Record Row for Third Straight Month",
-   "link": "https://biztoc.com/x/7b227bde2afc4247?ref=rss",
-   "summary": "Pending home sales plunged to yet another all-time low in November as homebuyer activity remained sluggish heading into the holidays due to high mortgage rates and persistent affordability hurdles. Contract signings ticked down 0.6% from October and dropped 18.8% compared to the same period a year…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-12-17T17:30:40+00:00",
-   "tickers": []
-  },
-  {
-   "id": "4e90a87164ba",
-   "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
-   "link": "https://biztoc.com/x/5f9bf09ccbb04478?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-17T17:30:25+00:00",
-   "tickers": []
-  },
-  {
-   "id": "2bb98de89ab7",
-   "title": "Bank of England wrong-foots investors by holding rates but could move in February",
-   "link": "https://biztoc.com/x/b606bddf0f8fdc8b?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "macro",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-17T17:30:21+00:00",
-   "tickers": []
-  },
-  {
-   "id": "c1b916206cd7",
-   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-   "link": "https://biztoc.com/x/eb640ad3472e87c6?ref=rss",
-   "summary": "Eight days before Anthropic launched Claude Opus 4 in May 2025, the AI company allegedly loosened its own security requirements. At rival OpenAI, safety researchers say they were told to put a positive spin on evidence of AI misbehavior, while the teams responsible for launching models signed off…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-17T17:30:03+00:00",
-   "tickers": []
-  },
-  {
-   "id": "806009e5b85b",
-   "title": "Micron plans $25 billion expansion at 2nd site in Central New York, creating 3,000 jobs",
-   "link": "https://biztoc.com/x/fc2cb14443a20de9?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-17T17:30:03+00:00",
-   "tickers": [
-    "MU"
-   ]
-  },
-  {
-   "id": "be581dcf4462",
-   "title": "InventHelp Inventor Develops a Structural Storm-Protection Idea (TKA-535)",
-   "link": "https://www.prnewswire.com/news-releases/inventhelp-inventor-develops-a-structural-storm-protection-idea-tka-535-302970414.html",
-   "summary": "PITTSBURGH, Dec. 17, 2026 /PRNewswire/ -- \"I wanted to create a stronger way to help protect homes from the destructive effects of hurricanes, tornadoes and other major storms,\" said an inventor from Union City, Ga. \"My invention could help shield a structure from high winds and flying...",
-   "article_text": "",
-   "source": "PR Newswire All",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "prnewswire.com",
-   "published": "2026-12-17T17:30:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "a4f25a6cf980",
-   "title": "Townsquare and Eagle Communications Partner to Bring Digital Advertising Solutions to Rural Communities",
-   "link": "https://www.globenewswire.com/news-release/2026/12/17/3423949/0/en/townsquare-and-eagle-communications-partner-to-bring-digital-advertising-solutions-to-rural-communities.html",
-   "summary": "PURCHASE, N.Y., Dec. 17, 2026 (GLOBE NEWSWIRE) -- Townsquare Media, Inc. (NYSE: TSQ) (“Townsquare” or the “Company”), a leader in digital advertising and marketing solutions focused on markets outside of the Top 50 in the United States, today announced a strategic digital advertising partnership with Eagle Communications (“Eagle Media” or “Eagle”), a 100% employee-owned media company with more than two dozen radio stations serving rural communities across Kansas, Missouri and Nebraska.",
-   "article_text": "",
-   "source": "GlobeNewswire",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "globenewswire.com",
-   "published": "2026-12-17T17:30:00+00:00",
-   "tickers": [
-    "EXP"
-   ]
   }
  ],
  "ticker_names": {
   "JIRE": "JPMorgan International Research Enhanced Equity ETF",
   "VYMI": "Vanguard International High Dividend Yield ETF",
   "DIA": "SPDR Dow Jones Industrial Average ETF",
+  "VT": "Vanguard Total World Stock Index ETF",
   "SAIC": "Science Applications International",
   "TSM": "Taiwan Semiconductor Manufacturing",
   "SCHF": "Schwab International Equity ETF",
@@ -8962,10 +8959,12 @@
   "FIX": "Comfort Systems USA",
   "LULU": "lululemon athletica",
   "VUG": "Vanguard Growth ETF",
+  "ARRY": "Array Technologies",
   "BRK-A": "Berkshire Hathaway",
   "DRI": "Darden Restaurants",
   "NXPI": "NXP Semiconductors",
   "TYL": "Tyler Technologies",
+  "WVE": "Wave Life Sciences",
   "AMAT": "Applied Materials",
   "DELL": "Dell Technologies",
   "MU": "Micron Technology",
@@ -8984,7 +8983,6 @@
   "COIN": "Coinbase Global",
   "DECK": "Deckers Outdoor",
   "DIS": "The Walt Disney",
-  "EXP": "Eagle Materials",
   "GILD": "Gilead Sciences",
   "GPN": "Global Payments",
   "PH": "Parker-Hannifin",
@@ -9042,7 +9040,6 @@
   "CRWV": "CoreWeave",
   "TE": "T1 Energy",
   "NWSA": "News Corp",
-  "APP": "AppLovin",
   "AVGO": "Broadcom",
   "CCL": "Carnival",
   "GOOG": "Alphabet",
