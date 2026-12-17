@@ -1,8 +1,22 @@
 {
- "generated": "2026-12-17T02:46:32.383356+00:00",
+ "generated": "2026-12-17T02:52:13.007712+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "4fdbc2360325",
+   "title": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
+   "link": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
+   "summary": "With domestic chip design and manufacture falling short, businesspeople in China lament new U.S. restrictions on exporting chips.",
+   "article_text": "",
+   "source": "NYT Business",
+   "category": "macro",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nytimes.com",
+   "published": "2026-12-17T02:50:44+00:00",
+   "tickers": []
+  },
   {
    "id": "78bad0059a49",
    "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
@@ -267,6 +281,20 @@
     "SPY",
     "DIA"
    ]
+  },
+  {
+   "id": "15b9f13f7a86",
+   "title": "Zeo Energy CEO buys $21,044 in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/zeo-energy-ceo-buys-21044-in-stock-93CH-5091484",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-17T02:30:52+00:00",
+   "tickers": []
   },
   {
    "id": "8906f9feea93",
@@ -555,6 +583,22 @@
    "published": "2026-12-17T02:26:39+00:00",
    "tickers": [
     "NFLX"
+   ]
+  },
+  {
+   "id": "0c6660dc0346",
+   "title": "Santos, JV partners approve ~$14 bln investment in Papua LNG project",
+   "link": "https://www.investing.com/news/stock-market-news/santos-jv-partners-approve-14-bln-investment-in-papua-lng-project-5091474",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2026-12-17T02:26:36+00:00",
+   "tickers": [
+    "LNG"
    ]
   },
   {
@@ -8857,52 +8901,6 @@
    "domain": "investing.com",
    "published": "2026-12-16T22:39:14+00:00",
    "tickers": []
-  },
-  {
-   "id": "080ce7d7aef1",
-   "title": "Cytosorbents regains Nasdaq compliance with stockholders’ equity requirement",
-   "link": "https://www.investing.com/news/sec-filings/cytosorbents-regains-nasdaq-compliance-with-stockholders-equity-requirement-93CH-5091208",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-16T22:38:40+00:00",
-   "tickers": [
-    "NDAQ"
-   ]
-  },
-  {
-   "id": "a8a1883b1a9d",
-   "title": "AutoZone to buyback $1.5B shares",
-   "link": "https://seekingalpha.com/news/4683624-autozone-to-buyback-15b-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha M&A",
-   "category": "ma",
-   "type": "dividend",
-   "sentiment": "positive",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-16T22:38:30+00:00",
-   "tickers": [
-    "AZO"
-   ]
-  },
-  {
-   "id": "babcdce5a5e8",
-   "title": "Dr. Phone Fix raises $1M through non-brokered debenture placement",
-   "link": "https://seekingalpha.com/news/4683625-dr-phone-fix-raises-1m-through-non-brokered-debenture-placement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha M&A",
-   "category": "ma",
-   "type": "upgrade",
-   "sentiment": "positive",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-16T22:38:01+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8965,6 +8963,7 @@
   "D": "Dominion Energy",
   "DIS": "The Walt Disney",
   "LDOS": "Leidos Holdings",
+  "LNG": "Cheniere Energy",
   "PGR": "The Progressive",
   "PYPL": "PayPal Holdings",
   "REG": "Regency Centers",
@@ -9008,7 +9007,6 @@
   "TE": "T1 Energy",
   "NWSA": "News Corp",
   "AVGO": "Broadcom",
-  "AZO": "AutoZone",
   "BCS": "Barclays",
   "CE": "Celanese",
   "DASH": "DoorDash",
