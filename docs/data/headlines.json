@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T03:18:59.197009+00:00",
+ "generated": "2026-12-17T03:26:22.495800+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -25,9 +25,9 @@
    "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
    "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
    "article_text": "",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "markets",
+   "source": "CNBC Economy",
+   "category": "macro",
+   "type": "macro",
    "sentiment": "negative",
    "domain": "cnbc.com",
    "published": "2026-12-17T03:15:57+00:00",
@@ -280,6 +280,68 @@
     "GOOGL",
     "AMZN",
     "META"
+   ]
+  },
+  {
+   "id": "9fc2f216dc54",
+   "title": "Hogs Extend Losses to Wednesday’s Close",
+   "link": "https://www.nasdaq.com/articles/hogs-extend-losses-wednesdays-close",
+   "summary": "Lean hog futures were down 97 cents to $1.50 at the close, with renewed pork pressure coming into play. USDA’s national base hog price was reported at $32.92 in the Wednesday PM report, down $1.28 from the day prior. The CME Lean Hog Index was up 91 cents on December...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-17T03:09:26+00:00",
+   "tickers": [
+    "CME"
+   ]
+  },
+  {
+   "id": "409aae726e2d",
+   "title": "Cattle Extend Slide, as Beef Slips Back",
+   "link": "https://www.nasdaq.com/articles/cattle-extend-slide-beef-slips-back",
+   "summary": "Live cattle futures posted losses of $1.40 to $2.30 across the board on Wednesday. There were no new deliveries against December on Wednesday. Cash trade has seen very light $210 sale in the North, with dressed trade at $325-328. The Wednesday Fed Cattle Exchange online auction showed no sales on...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-17T03:09:25+00:00",
+   "tickers": []
+  },
+  {
+   "id": "484b1734e0cc",
+   "title": "Hogs Extending Losses to Wednesday",
+   "link": "https://www.nasdaq.com/articles/hogs-extending-losses-wednesday-0",
+   "summary": "Lean hog futures are down $115 to $1.52 across the front months, with renewed pork pressure coming into play. USDA’s national base hog price was reported at $32.33 in the Wednesday AM report, down $1.41 from the day prior. The CME Lean Hog Index was up 91 cents on December...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-17T03:09:25+00:00",
+   "tickers": [
+    "CME"
+   ]
+  },
+  {
+   "id": "afa61885e735",
+   "title": "AutoZone, Inc. Announces Additional Stock Repurchase and Voting Results from Annual Meeting",
+   "link": "https://www.nasdaq.com/articles/autozone-inc-announces-additional-stock-repurchase-and-voting-results-annual-meeting",
+   "summary": "At the 2026 Annual Meeting of Stockholders of AutoZone, Inc. held on December 16, 2026, the company's stockholders approved the AutoZone, Inc. Ninth Amended and Restated Employee Stock Purchase Plan and the AutoZone, Inc. Seventh Amended and Restated Executive Stock Purchase Plan",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-17T03:08:40+00:00",
+   "tickers": [
+    "AZO"
    ]
   },
   {
@@ -606,6 +668,20 @@
    "tickers": []
   },
   {
+   "id": "3926e816d9c8",
+   "title": "Asian Markets Trade Mixed",
+   "link": "https://www.nasdaq.com/articles/asian-markets-trade-mixed",
+   "summary": "(RTTNews) - Asian markets are trading mixed on Thursday, following the broadly positive cues from Wall Street overnight, with semiconductor and technology stocks in Taiwan and South Korea rebounding amid renewed optimism over artificial intelligence trade. Continued spike in crud",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-17T02:56:53+00:00",
+   "tickers": []
+  },
+  {
    "id": "172f5194d505",
    "title": "Bank of Japan preview December: 25 bps rate hike on tap, outlook in focus",
    "link": "https://www.investing.com/news/economy-news/bank-of-japan-preview-december-25-bps-rate-hike-on-tap-outlook-in-focus-5091499",
@@ -805,52 +881,6 @@
    "domain": "investing.com",
    "published": "2026-12-17T02:45:55+00:00",
    "tickers": []
-  },
-  {
-   "id": "9fc2f216dc54",
-   "title": "Hogs Extend Losses to Wednesday’s Close",
-   "link": "https://www.nasdaq.com/articles/hogs-extend-losses-wednesdays-close",
-   "summary": "Lean hog futures were down 97 cents to $1.50 at the close, with renewed pork pressure coming into play. USDA’s national base hog price was reported at $32.92 in the Wednesday PM report, down $1.28 from the day prior. The CME Lean Hog Index was up 91 cents on December...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-17T02:45:18+00:00",
-   "tickers": [
-    "CME"
-   ]
-  },
-  {
-   "id": "409aae726e2d",
-   "title": "Cattle Extend Slide, as Beef Slips Back",
-   "link": "https://www.nasdaq.com/articles/cattle-extend-slide-beef-slips-back",
-   "summary": "Live cattle futures posted losses of $1.40 to $2.30 across the board on Wednesday. There were no new deliveries against December on Wednesday. Cash trade has seen very light $210 sale in the North, with dressed trade at $325-328. The Wednesday Fed Cattle Exchange online auction showed no sales on...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-17T02:45:18+00:00",
-   "tickers": []
-  },
-  {
-   "id": "484b1734e0cc",
-   "title": "Hogs Extending Losses to Wednesday",
-   "link": "https://www.nasdaq.com/articles/hogs-extending-losses-wednesday-0",
-   "summary": "Lean hog futures are down $115 to $1.52 across the front months, with renewed pork pressure coming into play. USDA’s national base hog price was reported at $32.33 in the Wednesday AM report, down $1.41 from the day prior. The CME Lean Hog Index was up 91 cents on December...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-17T02:45:17+00:00",
-   "tickers": [
-    "CME"
-   ]
   },
   {
    "id": "78bad0059a49",
@@ -8851,39 +8881,6 @@
    "tickers": [
     "TKO"
    ]
-  },
-  {
-   "id": "5f4f49b0ed8f",
-   "title": "Regency Centers ends blackout period for 401(k) plan participants",
-   "link": "https://www.investing.com/news/sec-filings/regency-centers-ends-blackout-period-for-401k-plan-participants-93CH-5091228",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-16T22:56:45+00:00",
-   "tickers": [
-    "REG"
-   ]
-  },
-  {
-   "id": "883614898713",
-   "title": "Talarico’s A Greater Danger To The Baby Jesus Than ICE",
-   "link": "https://biztoc.com/x/afd616a4280dc097?ref=rss",
-   "summary": "By AL PERROTTA, The Daily Signal | December 14, 2026 Texas Sen.-elect James Talarico is more Nigerian Prince than disciple of the Prince of Peace. Talarico spent the election season claiming his “cringey”, heretical statements about God were him simply being provocative in a church setting, and he…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-16T22:55:17+00:00",
-   "tickers": [
-    "ICE",
-    "AL"
-   ]
   }
  ],
  "ticker_names": {
@@ -8985,6 +8982,7 @@
   "TE": "T1 Energy",
   "NWSA": "News Corp",
   "AVGO": "Broadcom",
+  "AZO": "AutoZone",
   "BCS": "Barclays",
   "CE": "Celanese",
   "DASH": "DoorDash",
