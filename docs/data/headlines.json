@@ -1,8 +1,50 @@
 {
- "generated": "2026-12-18T03:23:24.904541+00:00",
+ "generated": "2026-12-18T03:29:39.759752+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "a8de8fa462c1",
+   "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+   "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+   "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
+   "article_text": "",
+   "source": "CNBC Economy",
+   "category": "macro",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "cnbc.com",
+   "published": "2026-12-18T03:26:30+00:00",
+   "tickers": []
+  },
+  {
+   "id": "ac8dbc358c47",
+   "title": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
+   "link": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
+   "summary": "The entrepreneur, who founded the blood-testing start-up Theranos, was convicted of four counts of defrauding investors in 2022.",
+   "article_text": "",
+   "source": "NYT Business",
+   "category": "macro",
+   "type": "legal",
+   "sentiment": "negative",
+   "domain": "nytimes.com",
+   "published": "2026-12-18T03:23:47+00:00",
+   "tickers": []
+  },
+  {
+   "id": "aae82f18aa6f",
+   "title": "Zillow Home Value Index: 'Real' Home Values At 6-Year Low",
+   "link": "https://seekingalpha.com/article/4978864-zillow-home-value-index-real-home-values-at-6-year-low?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-18T03:20:00+00:00",
+   "tickers": []
+  },
   {
    "id": "5f8170282edb",
    "title": "Karpowership signe des accords avec CORPOELEC pour la fourniture de centrales électriques flottantes au Venezuela",
@@ -43,34 +85,6 @@
    "sentiment": "positive",
    "domain": "investing.com",
    "published": "2026-12-18T03:12:22+00:00",
-   "tickers": []
-  },
-  {
-   "id": "ac8dbc358c47",
-   "title": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
-   "link": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
-   "summary": "The entrepreneur, who founded the blood-testing start-up Theranos, was convicted of four counts of defrauding investors in 2022.",
-   "article_text": "",
-   "source": "NYT Business",
-   "category": "macro",
-   "type": "legal",
-   "sentiment": "negative",
-   "domain": "nytimes.com",
-   "published": "2026-12-18T03:11:51+00:00",
-   "tickers": []
-  },
-  {
-   "id": "a8de8fa462c1",
-   "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-   "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-   "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
-   "article_text": "",
-   "source": "CNBC Economy",
-   "category": "macro",
-   "type": "upgrade",
-   "sentiment": "positive",
-   "domain": "cnbc.com",
-   "published": "2026-12-18T03:10:30+00:00",
    "tickers": []
   },
   {
@@ -8867,20 +8881,6 @@
    "sentiment": "neutral",
    "domain": "sec.gov",
    "published": "2026-12-17T21:31:29+00:00",
-   "tickers": []
-  },
-  {
-   "id": "57d0efcca28f",
-   "title": "8-K - Sadot Group Inc. (0001701756) (Filer)",
-   "link": "https://www.sec.gov/Archives/edgar/data/1701756/000173112226001534/0001731122-26-001534-index.htm",
-   "summary": "Filed: 2026-12-17 AccNo: 0001731122-26-001534 Size: 62 MB Item 7.01: Regulation FD Disclosure Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
-   "article_text": "",
-   "source": "SEC 8-K Filings",
-   "category": "filings",
-   "type": "8k",
-   "sentiment": "neutral",
-   "domain": "sec.gov",
-   "published": "2026-12-17T21:31:26+00:00",
    "tickers": []
   }
  ],
