@@ -1,8 +1,22 @@
 {
- "generated": "2026-12-18T23:44:04.200623+00:00",
+ "generated": "2026-12-18T23:50:59.499908+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "31a58e1b7a57",
+   "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
+   "link": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
+   "summary": "The Trump administration, facing criticism for not policing A.I. exports, restricted 47 targets. They included companies related to Megaspeed, a firm involved in the Nvidia scandal.",
+   "article_text": "",
+   "source": "NYT Business",
+   "category": "macro",
+   "type": "macro",
+   "sentiment": "neutral",
+   "domain": "nytimes.com",
+   "published": "2026-12-18T23:48:00+00:00",
+   "tickers": []
+  },
   {
    "id": "937b75505129",
    "title": "Luigi Mangione sentenced to more than 35 years in prison for killing health insurance CEO",
@@ -46,55 +60,6 @@
    "tickers": []
   },
   {
-   "id": "10376b93c600",
-   "title": "Stocks Finish Sharply Higher on AI Exuberance",
-   "link": "https://www.nasdaq.com/articles/stocks-finish-sharply-higher-ai-exuberance",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed up +1.46% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +1.23%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +1.53%. March E-mini S&P futures (ESH27 ) rose +1.54%, and March E-mini Nasdaq futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-18T23:32:11+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
-   ]
-  },
-  {
-   "id": "cad6dfb84bf2",
-   "title": "Corn Bulls Powering Higher at Midday",
-   "link": "https://www.nasdaq.com/articles/corn-bulls-powering-higher-midday",
-   "summary": "Corn futures are pulling off early weakness on Friday, with contracts steady to 2 ½ cents higher at midday. The CmdtyView national average Cash Corn price is up 3/4 cent at $4.08 3/4. The Farm Bill has passed both the House and the Senate and now heads to the President’s...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-18T23:32:10+00:00",
-   "tickers": []
-  },
-  {
-   "id": "44e5ce27a485",
-   "title": "Brazilian Real Strength Pushes Coffee Prices Higher",
-   "link": "https://www.nasdaq.com/articles/brazilian-real-strength-pushes-coffee-prices-higher",
-   "summary": "March arabica coffee (KCH26 ) closed up +7.20 (+2.58%) on Friday, and January ICE robusta coffee (RMF27 ) closed up +43 (+1.59%). Coffee prices settled sharply higher on Friday, with arabica climbing to a 6-week high and robusta posting a 1-week high. Expectations that a stronger Brazilian real (^USDBRL )...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-18T23:32:10+00:00",
-   "tickers": [
-    "ICE"
-   ]
-  },
-  {
    "id": "b8e64f70707f",
    "title": "Hogs Fading Lower on Friday",
    "link": "https://www.nasdaq.com/articles/hogs-fading-lower-friday-0",
@@ -108,22 +73,6 @@
    "published": "2026-12-18T23:32:10+00:00",
    "tickers": [
     "CME"
-   ]
-  },
-  {
-   "id": "14ac4deaca37",
-   "title": "Expectations of Reduced Brazil Coffee Exports Boost Prices",
-   "link": "https://www.nasdaq.com/articles/expectations-reduced-brazil-coffee-exports-boost-prices",
-   "summary": "March arabica coffee (KCH26 ) is up +8.50 (+3.05%) today, and January ICE robusta coffee (RMF27 ) is up +54 (+1.99%). Coffee prices are rallying sharply today, with arabica climbing to a 6-week high and robusta posting a 1-week high. Expectations that a stronger Brazilian real (^USDBRL ) will curb...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "upgrade",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-18T23:32:09+00:00",
-   "tickers": [
-    "ICE"
    ]
   },
   {
@@ -303,51 +252,6 @@
    ]
   },
   {
-   "id": "2d364d740ef1",
-   "title": "Cocoa Prices Rally on West African Weather Concerns",
-   "link": "https://www.nasdaq.com/articles/cocoa-prices-rally-west-african-weather-concerns-0",
-   "summary": "March ICE NY cocoa (CCH27 ) closed up +177 (+3.28%) on Friday, and March ICE London cocoa #7 (CAH27 ) closed up +122 (+2.68%). Cocoa prices settled sharply higher for a second session on Friday, with NY cocoa posting a 2-month high and London cocoa posting a 3.5-month high. Since...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-18T23:26:40+00:00",
-   "tickers": [
-    "WST",
-    "ICE"
-   ]
-  },
-  {
-   "id": "b817a67291f7",
-   "title": "Nat-Gas Prices Fall on Warm US Temps and Ample Storage Levels",
-   "link": "https://www.nasdaq.com/articles/nat-gas-prices-fall-warm-us-temps-and-ample-storage-levels",
-   "summary": "January Nymex natural gas (NGF27 ) closed down -0.036 (-1.00%) on Friday. Nat-gas prices added to Thursday’s sharp losses on Friday, falling to a 1.5-week low and settling lower. The outlook for above-normal US temperatures into next month, which could curb heating demand for nat-gas, is weighing on prices. The...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-18T23:26:40+00:00",
-   "tickers": []
-  },
-  {
-   "id": "a9a5d29bf219",
-   "title": "Cattle Rallying Ahead of Cattle On Feed Report",
-   "link": "https://www.nasdaq.com/articles/cattle-rallying-ahead-cattle-feed-report",
-   "summary": "Live cattle futures are posting $2.82 to $3.20 gains across most contracts on Friday. Cash trade has seen $208-210 sales in the North, with Southern trade at $208-214 and most at $214. The Friday morning Fed Cattle Exchange online auction showed $214 sales in KS on 68 of the 1,168...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-18T23:26:39+00:00",
-   "tickers": []
-  },
-  {
    "id": "c582432b7734",
    "title": "Soybean Rallying into the Weekend",
    "link": "https://www.nasdaq.com/articles/soybean-rallying-weekend",
@@ -408,6 +312,25 @@
    ]
   },
   {
+   "id": "10376b93c600",
+   "title": "Stocks Finish Sharply Higher on AI Exuberance",
+   "link": "https://www.nasdaq.com/articles/stocks-finish-sharply-higher-ai-exuberance",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed up +1.46% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +1.23%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +1.53%. March E-mini S&P futures (ESH27 ) rose +1.54%, and March E-mini Nasdaq futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-18T23:21:05+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
+  },
+  {
    "id": "13f541ee9e13",
    "title": "Dollar Finishes Higher and Gold Slides on Hawkish Fed Comments",
    "link": "https://www.nasdaq.com/articles/dollar-finishes-higher-and-gold-slides-hawkish-fed-comments",
@@ -419,6 +342,36 @@
    "sentiment": "negative",
    "domain": "nasdaq.com",
    "published": "2026-12-18T23:21:05+00:00",
+   "tickers": []
+  },
+  {
+   "id": "14ac4deaca37",
+   "title": "Expectations of Reduced Brazil Coffee Exports Boost Prices",
+   "link": "https://www.nasdaq.com/articles/expectations-reduced-brazil-coffee-exports-boost-prices",
+   "summary": "March arabica coffee (KCH26 ) is up +8.50 (+3.05%) today, and January ICE robusta coffee (RMF27 ) is up +54 (+1.99%). Coffee prices are rallying sharply today, with arabica climbing to a 6-week high and robusta posting a 1-week high. Expectations that a stronger Brazilian real (^USDBRL ) will curb...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "upgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-18T23:21:04+00:00",
+   "tickers": [
+    "ICE"
+   ]
+  },
+  {
+   "id": "b817a67291f7",
+   "title": "Nat-Gas Prices Fall on Warm US Temps and Ample Storage Levels",
+   "link": "https://www.nasdaq.com/articles/nat-gas-prices-fall-warm-us-temps-and-ample-storage-levels",
+   "summary": "January Nymex natural gas (NGF27 ) closed down -0.036 (-1.00%) on Friday. Nat-gas prices added to Thursday’s sharp losses on Friday, falling to a 1.5-week low and settling lower. The outlook for above-normal US temperatures into next month, which could curb heating demand for nat-gas, is weighing on prices. The...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-18T23:21:04+00:00",
    "tickers": []
   },
   {
@@ -497,6 +450,75 @@
    ]
   },
   {
+   "id": "44e5ce27a485",
+   "title": "Brazilian Real Strength Pushes Coffee Prices Higher",
+   "link": "https://www.nasdaq.com/articles/brazilian-real-strength-pushes-coffee-prices-higher",
+   "summary": "March arabica coffee (KCH26 ) closed up +7.20 (+2.58%) on Friday, and January ICE robusta coffee (RMF27 ) closed up +43 (+1.59%). Coffee prices settled sharply higher on Friday, with arabica climbing to a 6-week high and robusta posting a 1-week high. Expectations that a stronger Brazilian real (^USDBRL )...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-18T23:14:45+00:00",
+   "tickers": [
+    "ICE"
+   ]
+  },
+  {
+   "id": "2d364d740ef1",
+   "title": "Cocoa Prices Rally on West African Weather Concerns",
+   "link": "https://www.nasdaq.com/articles/cocoa-prices-rally-west-african-weather-concerns-0",
+   "summary": "March ICE NY cocoa (CCH27 ) closed up +177 (+3.28%) on Friday, and March ICE London cocoa #7 (CAH27 ) closed up +122 (+2.68%). Cocoa prices settled sharply higher for a second session on Friday, with NY cocoa posting a 2-month high and London cocoa posting a 3.5-month high. Since...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-18T23:14:45+00:00",
+   "tickers": [
+    "WST",
+    "ICE"
+   ]
+  },
+  {
+   "id": "0ccf8c5e6cee",
+   "title": "Stocks Climb on AI Trade Optimism",
+   "link": "https://www.nasdaq.com/articles/stocks-climb-ai-trade-optimism",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) is up +1.15% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up +1.42%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +0.72%. March E-mini S&P futures (ESH27 ) are up +1.24%, and March E-mini Nasdaq futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-18T23:14:45+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
+  },
+  {
+   "id": "4982b07f83e5",
+   "title": "Cocoa Prices Soar on Dry Conditions in West Africa",
+   "link": "https://www.nasdaq.com/articles/cocoa-prices-soar-dry-conditions-west-africa",
+   "summary": "March ICE NY cocoa (CCH27 ) is up +170 (+3.15%) today, and March ICE London cocoa #7 (CAH27 ) is up +118 (+2.60%). Cocoa prices are sharply higher for a second session today, with NY cocoa posting a 2-month high and London cocoa posting a 3.5-month high. Since posting a...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-18T23:14:45+00:00",
+   "tickers": [
+    "WST",
+    "ICE"
+   ]
+  },
+  {
    "id": "fd07bdf4e849",
    "title": "Jim Cramer’s guide to investing: two lessons every investor should learn",
    "link": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
@@ -522,6 +544,20 @@
    "sentiment": "positive",
    "domain": "investing.com",
    "published": "2026-12-18T23:12:51+00:00",
+   "tickers": []
+  },
+  {
+   "id": "705e30faa34c",
+   "title": "Amtech Systems Sees AI Chip Demand Fueling Growth, but 2028 Outlook Is Less Clear",
+   "link": "https://www.nasdaq.com/articles/amtech-systems-sees-ai-chip-demand-fueling-growth-2028-outlook-less-clear",
+   "summary": "Amtech Systems (NASDAQ:ASYS) expects demand for equipment used in advanced semiconductor packaging to drive growth, as the company invests in new products and shifts more manufacturing work to outside contractors, executives said at the Starting Five Virtual Conference. CEO Guy",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "guidance",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-18T23:12:05+00:00",
    "tickers": []
   },
   {
@@ -963,6 +999,34 @@
    "tickers": []
   },
   {
+   "id": "cad6dfb84bf2",
+   "title": "Corn Bulls Powering Higher at Midday",
+   "link": "https://www.nasdaq.com/articles/corn-bulls-powering-higher-midday",
+   "summary": "Corn futures are pulling off early weakness on Friday, with contracts steady to 2 ½ cents higher at midday. The CmdtyView national average Cash Corn price is up 3/4 cent at $4.08 3/4. The Farm Bill has passed both the House and the Senate and now heads to the President’s...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-18T22:57:09+00:00",
+   "tickers": []
+  },
+  {
+   "id": "a9a5d29bf219",
+   "title": "Cattle Rallying Ahead of Cattle On Feed Report",
+   "link": "https://www.nasdaq.com/articles/cattle-rallying-ahead-cattle-feed-report",
+   "summary": "Live cattle futures are posting $2.82 to $3.20 gains across most contracts on Friday. Cash trade has seen $208-210 sales in the North, with Southern trade at $208-214 and most at $214. The Friday morning Fed Cattle Exchange online auction showed $214 sales in KS on 68 of the 1,168...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-18T22:57:09+00:00",
+   "tickers": []
+  },
+  {
    "id": "10818b930dd4",
    "title": "IHT FISCAL FIRST THREE QUARTER REVENUES AND PRE-DEPRECIATION INCOME JUMP",
    "link": "https://www.globenewswire.com/news-release/2026/12/18/3424752/36211/en/iht-fiscal-first-three-quarter-revenues-and-pre-depreciation-income-jump.html",
@@ -1139,25 +1203,6 @@
    "published": "2026-12-18T22:48:52+00:00",
    "tickers": [
     "CHRW"
-   ]
-  },
-  {
-   "id": "0ccf8c5e6cee",
-   "title": "Stocks Climb on AI Trade Optimism",
-   "link": "https://www.nasdaq.com/articles/stocks-climb-ai-trade-optimism",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) is up +1.15% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up +1.42%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +0.72%. March E-mini S&P futures (ESH27 ) are up +1.24%, and March E-mini Nasdaq futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-18T22:47:40+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
    ]
   },
   {
@@ -1750,23 +1795,6 @@
    "domain": "nasdaq.com",
    "published": "2026-12-18T22:24:34+00:00",
    "tickers": []
-  },
-  {
-   "id": "4982b07f83e5",
-   "title": "Cocoa Prices Soar on Dry Conditions in West Africa",
-   "link": "https://www.nasdaq.com/articles/cocoa-prices-soar-dry-conditions-west-africa",
-   "summary": "March ICE NY cocoa (CCH27 ) is up +170 (+3.15%) today, and March ICE London cocoa #7 (CAH27 ) is up +118 (+2.60%). Cocoa prices are sharply higher for a second session today, with NY cocoa posting a 2-month high and London cocoa posting a 3.5-month high. Since posting a...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-18T22:24:33+00:00",
-   "tickers": [
-    "WST",
-    "ICE"
-   ]
   },
   {
    "id": "643774d3099c",
@@ -8845,36 +8873,6 @@
    "published": "2026-12-18T20:01:52+00:00",
    "tickers": [
     "NDAQ"
-   ]
-  },
-  {
-   "id": "8f7ce6a8a3ad",
-   "title": "8-K - STRUCTURED OBLIGATIONS CORP LONG TERM CERT SER 2003 3 (0001255604) (Filer)",
-   "link": "https://www.sec.gov/Archives/edgar/data/1255604/000153949726003373/0001539497-26-003373-index.htm",
-   "summary": "Filed: 2026-12-18 AccNo: 0001539497-26-003373 Size: 37 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
-   "article_text": "",
-   "source": "SEC 8-K Filings",
-   "category": "filings",
-   "type": "8k",
-   "sentiment": "neutral",
-   "domain": "sec.gov",
-   "published": "2026-12-18T20:01:35+00:00",
-   "tickers": []
-  },
-  {
-   "id": "08500448b244",
-   "title": "iShares iBonds 2027 Term High Yield and Income ETF declares $0.1027 dividend",
-   "link": "https://seekingalpha.com/news/4684703-ishares-ibonds-2027-term-high-yield-and-income-etf-declares-0_1027-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha M&A",
-   "category": "ma",
-   "type": "dividend",
-   "sentiment": "positive",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-18T20:01:13+00:00",
-   "tickers": [
-    "IAGG"
    ]
   }
  ],
