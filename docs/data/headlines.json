@@ -1,8 +1,52 @@
 {
- "generated": "2026-12-18T18:25:16.734276+00:00",
+ "generated": "2026-12-18T18:31:12.550473+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "b3ece088efa7",
+   "title": "Fidelity Clean Energy ETF declares $0.051 dividend",
+   "link": "https://seekingalpha.com/news/4684628-fidelity-clean-energy-etf-declares-0_051-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "dividend",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-18T18:28:16+00:00",
+   "tickers": []
+  },
+  {
+   "id": "6be0c0a2a4e0",
+   "title": "Crescent Launches RAILWORKS™ Modular Cart System, Redefining Productivity, Organization, and Security on Industrial Jobsites",
+   "link": "https://www.prnewswire.com/news-releases/crescent-launches-railworks-modular-cart-system-redefining-productivity-organization-and-security-on-industrial-jobsites-302971962.html",
+   "summary": "CHARLOTTE, N.C., Dec. 18, 2026 /PRNewswire/ -- Crescent, a leading brand in professional hand tools and storage solutions, announced the launch of RAILWORKS™, a first-of-its-kind modular cart system engineered to transform how industrial professionals transport, organize, and secure tools...",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "press",
+   "sentiment": "positive",
+   "domain": "prnewswire.com",
+   "published": "2026-12-18T18:27:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "9451fb7c3359",
+   "title": "Ametek started with Buy rating at Jefferies on exposure to semis, aerospace and power",
+   "link": "https://seekingalpha.com/news/4684621-ametek-started-with-buy-rating-at-jefferies-on-exposure-to-semis-aerospace-and-power?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-18T18:25:29+00:00",
+   "tickers": [
+    "JEF"
+   ]
+  },
   {
    "id": "18468cac473c",
    "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
@@ -14,8 +58,67 @@
    "type": "markets",
    "sentiment": "neutral",
    "domain": "cnbc.com",
-   "published": "2026-12-18T18:21:49+00:00",
+   "published": "2026-12-18T18:25:00+00:00",
    "tickers": [
+    "MU"
+   ]
+  },
+  {
+   "id": "e39ef99cf7f5",
+   "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
+   "link": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
+   "summary": "A new breed of apps in China is helping consumers resist the temptation to spend money, whether on a pair of pants or a takeout coffee. Now they’re working out how to make money doing it.",
+   "article_text": "",
+   "source": "MarketWatch",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "marketwatch.com",
+   "published": "2026-12-18T18:25:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "cbf9493b7253",
+   "title": "My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do.",
+   "link": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
+   "summary": "We know it’s scary, but recent changes to federal loans mean now is the time to check on your repayment plan — no matter how long it’s been",
+   "article_text": "",
+   "source": "MarketWatch",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "marketwatch.com",
+   "published": "2026-12-18T18:24:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "39267ede0394",
+   "title": "GSK: Exdensur's Slow Start Exposes The Risks Behind Its M&A-Driven Pivot (Downgrade)",
+   "link": "https://seekingalpha.com/article/4979053-gsk-exdensurs-slow-start-exposes-the-risks-behind-its-m-and-a-driven-pivot-downgrade?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-18T18:22:20+00:00",
+   "tickers": []
+  },
+  {
+   "id": "373bef8bd77f",
+   "title": "Micron's 10-Q offers interesting insight into buyback, margins, more: Wells Fargo",
+   "link": "https://seekingalpha.com/news/4684622-microns-10-q-offers-interesting-insight-into-buyback-margins-more-wells-fargo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "dividend",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-18T18:22:19+00:00",
+   "tickers": [
+    "WFC",
     "MU"
    ]
   },
@@ -229,7 +332,7 @@
    "title": "Stocks making the biggest moves Friday: Fortinet, Carnival, Darden Restaurants, Nike, Micron & more",
    "link": "https://www.cnbc.com/2026/12/18/stocks-moving-the-most-today-live-updates.html",
    "summary": "Follow along as CNBC highlights the biggest moves of the day.",
-   "article_text": "Stocks moving the most today: Live updates Skip Navigation Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu A view of the Carnival Panorama cruise ship in the Pacific Ocean off Los Cabos, Baja California, Mexico, on July 15, 2025. Alfredo Estrella | Afp | Getty Images Cybersecurity stocks extended recent gains Friday, led by Fortinet , Zscaler and Palo Alto Networks , amid a flood of hacking incidents that have disrupted networks and websites. Darden Restaurants rose after encouraging same-store sales at Olive Garden and news of a partnership with Uber Eats. Several restaurant stocks rose with it, including Wingstop and Bloomin' Brands. Follow along as CNBC highlights the biggest moves of the day. 23 Min Ago Quantum computing and cybersecurity stocks surge Shares of quantum computing companies gained in Friday's trading after Reuters reported , citing people familiar, that JPMorgan CEO Jamie Dimon told leaders at other banks that the firm is targeting July for its post-quantum encryption efforts. The report of the initiative comes as cybersecurity fears rise and the U.S. National Security Agency warned of encryption threats. Rigetti Computing added about 12%, while IonQ and D-Wave Quantum were around 8% higher. Cybersecurity stocks also continued their winning ways, with Fortinet and CrowdStrike up 5% and Palo Alto Networks advancing 4%. — Darla Mercado, Tom Rotunno 31 Min Ago Restaurant stocks rise as Darden jumps on Uber Eats partnership The parent of LongHorn Steakhouse gained almost 7% after Darden Restaurants announced an exclusive partnership with Uber and posted same-store sales growth at Olive Garden that topped estimates. Darden Restaurants in the past five days In the fiscal second quarter, Olive Garden reported same-store sales growth of 3.7%, surpassing the StreetAccount consensus call for a 2.7% increase. Several other restaurant chains rose in sympathy, with Wingstop advancing 6% and Dine Brands , which owns the Applebee's banner, gaining more than 5%. Bloomin' Brands , parent of Outback Steakhouse, climbed more than 4%. — Darla Mercado, Tom Rotunno 45 Min Ago Memory plays dive alongside Micron A host of memory chip stocks dipped as Micron Technology sold off on a revenue outlook that failed to impress. Micron was last down about 8% after revenue guidance for the current quarter only narrowly beat expectations. The forecast overshadowed earnings and sales that beat estimates in the fiscal first quarter. In sympathy, Sandisk was last down 9%. Western Digital fell 5%, and Seagate dropped 4% — Darla Mercado 50 Min Ago Shares of AppLovin rise after a slate of bullish reports AppLovin gained nearly 7% following several bullish reports from Wall Street firms. AppLovin in past 5 days This week, Evercore ISI lifted its price target on the company to $600 from $540, implying 33% upside from Thursday's close. The firm kept its rating of outperform on the stock. Mizuho also initiated coverage of the ad-tech company this week at outperform with a price target of $550. \"We see APP as a leading performance advertising platform with a strong competitive moat in mobile gaming and an emerging second growth engine in consumer advertising,\" analyst Lloyd Walmsley wrote. — Darla Mercado 1 Hour Ago Carnival jumps after fourth-quarter earnings beat, dividend hike Shares of Carnival gained about 7% after the company reported adjusted earnings that surpassed Wall Street's estimates. Carnival on Friday The company earned 24 cents per share on an adjusted basis, topping the 22 cents per share analysts sought, per FactSet. Revenue was slightly lighter than anticipated, coming in at $6.46 billion, versus the FactSet consensus estimate of $6.47 billion. Carnival also announced it would raise its dividend to 20 cents per share from 15 cents, a 33% hike. Shares of Royal Caribbean and Norwegian Cruise Lines advanced more than 6% in sympathy. — Darla Mercado 1 Hour Ago Citigroup, Wells Fargo pop on Oppenheimer upgrade Shares of Citigroup and Wells Fargo were last up 2% in midday trading Friday. Wells Fargo in the past five days The stocks rose on the heels of an upgrade by Oppenheimer to outperform after bank shares sustained a lengthy bout of selling. The State Street SPDR S&P Bank ETF (KBE) this Wednesday ended a 12-day slide, its lengthiest decline ever. -- Darla Mercado 2 Hours Ago Cybersecurity stocks push higher Friday Cybersecurity stocks are taking a leg higher in late morning trading Friday, sending CrowdStrike and Palo Alto Networks up 8.3% and 7.5%, respectively. Fortinet is ahead 9.2%. Cloud security company Zscaler rallied 8.5% while connectivity cloud firm Cloudflare is ahead 4.4%. The Global X Cybersecurity ETF (BUG) is higher by 6.7% Friday and has climbed 19% in December. Cybersecurity stocks have benefited recently as artificial intelligence has made hacks easier and more frequent. The U.S. government's recent call to accelerate the migration to post quantum cryptography that offers new encryption standards to protect against advanced AI-fueled cyber threats is also boosting quantum-first companies such as IBM and IonQ , which surged 4.4% and 6.2%, respectively. Fortnet shares on Friday — Paulina Likos 3 Hours Ago Geothermal company Ormat upgraded, shares rise Shares of geothermal energy company Ormat are up nearly 2% after Jefferies upgraded the Reno-, Nevada-based company to buy. \"We see ORA as an inflation hedge, substantively uncorrelated from the wider AI narrative,\" Jefferies analysts said in a Thursday note. \"Expect 2027 to remain vigorously focused on commercializing this wider tech; ORA remains at epicenter of technology & deployment.\" Jefferies maintained a price target of $101 on the stock, implying 14% upside for Ormat, which has fallen 19% in 2026 and 29% in the past six months. — Spencer Kimball 4 Hours Ago Jefferies upgrades Accenture to buy, sees 22% upside The Accenture logo is pictured at their exhibition space focused on Autonomous Networks and AI-powered business transformation during the Mobile World Congress (MWC) in Barcelona, Spain, on March 5, 2026. Joan Cros | Nurphoto | Getty Images Accenture is up nearly 2% in pre-market trading Friday after Jefferies upgraded the management and technology consultant to buy from hold, raising the price target to $260, implying nearly 22% upside from Thursday's close. Accenture shares in 2026 \"While near-term demand likely remains muted, accelerating AI capabilities, growing tech modernization needs and cyber threats are becoming harder for clients to ignore,\" Jefferies analyst Surinder Thind wrote. A sustained increase in corporate technology spending will begin easing pricing pressure in 2028 as contracts are reset, Thind said. Accenture is a likely beneficiary given its scale, capabilities and relationships with large companies, the analyst said. Accenture recently beat fiscal first-quarter estimates , earning $4.06 per share on $19.44 billion in revenue. — Deena Zaidi 5 Hours Ago Wayfair rises after KeyBanc upgrades, saying retailer's oversold Wayfair was higher by about 2.5% early Friday after KeyBanc Capital Markets upgraded the furniture retailer to overweight in a Thursday note. Wayfair is oversold after falling more than 23% decline from its November highs, the KeyBanc analysts said. Meanwhile, the home furnishings industry is bottoming and showing signs of growth at the the same time as Wayfair continues to increase market share and membership and advertising strategies are gaining traction. Wayfair over the past five days — Davis Giangiulio 5 Hours Ago Pinnacle West moves higher after Mizuho upgrade Shares of Pinnacle West Capital Corporation were 2% higher early Friday after Mizuho upgraded the western utility to outperform on a belief that regulatory concerns are overblown. Analysts said that investors had oversold Phoenix-based Pinnacle after the midterm elections changed the makeup of the Arizona Corporation Commission,",
+   "article_text": "Stocks moving the most today: Live updates Skip Navigation Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu A view of the Carnival Panorama cruise ship in the Pacific Ocean off Los Cabos, Baja California, Mexico, on July 15, 2025. Alfredo Estrella | Afp | Getty Images Cybersecurity stocks extended recent gains Friday, led by Fortinet , Zscaler and Palo Alto Networks , amid a flood of hacking incidents that have disrupted networks and websites. Darden Restaurants rose after encouraging same-store sales at Olive Garden and news of a partnership with Uber Eats. Several restaurant stocks rose with it, including Wingstop and Bloomin' Brands. Follow along as CNBC highlights the biggest moves of the day. 30 Min Ago Quantum computing and cybersecurity stocks surge Shares of quantum computing companies gained in Friday's trading after Reuters reported , citing people familiar, that JPMorgan CEO Jamie Dimon told leaders at other banks that the firm is targeting July for its post-quantum encryption efforts. The report of the initiative comes as cybersecurity fears rise and the U.S. National Security Agency warned of encryption threats. Rigetti Computing added about 12%, while IonQ and D-Wave Quantum were around 8% higher. Cybersecurity stocks also continued their winning ways, with Fortinet and CrowdStrike up 5% and Palo Alto Networks advancing 4%. — Darla Mercado, Tom Rotunno 39 Min Ago Restaurant stocks rise as Darden jumps on Uber Eats partnership The parent of LongHorn Steakhouse gained almost 7% after Darden Restaurants announced an exclusive partnership with Uber and posted same-store sales growth at Olive Garden that topped estimates. Darden Restaurants in the past five days In the fiscal second quarter, Olive Garden reported same-store sales growth of 3.7%, surpassing the StreetAccount consensus call for a 2.7% increase. Several other restaurant chains rose in sympathy, with Wingstop advancing 6% and Dine Brands , which owns the Applebee's banner, gaining more than 5%. Bloomin' Brands , parent of Outback Steakhouse, climbed more than 4%. — Darla Mercado, Tom Rotunno 53 Min Ago Memory plays dive alongside Micron Nikolas Kokovlis | Nurphoto | Getty Images A host of memory chip stocks dipped as Micron Technology sold off on a revenue outlook that failed to impress. Micron was last down about 8% after revenue guidance for the current quarter only narrowly beat expectations. The forecast overshadowed earnings and sales that beat estimates in the fiscal first quarter. In sympathy, Sandisk was last down 9%. Western Digital fell 5%, and Seagate dropped 4% — Darla Mercado 57 Min Ago Shares of AppLovin rise after a slate of bullish reports AppLovin gained nearly 7% following several bullish reports from Wall Street firms. AppLovin in past 5 days This week, Evercore ISI lifted its price target on the company to $600 from $540, implying 33% upside from Thursday's close. The firm kept its rating of outperform on the stock. Mizuho also initiated coverage of the ad-tech company this week at outperform with a price target of $550. \"We see APP as a leading performance advertising platform with a strong competitive moat in mobile gaming and an emerging second growth engine in consumer advertising,\" analyst Lloyd Walmsley wrote. — Darla Mercado 1 Hour Ago Carnival jumps after fourth-quarter earnings beat, dividend hike Shares of Carnival gained about 7% after the company reported adjusted earnings that surpassed Wall Street's estimates. Carnival on Friday The company earned 24 cents per share on an adjusted basis, topping the 22 cents per share analysts sought, per FactSet. Revenue was slightly lighter than anticipated, coming in at $6.46 billion, versus the FactSet consensus estimate of $6.47 billion. Carnival also announced it would raise its dividend to 20 cents per share from 15 cents, a 33% hike. Shares of Royal Caribbean and Norwegian Cruise Lines advanced more than 6% in sympathy. — Darla Mercado 1 Hour Ago Citigroup, Wells Fargo pop on Oppenheimer upgrade Shares of Citigroup and Wells Fargo were last up 2% in midday trading Friday. Wells Fargo in the past five days The stocks rose on the heels of an upgrade by Oppenheimer to outperform after bank shares sustained a lengthy bout of selling. The State Street SPDR S&P Bank ETF (KBE) this Wednesday ended a 12-day slide, its lengthiest decline ever. -- Darla Mercado 2 Hours Ago Cybersecurity stocks push higher Friday Cybersecurity stocks are taking a leg higher in late morning trading Friday, sending CrowdStrike and Palo Alto Networks up 8.3% and 7.5%, respectively. Fortinet is ahead 9.2%. Cloud security company Zscaler rallied 8.5% while connectivity cloud firm Cloudflare is ahead 4.4%. The Global X Cybersecurity ETF (BUG) is higher by 6.7% Friday and has climbed 19% in December. Cybersecurity stocks have benefited recently as artificial intelligence has made hacks easier and more frequent. The U.S. government's recent call to accelerate the migration to post quantum cryptography that offers new encryption standards to protect against advanced AI-fueled cyber threats is also boosting quantum-first companies such as IBM and IonQ , which surged 4.4% and 6.2%, respectively. Fortnet shares on Friday — Paulina Likos 3 Hours Ago Geothermal company Ormat upgraded, shares rise Shares of geothermal energy company Ormat are up nearly 2% after Jefferies upgraded the Reno-, Nevada-based company to buy. \"We see ORA as an inflation hedge, substantively uncorrelated from the wider AI narrative,\" Jefferies analysts said in a Thursday note. \"Expect 2027 to remain vigorously focused on commercializing this wider tech; ORA remains at epicenter of technology & deployment.\" Jefferies maintained a price target of $101 on the stock, implying 14% upside for Ormat, which has fallen 19% in 2026 and 29% in the past six months. — Spencer Kimball 5 Hours Ago Jefferies upgrades Accenture to buy, sees 22% upside The Accenture logo is pictured at their exhibition space focused on Autonomous Networks and AI-powered business transformation during the Mobile World Congress (MWC) in Barcelona, Spain, on March 5, 2026. Joan Cros | Nurphoto | Getty Images Accenture is up nearly 2% in pre-market trading Friday after Jefferies upgraded the management and technology consultant to buy from hold, raising the price target to $260, implying nearly 22% upside from Thursday's close. Accenture shares in 2026 \"While near-term demand likely remains muted, accelerating AI capabilities, growing tech modernization needs and cyber threats are becoming harder for clients to ignore,\" Jefferies analyst Surinder Thind wrote. A sustained increase in corporate technology spending will begin easing pricing pressure in 2028 as contracts are reset, Thind said. Accenture is a likely beneficiary given its scale, capabilities and relationships with large companies, the analyst said. Accenture recently beat fiscal first-quarter estimates , earning $4.06 per share on $19.44 billion in revenue. — Deena Zaidi 5 Hours Ago Wayfair rises after KeyBanc upgrades, saying retailer's oversold Wayfair was higher by about 2.5% early Friday after KeyBanc Capital Markets upgraded the furniture retailer to overweight in a Thursday note. Wayfair is oversold after falling more than 23% decline from its November highs, the KeyBanc analysts said. Meanwhile, the home furnishings industry is bottoming and showing signs of growth at the the same time as Wayfair continues to increase market share and membership and advertising strategies are gaining traction. Wayfair over the past five days — Davis Giangiulio 5 Hours Ago Pinnacle West moves higher after Mizuho upgrade Shares of Pinnacle West Capital Corporation were 2% higher early Friday after Mizuho upgraded the western utility to outperform on a belief that regulatory concerns are overblown. Analysts said that investors had oversold Phoenix-based Pinnacle after the midterm elections changed the",
    "source": "CNBC Top",
    "category": "markets",
    "type": "markets",
@@ -1309,7 +1412,7 @@
    "link": "https://www.prnewswire.com/news-releases/feedzai-named-a-leader-in-2026-gartner-magic-quadrant-for-fraud-detection-in-banking-payments-302971923.html",
    "summary": "NEW YORK and LISBON, Portugal, Dec. 18, 2026 /PRNewswire/ -- Feedzai, the global leader in AI-native financial crime prevention, today announced it has been named a Leader in the 2026 Gartner® Magic Quadrant™ for Fraud Detection in Banking Payments. The recognition comes as AI reshapes...",
    "article_text": "",
-   "source": "PR Newswire All",
+   "source": "PR Newswire Fin",
    "category": "press",
    "type": "legal",
    "sentiment": "negative",
@@ -3925,20 +4028,6 @@
    "sentiment": "neutral",
    "domain": "seekingalpha.com",
    "published": "2026-12-18T16:38:36+00:00",
-   "tickers": []
-  },
-  {
-   "id": "e39ef99cf7f5",
-   "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
-   "link": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
-   "summary": "A new breed of apps in China is helping consumers resist the temptation to spend money, whether on a pair of pants or a takeout coffee. Now they’re working out how to make money doing it.",
-   "article_text": "",
-   "source": "MarketWatch",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "marketwatch.com",
-   "published": "2026-12-18T16:38:00+00:00",
    "tickers": []
   },
   {
@@ -8785,92 +8874,6 @@
    "domain": "prnewswire.com",
    "published": "2026-12-18T14:59:00+00:00",
    "tickers": []
-  },
-  {
-   "id": "fa242e49429d",
-   "title": "Micron CEO: Data center demand continues to be very strong, higher than what we projected",
-   "link": "https://www.cnbc.com/video/2026/12/18/micron-ceo-on-data-center-demand.html",
-   "summary": "Micron Chairman and CEO Sanjay Mehrotra joins ‘Squawk on the Street’ to discuss the company’s Q1 earnings, demand for data centers, and more.",
-   "article_text": "",
-   "source": "CNBC Investing",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "positive",
-   "domain": "cnbc.com",
-   "published": "2026-12-18T14:58:49+00:00",
-   "tickers": [
-    "MU"
-   ]
-  },
-  {
-   "id": "a0b1acc24357",
-   "title": "Del Monte Corporation Names Mohammed Abbas Chief Executive Officer",
-   "link": "https://www.nasdaq.com/articles/del-monte-corporation-names-mohammed-abbas-chief-executive-officer",
-   "summary": "Del Monte Corporation announced that Mohammad Abu-Ghazaleh mutually agreed to his resignation from his role as Chief Executive Officer and Chairman of the Board of Directors, effective December 17, 2027, and from his employment with the Company effective as of the close of busine",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-18T14:58:44+00:00",
-   "tickers": []
-  },
-  {
-   "id": "3289d8465c93",
-   "title": "People Incorporated Sets Date for 2027 Annual Meeting of Stockholders and Related Deadlines",
-   "link": "https://www.nasdaq.com/articles/people-incorporated-sets-date-2027-annual-meeting-stockholders-and-related-deadlines",
-   "summary": "On December 17, 2026, the Board of Directors of People Incorporated set the date of the Company’s 2027 Annual Meeting of Stockholders for June 10, 2027, returning the annual meeting to the Company’s customary June timing. The exact time and format of the 2027 Annual M",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-18T14:58:44+00:00",
-   "tickers": []
-  },
-  {
-   "id": "e0862f9d3b47",
-   "title": "ICZOOM Group Inc. Reports Net Loss of $11,617,759 for Six Months Ended December 31, 2025 Following Deconsolidation of Subsidiaries",
-   "link": "https://www.nasdaq.com/articles/iczoom-group-inc-reports-net-loss-11617759-six-months-ended-december-31-2025-following",
-   "summary": "ICZOOM Group Inc. reported its unaudited interim financial results for the six months ended December 31, 2025, highlighting a major strategic shift following the loss of control of several subsidiaries. On July 31, 2025, the company ceased to have a controlling financial interest",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-18T14:58:43+00:00",
-   "tickers": []
-  },
-  {
-   "id": "a690ead8ddff",
-   "title": "In HelloNation, Insurance Agent David Stroman Examines Bundling Insurance for Homeowners",
-   "link": "https://www.prnewswire.com/news-releases/in-hellonation-insurance-agent-david-stroman-examines-bundling-insurance-for-homeowners-302971368.html",
-   "summary": "HelloNation Article Outlines What Homeowners Should Compare Before Bundling Home and Auto Insurance Policies. CHARLOTTE, N.C., Dec. 18, 2026 /PRNewswire/ -- What should homeowners compare before bundling home and auto policies? A HelloNation article was recently published to answer this...",
-   "article_text": "",
-   "source": "PR Newswire Fin",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "prnewswire.com",
-   "published": "2026-12-18T14:58:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "d26a4ee7158e",
-   "title": "In HelloNation, Credit Union Expert Valena Alexander Explains How Credit Scores Affect Auto Loan Rates",
-   "link": "https://www.prnewswire.com/news-releases/in-hellonation-credit-union-expert-valena-alexander-explains-how-credit-scores-affect-auto-loan-rates-302971365.html",
-   "summary": "Florida Auto Loan Rates Vary Significantly Based on Credit Score Tier and the Type of Lender a Buyer Chooses MARIANNA, Fla., Dec. 18, 2026 /PRNewswire/ -- How much does a credit score actually affect the auto loan rate a buyer receives in Florida? A HelloNation article breaks down the...",
-   "article_text": "",
-   "source": "PR Newswire Fin",
-   "category": "press",
-   "type": "macro",
-   "sentiment": "neutral",
-   "domain": "prnewswire.com",
-   "published": "2026-12-18T14:58:00+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8903,6 +8906,7 @@
   "FBIN": "Fortune Brands Innovations",
   "IEFA": "iShares Core MSCI EAFE ETF",
   "IBIT": "iShares Bitcoin Trust ETF",
+  "JEF": "Jefferies Financial Group",
   "PFG": "Principal Financial Group",
   "SCHX": "Schwab U.S. Large-Cap ETF",
   "APO": "Apollo Global Management",
