@@ -1,15 +1,45 @@
 {
- "generated": "2026-12-18T23:50:59.499908+00:00",
+ "generated": "2026-12-18T23:56:40.377790+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "0b29c7adfd04",
+   "title": "AdvisorShares Calls DEA Judge's Cannabis Rescheduling Recommendation a Delay in Bringing Responsible Regulation to an Important American Industry",
+   "link": "https://www.prnewswire.com/news-releases/advisorshares-calls-dea-judges-cannabis-rescheduling-recommendation-a-delay-in-bringing-responsible-regulation-to-an-important-american-industry-302972094.html",
+   "summary": "U.S. citizens have overwhelmingly supported cannabis legalization, with 40 states having legalized cannabis in some form and those states representing approximately 77% of the U.S. population. BETHESDA, Md., Dec. 18, 2026 /PRNewswire/ -- AdvisorShares, an investment management firm with...",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "press",
+   "sentiment": "neutral",
+   "domain": "prnewswire.com",
+   "published": "2026-12-18T23:50:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "aca41372737c",
+   "title": "West Red Lake Gold Announces Filing of Integrated Pre-Feasibility Study Technical Report",
+   "link": "https://www.globenewswire.com/news-release/2026/12/18/3424757/0/en/west-red-lake-gold-announces-filing-of-integrated-pre-feasibility-study-technical-report.html",
+   "summary": "West Red Lake Gold Mines files the independent technical report for the Integrated Pre-Feasibility Study for its 100% owned Madsen Mine and Rowan Project",
+   "article_text": "",
+   "source": "GlobeNewswire",
+   "category": "press",
+   "type": "press",
+   "sentiment": "neutral",
+   "domain": "globenewswire.com",
+   "published": "2026-12-18T23:50:00+00:00",
+   "tickers": [
+    "WST"
+   ]
+  },
   {
    "id": "31a58e1b7a57",
    "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
    "link": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
    "summary": "The Trump administration, facing criticism for not policing A.I. exports, restricted 47 targets. They included companies related to Megaspeed, a firm involved in the Nvidia scandal.",
    "article_text": "",
-   "source": "NYT Business",
+   "source": "NYT Economy",
    "category": "macro",
    "type": "macro",
    "sentiment": "neutral",
@@ -60,6 +90,25 @@
    "tickers": []
   },
   {
+   "id": "10376b93c600",
+   "title": "Stocks Finish Sharply Higher on AI Exuberance",
+   "link": "https://www.nasdaq.com/articles/stocks-finish-sharply-higher-ai-exuberance",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed up +1.46% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +1.23%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +1.53%. March E-mini S&P futures (ESH27 ) rose +1.54%, and March E-mini Nasdaq futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-18T23:32:11+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
+  },
+  {
    "id": "b8e64f70707f",
    "title": "Hogs Fading Lower on Friday",
    "link": "https://www.nasdaq.com/articles/hogs-fading-lower-friday-0",
@@ -73,6 +122,52 @@
    "published": "2026-12-18T23:32:10+00:00",
    "tickers": [
     "CME"
+   ]
+  },
+  {
+   "id": "44e5ce27a485",
+   "title": "Brazilian Real Strength Pushes Coffee Prices Higher",
+   "link": "https://www.nasdaq.com/articles/brazilian-real-strength-pushes-coffee-prices-higher",
+   "summary": "March arabica coffee (KCH26 ) closed up +7.20 (+2.58%) on Friday, and January ICE robusta coffee (RMF27 ) closed up +43 (+1.59%). Coffee prices settled sharply higher on Friday, with arabica climbing to a 6-week high and robusta posting a 1-week high. Expectations that a stronger Brazilian real (^USDBRL )...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-18T23:32:10+00:00",
+   "tickers": [
+    "ICE"
+   ]
+  },
+  {
+   "id": "cad6dfb84bf2",
+   "title": "Corn Bulls Powering Higher at Midday",
+   "link": "https://www.nasdaq.com/articles/corn-bulls-powering-higher-midday",
+   "summary": "Corn futures are pulling off early weakness on Friday, with contracts steady to 2 ½ cents higher at midday. The CmdtyView national average Cash Corn price is up 3/4 cent at $4.08 3/4. The Farm Bill has passed both the House and the Senate and now heads to the President’s...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-18T23:32:10+00:00",
+   "tickers": []
+  },
+  {
+   "id": "14ac4deaca37",
+   "title": "Expectations of Reduced Brazil Coffee Exports Boost Prices",
+   "link": "https://www.nasdaq.com/articles/expectations-reduced-brazil-coffee-exports-boost-prices",
+   "summary": "March arabica coffee (KCH26 ) is up +8.50 (+3.05%) today, and January ICE robusta coffee (RMF27 ) is up +54 (+1.99%). Coffee prices are rallying sharply today, with arabica climbing to a 6-week high and robusta posting a 1-week high. Expectations that a stronger Brazilian real (^USDBRL ) will curb...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "upgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-18T23:32:09+00:00",
+   "tickers": [
+    "ICE"
    ]
   },
   {
@@ -252,10 +347,55 @@
    ]
   },
   {
+   "id": "b817a67291f7",
+   "title": "Nat-Gas Prices Fall on Warm US Temps and Ample Storage Levels",
+   "link": "https://www.nasdaq.com/articles/nat-gas-prices-fall-warm-us-temps-and-ample-storage-levels",
+   "summary": "January Nymex natural gas (NGF27 ) closed down -0.036 (-1.00%) on Friday. Nat-gas prices added to Thursday’s sharp losses on Friday, falling to a 1.5-week low and settling lower. The outlook for above-normal US temperatures into next month, which could curb heating demand for nat-gas, is weighing on prices. The...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-18T23:26:40+00:00",
+   "tickers": []
+  },
+  {
+   "id": "2d364d740ef1",
+   "title": "Cocoa Prices Rally on West African Weather Concerns",
+   "link": "https://www.nasdaq.com/articles/cocoa-prices-rally-west-african-weather-concerns-0",
+   "summary": "March ICE NY cocoa (CCH27 ) closed up +177 (+3.28%) on Friday, and March ICE London cocoa #7 (CAH27 ) closed up +122 (+2.68%). Cocoa prices settled sharply higher for a second session on Friday, with NY cocoa posting a 2-month high and London cocoa posting a 3.5-month high. Since...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-18T23:26:40+00:00",
+   "tickers": [
+    "WST",
+    "ICE"
+   ]
+  },
+  {
    "id": "c582432b7734",
    "title": "Soybean Rallying into the Weekend",
    "link": "https://www.nasdaq.com/articles/soybean-rallying-weekend",
    "summary": "Soybeans are trading with contracts 12 to 14 cents higher at the midday portion of Friday trade. The cmdtyView national average Cash Bean price is up 12 1/2 cents at $12.17 ½. Soymeal futures are $4.60 to $5.50 higher, with Soy Oil futures up 44 to 46 points. USDA reported...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-18T23:26:39+00:00",
+   "tickers": []
+  },
+  {
+   "id": "a9a5d29bf219",
+   "title": "Cattle Rallying Ahead of Cattle On Feed Report",
+   "link": "https://www.nasdaq.com/articles/cattle-rallying-ahead-cattle-feed-report",
+   "summary": "Live cattle futures are posting $2.82 to $3.20 gains across most contracts on Friday. Cash trade has seen $208-210 sales in the North, with Southern trade at $208-214 and most at $214. The Friday morning Fed Cattle Exchange online auction showed $214 sales in KS on 68 of the 1,168...",
    "article_text": "",
    "source": "NASDAQ Stocks",
    "category": "stocks",
@@ -312,25 +452,6 @@
    ]
   },
   {
-   "id": "10376b93c600",
-   "title": "Stocks Finish Sharply Higher on AI Exuberance",
-   "link": "https://www.nasdaq.com/articles/stocks-finish-sharply-higher-ai-exuberance",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed up +1.46% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +1.23%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +1.53%. March E-mini S&P futures (ESH27 ) rose +1.54%, and March E-mini Nasdaq futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-18T23:21:05+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
-   ]
-  },
-  {
    "id": "13f541ee9e13",
    "title": "Dollar Finishes Higher and Gold Slides on Hawkish Fed Comments",
    "link": "https://www.nasdaq.com/articles/dollar-finishes-higher-and-gold-slides-hawkish-fed-comments",
@@ -342,36 +463,6 @@
    "sentiment": "negative",
    "domain": "nasdaq.com",
    "published": "2026-12-18T23:21:05+00:00",
-   "tickers": []
-  },
-  {
-   "id": "14ac4deaca37",
-   "title": "Expectations of Reduced Brazil Coffee Exports Boost Prices",
-   "link": "https://www.nasdaq.com/articles/expectations-reduced-brazil-coffee-exports-boost-prices",
-   "summary": "March arabica coffee (KCH26 ) is up +8.50 (+3.05%) today, and January ICE robusta coffee (RMF27 ) is up +54 (+1.99%). Coffee prices are rallying sharply today, with arabica climbing to a 6-week high and robusta posting a 1-week high. Expectations that a stronger Brazilian real (^USDBRL ) will curb...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "upgrade",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-18T23:21:04+00:00",
-   "tickers": [
-    "ICE"
-   ]
-  },
-  {
-   "id": "b817a67291f7",
-   "title": "Nat-Gas Prices Fall on Warm US Temps and Ample Storage Levels",
-   "link": "https://www.nasdaq.com/articles/nat-gas-prices-fall-warm-us-temps-and-ample-storage-levels",
-   "summary": "January Nymex natural gas (NGF27 ) closed down -0.036 (-1.00%) on Friday. Nat-gas prices added to Thursday’s sharp losses on Friday, falling to a 1.5-week low and settling lower. The outlook for above-normal US temperatures into next month, which could curb heating demand for nat-gas, is weighing on prices. The...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-18T23:21:04+00:00",
    "tickers": []
   },
   {
@@ -447,39 +538,6 @@
    "published": "2026-12-18T23:18:00+00:00",
    "tickers": [
     "B"
-   ]
-  },
-  {
-   "id": "44e5ce27a485",
-   "title": "Brazilian Real Strength Pushes Coffee Prices Higher",
-   "link": "https://www.nasdaq.com/articles/brazilian-real-strength-pushes-coffee-prices-higher",
-   "summary": "March arabica coffee (KCH26 ) closed up +7.20 (+2.58%) on Friday, and January ICE robusta coffee (RMF27 ) closed up +43 (+1.59%). Coffee prices settled sharply higher on Friday, with arabica climbing to a 6-week high and robusta posting a 1-week high. Expectations that a stronger Brazilian real (^USDBRL )...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-18T23:14:45+00:00",
-   "tickers": [
-    "ICE"
-   ]
-  },
-  {
-   "id": "2d364d740ef1",
-   "title": "Cocoa Prices Rally on West African Weather Concerns",
-   "link": "https://www.nasdaq.com/articles/cocoa-prices-rally-west-african-weather-concerns-0",
-   "summary": "March ICE NY cocoa (CCH27 ) closed up +177 (+3.28%) on Friday, and March ICE London cocoa #7 (CAH27 ) closed up +122 (+2.68%). Cocoa prices settled sharply higher for a second session on Friday, with NY cocoa posting a 2-month high and London cocoa posting a 3.5-month high. Since...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-18T23:14:45+00:00",
-   "tickers": [
-    "WST",
-    "ICE"
    ]
   },
   {
@@ -996,34 +1054,6 @@
    "sentiment": "neutral",
    "domain": "ft.com",
    "published": "2026-12-18T22:58:07+00:00",
-   "tickers": []
-  },
-  {
-   "id": "cad6dfb84bf2",
-   "title": "Corn Bulls Powering Higher at Midday",
-   "link": "https://www.nasdaq.com/articles/corn-bulls-powering-higher-midday",
-   "summary": "Corn futures are pulling off early weakness on Friday, with contracts steady to 2 ½ cents higher at midday. The CmdtyView national average Cash Corn price is up 3/4 cent at $4.08 3/4. The Farm Bill has passed both the House and the Senate and now heads to the President’s...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-18T22:57:09+00:00",
-   "tickers": []
-  },
-  {
-   "id": "a9a5d29bf219",
-   "title": "Cattle Rallying Ahead of Cattle On Feed Report",
-   "link": "https://www.nasdaq.com/articles/cattle-rallying-ahead-cattle-feed-report",
-   "summary": "Live cattle futures are posting $2.82 to $3.20 gains across most contracts on Friday. Cash trade has seen $208-210 sales in the North, with Southern trade at $208-214 and most at $214. The Friday morning Fed Cattle Exchange online auction showed $214 sales in KS on 68 of the 1,168...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-18T22:57:09+00:00",
    "tickers": []
   },
   {
@@ -8843,36 +8873,6 @@
    "published": "2026-12-18T20:01:58+00:00",
    "tickers": [
     "IAGG"
-   ]
-  },
-  {
-   "id": "aabd58b43a73",
-   "title": "8-K - SILICON LABORATORIES INC. (0001038074) (Filer)",
-   "link": "https://www.sec.gov/Archives/edgar/data/1038074/000119312526503103/0001193125-26-503103-index.htm",
-   "summary": "Filed: 2026-12-18 AccNo: 0001193125-26-503103 Size: 144 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
-   "article_text": "",
-   "source": "SEC 8-K Filings",
-   "category": "filings",
-   "type": "8k",
-   "sentiment": "neutral",
-   "domain": "sec.gov",
-   "published": "2026-12-18T20:01:58+00:00",
-   "tickers": []
-  },
-  {
-   "id": "f13106a3a735",
-   "title": "Anthropic gains ground in corporate America as AI giant prepares to join Nasdaq-100",
-   "link": "https://www.cnbc.com/2026/12/18/anthropic-enterprise-ai-nasdaq-100.html",
-   "summary": "Greater artificial intelligence integration at the enterprise level is catching Wall Street's eye.",
-   "article_text": "Anthropic gains ground in corporate America before joining Nasdaq-100 Skip Navigation Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu Signs are getting stronger that Anthropic is becoming an established tool for businesses in the economy beyond the technology sector, just as it's getting ready to join the Nasdaq-100 . Multiple investment banks put out data this week showing that the frontier model maker is making inroads into company workflows and that the degree of integration is getting stronger. That's great timing for the company as it's set to receive about $18.7 billion of inflows from ETF investors as a result of its index inclusion, according to an estimate from JPMorgan. Daiwa Capital Markets on Thursday noted that more than half of Fortune 500 companies were Anthropic customers paying the company at least $100,000 for its top-of-the-line artificial intelligence algorithms. ANT 5D mountain Anthropic in the past five days \"Anthropic is in a position to benefit from the spread of AI within corporations and throughout the general public,\" Shigemichi Yoshizu at Daiwa said in a note to clients. He initiated coverage of Anthropic with a buy rating and price target of $160, which implies 16% upside from Thursday's close. The analysis follows a survey put out by Bank of America on Monday that found that a full 71% of business respondents reported \"broad or organization-wide ... deployment\" of Claude, one of Anthropic's flagship products. In all, the firm polled 110 enterprise AI decisionmakers. More than three quarters of companies surveyed are planning to boost their relationship with Anthropic, with nearly half reporting positive returns on investment, Bank of America said. Fifty-six percent of respondents listed Anthropic as their main AI model – more than double Microsoft, which held the number two position, and more than quadruple OpenAI, in the third spot. \"Anthropic leads expectations to capture incremental enterprise AI spending,\" Bank of America analyst Justin Post said in a Monday note. Still a small share of overhead Admittedly, it's still early days for the adoption of commercial AI and the returns on investment that are expected to come along with it. Daiwa's Yoshizu noted that average spending of Anthropic's Claude model was less than 0.1% of overhead in the July-to-September period. Moreover, aggregate revenue growth among the frontier models has been slowing rather than accelerating. According to Dan Niles, founder of Niles Investment Management, combined OpenAI and Anthropic top-line growth went from 75% in the second quarter to 47% in the third quarter, and to less than 30% in the fourth quarter, while their combined losses increased by half a billion dollars to $8.4 billion from the second to the third quarters. ANT 1M mountain ANT 1 mo. 'Step change' in corporate value The overall economic structure of the AI industry is in flux. Congress and state governments are considering a host of new legislation on AI software and hardware that could shore up the sector from international competition, boost the commercial prospects of different types of models, redesign supply chains, and cement customer bases across different countries. Against the backdrop of large-scale industrial reform at the policy level, Daiwa's Yoshizu is seeing a potential paradigm shift in the value of the corporate sector itself that Anthropic could take advantage of. \"With technological innovation potentially driving a step change in corporate value, we see a significant opportunity cost in not owning [Anthropic] stock and actively recommend investing in it,\" he said. Five market surprises JPMorgan Asset Management says could happen in 2027 Michelle Fox 3 hours ago Bonds could have a ‘sneakily good year’ in 2027. Where to invest now. Michelle Fox 2 hours ago Why U.S. home sales could stay weak even if mortgage rates fall Harvey Stober Read More",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "positive",
-   "domain": "cnbc.com",
-   "published": "2026-12-18T20:01:52+00:00",
-   "tickers": [
-    "NDAQ"
    ]
   }
  ],
