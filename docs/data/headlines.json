@@ -1,8 +1,84 @@
 {
- "generated": "2026-12-18T04:45:17.261564+00:00",
+ "generated": "2026-12-18T04:51:25.403088+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "5e4d4aefe4e5",
+   "title": "Chimera Investment slashes dividend by 33.3% to $0.30 a share",
+   "link": "https://seekingalpha.com/news/4684187-chimera-investment-slashes-dividend-by-333-to-030-a-share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-18T04:48:46+00:00",
+   "tickers": []
+  },
+  {
+   "id": "1e899f6d4545",
+   "title": "Franklin DynaTech SMA Q3 2026 Commentary",
+   "link": "https://seekingalpha.com/article/4978869-franklin-dynatech-sma-q3-2026-commentary?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-18T04:47:00+00:00",
+   "tickers": [
+    "BEN"
+   ]
+  },
+  {
+   "id": "d8ff619751e7",
+   "title": "Micron beats Wall Street estimates on revenue and earnings",
+   "link": "https://www.cnbc.com/video/2026/12/17/micron-beats-wall-street-estimates-on-revenue-and-earnings.html",
+   "summary": "CNBC’s MacKenzie Sigalos reports on Micron’s quarterly results, record free cash flow, and outlook for AI memory demand.",
+   "article_text": "",
+   "source": "CNBC Investing",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "positive",
+   "domain": "cnbc.com",
+   "published": "2026-12-18T04:44:49+00:00",
+   "tickers": [
+    "MU"
+   ]
+  },
+  {
+   "id": "876599820001",
+   "title": "Nutanix: The Selloff Is Irrational (Rating Upgrade)",
+   "link": "https://seekingalpha.com/article/4978867-nutanix-the-selloff-is-irrational-upgrade?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-18T04:44:11+00:00",
+   "tickers": [
+    "NTNX"
+   ]
+  },
+  {
+   "id": "6acf45b69133",
+   "title": "NXG Cushing Midstream Energy Fund declares $1.38 special dividend",
+   "link": "https://seekingalpha.com/news/4684186-nxg-cushing-midstream-energy-fund-declares-138-special-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "dividend",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-18T04:42:09+00:00",
+   "tickers": []
+  },
   {
    "id": "9a28c940e9cc",
    "title": "/C O R R E C T I O N - Remote Legal/",
@@ -15,6 +91,20 @@
    "sentiment": "neutral",
    "domain": "prnewswire.com",
    "published": "2026-12-18T04:41:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "cb32c3c92a4a",
+   "title": "Enghouse Systems declares CAD 0.31 dividend",
+   "link": "https://seekingalpha.com/news/4684185-enghouse-systems-declares-cad-031-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "dividend",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-18T04:40:11+00:00",
    "tickers": []
   },
   {
@@ -8776,96 +8866,6 @@
    "domain": "sec.gov",
    "published": "2026-12-17T21:55:11+00:00",
    "tickers": []
-  },
-  {
-   "id": "625f76369bce",
-   "title": "Micron retreats 6% after hours following earnings, giving back some recent gains",
-   "link": "https://seekingalpha.com/news/4684155-micron-retreats-6-after-hours-following-earnings-giving-back-some-recent-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha M&A",
-   "category": "ma",
-   "type": "ma",
-   "sentiment": "positive",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-17T21:55:00+00:00",
-   "tickers": [
-    "MU"
-   ]
-  },
-  {
-   "id": "a0a2e2c7c0cb",
-   "title": "8-K - IES Holdings, Inc. (0001048268) (Filer)",
-   "link": "https://www.sec.gov/Archives/edgar/data/1048268/000104826826000219/0001048268-26-000219-index.htm",
-   "summary": "Filed: 2026-12-17 AccNo: 0001048268-26-000219 Size: 567 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 9.01: Financial Statements and Exhibits",
-   "article_text": "",
-   "source": "SEC 8-K Filings",
-   "category": "filings",
-   "type": "8k",
-   "sentiment": "neutral",
-   "domain": "sec.gov",
-   "published": "2026-12-17T21:54:52+00:00",
-   "tickers": [
-    "IESC"
-   ]
-  },
-  {
-   "id": "36042e6e538c",
-   "title": "Moderna shares jump on promising bladder cancer results",
-   "link": "https://www.ft.com/content/48f9404c-eab0-4511-9383-52dafcc90fb6?syn-25a6b1a6=1",
-   "summary": "Preliminary findings from mid-stage study boost prospects for personalised oncology vaccine beyond melanoma",
-   "article_text": "",
-   "source": "FT Companies",
-   "category": "stocks",
-   "type": "earnings",
-   "sentiment": "positive",
-   "domain": "ft.com",
-   "published": "2026-12-17T21:54:36+00:00",
-   "tickers": [
-    "MRNA"
-   ]
-  },
-  {
-   "id": "9100f3db6da0",
-   "title": "First Commonwealth Announces Additional Share Repurchase Program",
-   "link": "https://www.globenewswire.com/news-release/2026/12/17/3424092/0/en/first-commonwealth-announces-additional-share-repurchase-program.html",
-   "summary": "INDIANA, Pa., Dec. 17, 2026 (GLOBE NEWSWIRE) -- First Commonwealth Financial Corporation (NYSE: FCF) today announced that its Board of Directors has authorized a new $25.0 million share repurchase program of the company's common stock.",
-   "article_text": "",
-   "source": "GlobeNewswire",
-   "category": "press",
-   "type": "dividend",
-   "sentiment": "positive",
-   "domain": "globenewswire.com",
-   "published": "2026-12-17T21:54:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "879dbeaec36c",
-   "title": "Eledon Pharmaceuticals announces proposed public offering",
-   "link": "https://seekingalpha.com/news/4684156-eledon-pharmaceuticals-announces-proposed-public-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha M&A",
-   "category": "ma",
-   "type": "offering",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-17T21:53:23+00:00",
-   "tickers": []
-  },
-  {
-   "id": "5b1074d8dee2",
-   "title": "Scholastic Promotes Sasha Quinton As President And CEO",
-   "link": "https://www.nasdaq.com/articles/scholastic-promotes-sasha-quinton-president-and-ceo",
-   "summary": "(RTTNews) - Scholastic Corp. (SCHL), a global publisher and distributor of children's books and media, on Thursday announced the appointment of Sasha Quinton, Executive Vice President and President, Children's Book Group, as President and Chief Executive Officer and a member of t",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-17T21:53:03+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8899,6 +8899,7 @@
   "TVTX": "Travere Therapeutics",
   "LULU": "lululemon athletica",
   "ARRY": "Array Technologies",
+  "BEN": "Franklin Resources",
   "CRK": "Comstock Resources",
   "GWRE": "Guidewire Software",
   "AMAT": "Applied Materials",
@@ -8972,6 +8973,7 @@
   "BNTX": "BioNTech",
   "IVZ": "Invesco",
   "MRNA": "Moderna",
+  "NTNX": "Nutanix",
   "PCVX": "Vaxcyte",
   "PEP": "PepsiCo",
   "SCI": "Service",
