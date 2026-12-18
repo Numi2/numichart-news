@@ -1,50 +1,104 @@
 {
- "generated": "2026-12-18T03:01:26.226671+00:00",
+ "generated": "2026-12-18T03:15:10.234504+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
   {
-   "id": "3a0a32186392",
-   "title": "Wheat Firms into Thursday’s Close",
-   "link": "https://www.nasdaq.com/articles/wheat-firms-thursdays-close",
-   "summary": "The wheat complex came back from early day session weakness, with contracts mixed at the close. Chicago SRW futures were 4 ¾ to 6 ¼ cents higher on the session. KC wheat futures were up 2 ¾ to 4 ¼ cents across the board. MPLS Spring wheat futures were the...",
+   "id": "ac8dbc358c47",
+   "title": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
+   "link": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
+   "summary": "The entrepreneur, who founded the blood-testing start-up Theranos, was convicted of four counts of defrauding investors in 2022.",
    "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-18T02:58:17+00:00",
+   "source": "NYT Business",
+   "category": "macro",
+   "type": "legal",
+   "sentiment": "negative",
+   "domain": "nytimes.com",
+   "published": "2026-12-18T03:11:51+00:00",
    "tickers": []
   },
   {
-   "id": "3cad05792e94",
-   "title": "Corn Pulling Off Early Lows to Post Midday Gains",
-   "link": "https://www.nasdaq.com/articles/corn-pulling-early-lows-post-midday-gains",
-   "summary": "Corn prices are showing midday gains of fractional to 1 ½ cents on Thursday. Outside factors are supportive today, with US dollar index down $0.458 and crude oil up $2.67. The CmdtyView national average Cash Corn price is up 2 ¾ cents at $4.04 1/4. Export Sales data from this...",
+   "id": "a8de8fa462c1",
+   "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+   "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+   "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
    "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
+   "source": "CNBC Economy",
+   "category": "macro",
+   "type": "upgrade",
    "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-18T02:58:17+00:00",
-   "tickers": [
-    "POST"
-   ]
+   "domain": "cnbc.com",
+   "published": "2026-12-18T03:10:30+00:00",
+   "tickers": []
   },
   {
-   "id": "f7d968a17483",
-   "title": "Cotton Bouncing Back from Early Losses Despite Weak Export Business",
-   "link": "https://www.nasdaq.com/articles/cotton-bouncing-back-early-losses-despite-weak-export-business",
-   "summary": "Cotton futures are shrugging off an early post-Export Sales report retreat, with midday gains of 20 to 21 points. Crude oil is up $2.84 per barrel on the session to $81.18, with the US dollar index $0.463 lower on the day. USDA reported a total of just 74,788 running bales...",
+   "id": "add29567b5f5",
+   "title": "Japan Declares Its Deflationary Days Over",
+   "link": "https://www.nytimes.com/2026/12/17/business/boj-interest-rate-hike.html",
+   "summary": "The Bank of Japan raised interest rates on Friday, as a sustained wave of higher prices has ended the country’s long battle with falling prices.",
    "article_text": "",
-   "source": "NASDAQ Stocks",
+   "source": "NYT Business",
+   "category": "macro",
+   "type": "macro",
+   "sentiment": "neutral",
+   "domain": "nytimes.com",
+   "published": "2026-12-18T03:04:31+00:00",
+   "tickers": []
+  },
+  {
+   "id": "25d9e4ae4014",
+   "title": "GI Partners to Sell Aras to Renesas for $2.25 Billion",
+   "link": "https://www.prnewswire.com/news-releases/gi-partners-to-sell-aras-to-renesas-for-2-25-billion-302971420.html",
+   "summary": "SAN FRANCISCO, Dec. 17, 2026 /PRNewswire/ -- GI Partners, a leading private investment firm, today announced the signing of a definitive agreement to sell Aras, a provider of digital thread solutions for product lifecycle management (PLM) and engineering AI, to Renesas Electronics...",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "press",
+   "sentiment": "neutral",
+   "domain": "prnewswire.com",
+   "published": "2026-12-18T03:01:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "cc3bb310ed36",
+   "title": "Scholastic Corporation 2027 Q2 - Results - Earnings Call Presentation",
+   "link": "https://seekingalpha.com/article/4978859-scholastic-corporation-2027-q2-results-earnings-call-presentation?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-18T03:00:48+00:00",
+   "tickers": []
+  },
+  {
+   "id": "0deb3512c741",
+   "title": "Pending Home Sales Fall Further To New Record Low",
+   "link": "https://seekingalpha.com/article/4978853-pending-home-sales-fall-further-to-new-record-low?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
    "category": "stocks",
    "type": "stocks",
    "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-18T02:58:17+00:00",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-18T03:00:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "f42fa3d1390d",
+   "title": "Northern Income Equity Fund Q3 2026 Commentary",
+   "link": "https://seekingalpha.com/article/4978857-northern-income-equity-fund-q3-2026-commentary?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-18T03:00:00+00:00",
    "tickers": []
   },
   {
@@ -105,6 +159,22 @@
    "domain": "investing.com",
    "published": "2026-12-18T02:53:52+00:00",
    "tickers": []
+  },
+  {
+   "id": "3cad05792e94",
+   "title": "Corn Pulling Off Early Lows to Post Midday Gains",
+   "link": "https://www.nasdaq.com/articles/corn-pulling-early-lows-post-midday-gains",
+   "summary": "Corn prices are showing midday gains of fractional to 1 ½ cents on Thursday. Outside factors are supportive today, with US dollar index down $0.458 and crude oil up $2.67. The CmdtyView national average Cash Corn price is up 2 ¾ cents at $4.04 1/4. Export Sales data from this...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-18T02:51:53+00:00",
+   "tickers": [
+    "POST"
+   ]
   },
   {
    "id": "571e3ff77543",
@@ -293,20 +363,6 @@
    "tickers": []
   },
   {
-   "id": "ac8dbc358c47",
-   "title": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
-   "link": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
-   "summary": "The entrepreneur, who founded the blood-testing start-up Theranos, was convicted of four counts of defrauding investors in 2022.",
-   "article_text": "",
-   "source": "NYT Business",
-   "category": "macro",
-   "type": "legal",
-   "sentiment": "negative",
-   "domain": "nytimes.com",
-   "published": "2026-12-18T02:42:25+00:00",
-   "tickers": []
-  },
-  {
    "id": "a0b733dc592b",
    "title": "Elon Musk says SpaceX and he will donate incremental shares monthly",
    "link": "https://www.investing.com/news/stock-market-news/elon-musk-says-spacex-and-he-will-donate-incremental-shares-monthly-5094080",
@@ -351,6 +407,20 @@
    "tickers": [
     "IAU"
    ]
+  },
+  {
+   "id": "3a0a32186392",
+   "title": "Wheat Firms into Thursday’s Close",
+   "link": "https://www.nasdaq.com/articles/wheat-firms-thursdays-close",
+   "summary": "The wheat complex came back from early day session weakness, with contracts mixed at the close. Chicago SRW futures were 4 ¾ to 6 ¼ cents higher on the session. KC wheat futures were up 2 ¾ to 4 ¼ cents across the board. MPLS Spring wheat futures were the...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-18T02:40:28+00:00",
+   "tickers": []
   },
   {
    "id": "61770078deab",
@@ -413,6 +483,20 @@
    ]
   },
   {
+   "id": "48a585b2b561",
+   "title": "Indian Shares Seen Higher At Open In Cautious Trade",
+   "link": "https://www.nasdaq.com/articles/indian-shares-seen-higher-open-cautious-trade",
+   "summary": "(RTTNews) - Indian shares look set to open higher on Friday, tracking firm cues from global markets.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-18T02:36:53+00:00",
+   "tickers": []
+  },
+  {
    "id": "f9c708db3197",
    "title": "Invesco Corporate Bond Fund Q3 2026 Commentary",
    "link": "https://seekingalpha.com/article/4978847-invesco-corporate-bond-fund-q3-2026-commentary?source=feed_all_articles",
@@ -473,6 +557,20 @@
    "sentiment": "neutral",
    "domain": "nasdaq.com",
    "published": "2026-12-18T02:34:41+00:00",
+   "tickers": []
+  },
+  {
+   "id": "f6cba976c7bc",
+   "title": "BETA Technologies: 3 Key Takeaways for Long-Term Investors",
+   "link": "https://www.nasdaq.com/articles/beta-technologies-3-key-takeaways-long-term-investors",
+   "summary": "Key PointsThird-quarter revenue reached $17.7 million, exceeding guidance.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-18T02:31:02+00:00",
    "tickers": []
   },
   {
@@ -592,17 +690,31 @@
    ]
   },
   {
-   "id": "a8de8fa462c1",
-   "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
-   "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-   "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
+   "id": "f7d968a17483",
+   "title": "Cotton Bouncing Back from Early Losses Despite Weak Export Business",
+   "link": "https://www.nasdaq.com/articles/cotton-bouncing-back-early-losses-despite-weak-export-business",
+   "summary": "Cotton futures are shrugging off an early post-Export Sales report retreat, with midday gains of 20 to 21 points. Crude oil is up $2.84 per barrel on the session to $81.18, with the US dollar index $0.463 lower on the day. USDA reported a total of just 74,788 running bales...",
    "article_text": "",
-   "source": "CNBC Economy",
-   "category": "macro",
-   "type": "macro",
-   "sentiment": "positive",
-   "domain": "cnbc.com",
-   "published": "2026-12-18T02:27:51+00:00",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-18T02:28:31+00:00",
+   "tickers": []
+  },
+  {
+   "id": "3f6e867862b3",
+   "title": "FactSet Q1 Earnings: 3 Things Every Investor Should Know",
+   "link": "https://www.nasdaq.com/articles/factset-q1-earnings-3-things-every-investor-should-know",
+   "summary": "Key PointsAnnual subscription value grew organically by 7% to over $2.57 billion.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-18T02:28:30+00:00",
    "tickers": []
   },
   {
@@ -8766,128 +8878,6 @@
    "published": "2026-12-17T21:30:00+00:00",
    "tickers": [
     "WY"
-   ]
-  },
-  {
-   "id": "d9a9d8d65587",
-   "title": "Verra Mobility Appoints Three New Independent Board Members",
-   "link": "https://www.prnewswire.com/news-releases/verra-mobility-appoints-three-new-independent-board-members-302971203.html",
-   "summary": "Grant Beard, Ha Nguyen McNeill and Trina Van Pelt appointed to the Board, effective immediately Beard to succeed Patrick Byrne as Chairman at the 2027 Annual Meeting Patrick Byrne, Michael Huerta and Raj Ratnakar to step down at the 2027 Annual Meeting MESA, Ariz., Dec. 17, 2026...",
-   "article_text": "",
-   "source": "PR Newswire All",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "prnewswire.com",
-   "published": "2026-12-17T21:30:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "384e332bf6f0",
-   "title": "LBA Hospitality Builds on Decades of Experience as It Looks Ahead to 2027",
-   "link": "https://www.prnewswire.com/news-releases/lba-hospitality-builds-on-decades-of-experience-as-it-looks-ahead-to-2027-302971251.html",
-   "summary": "New hotel openings, expanded management capabilities and relationships with new and longstanding ownership partners position LBA Hospitality for continued growth. DOTHAN, Ala., Dec. 17, 2026 /PRNewswire/ -- A year ago, the conversation at LBA Hospitality was largely about transition....",
-   "article_text": "",
-   "source": "PR Newswire All",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "prnewswire.com",
-   "published": "2026-12-17T21:30:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "ad020b99b2c3",
-   "title": "FibroBiologics Announces Recent $1.9 Million Raise as Company Continues Momentum and Advancements Ahead of Interim Clinical Data Readout",
-   "link": "https://www.prnewswire.com/news-releases/fibrobiologics-announces-recent-1-9-million-raise-as-company-continues-momentum-and-advancements-ahead-of-interim-clinical-data-readout-302971252.html",
-   "summary": "New Board Member and Chief Scientific Officer Complete Follow-On Investments Ahead of Interim Diabetic Foot Ulcer Clinical Trial Data HOUSTON, Dec. 17, 2026 /PRNewswire/ -- FibroBiologics, Inc. (Nasdaq: FBLG) (\"FibroBiologics\" or the \"Company\"), a clinical-stage biotechnology company with...",
-   "article_text": "",
-   "source": "PR Newswire All",
-   "category": "press",
-   "type": "upgrade",
-   "sentiment": "positive",
-   "domain": "prnewswire.com",
-   "published": "2026-12-17T21:30:00+00:00",
-   "tickers": [
-    "NDAQ"
-   ]
-  },
-  {
-   "id": "07ffb47b3dcd",
-   "title": "ATLAS OCEAN VOYAGES UNVEILS STEEL BLUE AS THE SIGNATURE HULL COLOR OF ATLAS ADVENTURER™",
-   "link": "https://www.prnewswire.com/news-releases/atlas-ocean-voyages-unveils-steel-blue-as-the-signature-hull-color-of-atlas-adventurer-302971255.html",
-   "summary": "A New Hue. A New Horizon. Luxury expedition cruise line celebrates its latest design milestone with a holiday suite upgrade offer Imagery may be downloaded here. FORT LAUDERDALE, Fla., Dec. 17, 2026 /PRNewswire/ -- Atlas Ocean Voyages, the leader in intimate, yacht-style expedition...",
-   "article_text": "",
-   "source": "PR Newswire All",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "prnewswire.com",
-   "published": "2026-12-17T21:30:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "96b8073f3774",
-   "title": "Card Skimmer Delivered via UserWay Accessibility Service, According to Source Defense",
-   "link": "https://www.prnewswire.com/news-releases/card-skimmer-delivered-via-userway-accessibility-service-according-to-source-defense-302971253.html",
-   "summary": "The attack may have affected more than 300,000 websites NEW HAVEN, Conn., Dec. 17, 2026 /PRNewswire/ -- The Source Defense research team has discovered that threat actors added malicious code to the UserWay loader, delivering a card skimmer. UserWay, a widget making it easier for people...",
-   "article_text": "",
-   "source": "PR Newswire All",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "prnewswire.com",
-   "published": "2026-12-17T21:30:00+00:00",
-   "tickers": [
-    "SCI"
-   ]
-  },
-  {
-   "id": "1e14d4c2e4cc",
-   "title": "Host Hotels & Resorts and White Lodging Announce Joint Venture Investments in Two Charlotte Hotels",
-   "link": "https://www.globenewswire.com/news-release/2026/12/17/3424076/0/en/host-hotels-resorts-and-white-lodging-announce-joint-venture-investments-in-two-charlotte-hotels.html",
-   "summary": "Joint venture acquires Westin Charlotte and Host Hotels & Resorts to acquire a minority stake in JW Marriott Charlotte Joint venture acquires Westin Charlotte and Host Hotels & Resorts to acquire a minority stake in JW Marriott Charlotte",
-   "article_text": "",
-   "source": "GlobeNewswire",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "globenewswire.com",
-   "published": "2026-12-17T21:30:00+00:00",
-   "tickers": [
-    "MAR"
-   ]
-  },
-  {
-   "id": "4c155ede5c80",
-   "title": "Cytek Biosciences to present at the 45th Annual J.P. Morgan Healthcare Conference",
-   "link": "https://www.globenewswire.com/news-release/2026/12/17/3424077/0/en/cytek-biosciences-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference.html",
-   "summary": "FREMONT, Calif., Dec. 17, 2026 (GLOBE NEWSWIRE) -- Cytek Biosciences, Inc. (Nasdaq: CTKB), a leading cell analysis solutions company, today announced the company will be participating in the upcoming 45th Annual J.P. Morgan Healthcare Conference in San Francisco, CA.",
-   "article_text": "",
-   "source": "GlobeNewswire",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "globenewswire.com",
-   "published": "2026-12-17T21:30:00+00:00",
-   "tickers": [
-    "NDAQ"
-   ]
-  },
-  {
-   "id": "f5174e64b1e1",
-   "title": "SNDL Announces Settlement Agreement with AGCO",
-   "link": "https://www.globenewswire.com/news-release/2026/12/17/3424078/0/en/sndl-announces-settlement-agreement-with-agco.html",
-   "summary": "Agreement resolves regulatory matters relating to Ontario cannabis retail operations and establishes framework for continued operations of Value Buds and Spiritleaf stores Agreement resolves regulatory matters relating to Ontario cannabis retail operations and establishes framework for continued operations of Value Buds and Spiritleaf stores",
-   "article_text": "",
-   "source": "GlobeNewswire",
-   "category": "press",
-   "type": "legal",
-   "sentiment": "negative",
-   "domain": "globenewswire.com",
-   "published": "2026-12-17T21:30:00+00:00",
-   "tickers": [
-    "AGCO"
    ]
   }
  ],
