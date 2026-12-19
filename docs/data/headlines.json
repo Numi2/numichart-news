@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T12:12:30.326555+00:00",
+ "generated": "2026-12-19T12:19:49.390637+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -63,6 +63,22 @@
    "tickers": [
     "WST",
     "ICE"
+   ]
+  },
+  {
+   "id": "48b71a6a04bb",
+   "title": "Clean Harbors co-CEO sells $245,748 in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/clean-harbors-coceo-sells-245748-in-company-stock-93CH-5096458",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-19T12:01:11+00:00",
+   "tickers": [
+    "CLH"
    ]
   },
   {
@@ -8825,20 +8841,6 @@
    "tickers": [
     "RS"
    ]
-  },
-  {
-   "id": "d5343e8e346c",
-   "title": "8-K/A - GROUP 1 AUTOMOTIVE INC (0001031203) (Filer)",
-   "link": "https://www.sec.gov/Archives/edgar/data/1031203/000103120326000160/0001031203-26-000160-index.htm",
-   "summary": "Filed: 2026-12-18 AccNo: 0001031203-26-000160 Size: 4 MB Item 9.01: Financial Statements and Exhibits",
-   "article_text": "",
-   "source": "SEC 8-K Filings",
-   "category": "filings",
-   "type": "8k",
-   "sentiment": "neutral",
-   "domain": "sec.gov",
-   "published": "2026-12-18T22:14:24+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8911,6 +8913,7 @@
   "KMB": "Kimberly-Clark",
   "META": "Meta Platforms",
   "QBTS": "D-Wave Quantum",
+  "CLH": "Clean Harbors",
   "EG": "Everest Group",
   "KO": "The Coca-Cola",
   "O": "Realty Income",
