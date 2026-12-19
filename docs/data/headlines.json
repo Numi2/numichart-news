@@ -1,8 +1,36 @@
 {
- "generated": "2026-12-19T12:53:31.617275+00:00",
+ "generated": "2026-12-19T13:00:07.407248+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "6c4ed1086b74",
+   "title": "Built For The Breach: Selectively Add WCBR Around AI Security Fears",
+   "link": "https://seekingalpha.com/article/4979182-built-for-the-breach-selectively-add-wcbr-around-ai-security-fears?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-19T12:48:11+00:00",
+   "tickers": []
+  },
+  {
+   "id": "9d7c44b39bbb",
+   "title": "L.B. Foster CEO John F. Kasel sells $187,828 in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/lb-foster-ceo-john-f-kasel-sells-187828-in-company-stock-93CH-5096471",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-19T12:45:53+00:00",
+   "tickers": []
+  },
   {
    "id": "2fef7a63d289",
    "title": "Astera Labs: The Market Is Missing Something Big",
@@ -18,6 +46,20 @@
    "tickers": [
     "ALAB"
    ]
+  },
+  {
+   "id": "6c6138c7d3c7",
+   "title": "2027 outlook: Why economic resilience could once again surprise investors",
+   "link": "https://www.investing.com/news/economy-news/2027-outlook-why-economic-resilience-could-once-again-surprise-investors-5096467",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "guidance",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-19T12:34:55+00:00",
+   "tickers": []
   },
   {
    "id": "19066ee34de6",
@@ -1125,7 +1167,7 @@
    "type": "macro",
    "sentiment": "neutral",
    "domain": "nytimes.com",
-   "published": "2026-12-19T10:01:34+00:00",
+   "published": "2026-12-19T10:01:35+00:00",
    "tickers": []
   },
   {
@@ -8799,52 +8841,6 @@
    "domain": "prnewswire.com",
    "published": "2026-12-18T22:19:00+00:00",
    "tickers": []
-  },
-  {
-   "id": "e2283ccfe583",
-   "title": "Stellantis plans U.S. price hikes in January amid rising chip costs - Bloomberg",
-   "link": "https://www.investing.com/news/stock-market-news/stellantis-plans-us-price-hikes-in-january-amid-rising-chip-costs--bloomberg-5095790",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "upgrade",
-   "sentiment": "positive",
-   "domain": "investing.com",
-   "published": "2026-12-18T22:18:40+00:00",
-   "tickers": [
-    "STLA"
-   ]
-  },
-  {
-   "id": "48263515d612",
-   "title": "Robbins LLP Urges INTC Stockholders to Contact the Firm for Information About the Intel Corporation Class Action Lawsuit",
-   "link": "https://www.prnewswire.com/news-releases/robbins-llp-urges-intc-stockholders-to-contact-the-firm-for-information-about-the-intel-corporation-class-action-lawsuit-302972012.html",
-   "summary": "SAN DIEGO, Dec. 18, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all purchasers of Intel Corporation (NASDAQ: INTC) common stock between July 23, 2026 and October 29, 2026, inclusive (the \"Class Period\"). Intel...",
-   "article_text": "",
-   "source": "PR Newswire All",
-   "category": "press",
-   "type": "legal",
-   "sentiment": "negative",
-   "domain": "prnewswire.com",
-   "published": "2026-12-18T22:18:00+00:00",
-   "tickers": [
-    "INTC"
-   ]
-  },
-  {
-   "id": "17cbade40830",
-   "title": "8-K - SCHOLASTIC CORP (0000866729) (Filer)",
-   "link": "https://www.sec.gov/Archives/edgar/data/866729/000119312526503438/0001193125-26-503438-index.htm",
-   "summary": "Filed: 2026-12-18 AccNo: 0001193125-26-503438 Size: 138 KB Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
-   "article_text": "",
-   "source": "SEC 8-K Filings",
-   "category": "filings",
-   "type": "8k",
-   "sentiment": "neutral",
-   "domain": "sec.gov",
-   "published": "2026-12-18T22:18:00+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8945,7 +8941,6 @@
   "BX": "Blackstone",
   "F": "Ford Motor",
   "FICO": "Fair Isaac",
-  "STLA": "Stellantis",
   "MSFT": "Office 365",
   "BLK": "BlackRock",
   "CLS": "Celestica",
@@ -8987,7 +8982,6 @@
   "CIEN": "Ciena",
   "FROG": "JFrog",
   "GRAL": "GRAIL",
-  "INTC": "Intel",
   "JBL": "Jabil",
   "QRVO": "Qorvo",
   "SYY": "Sysco",
