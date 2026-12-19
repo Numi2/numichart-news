@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T04:31:25.033757+00:00",
+ "generated": "2026-12-19T04:38:10.483288+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -15,6 +15,20 @@
    "sentiment": "negative",
    "domain": "cnbc.com",
    "published": "2026-12-19T04:28:46+00:00",
+   "tickers": []
+  },
+  {
+   "id": "3f6509e53ac4",
+   "title": "Anheuser-Busch Is A Sell, Earnings Are Weaker Than They First Seem",
+   "link": "https://seekingalpha.com/article/4979133-anheuser-busch-is-a-sell-earnings-are-weaker-than-they-first-seem?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-19T04:28:13+00:00",
    "tickers": []
   },
   {
@@ -208,6 +222,23 @@
    "tickers": []
   },
   {
+   "id": "2d364d740ef1",
+   "title": "Cocoa Prices Rally on West African Weather Concerns",
+   "link": "https://www.nasdaq.com/articles/cocoa-prices-rally-west-african-weather-concerns-0",
+   "summary": "March ICE NY cocoa (CCH27 ) closed up +177 (+3.28%) on Friday, and March ICE London cocoa #7 (CAH27 ) closed up +122 (+2.68%). Cocoa prices settled sharply higher for a second session on Friday, with NY cocoa posting a 2-month high and London cocoa posting a 3.5-month high. Since...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-19T04:10:40+00:00",
+   "tickers": [
+    "WST",
+    "ICE"
+   ]
+  },
+  {
    "id": "66347daeed0f",
    "title": "Darden's Q2 2027 Earnings Call: What to Know",
    "link": "https://www.nasdaq.com/articles/dardens-q2-2027-earnings-call-what-know",
@@ -318,23 +349,6 @@
    "domain": "seekingalpha.com",
    "published": "2026-12-19T04:06:36+00:00",
    "tickers": []
-  },
-  {
-   "id": "2d364d740ef1",
-   "title": "Cocoa Prices Rally on West African Weather Concerns",
-   "link": "https://www.nasdaq.com/articles/cocoa-prices-rally-west-african-weather-concerns-0",
-   "summary": "March ICE NY cocoa (CCH27 ) closed up +177 (+3.28%) on Friday, and March ICE London cocoa #7 (CAH27 ) closed up +122 (+2.68%). Cocoa prices settled sharply higher for a second session on Friday, with NY cocoa posting a 2-month high and London cocoa posting a 3.5-month high. Since...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-19T04:06:26+00:00",
-   "tickers": [
-    "WST",
-    "ICE"
-   ]
   },
   {
    "id": "13f541ee9e13",
@@ -8802,20 +8816,6 @@
    "sentiment": "neutral",
    "domain": "seekingalpha.com",
    "published": "2026-12-18T21:19:22+00:00",
-   "tickers": []
-  },
-  {
-   "id": "376920cf5ca0",
-   "title": "8-K - CVR ENERGY INC (0001376139) (Filer)",
-   "link": "https://www.sec.gov/Archives/edgar/data/1376139/000137613926000060/0001376139-26-000060-index.htm",
-   "summary": "Filed: 2026-12-18 AccNo: 0001376139-26-000060 Size: 132 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
-   "article_text": "",
-   "source": "SEC 8-K Filings",
-   "category": "filings",
-   "type": "8k",
-   "sentiment": "neutral",
-   "domain": "sec.gov",
-   "published": "2026-12-18T21:19:14+00:00",
    "tickers": []
   }
  ],
