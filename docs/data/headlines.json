@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T18:28:35.474404+00:00",
+ "generated": "2026-12-19T18:35:48.162450+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -9,9 +9,9 @@
    "link": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
    "summary": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
    "article_text": "",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "markets",
+   "source": "CNBC Earnings",
+   "category": "earnings",
+   "type": "earnings",
    "sentiment": "positive",
    "domain": "cnbc.com",
    "published": "2026-12-19T18:19:58+00:00",
@@ -250,6 +250,20 @@
    "sentiment": "neutral",
    "domain": "investing.com",
    "published": "2026-12-19T18:06:24+00:00",
+   "tickers": []
+  },
+  {
+   "id": "293659f18762",
+   "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
+   "link": "https://www.nasdaq.com/articles/fed-just-raised-rates-during-december-sell-history-says-what-could-happen-2027",
+   "summary": "Key PointsThe Federal Reserve raised interest rates on Dec. 9, in the middle of a December slide for the S&P 500.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-19T18:06:01+00:00",
    "tickers": []
   },
   {
@@ -8807,22 +8821,6 @@
    "published": "2026-12-19T02:01:17+00:00",
    "tickers": [
     "CIEN"
-   ]
-  },
-  {
-   "id": "0f95136d9a95",
-   "title": "Saba Capital buys $1.13M of BlackRock TCP Capital stock",
-   "link": "https://www.investing.com/news/insider-trading-news/saba-capital-buys-113m-of-blackrock-tcp-capital-stock-93CH-5096069",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-19T02:01:07+00:00",
-   "tickers": [
-    "BLK"
    ]
   }
  ],
