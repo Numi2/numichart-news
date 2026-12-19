@@ -1,8 +1,52 @@
 {
- "generated": "2026-12-19T12:19:49.390637+00:00",
+ "generated": "2026-12-19T12:28:15.258992+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "58f99efc2321",
+   "title": "Senate will probe how Trump took U.S. to war in Iran, senior lawmaker says",
+   "link": "https://www.cnbc.com/2026/12/19/trump-senate-iran-war-investigation.html",
+   "summary": "Coons said he expected a hearing on the war's origins, citing the conflict as one example of the Trump administration's failure to work with long-term partners.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "legal",
+   "sentiment": "negative",
+   "domain": "cnbc.com",
+   "published": "2026-12-19T12:20:21+00:00",
+   "tickers": []
+  },
+  {
+   "id": "c5068aa32081",
+   "title": "Okeanis Eco Tankers: The Windfall Is Booked Into February But Not Beyond That (Hold)",
+   "link": "https://seekingalpha.com/article/4979179-okeanis-eco-tankers-the-windfall-is-booked-into-february-but-not-beyond-that-hold?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-19T12:20:02+00:00",
+   "tickers": []
+  },
+  {
+   "id": "350c7db8651f",
+   "title": "Energy Fuels: The Market Is Missing The Bigger Picture",
+   "link": "https://seekingalpha.com/article/4979178-energy-fuels-the-market-is-missing-the-bigger-picture?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-19T12:19:29+00:00",
+   "tickers": [
+    "UUUU"
+   ]
+  },
   {
    "id": "dfbb71274659",
    "title": "One Year On: How Hainan's Expat Shopkeepers Connect the Island to the World",
@@ -8795,52 +8839,6 @@
    "domain": "globenewswire.com",
    "published": "2026-12-18T22:15:00+00:00",
    "tickers": []
-  },
-  {
-   "id": "6bbd3cb4de8e",
-   "title": "Iovance Biotherapeutics Reports Inducement Grants under NASDAQ Listing Rule 5635(c)(4)",
-   "link": "https://www.globenewswire.com/news-release/2026/12/18/3424745/0/en/iovance-biotherapeutics-reports-inducement-grants-under-nasdaq-listing-rule-5635-c-4.html",
-   "summary": "PHILADELPHIA, Dec. 18, 2026 (GLOBE NEWSWIRE) -- Iovance Biotherapeutics, Inc. (NASDAQ: IOVA) (\"Iovance\" or the “Company”), a commercial biotechnology company focused on innovating, developing, and delivering novel polyclonal tumor infiltrating lymphocyte (“TIL”) therapies for patients with cancer, today announced that on December 17, 2026 (the “Date of Grant”), the Company approved the grant of inducement stock options covering an aggregate of 133,255 shares of Iovance’s common stock to fourteen new, non-executive employees.",
-   "article_text": "",
-   "source": "GlobeNewswire",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "globenewswire.com",
-   "published": "2026-12-18T22:15:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "abc147edea1b",
-   "title": "8-K - T1 Energy Inc. (0001992243) (Filer)",
-   "link": "https://www.sec.gov/Archives/edgar/data/1992243/000121390026130989/0001213900-26-130989-index.htm",
-   "summary": "Filed: 2026-12-18 AccNo: 0001213900-26-130989 Size: 1 MB Item 1.01: Entry into a Material Definitive Agreement Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
-   "article_text": "",
-   "source": "SEC 8-K Filings",
-   "category": "filings",
-   "type": "8k",
-   "sentiment": "neutral",
-   "domain": "sec.gov",
-   "published": "2026-12-18T22:14:55+00:00",
-   "tickers": [
-    "TE"
-   ]
-  },
-  {
-   "id": "85fddbea8c66",
-   "title": "8-K - OLENOX INDUSTRIES INC. (0001023994) (Filer)",
-   "link": "https://www.sec.gov/Archives/edgar/data/1023994/000121390026130985/0001213900-26-130985-index.htm",
-   "summary": "Filed: 2026-12-18 AccNo: 0001213900-26-130985 Size: 200 KB Item 4.02: Non-Reliance on Previously Issued Financial Statements or a Related Audit Report or Completed Interim Review Item 9.01: Financial Statements and Exhibits",
-   "article_text": "",
-   "source": "SEC 8-K Filings",
-   "category": "filings",
-   "type": "8k",
-   "sentiment": "neutral",
-   "domain": "sec.gov",
-   "published": "2026-12-18T22:14:30+00:00",
-   "tickers": [
-    "RS"
-   ]
   }
  ],
  "ticker_names": {
@@ -8925,6 +8923,7 @@
   "MELI": "MercadoLibre",
   "SPY": "SPDR S&P 500",
   "UBS": "UBS Group AG",
+  "UUUU": "Energy Fuels",
   "TSLA": "Supercharger",
   "AOS": "A. O. Smith",
   "DLTR": "Dollar Tree",
@@ -8944,7 +8943,6 @@
   "CLS": "Celestica",
   "CME": "CME Group",
   "CRWV": "CoreWeave",
-  "TE": "T1 Energy",
   "TEM": "Tempus AI",
   "WHR": "Whirlpool",
   "NWSA": "News Corp",
