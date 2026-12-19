@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T17:43:52.403130+00:00",
+ "generated": "2026-12-19T17:49:38.398252+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -17,6 +17,40 @@
    "published": "2026-12-19T17:37:15+00:00",
    "tickers": [
     "META"
+   ]
+  },
+  {
+   "id": "e6eb6907c15b",
+   "title": "3 Things Investors Should Know About Micron's Q1",
+   "link": "https://biztoc.com/x/f5ebc3718be01141?ref=rss",
+   "summary": "On its fiscal first-quarter 2027 earnings call, held on Dec. 17, 2026, Micron (NASDAQ:MU) reported record revenue of $63.6 billion and guided for another record of $68 billion next quarter. Management also said export controls, data center regulations and financing, and weaker consumer demand had…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-19T17:35:37+00:00",
+   "tickers": [
+    "MU"
+   ]
+  },
+  {
+   "id": "c6b703a74982",
+   "title": "Goldman Sees $225 Billion of “Shell Financing” Next Year. Chips Are Easy to Borrow Against; Neocloud Buildings Aren’t",
+   "link": "https://biztoc.com/x/c8003ebca9aff992?ref=rss",
+   "summary": "Key Takeaways - Goldman Sachs expects $225 billion of data center shell financing next year, CNBC's Pippa Stevens reported. - Lenders fund chips readily. Buildings get funded on the tenant's credit, so Applied Digital pays more or looks for backstops. - One company is increasingly that backstop.…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-19T17:35:37+00:00",
+   "tickers": [
+    "APLD",
+    "GS",
+    "AMAT"
    ]
   },
   {
@@ -8782,36 +8816,6 @@
     "GOOG",
     "LHX"
    ]
-  },
-  {
-   "id": "956664f72542",
-   "title": "Akamai purchase disclosed by Thomas H. Kean Jr",
-   "link": "https://www.investing.com/news/company-news/akamai-purchase-disclosed-by-thomas-h-kean-jr-93CH-5096016",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-19T01:07:04+00:00",
-   "tickers": [
-    "AKAM"
-   ]
-  },
-  {
-   "id": "c5c4678243fe",
-   "title": "Steve Cohen buys U.S. Treasury bill in Stephens account",
-   "link": "https://www.investing.com/news/company-news/steve-cohen-buys-us-treasury-bill-in-stephens-account-93CH-5096012",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-19T01:05:53+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8856,6 +8860,7 @@
   "NYT": "The New York Times",
   "SWKS": "Skyworks Solutions",
   "WMG": "Warner Music Group",
+  "AMAT": "Applied Materials",
   "CG": "The Carlyle Group",
   "HOOD": "Robinhood Markets",
   "JNJ": "Johnson & Johnson",
@@ -8869,6 +8874,7 @@
   "GTLS": "Chart Industries",
   "JPM": "JPMorgan Chase &",
   "NVO": "Novo Nordisk A/S",
+  "APLD": "Applied Digital",
   "ASTS": "AST SpaceMobile",
   "BAC": "Bank of America",
   "BRBR": "BellRing Brands",
