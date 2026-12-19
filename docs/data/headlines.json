@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T05:12:33.335379+00:00",
+ "generated": "2026-12-19T05:19:13.153752+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -195,6 +195,24 @@
    "domain": "seekingalpha.com",
    "published": "2026-12-19T04:51:00+00:00",
    "tickers": []
+  },
+  {
+   "id": "dcd328e6aaae",
+   "title": "3 Monster Stocks to Hold for the Next 20 Years",
+   "link": "https://www.nasdaq.com/articles/3-monster-stocks-hold-next-20-years",
+   "summary": "Key PointsTwenty years is long enough for small bets to grow into major businesses, and Amazon, MercadoLibre, and Shopify are each building several of them right now.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-19T04:50:01+00:00",
+   "tickers": [
+    "MELI",
+    "SHOP",
+    "AMZN"
+   ]
   },
   {
    "id": "cad6dfb84bf2",
@@ -8795,20 +8813,6 @@
    "tickers": [
     "DASH"
    ]
-  },
-  {
-   "id": "34d011252ac9",
-   "title": "8-K/A - GENWORTH FINANCIAL INC (0001276520) (Filer)",
-   "link": "https://www.sec.gov/Archives/edgar/data/1276520/000127652026000056/0001276520-26-000056-index.htm",
-   "summary": "Filed: 2026-12-18 AccNo: 0001276520-26-000056 Size: 155 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
-   "article_text": "",
-   "source": "SEC 8-K Filings",
-   "category": "filings",
-   "type": "8k",
-   "sentiment": "neutral",
-   "domain": "sec.gov",
-   "published": "2026-12-18T21:27:17+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8887,6 +8891,7 @@
   "UNH": "United Health",
   "MSTR": "MicroStrategy",
   "IESC": "IES Holdings",
+  "MELI": "MercadoLibre",
   "SPY": "SPDR S&P 500",
   "UBS": "UBS Group AG",
   "TSLA": "Supercharger",
@@ -8895,7 +8900,9 @@
   "PSX": "Phillips 66",
   "S": "SentinelOne",
   "AAPL": "Apple Watch",
+  "AMZN": "Whole Foods",
   "AZN": "AstraZeneca",
+  "SHOP": "Shopify Inc",
   "BA": "The Boeing",
   "BROS": "Dutch Bros",
   "BX": "Blackstone",
