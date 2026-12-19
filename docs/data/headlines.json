@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T05:39:44.570475+00:00",
+ "generated": "2026-12-19T05:46:17.809896+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -15,6 +15,50 @@
    "sentiment": "negative",
    "domain": "seekingalpha.com",
    "published": "2026-12-19T05:35:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "1857313f75e2",
+   "title": "Topline Capital buys $1.16 million in Zevia PBC stock",
+   "link": "https://www.investing.com/news/insider-trading-news/topline-capital-buys-116-million-in-zevia-pbc-stock-93CH-5096239",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-19T05:30:59+00:00",
+   "tickers": []
+  },
+  {
+   "id": "3b65a61bfead",
+   "title": "eBay officer Cornelius Boone sells $553,583 in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/ebay-officer-cornelius-boone-sells-553583-in-company-stock-93CH-5096238",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-19T05:30:56+00:00",
+   "tickers": [
+    "EBAY"
+   ]
+  },
+  {
+   "id": "3cf88f2b342e",
+   "title": "Trump presses South Korea on trade gap, troop costs at summit",
+   "link": "https://www.investing.com/news/economic-indicators/trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more-5095733",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-19T05:30:19+00:00",
    "tickers": []
   },
   {
@@ -141,20 +185,6 @@
    "sentiment": "neutral",
    "domain": "nasdaq.com",
    "published": "2026-12-19T05:20:02+00:00",
-   "tickers": []
-  },
-  {
-   "id": "3cf88f2b342e",
-   "title": "Trump presses South Korea on trade gap, troop costs at summit",
-   "link": "https://www.investing.com/news/economic-indicators/trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more-5095733",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-19T05:18:40+00:00",
    "tickers": []
   },
   {
@@ -8773,34 +8803,6 @@
    "domain": "investing.com",
    "published": "2026-12-18T21:30:32+00:00",
    "tickers": []
-  },
-  {
-   "id": "df787791f3c8",
-   "title": "8-K - Hyperscale Data, Inc. (0000896493) (Filer)",
-   "link": "https://www.sec.gov/Archives/edgar/data/896493/000121465926015641/0001214659-26-015641-index.htm",
-   "summary": "Filed: 2026-12-18 AccNo: 0001214659-26-015641 Size: 520 KB Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
-   "article_text": "",
-   "source": "SEC 8-K Filings",
-   "category": "filings",
-   "type": "8k",
-   "sentiment": "neutral",
-   "domain": "sec.gov",
-   "published": "2026-12-18T21:30:25+00:00",
-   "tickers": []
-  },
-  {
-   "id": "7a472a525481",
-   "title": "8-K - BELLRING BRANDS, INC. (0001772016) (Filer)",
-   "link": "https://www.sec.gov/Archives/edgar/data/1772016/000162828026080440/0001628280-26-080440-index.htm",
-   "summary": "Filed: 2026-12-18 AccNo: 0001628280-26-080440 Size: 297 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
-   "article_text": "",
-   "source": "SEC 8-K Filings",
-   "category": "filings",
-   "type": "8k",
-   "sentiment": "neutral",
-   "domain": "sec.gov",
-   "published": "2026-12-18T21:30:22+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8936,6 +8938,7 @@
   "INTC": "Intel",
   "QRVO": "Qorvo",
   "SYY": "Sysco",
+  "EBAY": "eBay",
   "FLEX": "Flex",
   "IONQ": "IonQ",
   "MSCI": "MSCI",
