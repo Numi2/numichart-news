@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T10:06:26.376262+00:00",
+ "generated": "2026-12-19T10:13:49.460400+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -146,6 +146,38 @@
    "domain": "seekingalpha.com",
    "published": "2026-12-19T09:45:00+00:00",
    "tickers": []
+  },
+  {
+   "id": "be15025da051",
+   "title": "Prediction: SpaceX Will Be the Most-Watched Stock of 2027, and Elon Musk Is Only Part of the Reason",
+   "link": "https://www.nasdaq.com/articles/prediction-spacex-will-be-most-watched-stock-2027-and-elon-musk-only-part-reason",
+   "summary": "Key PointsSpaceX could qualify for the S&P 500 in June 2027 -- the same month Elon Musk’s own shares unlock.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-19T09:37:01+00:00",
+   "tickers": [
+    "SPCX"
+   ]
+  },
+  {
+   "id": "2cf4e5b7a8b2",
+   "title": "Realty Income Stock in 5 Years: Here's the Price I Expect",
+   "link": "https://www.nasdaq.com/articles/realty-income-stock-5-years-heres-price-i-expect",
+   "summary": "Key PointsRealty Income raised its 2026 forecast for adjusted funds from operations per share three times this year.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-19T09:37:01+00:00",
+   "tickers": [
+    "O"
+   ]
   },
   {
    "id": "662c26e507a3",
@@ -8800,38 +8832,6 @@
    "domain": "sec.gov",
    "published": "2026-12-18T21:55:56+00:00",
    "tickers": []
-  },
-  {
-   "id": "c6e195a098da",
-   "title": "8-K - ETHAN ALLEN INTERIORS INC (0000896156) (Filer)",
-   "link": "https://www.sec.gov/Archives/edgar/data/896156/000143774926040312/0001437749-26-040312-index.htm",
-   "summary": "Filed: 2026-12-18 AccNo: 0001437749-26-040312 Size: 155 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
-   "article_text": "",
-   "source": "SEC 8-K Filings",
-   "category": "filings",
-   "type": "8k",
-   "sentiment": "neutral",
-   "domain": "sec.gov",
-   "published": "2026-12-18T21:53:11+00:00",
-   "tickers": []
-  },
-  {
-   "id": "a699183c5bf0",
-   "title": "Paychex Takes Over #277 Spot From GE HealthCare Technologies",
-   "link": "https://www.nasdaq.com/articles/paychex-takes-over-277-spot-ge-healthcare-technologies",
-   "summary": "In the latest look at the underlying components of the S&P 500 ordered by largest market capitalization, Paychex Inc (Symbol: PAYX) has taken over the #277 spot from GE HealthCare Technologies Inc (Symbol: GEHC), according to The Online Investor. Market capitalization is",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-18T21:52:47+00:00",
-   "tickers": [
-    "GEHC",
-    "PAYX",
-    "GE"
-   ]
   }
  ],
  "ticker_names": {
@@ -8844,7 +8844,6 @@
   "BJ": "BJ's Wholesale Club Holdings",
   "WST": "West Pharmaceutical Services",
   "QQQ": "Invesco QQQ Trust, Series 1",
-  "GEHC": "GE HealthCare Technologies",
   "AEO": "American Eagle Outfitters",
   "ICE": "Intercontinental Exchange",
   "JEF": "Jefferies Financial Group",
@@ -8886,7 +8885,6 @@
   "CLF": "Cleveland-Cliffs",
   "JPM": "JPMorgan Chase &",
   "NVO": "Novo Nordisk A/S",
-  "GE": "General Electric",
   "ANET": "Arista Networks",
   "BAC": "Bank of America",
   "BRBR": "BellRing Brands",
@@ -8904,6 +8902,7 @@
   "QBTS": "D-Wave Quantum",
   "EG": "Everest Group",
   "GIS": "General Mills",
+  "O": "Realty Income",
   "POST": "Post Holdings",
   "UMBF": "UMB Financial",
   "MSTR": "MicroStrategy",
@@ -8951,7 +8950,6 @@
   "IVZ": "Invesco",
   "MCO": "Moody's",
   "MDLN": "Medline",
-  "PAYX": "Paychex",
   "RVTY": "Revvity",
   "SCI": "Service",
   "TRMB": "Trimble",
