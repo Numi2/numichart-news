@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-19T06:15:32.172117+00:00",
+ "generated": "2026-12-19T06:27:57.717083+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "23c8c92fa4be",
+   "title": "Ascent Solar director buys shares for $3,197",
+   "link": "https://www.investing.com/news/insider-trading-news/ascent-solar-director-buys-shares-for-3197-93CH-5096263",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-19T06:15:42+00:00",
+   "tickers": []
+  },
+  {
+   "id": "625ca0accb5f",
+   "title": "BNY Mellon New York AMT-Free Municipal Bond Fund Q3 2026 Commentary",
+   "link": "https://seekingalpha.com/article/4979154-bny-mellon-new-york-amt-free-municipal-bond-fund-q3-2026-commentary?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-19T06:15:00+00:00",
+   "tickers": [
+    "AMT"
+   ]
+  },
   {
    "id": "f633a6075499",
    "title": "Allspring Short-Term Municipal Bond Fund Q3 2026 Commentary",
@@ -8779,34 +8809,6 @@
    "domain": "nasdaq.com",
    "published": "2026-12-18T21:30:44+00:00",
    "tickers": []
-  },
-  {
-   "id": "58cbd3d88066",
-   "title": "8-K - Greenwich LifeSciences, Inc. (0001799788) (Filer)",
-   "link": "https://www.sec.gov/Archives/edgar/data/1799788/000149315226057431/0001493152-26-057431-index.htm",
-   "summary": "Filed: 2026-12-18 AccNo: 0001493152-26-057431 Size: 225 KB Item 5.07: Submission of Matters to a Vote of Security Holders",
-   "article_text": "",
-   "source": "SEC 8-K Filings",
-   "category": "filings",
-   "type": "8k",
-   "sentiment": "neutral",
-   "domain": "sec.gov",
-   "published": "2026-12-18T21:30:41+00:00",
-   "tickers": []
-  },
-  {
-   "id": "5541146d1c7a",
-   "title": "8-K - Ascent Solar Technologies, Inc. (0001350102) (Filer)",
-   "link": "https://www.sec.gov/Archives/edgar/data/1350102/000107997326001639/0001079973-26-001639-index.htm",
-   "summary": "Filed: 2026-12-18 AccNo: 0001079973-26-001639 Size: 242 KB Item 1.01: Entry into a Material Definitive Agreement Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant Item 9.01: Financial Statements and Exhibits",
-   "article_text": "",
-   "source": "SEC 8-K Filings",
-   "category": "filings",
-   "type": "8k",
-   "sentiment": "neutral",
-   "domain": "sec.gov",
-   "published": "2026-12-18T21:30:41+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8868,6 +8870,7 @@
   "EXP": "Eagle Materials",
   "LNG": "Cheniere Energy",
   "GSK": "GlaxoSmithKline",
+  "AMT": "American Tower",
   "B": "Barrick Mining",
   "CCK": "Crown Holdings",
   "GM": "General Motors",
