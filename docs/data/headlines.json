@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T09:12:16.120427+00:00",
+ "generated": "2026-12-19T09:19:16.769590+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -16,6 +16,24 @@
    "domain": "investing.com",
    "published": "2026-12-19T09:00:55+00:00",
    "tickers": []
+  },
+  {
+   "id": "7c3c804ccca0",
+   "title": "Pfizer Just Announced Terrible News. Here's Why I'm Still Bullish on the Stock",
+   "link": "https://www.nasdaq.com/articles/pfizer-just-announced-terrible-news-heres-why-im-still-bullish-stock",
+   "summary": "Key PointsPatent losses will cut about $5 billion from Pfizer's 2027 revenue.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-19T08:50:02+00:00",
+   "tickers": [
+    "BLSH",
+    "PFE",
+    "NWSA"
+   ]
   },
   {
    "id": "824cdfa73894",
@@ -8812,20 +8830,6 @@
    "domain": "sec.gov",
    "published": "2026-12-18T21:45:37+00:00",
    "tickers": []
-  },
-  {
-   "id": "2da85a82fc6a",
-   "title": "Dollar Firms on Hawkish Fed President Williams",
-   "link": "https://www.nasdaq.com/articles/dollar-firms-hawkish-fed-president-williams",
-   "summary": "The dollar index (DXY00 ) is up by +0.32% today. The dollar is moving higher today on hawkish comments from New York Fed President John Williams, who said interest rates will likely need to rise to keep the US economy in balance. The dollar added to its gains today after...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "macro",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-18T21:45:31+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8929,6 +8933,7 @@
   "TE": "T1 Energy",
   "TEM": "Tempus AI",
   "WHR": "Whirlpool",
+  "NWSA": "News Corp",
   "APP": "AppLovin",
   "AVGO": "Broadcom",
   "CCL": "Carnival",
@@ -8955,6 +8960,7 @@
   "LEN": "Lennar",
   "NDAQ": "Nasdaq",
   "ORCL": "Oracle",
+  "PFE": "Pfizer",
   "RDDT": "Reddit",
   "SPCX": "SpaceX",
   "SRE": "Sempra",
