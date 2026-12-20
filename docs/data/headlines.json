@@ -1,8 +1,25 @@
 {
- "generated": "2026-12-20T09:14:07.725427+00:00",
+ "generated": "2026-12-20T09:20:49.487969+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "df5e94d9c793",
+   "title": "Grace Meng reports Alphabet purchases, L3Harris sale",
+   "link": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-l3harris-sale-93CH-5096936",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-20T09:06:05+00:00",
+   "tickers": [
+    "GOOG",
+    "LHX"
+   ]
+  },
   {
    "id": "ea24e7887790",
    "title": "Sonderzollmaßnahmen im Freihandelshafen Hainan - ein Jahr danach: Dokumentation online veröffentlicht",
@@ -218,6 +235,36 @@
    "published": "2026-12-20T09:01:51+00:00",
    "tickers": [
     "ORCL"
+   ]
+  },
+  {
+   "id": "82d6dd7a590f",
+   "title": "Axe Compute CEO buys $23,849 in common stock",
+   "link": "https://www.investing.com/news/insider-trading-news/axe-compute-ceo-buys-23849-in-common-stock-93CH-5096933",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-20T09:00:53+00:00",
+   "tickers": []
+  },
+  {
+   "id": "266d32c84c79",
+   "title": "5 big analyst AI moves: Anthropic named top pick, Microsoft seen as a dip buy",
+   "link": "https://www.investing.com/news/stock-market-news/5-big-analyst-ai-moves-anthropic-named-top-pick-microsoft-seen-as-a-dip-buy-5096524",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2026-12-20T09:00:10+00:00",
+   "tickers": [
+    "MSFT"
    ]
   },
   {
@@ -8784,54 +8831,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-19T19:58:25+00:00",
    "tickers": []
-  },
-  {
-   "id": "843779c99d3d",
-   "title": "Science Applications International (SAIC) Stock Could Be Worth More On Cash Flow",
-   "link": "https://biztoc.com/x/e3cd5fd857c26774?ref=rss",
-   "summary": "Science Applications International has had a strong run over the past few years, and the current share price of US$152.44 puts fresh attention on what investors are really paying for. The question now is how well that market tag lines up with the cash the business is expected to generate over…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-19T19:58:17+00:00",
-   "tickers": [
-    "SAIC"
-   ]
-  },
-  {
-   "id": "2b02961aaac1",
-   "title": "Supreme Court is secretly fighting DOJ probe of Dobbs leak, new report says",
-   "link": "https://biztoc.com/x/798495db1bf9936e?ref=rss",
-   "summary": "The Supreme Court is seeking to limit a Justice Department probe into the 2022 leak of the court’s draft opinion to overturn Roe v. Wade, with its nine justices taking the extraordinary step of hiring their own lawyer in the matter, according to The New York Times. The new reporting reveals a…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "legal",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-12-19T19:58:14+00:00",
-   "tickers": [
-    "NYT"
-   ]
-  },
-  {
-   "id": "568da7102cfb",
-   "title": "Americans soured on AI in 2026, and adults under 30 are leading the backlash, Pew finds",
-   "link": "https://biztoc.com/x/3fec91a205e361d7?ref=rss",
-   "summary": "Americans’ views of artificial intelligence took a negative turn in 2026, with younger adults leading the skepticism, according to a new Pew Research Center study released Dec. 9. The souring comes in the same year Goldman Sachs Research projects $1 trillion in AI-related investment around the…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-19T19:58:12+00:00",
-   "tickers": [
-    "GS"
-   ]
   }
  ],
  "ticker_names": {
@@ -8841,7 +8840,6 @@
   "SPYM": "State Street SPDR Portfolio S&P 500 ETF",
   "DIA": "SPDR Dow Jones Industrial Average ETF",
   "BTC": "Grayscale Bitcoin Mini Trust (BTC)",
-  "SAIC": "Science Applications International",
   "TSM": "Taiwan Semiconductor Manufacturing",
   "IBM": "International Business Machines",
   "BR": "Broadridge Financial Solutions",
@@ -8855,7 +8853,6 @@
   "TD": "The Toronto-Dominion Bank",
   "IWM": "iShares Russell 2000 ETF",
   "SMH": "VanEck Semiconductor ETF",
-  "GS": "The Goldman Sachs Group",
   "AMD": "Advanced Micro Devices",
   "TQQQ": "ProShares UltraPro QQQ",
   "WMB": "The Williams Companies",
