@@ -1,8 +1,36 @@
 {
- "generated": "2026-12-20T11:59:10.280725+00:00",
+ "generated": "2026-12-20T12:15:12.591901+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "4e1fca44fbe3",
+   "title": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
+   "link": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html",
+   "summary": "As benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he’s falling behind too.",
+   "article_text": "",
+   "source": "NYT Business",
+   "category": "macro",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nytimes.com",
+   "published": "2026-12-20T12:10:36+00:00",
+   "tickers": []
+  },
+  {
+   "id": "76fd9957122d",
+   "title": "REITs Vs. Dividend Stocks: The Math Most Investors Ignore",
+   "link": "https://seekingalpha.com/article/4979270-reits-vs-dividend-stocks-math-most-investors-ignore?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "dividend",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-20T12:07:23+00:00",
+   "tickers": []
+  },
   {
    "id": "005c4babb5eb",
    "title": "AIEQ: Persistent Underperformance Supports Skeptical View",
@@ -158,6 +186,22 @@
    "tickers": []
   },
   {
+   "id": "957fbc4bdd87",
+   "title": "Prediction: A $10,000 Investment in AMD Made Now Will Be Worth This Much by the End of 2027",
+   "link": "https://www.nasdaq.com/articles/prediction-10000-investment-amd-made-now-will-be-worth-much-end-2027",
+   "summary": "Key PointsAMD is seeing strong data center growth.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-20T11:41:01+00:00",
+   "tickers": [
+    "AMD"
+   ]
+  },
+  {
    "id": "88727091e6b9",
    "title": "Apple iPhone settlement deadline Monday: Claim up to $95 now",
    "link": "https://biztoc.com/x/5b5eb6bb4586f847?ref=rss",
@@ -305,6 +349,22 @@
    "domain": "seekingalpha.com",
    "published": "2026-12-20T11:32:20+00:00",
    "tickers": []
+  },
+  {
+   "id": "4342b4170dee",
+   "title": "Boeing Trades Within a Few Dollars of Its 52-Week Low With a $745 Billion Backlog. Here's the Price That Would Get Me to Buy.",
+   "link": "https://www.nasdaq.com/articles/boeing-trades-within-few-dollars-its-52-week-low-745-billion-backlog-heres-price-would-get",
+   "summary": "Key PointsBoeing shares trade close to a 52-week low today.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-20T11:32:02+00:00",
+   "tickers": [
+    "BA"
+   ]
   },
   {
    "id": "ad3fbf287db2",
@@ -1811,20 +1871,6 @@
    ]
   },
   {
-   "id": "4e1fca44fbe3",
-   "title": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
-   "link": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html",
-   "summary": "As benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he’s falling behind too.",
-   "article_text": "",
-   "source": "NYT Business",
-   "category": "macro",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "nytimes.com",
-   "published": "2026-12-20T10:01:38+00:00",
-   "tickers": []
-  },
-  {
    "id": "445ad1648f3e",
    "title": "Forced to Take Early Retirement, and Taking a Hit to Their Savings",
    "link": "https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html",
@@ -1835,7 +1881,7 @@
    "type": "macro",
    "sentiment": "neutral",
    "domain": "nytimes.com",
-   "published": "2026-12-20T10:00:45+00:00",
+   "published": "2026-12-20T10:00:46+00:00",
    "tickers": []
   },
   {
@@ -8763,54 +8809,6 @@
    "tickers": [
     "ARWR"
    ]
-  },
-  {
-   "id": "b992f618c933",
-   "title": "Eli Lilly and Company (LLY) Innovation Day: Incretin Pipeline, Manufacturing Expansion and Growth Strategy - Slideshow",
-   "link": "https://seekingalpha.com/article/4979214-eli-lilly-and-company-lly-innovation-day-incretin-pipeline-manufacturing-expansion-and-growth?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-19T23:10:14+00:00",
-   "tickers": [
-    "LLY",
-    "MSTR"
-   ]
-  },
-  {
-   "id": "da3f1e858b58",
-   "title": "Grace Meng reports Alphabet purchases, L3Harris sale",
-   "link": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-l3harris-sale-93CH-5096632",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-19T23:06:04+00:00",
-   "tickers": [
-    "GOOG",
-    "LHX"
-   ]
-  },
-  {
-   "id": "4e48aa01241b",
-   "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
-   "link": "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html",
-   "summary": "An estimated 73,000 people took to the streets, the Interior Ministry said, which earlier announced the deployment of 70,000 police and security forces.",
-   "article_text": "",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "cnbc.com",
-   "published": "2026-12-19T23:05:22+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8874,10 +8872,8 @@
   "MS": "Morgan Stanley",
   "SKY": "Champion Homes",
   "FNV": "Franco-Nevada",
-  "LLY": "Eli Lilly and",
   "SMR": "NuScale Power",
   "WFC": "Wells Fargo &",
-  "MSTR": "MicroStrategy",
   "BKR": "Baker Hughes",
   "RBC": "RBC Bearings",
   "SPY": "SPDR S&P 500",
@@ -8891,6 +8887,7 @@
   "AAPL": "Apple Watch",
   "AMZN": "Whole Foods",
   "AZN": "AstraZeneca",
+  "BA": "The Boeing",
   "BX": "Blackstone",
   "CVS": "CVS Health",
   "DKNG": "DraftKings",
