@@ -1,8 +1,25 @@
 {
- "generated": "2026-12-20T02:43:20.762105+00:00",
+ "generated": "2026-12-20T02:50:00.114679+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "54c3f048fcf1",
+   "title": "Key deals this week: Endeavour Silver, CGI, AstraZeneca, GSK, and more",
+   "link": "https://seekingalpha.com/news/4684850-key-deals-this-week-endeavour-silver-cgi-astrazeneca-gsk-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-20T02:45:32+00:00",
+   "tickers": [
+    "EXK",
+    "AZN"
+   ]
+  },
   {
    "id": "d14fce61a909",
    "title": "Lee heads for Seoul after G20, Peru visit, Trump summit",
@@ -8864,20 +8881,6 @@
    "tickers": [
     "RARE"
    ]
-  },
-  {
-   "id": "9e90d68f48b5",
-   "title": "Two Years After Brian Thompson’s Killing, UnitedHealthcare Remains a Target of Consumer Outrage",
-   "link": "https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thompson.html",
-   "summary": "Rising health care costs and delays in coverage for medical care have kept a spotlight on the insurance conglomerate.",
-   "article_text": "",
-   "source": "NYT Business",
-   "category": "macro",
-   "type": "macro",
-   "sentiment": "neutral",
-   "domain": "nytimes.com",
-   "published": "2026-12-19T14:45:52+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8933,6 +8936,7 @@
   "CLF": "Cleveland-Cliffs",
   "COST": "Costco Wholesale",
   "EMR": "Emerson Electric",
+  "EXK": "Endeavour Silver",
   "J": "Jacobs Solutions",
   "JPM": "JPMorgan Chase &",
   "NVO": "Novo Nordisk A/S",
@@ -8981,6 +8985,7 @@
   "XOM": "Exxon Mobil",
   "AAPL": "Apple Watch",
   "AMZN": "Whole Foods",
+  "AZN": "AstraZeneca",
   "BA": "The Boeing",
   "DKNG": "DraftKings",
   "F": "Ford Motor",
