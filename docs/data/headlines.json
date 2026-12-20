@@ -1,8 +1,54 @@
 {
- "generated": "2026-12-20T17:34:10.818192+00:00",
+ "generated": "2026-12-20T17:43:00.679935+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "940e1a90a47b",
+   "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+   "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+   "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "cnbc.com",
+   "published": "2026-12-20T17:39:54+00:00",
+   "tickers": []
+  },
+  {
+   "id": "92d616e478b0",
+   "title": "Equifax Upgraded To Buy As Case For Diversified Platform & Data Solutions Strengthens",
+   "link": "https://seekingalpha.com/article/4979294-equifax-upgraded-to-buy-as-case-for-diversified-platform-and-data-solutions-strengthens?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "ma",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-20T17:38:03+00:00",
+   "tickers": [
+    "EFX"
+   ]
+  },
+  {
+   "id": "a05a959afe90",
+   "title": "GRNY: I Like The Setup Heading Into 2027",
+   "link": "https://seekingalpha.com/article/4979293-grny-i-like-the-setup-heading-into-2027?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-20T17:33:43+00:00",
+   "tickers": [
+    "GRNY"
+   ]
+  },
   {
    "id": "5898758103af",
    "title": "New Texas Data Center Rules Put Vistra’s Growth Story to the Test",
@@ -236,6 +282,20 @@
    "sentiment": "neutral",
    "domain": "prnewswire.com",
    "published": "2026-12-20T17:31:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "37f4dfe2e15d",
+   "title": "Nomura Real Estate Securities Fund Q3 2026 Commentary",
+   "link": "https://seekingalpha.com/article/4979292-nomura-real-estate-securities-fund-q3-2026-commentary?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-20T17:29:00+00:00",
    "tickers": []
   },
   {
@@ -8847,71 +8907,13 @@
    "domain": "biztoc.com",
    "published": "2026-12-20T10:06:28+00:00",
    "tickers": []
-  },
-  {
-   "id": "fea38ee28ee5",
-   "title": "Unveils $100 Million Biology Grants And Broader Enterprise AI Push",
-   "link": "https://biztoc.com/x/6124b7cd2d46bdca?ref=rss",
-   "summary": "Anthropic PBC (NasdaqGS:ANT) announced a plan to provide up to $100m in grants for AI driven biology research validation. - The grant program targets scientists testing AI predicted biological findings, with Deutsche Bank highlighting its potential for large scale societal impact. - Anthropic…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-20T10:06:27+00:00",
-   "tickers": []
-  },
-  {
-   "id": "4ab0aaec4066",
-   "title": "Forced to Take Early Retirement, and Taking a Hit to Their Savings",
-   "link": "https://biztoc.com/x/a2f9e218f797ac6e?ref=rss",
-   "summary": "“It’s brutal,” said Eric Mortensen, 63, describing the job market for older workers. After a year and a half applying for more than 100 positions, he ultimately decided to retire and make the best of it.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-20T10:06:26+00:00",
-   "tickers": []
-  },
-  {
-   "id": "957cbf2b96e9",
-   "title": "Donald Trump’s Approval Rating is Shifting With White Evangelicals",
-   "link": "https://biztoc.com/x/d12d48975e77d59f?ref=rss",
-   "summary": "President Donald Trump's net approval rating among white evangelical Christians has fallen from plus 28 points in September to plus 16 in December, according to three Fox News national polls. The decline raises questions about whether economic pressures, the Iran war and immigration enforcement…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "fda",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-20T10:06:25+00:00",
-   "tickers": [
-    "FOX",
-    "NWSA"
-   ]
-  },
-  {
-   "id": "6ac351a24bf4",
-   "title": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
-   "link": "https://biztoc.com/x/edb634831780179a?ref=rss",
-   "summary": "As benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he’s falling behind too.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-12-20T10:06:24+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
   "JIRE": "JPMorgan International Research Enhanced Equity ETF",
   "VYMI": "Vanguard International High Dividend Yield ETF",
   "IAGG": "iShares International Aggregate Bond Fund",
+  "GRNY": "Fundstrat Granny Shots US Large Cap ETF",
   "DIA": "SPDR Dow Jones Industrial Average ETF",
   "BTC": "Grayscale Bitcoin Mini Trust (BTC)",
   "TSM": "Taiwan Semiconductor Manufacturing",
@@ -9018,9 +9020,9 @@
   "GOOG": "Alphabet",
   "SNAP": "Snapchat",
   "RTX": "Raytheon",
-  "FOX": "Fox Corp",
   "BLSH": "Bullish",
   "BPOP": "Popular",
+  "EFX": "Equifax",
   "IOT": "Samsara",
   "MET": "MetLife",
   "MRNA": "Moderna",
