@@ -1,8 +1,22 @@
 {
- "generated": "2026-12-20T15:37:59.542302+00:00",
+ "generated": "2026-12-20T15:45:01.972439+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "dc98036bc454",
+   "title": "Record household stock exposure raises questions about buying power in 2027: Citadel Securities",
+   "link": "https://seekingalpha.com/news/4684867-record-household-stock-exposure-raises-questions-about-buying-power-in-2027-citadel?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-20T15:38:45+00:00",
+   "tickers": []
+  },
   {
    "id": "a9d025d3f811",
    "title": "Texas Capital Bancshares: High Yielding Preferred Stock Offers Better Risk/Reward Ratio",
@@ -16,6 +30,25 @@
    "domain": "seekingalpha.com",
    "published": "2026-12-20T15:35:00+00:00",
    "tickers": []
+  },
+  {
+   "id": "10376b93c600",
+   "title": "Stocks Finish Sharply Higher on AI Exuberance",
+   "link": "https://www.nasdaq.com/articles/stocks-finish-sharply-higher-ai-exuberance",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed up +1.46% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +1.23%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +1.53%. March E-mini S&P futures (ESH27 ) rose +1.54%, and March E-mini Nasdaq futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-20T15:32:23+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
   },
   {
    "id": "bad139b6ab06",
@@ -44,6 +77,22 @@
    "domain": "cnbc.com",
    "published": "2026-12-20T15:30:27+00:00",
    "tickers": []
+  },
+  {
+   "id": "272475a8faab",
+   "title": "TSMC's $22.6 Billion Texas Bet Could Reshape America's Chipmaking Landscape",
+   "link": "https://www.nasdaq.com/articles/tsmcs-226-billion-texas-bet-could-reshape-americas-chipmaking-landscape",
+   "summary": "The global semiconductor supply chain is experiencing a strategic realignment. For years, the heavy concentration of advanced chip manufacturing in Asia presented a structural vulnerability for North American technology companies. Taiwan Semiconductor Manufacturing (NYSE: TSM) i",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-20T15:30:00+00:00",
+   "tickers": [
+    "TSM"
+   ]
   },
   {
    "id": "fbc00544522e",
@@ -769,25 +818,6 @@
    "domain": "seekingalpha.com",
    "published": "2026-12-20T14:49:42+00:00",
    "tickers": []
-  },
-  {
-   "id": "10376b93c600",
-   "title": "Stocks Finish Sharply Higher on AI Exuberance",
-   "link": "https://www.nasdaq.com/articles/stocks-finish-sharply-higher-ai-exuberance",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed up +1.46% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +1.23%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +1.53%. March E-mini S&P futures (ESH27 ) rose +1.54%, and March E-mini Nasdaq futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-20T14:49:02+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
-   ]
   },
   {
    "id": "14c09bf47f03",
@@ -8787,34 +8817,6 @@
    "sentiment": "neutral",
    "domain": "biztoc.com",
    "published": "2026-12-20T07:00:31+00:00",
-   "tickers": []
-  },
-  {
-   "id": "a53bcc67cb45",
-   "title": "Russia says it hit dry cargo ship heading to Odesa",
-   "link": "https://biztoc.com/x/51a866bc3df0b06a?ref=rss",
-   "summary": "Russia's defense ministry reported on Sunday that it struck a dry cargo vessel overnight, saying it was attempting to deliver \"military cargo\" to the port of Odesa.The ministry also said it hit \"two r...",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-20T07:00:26+00:00",
-   "tickers": []
-  },
-  {
-   "id": "269039949187",
-   "title": "Japan Issues 'Megaquake' Warning For 182 Municipalities After Magnitude 7.4 Earthquake Off Hokkaido",
-   "link": "https://biztoc.com/x/b73ecb85ecfe866f?ref=rss",
-   "summary": "Japan Issues 'Megaquake' Warning For 182 Municipalities After Magnitude 7.4 Earthquake Off Hokkaido Japan has put 182 municipalities along its Pacific coast on alert for a possible \"megaquake\" after a magnitude 7.4 earthquake struck off eastern Hokkaido late Friday. It is the country's third…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-12-20T07:00:24+00:00",
    "tickers": []
   }
  ],
