@@ -1,8 +1,41 @@
 {
- "generated": "2026-12-20T00:46:06.828967+00:00",
+ "generated": "2026-12-20T00:52:12.132269+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "5c39908425c1",
+   "title": "RDVI: A 9% Yield Without The NAV Erosion",
+   "link": "https://seekingalpha.com/article/4979221-rdvi-a-9-percent-yield-without-the-nav-erosion?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-20T00:43:36+00:00",
+   "tickers": []
+  },
+  {
+   "id": "10376b93c600",
+   "title": "Stocks Finish Sharply Higher on AI Exuberance",
+   "link": "https://www.nasdaq.com/articles/stocks-finish-sharply-higher-ai-exuberance",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed up +1.46% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +1.23%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +1.53%. March E-mini S&P futures (ESH27 ) rose +1.54%, and March E-mini Nasdaq futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-20T00:39:04+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
+  },
   {
    "id": "f55bcfdfa034",
    "title": "Salt + Sand: A New Place to Call Home on Negril's Seven Mile Beach",
@@ -167,6 +200,48 @@
     "BRK-A",
     "FNV"
    ]
+  },
+  {
+   "id": "8297e558bbe2",
+   "title": "Cotton Posting a Friday Rally",
+   "link": "https://www.nasdaq.com/articles/cotton-posting-friday-rally",
+   "summary": "Cotton futures are in rally mode on Friday, with gains of 167 to 190 points at midday. Crude oil is up 20 cents per barrel on the session to $81.71, with the US dollar index $0.235 higher on the day. USDA Export Sales data tallied 7.385 million RB of cotton...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-20T00:32:42+00:00",
+   "tickers": []
+  },
+  {
+   "id": "3c896a400659",
+   "title": "Wheat Turning Higher on Friday’s Midday",
+   "link": "https://www.nasdaq.com/articles/wheat-turning-higher-fridays-midday",
+   "summary": "The wheat complex is pushing higher across the three exchanges on Friday. Chicago SRW futures are 1 to 3 cents in the green at midday. KC wheat futures are 5 to 6 cents higher on the session. MPLS Spring wheat futures are up 2 to 4 cents in the nearbys...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-20T00:32:42+00:00",
+   "tickers": []
+  },
+  {
+   "id": "13f541ee9e13",
+   "title": "Dollar Finishes Higher and Gold Slides on Hawkish Fed Comments",
+   "link": "https://www.nasdaq.com/articles/dollar-finishes-higher-and-gold-slides-hawkish-fed-comments",
+   "summary": "The dollar index (DXY00 ) rose by +0.24% on Friday. The dollar moved higher Friday on hawkish comments from New York Fed President John Williams, who said interest rates will likely need to rise to keep the US economy in balance. The dollar added to its gains Friday after the...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "macro",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-20T00:26:19+00:00",
+   "tickers": []
   },
   {
    "id": "a0da423a3164",
@@ -373,20 +448,6 @@
    "tickers": []
   },
   {
-   "id": "8297e558bbe2",
-   "title": "Cotton Posting a Friday Rally",
-   "link": "https://www.nasdaq.com/articles/cotton-posting-friday-rally",
-   "summary": "Cotton futures are in rally mode on Friday, with gains of 167 to 190 points at midday. Crude oil is up 20 cents per barrel on the session to $81.71, with the US dollar index $0.235 higher on the day. USDA Export Sales data tallied 7.385 million RB of cotton...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-20T00:04:05+00:00",
-   "tickers": []
-  },
-  {
    "id": "50df595ffd18",
    "title": "Intel Stock Has Rallied About 15% in 3 Days. Here's Where I Stand on It Now.",
    "link": "https://www.nasdaq.com/articles/intel-stock-has-rallied-about-15-3-days-heres-where-i-stand-it-now",
@@ -548,20 +609,6 @@
     "SPY",
     "WFC"
    ]
-  },
-  {
-   "id": "3c896a400659",
-   "title": "Wheat Turning Higher on Friday’s Midday",
-   "link": "https://www.nasdaq.com/articles/wheat-turning-higher-fridays-midday",
-   "summary": "The wheat complex is pushing higher across the three exchanges on Friday. Chicago SRW futures are 1 to 3 cents in the green at midday. KC wheat futures are 5 to 6 cents higher on the session. MPLS Spring wheat futures are up 2 to 4 cents in the nearbys...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-19T23:46:49+00:00",
-   "tickers": []
   },
   {
    "id": "1807434ea1b9",
@@ -1144,25 +1191,6 @@
    "published": "2026-12-19T23:02:56+00:00",
    "tickers": [
     "F"
-   ]
-  },
-  {
-   "id": "10376b93c600",
-   "title": "Stocks Finish Sharply Higher on AI Exuberance",
-   "link": "https://www.nasdaq.com/articles/stocks-finish-sharply-higher-ai-exuberance",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed up +1.46% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +1.23%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +1.53%. March E-mini S&P futures (ESH27 ) rose +1.54%, and March E-mini Nasdaq futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-19T23:02:06+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
    ]
   },
   {
@@ -8633,20 +8661,6 @@
    "tickers": []
   },
   {
-   "id": "13f541ee9e13",
-   "title": "Dollar Finishes Higher and Gold Slides on Hawkish Fed Comments",
-   "link": "https://www.nasdaq.com/articles/dollar-finishes-higher-and-gold-slides-hawkish-fed-comments",
-   "summary": "The dollar index (DXY00 ) rose by +0.24% on Friday. The dollar moved higher Friday on hawkish comments from New York Fed President John Williams, who said interest rates will likely need to rise to keep the US economy in balance. The dollar added to its gains Friday after the...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "macro",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-19T12:34:23+00:00",
-   "tickers": []
-  },
-  {
    "id": "19066ee34de6",
    "title": "Deckers Outdoor: Promotional Footwear Environment Threatens To Break Margins",
    "link": "https://seekingalpha.com/article/4979180-deckers-outdoor-promotional-footwear-environment-threatens-to-break-margins?source=feed_all_articles",
@@ -8873,22 +8887,6 @@
    "published": "2026-12-19T12:01:11+00:00",
    "tickers": [
     "CLH"
-   ]
-  },
-  {
-   "id": "d653ce096917",
-   "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
-   "link": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
-   "summary": "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
-   "article_text": "'Avengers: Doomsday': Disney CEO Josh D'Amaro's strategy in focus Skip Navigation Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu Key Points CEO Josh D'Amaro said he wants the Disney+ app to \"become the digital centerpiece\" of the company. The entertainment giant has added the ability to buy movie tickets, watch content creator videos and stream a WWE event on Disney+ ahead of the release of \"Avengers: Doomsday.\" Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine. In this article DIS Follow your favorite stocks CREATE FREE ACCOUNT The Avengers: Doomsday Source: Disney | Marvel Studios When Josh D'Amaro took the reins as CEO of the Walt Disney Company in March, he faced a stagnating stock price and investor concerns about the more-than-100-year-old company's ability to adapt to an evolving media industry. D'Amaro vowed to reinvigorate the entertainment giant by putting Disney+, the company's streaming app, at the center of its various businesses and by better integrating its sprawling divisions in what he dubbed a \"One Disney\" strategy. \"Disney+ will continue to evolve beyond a traditional streaming service to become the digital centerpiece of our company: a portal that connects our stories, experiences, games, films and more in entirely new ways,\" D'Amaro said during his first shareholders meeting in March. The rollout of \"Avengers: Doomsday,\" which debuted in theaters Friday, puts D'Amaro's strategy in focus. The digital centerpiece Disney+ remains one of the leading streaming platforms, in large part due to its deep library of beloved, family-friendly content. But ahead of the highly anticipated \"Avengers: Doomsday\" release, Disney began adding other features to the app that extend beyond its film and TV portfolio. Disney announced on Monday that short-form videos made by content creators about the latest Marvel installment would be featured on the app beginning this week. The addition of the user-generated, vertical videos comes after Disney struck a content-sharing agreement with TikTok earlier in the year. \"The best storytellers are fans first,\" Disney Chief Marketing and Brand Officer Asad Ayaz said in a press release announcing the partnership. \"This collaboration creates a new bridge between the stories we tell and the creativity they inspire, giving creators a bigger stage to share what they've made, and audiences more to discover on Disney+ every day.\" Disney also partnered with Fandango to allow fans to buy seats for \"Avengers: Doomsday\" through the Disney+ platform with a dedicated tickets tab on the app. And the company made an Avengers-themed WWE wrestling match available to U.S. Disney+ subscribers on Wednesday. The event took place at a multiday event at ESPN Wide World of Sports Complex in Florida and featured stars from the WWE, NXT and AAA, according to a news release. \"WWE and Marvel are both known for larger-than-life characters and storytelling, making this a natural opportunity to bring those worlds together in a unique way for fans,\" Brent Colborne, vice president of programming and content strategy at Disney-owned ESPN, said in the release. WWE is owned by TKO Group , and ESPN has the U.S. rights to some marquee WWE events through a deal that began in September 2025. D'Amaro said during the company's fourth-quarter earnings call that its \"ambition is to connect Disney+ more closely with the whole company,\" teasing future integrations of theme parks, merchandise and games into the app. \"We know that those are places where fans are already spending a lot of their time and a lot of their money, and we think a stronger connection makes each side just more valuable,\" he said in November. Streaming has become more important to Disney and its peers as revenue from linear television has faded over the past decade. Entertainment streaming revenue at Disney, which includes Hulu in addition to Disney+, made up nearly a quarter of the company's total revenue in the fourth quarter of 2026, according to its latest earnings report. But LightShed Partners co-founder and media analyst Rich Greenfield told CNBC in an interview that the company still needs to get users spending \"more time inside of the Disney+ app.\" \"How do you increase engagement with the app? That is their single greatest challenge,\" he said. The magic of Disney D'Amaro said during Disney's third-quarter earnings call in August that promoting the company's franchises \"across multiple consumer touch points\" was central to its strategy. \"We're the only entertainment company with global scale in both the physical and digital worlds,\" he said. The popularity of the Avengers franchise is fueling innovations in the company's theme parks, video games and merchandising. Disney's Avengers Campus at its Disney California Adventure park is expanding and set to double in size in 2028 . The company is also developing Marvel attractions at Hong Kong Disneyland and Shanghai Disneyland, according to its fourth-quarter shareholder letter. In retail merchandising, Marvel is one of 12 Disney franchises that generates more than $1 billion each in annual global sales. Toymaker Hasbro , which licenses Marvel properties for toys and collectibles, said sales of Marvel products were up more than 35% year-over-year during the third quarter of 2026 . The bump in revenue is likely tied to anticipation for \"Doomsday\" and the release of \"Spider-Man: Brand New Day,\" which hit theaters in July. Disney is also working with Epic Games, the video game company it took a $1.5 billion stake in back in 2024, to develop video games based on iconic Disney intellectual property. The latest release brings Doomsday Island to Fortnite Reload and premiered on Thursday. Disney said Friday its Avengers-related games reach more than 180 million monthly active players. Content is still king But Sean Diffley, a media analyst at Morgan Stanley, told CNBC in an interview that content is still the \"engine that keeps the train running\" for Disney. That makes theatrical releases like \"Avengers: Doomsday\" vital to the Disney flywheel. Five of the top 10 highest-grossing films of all time at the domestic box office are part of the Marvel Cinematic Universe, according to Rentrak data. \"Avengers: Doomsday\" collected a record $75 million in Thursday domestic preview sales, according to Disney, and is projected to pull in as much as $375 million in box office receipts during its debut weekend, according to some industry estimates. However, box office sales make up less than 5% of Disney's total revenue, Diffley noted. That's where Disney's other divisions, and Disney+ in particular, come in. Marvel Studios viewing on Disney+ more than doubled in the most recent quarter, with subscribers streaming more than 2.6 billion hours of Marvel content during the full fiscal year of 2026, according to Disney's fourth-quarter shareholder letter . And while no Marvel films premiered on streaming during the period, viewing of Marvel films grew 12% between January and October, compared to the same period in 2025, according to Nielsen data published by Disney . \"[Disney's strategy is] becoming more immersive, more interactive, more personalized,\" he said. \"Ultimately that will drive an experience that monetizes better over time.\" Choose CNBC as your preferred source on Google and never miss a moment from the most trusted name in business news.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "cnbc.com",
-   "published": "2026-12-19T12:00:01+00:00",
-   "tickers": [
-    "DIS"
    ]
   }
  ],
