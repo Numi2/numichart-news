@@ -1,8 +1,52 @@
 {
- "generated": "2026-12-20T05:27:05.604434+00:00",
+ "generated": "2026-12-20T05:33:25.652238+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "5951b56153aa",
+   "title": "Japan freezes fuel subsidy cuts, extends power aid to March",
+   "link": "https://biztoc.com/x/c10997ee4d4e9e69?ref=rss",
+   "summary": "IntelliNews summary: - The petrol benchmark stays at JPY175 ($1.08) a litre with no end date set; the subsidy is JPY17.3 ($0.11) a litre from December 17. - Fuel subsidies have been budgeted JPY10.73 trillion ($66.4bn) since January 2022. - The cabinet set aside JPY651.9bn ($4.04bn) for the winter…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "biztoc.com",
+   "published": "2026-12-20T05:28:33+00:00",
+   "tickers": []
+  },
+  {
+   "id": "d5a1e8966820",
+   "title": "As 2027 housing freezes, Bank of America sees one real estate boom",
+   "link": "https://biztoc.com/x/73758e590a225bc6?ref=rss",
+   "summary": "Higher borrowing costs usually drag all corners of U.S. real estate down, but as we head into 2027, that simple script is breaking apart. Over the past six months, Bank of America's housing commentary has gotten steadily darker. A June survey showed Americans were still looking to buy, but 71%…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-20T05:28:17+00:00",
+   "tickers": [
+    "BAC"
+   ]
+  },
+  {
+   "id": "61b8138ee6d7",
+   "title": "45 detained in Israel anti-government protest",
+   "link": "https://biztoc.com/x/41f9bb55d1020f62?ref=rss",
+   "summary": "45 people were arrested in riots that broke out during right-wing protests against the new Israeli government, police said on Sunday. 34 people were hospitalized, including 13 of the 43 injured police...",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-20T05:28:15+00:00",
+   "tickers": []
+  },
   {
    "id": "3092f99c4e6a",
    "title": "Meta Power Deal Might Change The Case For Investing In Vistra (VST)",
@@ -8832,52 +8876,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-19T16:59:56+00:00",
    "tickers": []
-  },
-  {
-   "id": "8977f654f2e3",
-   "title": "Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies",
-   "link": "https://biztoc.com/x/5f7dbec02d7d8699?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-19T16:59:47+00:00",
-   "tickers": []
-  },
-  {
-   "id": "fa1eafaacdab",
-   "title": "Anthropic Just Surpassed $2 Trillion in Market Value and Is $19 Billion Away From Dethroning Elon Musk’s SpaceX. Here’s Which Stock Has the Edge",
-   "link": "https://biztoc.com/x/2b09eb0fcc2b8604?ref=rss",
-   "summary": "Anthropic Just Surpassed $2 Trillion in Market Value and Is $19 Billion Away From Dethroning Elon Musk’s SpaceX. Here’s Which Stock Has the Edge A retirement-focused investor has a choice to make: own Anthropic (NASDAQ:ANT) or SpaceX (NASDAQ:SPCX | SPCX Price Prediction) right now? On Dec. 18, the…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-19T16:59:45+00:00",
-   "tickers": [
-    "SPCX"
-   ]
-  },
-  {
-   "id": "b753ddfeeeea",
-   "title": "How Walmart’s image makeover won over shoppers",
-   "link": "https://biztoc.com/x/68cfcc4d27e8f893?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-19T16:59:27+00:00",
-   "tickers": [
-    "WMT"
-   ]
   }
  ],
  "ticker_names": {
@@ -9002,7 +9000,6 @@
   "IVZ": "Invesco",
   "SCI": "Service",
   "SNDK": "Sandisk",
-  "WMT": "Walmart",
   "NFLX": "Netflix",
   "DXCM": "DexCom",
   "HXL": "Hexcel",
