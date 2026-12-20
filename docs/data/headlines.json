@@ -1,8 +1,22 @@
 {
- "generated": "2026-12-20T00:52:12.132269+00:00",
+ "generated": "2026-12-20T00:59:00.518297+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "ab109952e615",
+   "title": "Sea: Risks Are Rising, But So Is The Valuation Appeal At 9x EBITDA",
+   "link": "https://seekingalpha.com/article/4979223-sea-risks-are-rising-but-so-is-the-valuation-appeal-at-9x-ebitda?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-20T00:53:48+00:00",
+   "tickers": []
+  },
   {
    "id": "5c39908425c1",
    "title": "RDVI: A 9% Yield Without The NAV Erosion",
@@ -18,23 +32,18 @@
    "tickers": []
   },
   {
-   "id": "10376b93c600",
-   "title": "Stocks Finish Sharply Higher on AI Exuberance",
-   "link": "https://www.nasdaq.com/articles/stocks-finish-sharply-higher-ai-exuberance",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed up +1.46% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +1.23%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +1.53%. March E-mini S&P futures (ESH27 ) rose +1.54%, and March E-mini Nasdaq futures...",
+   "id": "cb2f928caae3",
+   "title": "Why Pasqal Holding Stock Soared 54.1% This Week",
+   "link": "https://www.nasdaq.com/articles/why-pasqal-holding-stock-soared-541-week",
+   "summary": "Key PointsQuantum computer developer Pasqal Holding jumped over 45% this week amid a sector-wide rally and a new cloud platform agreement.",
    "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
    "sentiment": "neutral",
    "domain": "nasdaq.com",
-   "published": "2026-12-20T00:39:04+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
-   ]
+   "published": "2026-12-20T00:41:05+00:00",
+   "tickers": []
   },
   {
    "id": "f55bcfdfa034",
@@ -1191,6 +1200,25 @@
    "published": "2026-12-19T23:02:56+00:00",
    "tickers": [
     "F"
+   ]
+  },
+  {
+   "id": "10376b93c600",
+   "title": "Stocks Finish Sharply Higher on AI Exuberance",
+   "link": "https://www.nasdaq.com/articles/stocks-finish-sharply-higher-ai-exuberance",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed up +1.46% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +1.23%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +1.53%. March E-mini S&P futures (ESH27 ) rose +1.54%, and March E-mini Nasdaq futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-19T23:02:06+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
    ]
   },
   {
@@ -8855,39 +8883,6 @@
    "domain": "prnewswire.com",
    "published": "2026-12-19T12:07:00+00:00",
    "tickers": []
-  },
-  {
-   "id": "315dd5cbc637",
-   "title": "KeyBanc sees 2027 as stock pickers' market for software shares, favors Procore, JFrog",
-   "link": "https://seekingalpha.com/news/4684505-keybanc-sees-2027-as-stock-pickers-market-for-software-shares-favors-procore-jfrog?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha M&A",
-   "category": "ma",
-   "type": "ma",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-19T12:05:23+00:00",
-   "tickers": [
-    "PCOR",
-    "FROG"
-   ]
-  },
-  {
-   "id": "48b71a6a04bb",
-   "title": "Clean Harbors co-CEO sells $245,748 in company stock",
-   "link": "https://www.investing.com/news/insider-trading-news/clean-harbors-coceo-sells-245748-in-company-stock-93CH-5096458",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-19T12:01:11+00:00",
-   "tickers": [
-    "CLH"
-   ]
   }
  ],
  "ticker_names": {
@@ -8922,7 +8917,6 @@
   "PLTR": "Palantir Technologies",
   "CORT": "Corcept Therapeutics",
   "EIX": "Edison International",
-  "PCOR": "Procore Technologies",
   "PG": "The Procter & Gamble",
   "VOO": "Vanguard S&P 500 ETF",
   "ACGL": "Arch Capital Group",
@@ -8969,7 +8963,6 @@
   "META": "Meta Platforms",
   "MS": "Morgan Stanley",
   "CB": "Chubb Limited",
-  "CLH": "Clean Harbors",
   "FNV": "Franco-Nevada",
   "KMI": "Kinder Morgan",
   "KO": "The Coca-Cola",
@@ -9027,7 +9020,6 @@
   "SPCX": "SpaceX",
   "WAT": "Waters",
   "ETN": "Eaton",
-  "FROG": "JFrog",
   "INTC": "Intel",
   "JBL": "Jabil",
   "LIN": "Linde",
