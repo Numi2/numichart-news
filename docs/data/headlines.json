@@ -1,8 +1,22 @@
 {
- "generated": "2026-12-20T03:58:05.308829+00:00",
+ "generated": "2026-12-20T04:07:30.514462+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "bd068f8f92a8",
+   "title": "IAQG публикует стандарт IA9100:2026™",
+   "link": "https://www.prnewswire.com/news-releases/iaqg---ia91002026-302972278.html",
+   "summary": "БРЮССЕЛЬ, 20 декабря 2026 г. /PRNewswire/ -- International Aerospace Quality Group (IAQG) сегодня выпустила IA9100:2026™, первый стандарт, разработанный, прошедший согласование и опубликованный полностью силами IAQG. В соответствии с ожиданиями отрасли, выпуск стандарта IA9100:2026 дает...",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "press",
+   "sentiment": "neutral",
+   "domain": "prnewswire.com",
+   "published": "2026-12-20T04:01:00+00:00",
+   "tickers": []
+  },
   {
    "id": "a01acf2d5b2e",
    "title": "Stock Fair Value Falls As CY200 Risk Shapes Analyst View",
@@ -109,6 +123,22 @@
    "domain": "biztoc.com",
    "published": "2026-12-20T03:55:50+00:00",
    "tickers": []
+  },
+  {
+   "id": "81a50d6f9471",
+   "title": "Maplebear chief accounting officer sells $169,826 in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/maplebear-chief-accounting-officer-sells-169826-in-stock-93CH-5096789",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-20T03:46:02+00:00",
+   "tickers": [
+    "CART"
+   ]
   },
   {
    "id": "164352332830",
@@ -8860,38 +8890,6 @@
     "CVX",
     "XOM"
    ]
-  },
-  {
-   "id": "6e3027b0b0bc",
-   "title": "Oracle Is Down by 50% This Year, but Now Might Be the Best Time to Buy",
-   "link": "https://www.nasdaq.com/articles/oracle-down-50-year-now-might-be-best-time-buy",
-   "summary": "Key PointsOracle has a $664 billion backlog, including a five-year, $300 billion compute capacity deal with OpenAI that starts next year.",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "ma",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-19T16:00:02+00:00",
-   "tickers": [
-    "ORCL"
-   ]
-  },
-  {
-   "id": "e63a46dbdd8d",
-   "title": "If a Stock Market Crash Is Coming, This Is What the Late Warren Buffett Would Do Right Now",
-   "link": "https://www.nasdaq.com/articles/if-stock-market-crash-coming-what-late-warren-buffett-would-do-right-now",
-   "summary": "Key PointsBuffett led Berkshire Hathaway shareholders to incredible returns over six decades.",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-19T16:00:02+00:00",
-   "tickers": [
-    "BRK-A"
-   ]
   }
  ],
  "ticker_names": {
@@ -9004,6 +9002,7 @@
   "PARA": "Paramount+",
   "BC": "Brunswick",
   "BLK": "BlackRock",
+  "CART": "Maplebear",
   "CRWV": "CoreWeave",
   "ADBE": "Photoshop",
   "NWSA": "News Corp",
