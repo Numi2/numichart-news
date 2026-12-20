@@ -1,8 +1,24 @@
 {
- "generated": "2026-12-20T21:46:02.606107+00:00",
+ "generated": "2026-12-20T21:53:47.617374+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "18dbc93baf86",
+   "title": "SPHQ: Dinged By Financials Fall Lately, AI Matters",
+   "link": "https://seekingalpha.com/article/4979304-sphq-dinged-by-financials-fall-lately-ai-matters?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-20T21:50:23+00:00",
+   "tickers": [
+    "SPHQ"
+   ]
+  },
   {
    "id": "b84818e30fbe",
    "title": "Liberman: Israel to act unless Hamas disarms in 90 days",
@@ -166,6 +182,41 @@
    "published": "2026-12-20T21:38:43+00:00",
    "tickers": [
     "SQ"
+   ]
+  },
+  {
+   "id": "10376b93c600",
+   "title": "Stocks Finish Sharply Higher on AI Exuberance",
+   "link": "https://www.nasdaq.com/articles/stocks-finish-sharply-higher-ai-exuberance",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed up +1.46% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +1.23%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +1.53%. March E-mini S&P futures (ESH27 ) rose +1.54%, and March E-mini Nasdaq futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-20T21:33:10+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
+  },
+  {
+   "id": "44e5ce27a485",
+   "title": "Brazilian Real Strength Pushes Coffee Prices Higher",
+   "link": "https://www.nasdaq.com/articles/brazilian-real-strength-pushes-coffee-prices-higher",
+   "summary": "March arabica coffee (KCH26 ) closed up +7.20 (+2.58%) on Friday, and January ICE robusta coffee (RMF27 ) closed up +43 (+1.59%). Coffee prices settled sharply higher on Friday, with arabica climbing to a 6-week high and robusta posting a 1-week high. Expectations that a stronger Brazilian real (^USDBRL )...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-20T21:33:10+00:00",
+   "tickers": [
+    "ICE"
    ]
   },
   {
@@ -367,22 +418,21 @@
    "tickers": []
   },
   {
-   "id": "10376b93c600",
-   "title": "Stocks Finish Sharply Higher on AI Exuberance",
-   "link": "https://www.nasdaq.com/articles/stocks-finish-sharply-higher-ai-exuberance",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed up +1.46% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +1.23%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +1.53%. March E-mini S&P futures (ESH27 ) rose +1.54%, and March E-mini Nasdaq futures...",
+   "id": "6a3ec9b68f54",
+   "title": "SpaceX's 2 Biggest AI Customers Pay It Billions of Dollars a Year. Here's What Happens to the Stock if AI Spending Stalls.",
+   "link": "https://www.nasdaq.com/articles/spacexs-2-biggest-ai-customers-pay-it-billions-dollars-year-heres-what-happens-stock-if-ai",
+   "summary": "Key PointsAnthropic and Alphabet's Google could pay Space Exploration Technologies about $48 billion a year for AI compute.",
    "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
    "sentiment": "neutral",
    "domain": "nasdaq.com",
-   "published": "2026-12-20T21:14:02+00:00",
+   "published": "2026-12-20T21:20:02+00:00",
    "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
+    "GOOG",
+    "SPCX",
+    "GOOGL"
    ]
   },
   {
@@ -1304,22 +1354,6 @@
    "tickers": [
     "LYFT",
     "UBER"
-   ]
-  },
-  {
-   "id": "44e5ce27a485",
-   "title": "Brazilian Real Strength Pushes Coffee Prices Higher",
-   "link": "https://www.nasdaq.com/articles/brazilian-real-strength-pushes-coffee-prices-higher",
-   "summary": "March arabica coffee (KCH26 ) closed up +7.20 (+2.58%) on Friday, and January ICE robusta coffee (RMF27 ) closed up +43 (+1.59%). Coffee prices settled sharply higher on Friday, with arabica climbing to a 6-week high and robusta posting a 1-week high. Expectations that a stronger Brazilian real (^USDBRL )...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-20T20:07:02+00:00",
-   "tickers": [
-    "ICE"
    ]
   },
   {
@@ -8859,36 +8893,6 @@
     "BSX",
     "UNH"
    ]
-  },
-  {
-   "id": "5b535ba83e53",
-   "title": "Nvidia Wiped Out $2.8 Trillion in Value. Here Are the 3 Things That Must Happen for the Stock to Bounce Back.",
-   "link": "https://www.nasdaq.com/articles/nvidia-wiped-out-28-trillion-value-here-are-3-things-must-happen-stock-bounce-back",
-   "summary": "Key PointsNvidia needs to avoid any further governance issues and complete its independent investigation into CEO Jensen Huang.",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-20T14:05:01+00:00",
-   "tickers": []
-  },
-  {
-   "id": "17738303584a",
-   "title": "I Don't Trust This Tesla Rally (Technical Analysis)",
-   "link": "https://seekingalpha.com/article/4979277-i-dont-trust-this-tesla-rally-technical-analysis?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-20T14:05:00+00:00",
-   "tickers": [
-    "TSLA"
-   ]
   }
  ],
  "ticker_names": {
@@ -8909,6 +8913,7 @@
   "BAH": "Booz Allen Hamilton Holding",
   "CHH": "Choice Hotels International",
   "QQQ": "Invesco QQQ Trust, Series 1",
+  "SPHQ": "Invesco S&P 500 Quality ETF",
   "STX": "Seagate Technology Holdings",
   "FBIN": "Fortune Brands Innovations",
   "ORI": "Old Republic International",
