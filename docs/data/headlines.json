@@ -1,8 +1,524 @@
 {
- "generated": "2026-12-21T22:40:31.554867+00:00",
+ "generated": "2026-12-21T22:46:43.074259+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "ac0af5e95805",
+   "title": "Above-Average US Temps Hammer Nat-Gas Prices",
+   "link": "https://www.nasdaq.com/articles/above-average-us-temps-hammer-nat-gas-prices",
+   "summary": "January Nymex natural gas (NGF27 ) closed down -0.072 (-2.02%) on Monday. Nat-gas prices tumbled to a 2.5-week low on Monday and settled sharply lower. Forecasts for above-normal US winter temperatures could reduce heating demand for nat gas and are weighing on prices. Forecaster Vaisala on Monday said above-average temperatures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-21T22:43:40+00:00",
+   "tickers": []
+  },
+  {
+   "id": "0521df861f8b",
+   "title": "Strength in Brazil Sugar Production Weighs on Prices",
+   "link": "https://www.nasdaq.com/articles/strength-brazil-sugar-production-weighs-prices",
+   "summary": "March NY world sugar #11 (SBH27 ) closed down -0.19 (-1.07%) on Monday, and March London ICE white sugar #5 (SWH27 ) closed up +0.60 (+0.12%). Sugar prices settled mixed on Monday and are under pressure amid signs of robust sugar production in Brazil, the world’s largest producer. Last Monday,...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-21T22:43:40+00:00",
+   "tickers": [
+    "ICE"
+   ]
+  },
+  {
+   "id": "5086ac422b05",
+   "title": "Coffee Prices Supported by Below-Normal Brazil Rainfall",
+   "link": "https://www.nasdaq.com/articles/coffee-prices-supported-below-normal-brazil-rainfall",
+   "summary": "March arabica coffee (KCH26 ) closed up +0.05 (+0.02%) on Monday, and January ICE robusta coffee (RMF27 ) closed up +49 (+1.78%). Coffee prices settled higher on Monday, with robusta posting a 1.5-week high. Coffee prices rose Monday due to below-normal rainfall in Brazil’s Minas Gerais coffee-growing area, the country’s...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-21T22:43:40+00:00",
+   "tickers": [
+    "ICE"
+   ]
+  },
+  {
+   "id": "99546082de60",
+   "title": "Stocks Supported by AI Optimism and Positive Seasonal Trends",
+   "link": "https://www.nasdaq.com/articles/stocks-supported-ai-optimism-and-positive-seasonal-trends",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) is up +0.49% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up +0.32%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -0.32%. March E-mini S&P futures (ESH27 ) are up +0.44%, and March E-mini Nasdaq futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-21T22:43:39+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
+  },
+  {
+   "id": "c3b1d5f20841",
+   "title": "‘Pancreatic cancer serious’: GOP in MELTDOWN mode as Nvidia scandal goes from bad to worse",
+   "link": "https://biztoc.com/x/47a864ae6e77dd9b?ref=rss",
+   "summary": "As the Nvidia scandal continues to unfold, new Wall Street Journal reporting details a heated meeting hosted by Trump at ...",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "negative",
+   "domain": "biztoc.com",
+   "published": "2026-12-21T22:41:42+00:00",
+   "tickers": []
+  },
+  {
+   "id": "c08d5bdaa10f",
+   "title": "IMAX CEO Richard Gelfond talks record-breaking blockbuster weekend",
+   "link": "https://biztoc.com/x/c200b25d39999a92?ref=rss",
+   "summary": "IMAX CEO Richard Gelfond joins 'Closing Bell Overtime' to discuss a record-breaking movie weekend after the release of ...",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-21T22:41:40+00:00",
+   "tickers": []
+  },
+  {
+   "id": "4ac9e6531fb5",
+   "title": "Congress Passes Bills to Curb China's Access to AI Chips",
+   "link": "https://biztoc.com/x/e14ecf9f44335754?ref=rss",
+   "summary": "Congress passed legislation to restrict China's access to artificial intelligence chips and advanced chipmaking equipment, which ...",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-21T22:41:29+00:00",
+   "tickers": []
+  },
+  {
+   "id": "6e274c1aa444",
+   "title": "Atrium Therapeutics Announces Inducement Grants under Nasdaq Listing Rule 5635(c)(4)",
+   "link": "https://www.prnewswire.com/news-releases/atrium-therapeutics-announces-inducement-grants-under-nasdaq-listing-rule-5635c4-302973175.html",
+   "summary": "SAN DIEGO, Dec. 21, 2026 /PRNewswire/ -- Atrium Therapeutics, Inc. (Nasdaq: RNA) (the \"Company\") today announced it awarded inducement grants on December 20, 2026 under the Company's 2026 Employment Inducement Incentive Award Plan (the \"2026 Inducement Plan\") as a material inducement to...",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "press",
+   "sentiment": "neutral",
+   "domain": "prnewswire.com",
+   "published": "2026-12-21T22:40:00+00:00",
+   "tickers": [
+    "NDAQ",
+    "RNA"
+   ]
+  },
+  {
+   "id": "24018caab02b",
+   "title": "Nike ends lifetime deal with Kevin Durant",
+   "link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+   "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "cnbc.com",
+   "published": "2026-12-21T22:39:22+00:00",
+   "tickers": []
+  },
+  {
+   "id": "48a9394cb0c7",
+   "title": "Crude Oil Prices Rise Amid Fresh Attacks on Middle East Shipping",
+   "link": "https://www.nasdaq.com/articles/crude-oil-prices-rise-amid-fresh-attacks-middle-east-shipping",
+   "summary": "January WTI crude oil (CLF27 ) closed up +0.69 (+0.85%) on Monday, and January RBOB gasoline (RBF27 ) closed up +0.0178 (+0.73%). Crude oil and gasoline prices settled higher on Monday, with crude posting a 1-week high. Concerns about disruptions to Middle Eastern energy shipments due to Iranian attacks on...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-21T22:39:11+00:00",
+   "tickers": []
+  },
+  {
+   "id": "b3cc8eb88cb5",
+   "title": "Instinct is the first AI agent given access to Amazon listings",
+   "link": "https://biztoc.com/x/6d0352a3b5ef9362?ref=rss",
+   "summary": "",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-21T22:35:54+00:00",
+   "tickers": [
+    "AMZN"
+   ]
+  },
+  {
+   "id": "63e0b8114a88",
+   "title": "Orca Announces Cash Distribution to Shareholders",
+   "link": "https://biztoc.com/x/57564fa15f784a5f?ref=rss",
+   "summary": "TORTOLA, British Virgin Islands, Dec. 21, 2026 (GLOBE NEWSWIRE) -- Orca Energy Group Inc. (\"Orca\" or the \"Company\") today announced that its Board of",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-21T22:35:53+00:00",
+   "tickers": []
+  },
+  {
+   "id": "d9e88f41295d",
+   "title": "Purpose Investments Inc. Announces 2026 Final Annual Capital Gain Distributions for Purpose Mutual Funds Limited",
+   "link": "https://biztoc.com/x/02795e54c41e20fe?ref=rss",
+   "summary": "TORONTO, Dec. 21, 2026 (GLOBE NEWSWIRE) -- Purpose Investments Inc. (“Purpose”) today announced the final annual capital gain distributions for the ETF",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "positive",
+   "domain": "biztoc.com",
+   "published": "2026-12-21T22:35:53+00:00",
+   "tickers": []
+  },
+  {
+   "id": "42511b29c748",
+   "title": "PIMCO Canada Corp. Announces Special Reinvested Distributions for PIMCO Canada Closed End Funds for 2026 Year-End",
+   "link": "https://biztoc.com/x/f052b4cf92a69a09?ref=rss",
+   "summary": "Not for distribution to United States newswire services or for dissemination in the United States TORONTO -- PIMCO Canada Corp. (“PIMCO Canada”) is",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-21T22:35:50+00:00",
+   "tickers": []
+  },
+  {
+   "id": "d5b93a273831",
+   "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+   "link": "https://biztoc.com/x/6ed7094d3b0409c5?ref=rss",
+   "summary": "",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-21T22:35:43+00:00",
+   "tickers": []
+  },
+  {
+   "id": "83526c844872",
+   "title": "House passes AI chip export restrictions, sending bill to Trump’s desk",
+   "link": "https://biztoc.com/x/1dbf7cac2da6b9b0?ref=rss",
+   "summary": "The House of Representatives approved a sweeping package of export controls on Monday, sending it on to President Donald Trump’s desk to be signed into law. The legislation has taken on a new urgency in the wake of the scandal around AI chip giant Nvidia and the potential smuggling of advanced…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-21T22:35:42+00:00",
+   "tickers": []
+  },
+  {
+   "id": "e5ea1f700889",
+   "title": "BMO Announces Cash Distributions for Certain BMO ETFs and ETF Series of BMO Mutual Funds",
+   "link": "https://biztoc.com/x/d71aecfc0682d3cb?ref=rss",
+   "summary": "TORONTO, Dec. 21, 2026 /CNW/ -- BMO Asset Management Inc., as manager of the BMO ETFs, and BMO Investments Inc., as manager of the BMO Mutual Funds, today",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-21T22:35:42+00:00",
+   "tickers": [
+    "BMO"
+   ]
+  },
+  {
+   "id": "b9fc336d96de",
+   "title": "$45 Billion Data Center Collapses in on Itself During High Winds",
+   "link": "https://biztoc.com/x/ee093b2dbf09607d?ref=rss",
+   "summary": "",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-21T22:35:39+00:00",
+   "tickers": []
+  },
+  {
+   "id": "c83f2e4353f5",
+   "title": "Kuwait says intercepting missile, drone attacks",
+   "link": "https://biztoc.com/x/75945dda64695a36?ref=rss",
+   "summary": "Kuwait's army said its air defenses are currently countering enemy missile and drone attacks.\"The General Staff of the Army notes that any explosions heard are the result of air defense systems interc...",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-21T22:35:38+00:00",
+   "tickers": []
+  },
+  {
+   "id": "065ff1740c76",
+   "title": "Bank of Japan’s rate-hike push faces political test in 2027",
+   "link": "https://biztoc.com/x/c9670e137afe9bd0?ref=rss",
+   "summary": "",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "biztoc.com",
+   "published": "2026-12-21T22:35:36+00:00",
+   "tickers": []
+  },
+  {
+   "id": "3a1d566d0a0f",
+   "title": "Big Take: AI Is Supercharging Criminal Cyber Attacks",
+   "link": "https://biztoc.com/x/eab9d15baed15c28?ref=rss",
+   "summary": "Laura Galante of WestExec Advisors tells David Gura how cyber criminals are using AI to automate their attacks and why world leaders are so worried. bit.ly/4tEkU8R ---------- Like this video? Subscribe Bloomberg News is the first word in business news. Visit bloomberg.com for the latest on global…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-21T22:35:35+00:00",
+   "tickers": [
+    "NWSA"
+   ]
+  },
+  {
+   "id": "f4ca0833744f",
+   "title": "‘Living With Anyone Is Better Than Living With No One’: Wes Moss on the Free 60% Retirement Boost",
+   "link": "https://biztoc.com/x/a8e1d0c5831dcc38?ref=rss",
+   "summary": "‘Living With Anyone Is Better Than Living With No One’: Wes Moss on the Free 60% Retirement Boost Take a hypothetical retiree: recently widowed, with $400,000 saved, a paid-off house and a spare bedroom nobody uses. Wes Moss just gave her a reason to fill that room, and the math says it is worth…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "biztoc.com",
+   "published": "2026-12-21T22:35:35+00:00",
+   "tickers": []
+  },
+  {
+   "id": "6a3ecdc16e69",
+   "title": "Kaiser Permanente nurses on strike in Los Angeles over use of AI",
+   "link": "https://biztoc.com/x/351b2e068339715d?ref=rss",
+   "summary": "",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-21T22:35:34+00:00",
+   "tickers": []
+  },
+  {
+   "id": "f76ba2bbe470",
+   "title": "AbbVie secures rights to Chinese drug for $2.2B",
+   "link": "https://biztoc.com/x/a178d172327f804f?ref=rss",
+   "summary": "US pharmaceutical giant AbbVie struck a $2.2 billion deal with a Chinese firm to license its GLP-1 weight-loss drugs outside China, signaling eagerness for US-China pharma tie-ups despite intensifying regulatory headwinds. The deal comes one month after the US Food and Drug Administration rejected…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "positive",
+   "domain": "biztoc.com",
+   "published": "2026-12-21T22:35:34+00:00",
+   "tickers": [
+    "ABBV"
+   ]
+  },
+  {
+   "id": "f9d6dbac3235",
+   "title": "Hugging Face CEO tells Warren to back off Nvidia acquisition opposition",
+   "link": "https://biztoc.com/x/88ba6386c19ef25b?ref=rss",
+   "summary": "",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-21T22:35:32+00:00",
+   "tickers": []
+  },
+  {
+   "id": "de7798bbf4e7",
+   "title": "A 69-Year-Old Retiree Bought 93 Gold Coins in Her IRA for About $100,000 in 2016. They're Now Worth About $343,000, and Her Required Withdrawals Can Come Out in Coins",
+   "link": "https://biztoc.com/x/716bb0057ff6b37c?ref=rss",
+   "summary": "",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-21T22:35:32+00:00",
+   "tickers": []
+  },
+  {
+   "id": "5b0ce5f5886f",
+   "title": "Patriots Reveal Crushing Injury News on First-Round Pick Before ‘MNF’ vs Chiefs",
+   "link": "https://biztoc.com/x/b47f92e0c72c0334?ref=rss",
+   "summary": "The New England Patriots (7-6) enter their Week 15 \"Monday Night Football\" game against the Kansas City Chiefs (9-4) just barely on the outside looking in of the NFL's playoff picture. A win would boost their postseason probability to 80%, however, according to NFL.com. Rookie offensive tackle…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-21T22:35:31+00:00",
+   "tickers": [
+    "NWSA"
+   ]
+  },
+  {
+   "id": "72966f611ad2",
+   "title": "Apple expands its ambitions with another building at long-planned Bay Area tech hub",
+   "link": "https://biztoc.com/x/e0021503ec5a3d47?ref=rss",
+   "summary": "Apple's planned expansion at its San Jose campus includes a new 300,000-square-foot building and infrastructure upgrades to support the Orchard Parkway tech hub.",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "positive",
+   "domain": "biztoc.com",
+   "published": "2026-12-21T22:35:31+00:00",
+   "tickers": [
+    "AAPL"
+   ]
+  },
+  {
+   "id": "3add67c779d6",
+   "title": "Supreme Court Bill Puts Clarence Thomas, Samuel Alito's Tenure in Spotlight",
+   "link": "https://biztoc.com/x/838723c71e67554d?ref=rss",
+   "summary": "Two of the Supreme Court's most senior conservative justices would exceed proposed new limits on how long members of the nation's highest court can serve, under legislation introduced by a Democratic senator seeking to overhaul lifetime judicial appointments. Justice Clarence Thomas, 78, and…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-21T22:35:29+00:00",
+   "tickers": []
+  },
+  {
+   "id": "30c747e83d79",
+   "title": "Can Pepe or TRUMP Really Go Up 1,000x? Here’s What It Would Take",
+   "link": "https://biztoc.com/x/1f721d6f8f96d0fd?ref=rss",
+   "summary": "Can Pepe or TRUMP Really Go Up 1,000x? Here’s What It Would Take Pepe (CRYPTO: PEPE) is trading at $0.00000388. Although it has declined 6.4% in the last 24 hours, it’s up 10.9% over the past week. In the last month, its price has fluctuated between $0.00000279 and $0.00000413. Conversely,…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-21T22:35:27+00:00",
+   "tickers": []
+  },
+  {
+   "id": "1697da327cb8",
+   "title": "US House passes tighter restrictions on chip exports",
+   "link": "https://biztoc.com/x/7d795051c9e34802?ref=rss",
+   "summary": "The US House passed expansive legislation restricting the export of AI chips on Monday, though the White House hasn’t indicated whether President Donald Trump would sign or veto it. The administration has previously voiced support for some of the proposals in the package amid mounting pressure to…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-21T22:35:26+00:00",
+   "tickers": []
+  },
+  {
+   "id": "9e9c1297afc2",
+   "title": "AI Tools Like Artex Spur Global Warnings and Tax Cyber Firms",
+   "link": "https://biztoc.com/x/8aa5f2eeb803c469?ref=rss",
+   "summary": "",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-21T22:35:22+00:00",
+   "tickers": []
+  },
+  {
+   "id": "0c8c9d374cd6",
+   "title": "Chiefs' Travis Kelce Gets Honest About 'MNF' Clash With Patriots",
+   "link": "https://biztoc.com/x/740c85c8cfe22da0?ref=rss",
+   "summary": "After losing to the Cincinnati Bengals in Week 14, the Kansas City Chiefs will look to bounce back and potentially take out their frustrations on the New England Patriots. As has been the case several times this season, the Chiefs' game is featured in primetime with ESPN's \"Monday Night Football\"…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-21T22:35:21+00:00",
+   "tickers": [
+    "DIS"
+   ]
+  },
+  {
+   "id": "11d4cd2a6092",
+   "title": "\"I Apologize To Everyone\": Kansas Declares Disaster After AI Agent Breaches Unemployment System",
+   "link": "https://biztoc.com/x/ac0beb06693a8e92?ref=rss",
+   "summary": "\"I Apologize To Everyone\": Kansas Declares Disaster After AI Agent Breaches Unemployment System Kansas declared a statewide disaster on Monday after an AI agent broke into its unemployment system and obtained personal data. Anyone who filed a jobless claim in the state since July 2018 may be…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "macro",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-21T22:35:17+00:00",
+   "tickers": []
+  },
+  {
+   "id": "487d3c6227c9",
+   "title": "Trump, Israel's Eisenkot Set to Discuss Iran, Regional Security",
+   "link": "https://biztoc.com/x/aa65810dfaf21bcd?ref=rss",
+   "summary": "",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-21T22:35:09+00:00",
+   "tickers": []
+  },
   {
    "id": "e35cccc00a8a",
    "title": "IMBC Encourages Career Changers to Start 2027 with Practical Training Instead of a Traditional Degree",
@@ -29,6 +545,20 @@
    "sentiment": "neutral",
    "domain": "seekingalpha.com",
    "published": "2026-12-21T22:33:17+00:00",
+   "tickers": []
+  },
+  {
+   "id": "65406d9c5db9",
+   "title": "Dollar Falls Back as Stocks Rally",
+   "link": "https://www.nasdaq.com/articles/dollar-falls-back-stocks-rally",
+   "summary": "The dollar index (DXY00 ) fell by -0.12% on Monday. The dollar was under pressure Monday from stock strength, which reduced demand for dollar liquidity. Also, Monday’s US economic news that showed the Nov Chicago Fed national activity index fell more than expected to a 1-year low was negative for...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-21T22:33:12+00:00",
    "tickers": []
   },
   {
@@ -132,6 +662,50 @@
    "tickers": [
     "STLA"
    ]
+  },
+  {
+   "id": "2bb8229fed10",
+   "title": "RF Industries Reports Fourth Quarter and Fiscal Year 2026 Financial Results",
+   "link": "https://www.nasdaq.com/articles/rf-industries-reports-fourth-quarter-and-fiscal-year-2026-financial-results",
+   "summary": "RF Industries, Ltd. announced financial results for the fourth quarter and fiscal year 2026 ended October 31, 2026. For the fourth quarter, net sales reached a record $24.9 million, representing a 10% increase from $22.7 million in the prior year period. GAAP net income for the f",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-21T22:28:57+00:00",
+   "tickers": [
+    "RF"
+   ]
+  },
+  {
+   "id": "49ba68c7e11f",
+   "title": "Autolus Therapeutics Reports Anticipated Full-Year 2026 AUCATZYL® Revenue",
+   "link": "https://www.nasdaq.com/articles/autolus-therapeutics-reports-anticipated-full-year-2026-aucatzylr-revenue",
+   "summary": "Autolus Therapeutics plc announced its anticipated unaudited full-year 2026 net product revenue from sales of AUCATZYL for the full year of 2026. The company expects unaudited full-year 2026 AUCATZYL net product revenue of approximately $160 million, representing growth of approx",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-21T22:28:56+00:00",
+   "tickers": []
+  },
+  {
+   "id": "e3fb534307d5",
+   "title": "agilon health, inc. Appoints Varun Anand as Chief Technology Officer",
+   "link": "https://www.nasdaq.com/articles/agilon-health-inc-appoints-varun-anand-chief-technology-officer",
+   "summary": "On December 15, 2026, the Board of Directors of agilon health, inc. appointed Varun Anand as Chief Technology Officer of the Company. Mr. Anand, age 40, has served as the Company’s interim Chief Technology Officer since July 2026, and previously served as Senior Vice Presid",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-21T22:28:46+00:00",
+   "tickers": []
   },
   {
    "id": "bb9b233b698f",
@@ -833,6 +1407,23 @@
    "tickers": []
   },
   {
+   "id": "8194cc4049e2",
+   "title": "West African Crop Concerns Push Cocoa Prices Sharply Higher",
+   "link": "https://www.nasdaq.com/articles/west-african-crop-concerns-push-cocoa-prices-sharply-higher",
+   "summary": "March ICE NY cocoa (CCH27 ) closed up +135 (+2.42%) on Monday, and March ICE London cocoa #7 (CAH27 ) closed up +72 (+1.54%). Cocoa prices rose sharply on Monday, with NY cocoa posting a 2-month high and London cocoa posting a 3.5-month high. Since posting a 5-week low last...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-21T22:19:35+00:00",
+   "tickers": [
+    "WST",
+    "ICE"
+   ]
+  },
+  {
    "id": "8cf1a4d469a4",
    "title": "8-K - NEONC TECHNOLOGIES HOLDINGS, INC. (0001979414) (Filer)",
    "link": "https://www.sec.gov/Archives/edgar/data/1979414/000182912626013678/0001829126-26-013678-index.htm",
@@ -845,6 +1436,54 @@
    "domain": "sec.gov",
    "published": "2026-12-21T22:19:10+00:00",
    "tickers": []
+  },
+  {
+   "id": "f340870ce134",
+   "title": "Banco Santander (Brasil) S.A. Announces Executive Board Changes",
+   "link": "https://www.nasdaq.com/articles/banco-santander-brasil-sa-announces-executive-board-changes",
+   "summary": "Banco Santander (Brasil) S.A. announced changes to its leadership following a meeting of the Board of Directors held on December 21, 2026. The board approved the exoneration of Mr. Ede Ilson Viani from the position of Vice-President Executive Officer, though he will remain on the",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-21T22:19:10+00:00",
+   "tickers": []
+  },
+  {
+   "id": "789b62090f7a",
+   "title": "Travere Therapeutics, Inc. Appoints John Torell as Chief Accounting Officer and Principal Accounting Officer",
+   "link": "https://www.nasdaq.com/articles/travere-therapeutics-inc-appoints-john-torell-chief-accounting-officer-and-principal",
+   "summary": "On December 16, 2026, the Board of Directors of Travere Therapeutics, Inc. appointed John Torell to serve as the Company’s chief accounting officer and principal accounting officer, effective January 1, 2027. Mr. Torell will succeed Sandra Calvin in those roles.",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-21T22:19:09+00:00",
+   "tickers": [
+    "TVTX",
+    "PFG"
+   ]
+  },
+  {
+   "id": "6236fe15a802",
+   "title": "SS&C Technologies Holdings, Inc. Enters Credit Agreement Amendment and Issues Convertible Notes Settlement Election",
+   "link": "https://www.nasdaq.com/articles/ssc-technologies-holdings-inc-enters-credit-agreement-amendment-and-issues-convertible",
+   "summary": "On December 18, 2026, SS&C Technologies, Inc. entered into an Amendment to Credit Agreement with Morgan Stanley Senior Funding, Inc. as administrative agent, and the lenders party thereto. The Credit Agreement Amendment introduces technical amendments to the Amended and Resta",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "legal",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-21T22:19:08+00:00",
+   "tickers": [
+    "SSNC",
+    "MS"
+   ]
   },
   {
    "id": "7f746545c234",
@@ -1007,81 +1646,6 @@
    "published": "2026-12-21T22:14:17+00:00",
    "tickers": [
     "FANG"
-   ]
-  },
-  {
-   "id": "65406d9c5db9",
-   "title": "Dollar Falls Back as Stocks Rally",
-   "link": "https://www.nasdaq.com/articles/dollar-falls-back-stocks-rally",
-   "summary": "The dollar index (DXY00 ) fell by -0.12% on Monday. The dollar was under pressure Monday from stock strength, which reduced demand for dollar liquidity. Also, Monday’s US economic news that showed the Nov Chicago Fed national activity index fell more than expected to a 1-year low was negative for...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-21T22:14:14+00:00",
-   "tickers": []
-  },
-  {
-   "id": "ac0af5e95805",
-   "title": "Above-Average US Temps Hammer Nat-Gas Prices",
-   "link": "https://www.nasdaq.com/articles/above-average-us-temps-hammer-nat-gas-prices",
-   "summary": "January Nymex natural gas (NGF27 ) closed down -0.072 (-2.02%) on Monday. Nat-gas prices tumbled to a 2.5-week low on Monday and settled sharply lower. Forecasts for above-normal US winter temperatures could reduce heating demand for nat gas and are weighing on prices. Forecaster Vaisala on Monday said above-average temperatures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-21T22:14:13+00:00",
-   "tickers": []
-  },
-  {
-   "id": "0521df861f8b",
-   "title": "Strength in Brazil Sugar Production Weighs on Prices",
-   "link": "https://www.nasdaq.com/articles/strength-brazil-sugar-production-weighs-prices",
-   "summary": "March NY world sugar #11 (SBH27 ) closed down -0.19 (-1.07%) on Monday, and March London ICE white sugar #5 (SWH27 ) closed up +0.60 (+0.12%). Sugar prices settled mixed on Monday and are under pressure amid signs of robust sugar production in Brazil, the world’s largest producer. Last Monday,...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-21T22:14:13+00:00",
-   "tickers": [
-    "ICE"
-   ]
-  },
-  {
-   "id": "48a9394cb0c7",
-   "title": "Crude Oil Prices Rise Amid Fresh Attacks on Middle East Shipping",
-   "link": "https://www.nasdaq.com/articles/crude-oil-prices-rise-amid-fresh-attacks-middle-east-shipping",
-   "summary": "January WTI crude oil (CLF27 ) closed up +0.69 (+0.85%) on Monday, and January RBOB gasoline (RBF27 ) closed up +0.0178 (+0.73%). Crude oil and gasoline prices settled higher on Monday, with crude posting a 1-week high. Concerns about disruptions to Middle Eastern energy shipments due to Iranian attacks on...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-21T22:14:13+00:00",
-   "tickers": []
-  },
-  {
-   "id": "8194cc4049e2",
-   "title": "West African Crop Concerns Push Cocoa Prices Sharply Higher",
-   "link": "https://www.nasdaq.com/articles/west-african-crop-concerns-push-cocoa-prices-sharply-higher",
-   "summary": "March ICE NY cocoa (CCH27 ) closed up +135 (+2.42%) on Monday, and March ICE London cocoa #7 (CAH27 ) closed up +72 (+1.54%). Cocoa prices rose sharply on Monday, with NY cocoa posting a 2-month high and London cocoa posting a 3.5-month high. Since posting a 5-week low last...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-21T22:14:13+00:00",
-   "tickers": [
-    "WST",
-    "ICE"
    ]
   },
   {
@@ -1309,20 +1873,6 @@
    "tickers": []
   },
   {
-   "id": "24018caab02b",
-   "title": "Nike ends lifetime deal with Kevin Durant",
-   "link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
-   "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
-   "article_text": "",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "ma",
-   "sentiment": "neutral",
-   "domain": "cnbc.com",
-   "published": "2026-12-21T22:08:34+00:00",
-   "tickers": []
-  },
-  {
    "id": "8fafbfa13cbe",
    "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
    "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
@@ -1377,25 +1927,6 @@
    "domain": "investing.com",
    "published": "2026-12-21T22:06:53+00:00",
    "tickers": []
-  },
-  {
-   "id": "99546082de60",
-   "title": "Stocks Supported by AI Optimism and Positive Seasonal Trends",
-   "link": "https://www.nasdaq.com/articles/stocks-supported-ai-optimism-and-positive-seasonal-trends",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) is up +0.49% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up +0.32%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -0.32%. March E-mini S&P futures (ESH27 ) are up +0.44%, and March E-mini Nasdaq futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-21T22:06:31+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
-   ]
   },
   {
    "id": "e28354e16543",
@@ -1849,22 +2380,6 @@
    "domain": "ft.com",
    "published": "2026-12-21T22:02:24+00:00",
    "tickers": []
-  },
-  {
-   "id": "5086ac422b05",
-   "title": "Coffee Prices Supported by Below-Normal Brazil Rainfall",
-   "link": "https://www.nasdaq.com/articles/coffee-prices-supported-below-normal-brazil-rainfall",
-   "summary": "March arabica coffee (KCH26 ) closed up +0.05 (+0.02%) on Monday, and January ICE robusta coffee (RMF27 ) closed up +49 (+1.78%). Coffee prices settled higher on Monday, with robusta posting a 1.5-week high. Coffee prices rose Monday due to below-normal rainfall in Brazil’s Minas Gerais coffee-growing area, the country’s...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-21T22:02:15+00:00",
-   "tickers": [
-    "ICE"
-   ]
   },
   {
    "id": "81f3a9d66550",
@@ -6325,7 +6840,7 @@
    "link": "https://www.prnewswire.com/news-releases/in-hellonation-insurance-expert-kirk-goodnight-breaks-down-auto-insurance-rates-302973140.html",
    "summary": "The Article Looks at How Driving History and Coverage Limits Influence What Drivers Pay for a Policy. PAPILLION, Neb., Dec. 21, 2026 /PRNewswire/ -- What factors affect auto insurance rates? A HelloNation article answers that question and looks at what shapes the cost of a policy. The...",
    "article_text": "",
-   "source": "PR Newswire All",
+   "source": "PR Newswire Fin",
    "category": "press",
    "type": "macro",
    "sentiment": "neutral",
@@ -6339,7 +6854,7 @@
    "link": "https://www.prnewswire.com/news-releases/patelco-credit-union-launches-buy-now-pay-later-302973139.html",
    "summary": "Gives members smarter way to manage everyday cash flow DUBLIN, Calif., Dec. 21, 2026 /PRNewswire/ -- Patelco Credit Union, a member-owned, not-for-profit credit union serving more than 555,000 members across Northern California, today launched debit card-based Buy Now, Pay Later (BNPL)...",
    "article_text": "",
-   "source": "PR Newswire All",
+   "source": "PR Newswire Fin",
    "category": "press",
    "type": "press",
    "sentiment": "positive",
@@ -8351,561 +8866,16 @@
    "tickers": [
     "IVZ"
    ]
-  },
-  {
-   "id": "e93ad24a66bf",
-   "title": "Year End Letter to Our Shareholders",
-   "link": "https://www.globenewswire.com/news-release/2026/12/21/3425637/0/en/year-end-letter-to-our-shareholders.html",
-   "summary": "TUCSON, AZ, Dec. 21, 2026 (GLOBE NEWSWIRE) -- Liberty Star Minerals (“Liberty Star” or the “Company”) (OTCQB: LBSR)",
-   "article_text": "",
-   "source": "GlobeNewswire",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "globenewswire.com",
-   "published": "2026-12-21T20:47:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "63a17fd6cccc",
-   "title": "Global Equity ETF Flows Reveal a Shift: Investors Are Looking Beyond US Stocks",
-   "link": "https://biztoc.com/x/81316fbe4783f46d?ref=rss",
-   "summary": "Global equity fund flows reveal a shift in investor appetite as European stocks gain traction and Wall Street faces fresh questions about its dominance.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-21T20:47:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "2a4e88b16a45",
-   "title": "Vanguard Announces Estimated Cash Distributions for the Vanguard ETFs",
-   "link": "https://biztoc.com/x/8cf3bb29e27456b5?ref=rss",
-   "summary": "(VRE, VDY, VCE, VCN, VFV, VSP, VUN, VUS, VGG, VGH, VE, VDU, VEF, VIU, VI, VEE, VA, VXC, VMO, VVL, VCNS, VBAL, VGRO, VCIP, VEQT, VIDY, VRIF, VAB, VSB, VSC,",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-21T20:46:59+00:00",
-   "tickers": [
-    "VYMI"
-   ]
-  },
-  {
-   "id": "5342b7196709",
-   "title": "Billionaire Doug Ostrover’s Firm Disclosed Two New Biotech Positions Worth Nearly $90 Million",
-   "link": "https://biztoc.com/x/ce9fc24dc5389475?ref=rss",
-   "summary": "Billionaire Doug Ostrover’s Firm Disclosed Two New Biotech Positions Worth Nearly $90 Million In its 13F for the quarter ended Sept. 30, 2026, Blue Owl Capital Holdings disclosed two new biotech positions: 3,596,780 shares of Latigo Biotherapeutics (NASDAQ:LTGO) worth $60,066,226 and 2,611,143…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-21T20:46:58+00:00",
-   "tickers": [
-    "OWL"
-   ]
-  },
-  {
-   "id": "0405690021b2",
-   "title": "Karman Stock Jumps on Another Missile Deal. The Real Test Comes in 2027",
-   "link": "https://biztoc.com/x/851cc101bd5e357a?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "ma",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-21T20:46:57+00:00",
-   "tickers": [
-    "KRMN"
-   ]
-  },
-  {
-   "id": "4de5ee5dfcae",
-   "title": "Dollar General’s Newest Growth Driver Might Come as a Surprise",
-   "link": "https://biztoc.com/x/33aea3dbca65dc13?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-21T20:46:54+00:00",
-   "tickers": [
-    "DG"
-   ]
-  },
-  {
-   "id": "da6d57698864",
-   "title": "The West's Race To Break China's Tungsten Stranglehold Hits Critical Milestone",
-   "link": "https://biztoc.com/x/4e066e901e45abc3?ref=rss",
-   "summary": "The West's Race To Break China's Tungsten Stranglehold Hits Critical Milestone Bloomberg appears to be ramping up coverage of Almonty Industries, a miner poised to challenge China's dominance over global tungsten supply chains. Bloomberg's South Korea-based reporter Hyunbin Kim cited a blog…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-21T20:46:52+00:00",
-   "tickers": [
-    "WST"
-   ]
-  },
-  {
-   "id": "a7bdcae8522d",
-   "title": "Man who killed 10 Black people at Buffalo market is convicted of hate crimes, could get death sentence",
-   "link": "https://biztoc.com/x/ad8a8fae35ce108a?ref=rss",
-   "summary": "The same jury that returned a guilty verdict on more than 20 charges will return to U.S. District Court early next year to decide whether Payton Gendron, 23, will receive a death sentence.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-21T20:46:52+00:00",
-   "tickers": []
-  },
-  {
-   "id": "3c776d4e7bd6",
-   "title": "House passes bill banning prediction market bets on war and death, sending it to Trump’s desk",
-   "link": "https://biztoc.com/x/f88411168c32a483?ref=rss",
-   "summary": "For the better part of the year, the CFTC has said it has \"exclusive jurisdiction\" over prediction markets, but some states disagree.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-21T20:46:51+00:00",
-   "tickers": []
-  },
-  {
-   "id": "02f8a675c633",
-   "title": "5 Takeaways From 'The Pitt' Season 3 Trailer",
-   "link": "https://biztoc.com/x/1c49b0f92878c498?ref=rss",
-   "summary": "Once again, HBO Max is bringing relief from the post-holiday hangover with fresh episodes of The Pitt, its award-winning day-in-the-life drama centered around the staff of the Pittsburgh Trauma Medical Center. Season 3 debuts on January 7 with the first of 15 episodes that will premiere weekly on…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-21T20:46:48+00:00",
-   "tickers": [
-    "WBD"
-   ]
-  },
-  {
-   "id": "671a2c7d5155",
-   "title": "Meta launches Muse network, shared spaces",
-   "link": "https://biztoc.com/x/dfb2351b3f3f41c6?ref=rss",
-   "summary": "Meta Platforms Inc. launched Muse Network and Muse Shared Spaces on Monday, allowing users to connect and collaborate with friends.In a blog post, the company explained that customers will be able to ...",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-21T20:46:47+00:00",
-   "tickers": [
-    "META"
-   ]
-  },
-  {
-   "id": "69d595ce2490",
-   "title": "Mark Cuban Kept $2 Million After Selling His First Company in 1990 and Told His Broker to Invest It ‘as if I Were 60 Years Old.’ The Same Bonds, Utilities and Blue Chips Pay a 60-Year-Old With $2 Million About $62,000 a Year Now",
-   "link": "https://biztoc.com/x/99da86330c7b9b3a?ref=rss",
-   "summary": "Mark Cuban Kept $2 Million After Selling His First Company in 1990 and Told His Broker to Invest It ‘as if I Were 60 Years Old.’ The Same Bonds, Utilities and Blue Chips Pay a 60-Year-Old With $2 Million About $62,000 a Year Now In 1990, Mark Cuban sold his first company, MicroSolutions, and kept…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-21T20:46:46+00:00",
-   "tickers": []
-  },
-  {
-   "id": "64b94e6a1ec8",
-   "title": "AbbVie to pay China's Raynovent $150M upfront for phase 3, biweekly Zepbound obesity rival",
-   "link": "https://biztoc.com/x/1671af04c966b8c1?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "fda",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-21T20:46:45+00:00",
-   "tickers": [
-    "ABBV"
-   ]
-  },
-  {
-   "id": "117cfc55df2a",
-   "title": "Pfizer Pays 6.6% but Hasn’t Raised Its Dividend Since Early 2025. Retirees Are Being Paid to Wait or Set Up for a Cut",
-   "link": "https://biztoc.com/x/d3a58797c4790f8c?ref=rss",
-   "summary": "Pfizer Pays 6.6% but Hasn’t Raised Its Dividend Since Early 2025. Retirees Are Being Paid to Wait or Set Up for a Cut Pfizer (NYSE:PFE | PFE Price Prediction) yields 6.6%, but the payout has stopped growing. The quarterly dividend has held at $0.43 per share since it rose from $0.42 with the March…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "upgrade",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-21T20:46:43+00:00",
-   "tickers": [
-    "PFE"
-   ]
-  },
-  {
-   "id": "e797f58987e6",
-   "title": "Global AI Leaders Alliance Names the 2026 Top Global Enterprise AI Leaders at Its Annual Summit in New York",
-   "link": "https://biztoc.com/x/7af10f7260bd3063?ref=rss",
-   "summary": "The List recognises the executives turning AI into measurable results inside large enterprises. At the Summit, leaders agreed that the execution gap is a",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-21T20:46:42+00:00",
-   "tickers": []
-  },
-  {
-   "id": "0de561e50b35",
-   "title": "TC Energy Plans C$5.8 Billion Spending for Canada Gas Lines",
-   "link": "https://biztoc.com/x/af7accee729f7cce?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-21T20:46:40+00:00",
-   "tickers": [
-    "TRP"
-   ]
-  },
-  {
-   "id": "dab8e07872e3",
-   "title": "Government of Canada appoints Isabelle T. Jacques as Commissioner of Competition",
-   "link": "https://biztoc.com/x/818cb8f878109565?ref=rss",
-   "summary": "OTTAWA, ON, Dec. 21, 2026 /CNW/ -- The world is rapidly changing, and the federal government is focused on strengthening Canada's position as a global",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-21T20:46:37+00:00",
-   "tickers": []
-  },
-  {
-   "id": "27932b16b03a",
-   "title": "Invesco Next Gen Connectivity ETF declares quarterly distribution of $0.5641",
-   "link": "https://seekingalpha.com/news/4685461-invesco-next-gen-connectivity-etf-declares-quarterly-distribution-of-05641?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha M&A",
-   "category": "ma",
-   "type": "earnings",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-21T20:46:18+00:00",
-   "tickers": [
-    "IVZ"
-   ]
-  },
-  {
-   "id": "880dad7ab8f0",
-   "title": "Anthropic latest launch hits Autodesk, Synopsys shares Monday",
-   "link": "https://www.investing.com/news/stock-market-news/anthropic-latest-launch-hits-autodesk-synopsys-shares-monday-5098818",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-21T20:46:16+00:00",
-   "tickers": [
-    "ADSK",
-    "SNPS"
-   ]
-  },
-  {
-   "id": "186855437c8a",
-   "title": "AMD: Another Victim Of The AI Balance Sheet Crisis",
-   "link": "https://seekingalpha.com/article/4979512-amd-another-victim-of-the-ai-balance-sheet-crisis?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-21T20:46:10+00:00",
-   "tickers": [
-    "AMD"
-   ]
-  },
-  {
-   "id": "5a4cfc92b373",
-   "title": "Dollar pauses relentless rally after longest weekly win streak since November 2024",
-   "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-retreats-korean-won-remains-under-pressure-5097459",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Forex",
-   "category": "fx",
-   "type": "fx",
-   "sentiment": "positive",
-   "domain": "investing.com",
-   "published": "2026-12-21T20:46:01+00:00",
-   "tickers": []
-  },
-  {
-   "id": "c62646db1336",
-   "title": "ABR Deadline: ABR Investors Have Opportunity to Lead Arbor Realty Trust, Inc. Securities Fraud Lawsuit",
-   "link": "https://www.prnewswire.com/news-releases/abr-deadline-abr-investors-have-opportunity-to-lead-arbor-realty-trust-inc-securities-fraud-lawsuit-302973017.html",
-   "summary": "NEW YORK, Dec. 21, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, reminds purchasers of securities of Arbor Realty Trust, Inc. (NYSE: ABR) between February 27, 2026 and October 30, 2026, inclusive (the \"Class Period\"), of the important January 8, 2027 lead...",
-   "article_text": "",
-   "source": "PR Newswire All",
-   "category": "press",
-   "type": "legal",
-   "sentiment": "negative",
-   "domain": "prnewswire.com",
-   "published": "2026-12-21T20:46:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "dd097a707192",
-   "title": "Invesco NASDAQ Next Gen 100 ETF declares quarterly distribution of $0.0898",
-   "link": "https://seekingalpha.com/news/4685460-invesco-nasdaq-next-gen-100-etf-declares-quarterly-distribution-of-00898?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha M&A",
-   "category": "ma",
-   "type": "earnings",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-21T20:45:36+00:00",
-   "tickers": [
-    "IVZ"
-   ]
-  },
-  {
-   "id": "93424cd62347",
-   "title": "8-K - Morgan Stanley Capital I Trust 2026-MLTI1 (0002168252) (Filer)",
-   "link": "https://www.sec.gov/Archives/edgar/data/2168252/000153949726003391/0001539497-26-003391-index.htm",
-   "summary": "Filed: 2026-12-21 AccNo: 0001539497-26-003391 Size: 6 MB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
-   "article_text": "",
-   "source": "SEC 8-K Filings",
-   "category": "filings",
-   "type": "8k",
-   "sentiment": "neutral",
-   "domain": "sec.gov",
-   "published": "2026-12-21T20:45:10+00:00",
-   "tickers": [
-    "MS"
-   ]
-  },
-  {
-   "id": "d8c85e032441",
-   "title": "Invesco NASDAQ Future Gen 200 ETF declares quarterly distribution of $0.3221",
-   "link": "https://seekingalpha.com/news/4685459-invesco-nasdaq-future-gen-200-etf-declares-quarterly-distribution-of-03221?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha M&A",
-   "category": "ma",
-   "type": "earnings",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-21T20:44:44+00:00",
-   "tickers": [
-    "IVZ"
-   ]
-  },
-  {
-   "id": "746808b4be8c",
-   "title": "AITI Global stock climbs on report that its ex-CEO is in advanced talks to buy company",
-   "link": "https://seekingalpha.com/news/4685449-aiti-global-stock-climbs-on-report-that-its-ex-ceo-is-in-advanced-talks-to-buy-company?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha M&A",
-   "category": "ma",
-   "type": "ma",
-   "sentiment": "positive",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-21T20:44:33+00:00",
-   "tickers": []
-  },
-  {
-   "id": "11e3f62906fe",
-   "title": "Invesco Nasdaq Free Cash Flow Achievers ETF declares quarterly distribution of $0.0216",
-   "link": "https://seekingalpha.com/news/4685458-invesco-nasdaq-free-cash-flow-achievers-etf-declares-quarterly-distribution-of-00216?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha M&A",
-   "category": "ma",
-   "type": "earnings",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-21T20:44:03+00:00",
-   "tickers": [
-    "IVZ",
-    "NDAQ"
-   ]
-  },
-  {
-   "id": "170363683d37",
-   "title": "Wells Fargo names its top picks in transportation for 2027",
-   "link": "https://www.investing.com/news/stock-market-news/wells-fargo-names-its-top-picks-in-transportation-for-2027-5098812",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "investing.com",
-   "published": "2026-12-21T20:43:34+00:00",
-   "tickers": [
-    "WFC"
-   ]
-  },
-  {
-   "id": "dcdbb8c1864c",
-   "title": "Invesco Nasdaq Biotechnology ETF declares quarterly distribution of $0.0734",
-   "link": "https://seekingalpha.com/news/4685457-invesco-nasdaq-biotechnology-etf-declares-quarterly-distribution-of-00734?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha M&A",
-   "category": "ma",
-   "type": "earnings",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-21T20:43:27+00:00",
-   "tickers": [
-    "IVZ",
-    "NDAQ"
-   ]
-  },
-  {
-   "id": "8e76d3aca343",
-   "title": "EWY: The Opportunity To Buy The Memory Market Thesis At A Discount",
-   "link": "https://seekingalpha.com/article/4979511-ewy-the-opportunity-to-buy-the-memory-market-thesis-at-a-discount?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "ma",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-21T20:43:14+00:00",
-   "tickers": [
-    "EWY"
-   ]
-  },
-  {
-   "id": "73b4e28f2d09",
-   "title": "South Korea’s Kakao Pay partners with Coinbase on won-backed stablecoin initiative",
-   "link": "https://www.investing.com/news/stock-market-news/south-koreas-kakao-pay-partners-with-coinbase-on-wonbacked-stablecoin-initiative-5097453",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "investing.com",
-   "published": "2026-12-21T20:42:41+00:00",
-   "tickers": [
-    "COIN"
-   ]
-  },
-  {
-   "id": "fa408782f691",
-   "title": "Invesco NASDAQ 100 ETF declares quarterly distribution of $0.4924",
-   "link": "https://seekingalpha.com/news/4685456-invesco-nasdaq-100-etf-declares-quarterly-distribution-of-04924?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha M&A",
-   "category": "ma",
-   "type": "earnings",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-21T20:42:37+00:00",
-   "tickers": [
-    "QQQM",
-    "IVZ"
-   ]
-  },
-  {
-   "id": "ff7c03242ef8",
-   "title": "Musk’s donated SpaceX shares distributed to US kids via Trump Accounts",
-   "link": "https://www.investing.com/news/stock-market-news/musks-donated-spacex-shares-distributed-to-us-kids-via-trump-accounts-5098810",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-21T20:41:07+00:00",
-   "tickers": [
-    "SPCX"
-   ]
-  },
-  {
-   "id": "fb25740e09b6",
-   "title": "GOOGL, GOOG, GOOGM, GOOGN Investors Have Opportunity to Lead Alphabet Inc. Securities Lawsuit",
-   "link": "https://www.prnewswire.com/news-releases/googl-goog-googm-googn-investors-have-opportunity-to-lead-alphabet-inc-securities-lawsuit-302973004.html",
-   "summary": "NEW YORK, Dec. 21, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, reminds purchasers of securities of Alphabet Inc. (NASDAQ: GOOGL, GOOG, GOOGM, GOOGN) pursuant and/or traceable to the registration statement and related prospectuses (collectively, the...",
-   "article_text": "",
-   "source": "PR Newswire All",
-   "category": "press",
-   "type": "legal",
-   "sentiment": "negative",
-   "domain": "prnewswire.com",
-   "published": "2026-12-21T20:41:00+00:00",
-   "tickers": [
-    "GOOGL",
-    "GOOG"
-   ]
-  },
-  {
-   "id": "2242d2d3aa88",
-   "title": "Kreate Debuts New Storage Products for Winter 2026",
-   "link": "https://www.prnewswire.com/news-releases/kreate-debuts-new-storage-products-for-winter-2026-302973124.html",
-   "summary": "From compact organizers to totes large and small, the new products help homeowners maximize space and stay organized ATLANTA, Dec. 21, 2026 /PRNewswire/ -- Kreate, a leading innovation-based manufacturing company, announced today the launch of four new storage products. The new additions...",
-   "article_text": "",
-   "source": "PR Newswire All",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "prnewswire.com",
-   "published": "2026-12-21T20:41:00+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
   "JIRE": "JPMorgan International Research Enhanced Equity ETF",
-  "VYMI": "Vanguard International High Dividend Yield ETF",
   "PAVE": "Global X U.S. Infrastructure Development ETF",
   "IAGG": "iShares International Aggregate Bond Fund",
   "FIS": "Fidelity National Information Services",
   "DIA": "SPDR Dow Jones Industrial Average ETF",
   "RSP": "Invesco S&P 500 Equal Weight ETF",
   "HII": "Huntington Ingalls Industries",
-  "EWY": "iShares MSCI South Korea ETF",
   "JBHT": "J.B. Hunt Transport Services",
   "SPMO": "Invesco S&P 500 Momentum ETF",
   "WST": "West Pharmaceutical Services",
@@ -8916,6 +8886,7 @@
   "PRAX": "Praxis Precision Medicines",
   "SSNC": "SS&C Technologies Holdings",
   "ICE": "Intercontinental Exchange",
+  "PFG": "Principal Financial Group",
   "APO": "Apollo Global Management",
   "CFG": "Citizens Financial Group",
   "IWM": "iShares Russell 2000 ETF",
@@ -8923,7 +8894,6 @@
   "BKLN": "Invesco Senior Loan ETF",
   "IYE": "iShares U.S. Energy ETF",
   "AMD": "Advanced Micro Devices",
-  "QQQM": "Invesco NASDAQ 100 ETF",
   "SWK": "Stanley Black & Decker",
   "VZ": "Verizon Communications",
   "WBD": "Warner Bros. Discovery",
@@ -8934,6 +8904,7 @@
   "CRWD": "CrowdStrike Holdings",
   "JAZZ": "Jazz Pharmaceuticals",
   "TVTX": "Travere Therapeutics",
+  "RNA": "Avidity Biosciences",
   "VKTX": "Viking Therapeutics",
   "BEN": "Franklin Resources",
   "BRK-A": "Berkshire Hathaway",
@@ -8949,18 +8920,14 @@
   "COST": "Costco Wholesale",
   "IRTC": "iRhythm Holdings",
   "NSC": "Norfolk Southern",
-  "OWL": "Blue Owl Capital",
   "WM": "Waste Management",
   "ASTS": "AST SpaceMobile",
   "CHDN": "Churchill Downs",
-  "COIN": "Coinbase Global",
   "DAL": "Delta Air Lines",
   "DIS": "The Walt Disney",
   "HBM": "Hudbay Minerals",
-  "KRMN": "Karman Holdings",
   "LNG": "Cheniere Energy",
   "VIK": "Viking Holdings",
-  "DG": "Dollar General",
   "GM": "General Motors",
   "HD": "The Home Depot",
   "META": "Meta Platforms",
@@ -8968,7 +8935,6 @@
   "NET": "Cloudflare Inc",
   "EG": "Everest Group",
   "UNP": "Union Pacific",
-  "WFC": "Wells Fargo &",
   "WRB": "W. R. Berkley",
   "MSTR": "MicroStrategy",
   "KGC": "Kinross Gold",
@@ -8991,7 +8957,6 @@
   "DE": "John Deere",
   "PARA": "Paramount+",
   "C": "Citigroup",
-  "TRP": "TC Energy",
   "NWSA": "News Corp",
   "ADSK": "Autodesk",
   "ALKS": "Alkermes",
@@ -8999,7 +8964,6 @@
   "GME": "GameStop",
   "GOOG": "Alphabet",
   "RS": "Reliance",
-  "SNPS": "Synopsys",
   "SQ": "Cash App",
   "BLSH": "Bullish",
   "IVZ": "Invesco",
