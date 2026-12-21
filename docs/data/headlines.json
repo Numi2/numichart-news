@@ -1,8 +1,68 @@
 {
- "generated": "2026-12-21T09:50:22.459736+00:00",
+ "generated": "2026-12-21T09:56:45.921545+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "09624d60c1a0",
+   "title": "Transactions in connection with share buy-back program",
+   "link": "https://www.globenewswire.com/news-release/2026/12/21/3424921/0/en/transactions-in-connection-with-share-buy-back-program.html",
+   "summary": "ANNOUNCEMENT",
+   "article_text": "",
+   "source": "GlobeNewswire",
+   "category": "press",
+   "type": "press",
+   "sentiment": "neutral",
+   "domain": "globenewswire.com",
+   "published": "2026-12-21T09:54:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "ea4dea0d75fe",
+   "title": "Transaktioner i henhold til aktietilbagekøbsprogram",
+   "link": "https://www.globenewswire.com/news-release/2026/12/21/3424921/0/da/transaktioner-i-henhold-til-aktietilbagek%C3%B8bsprogram.html",
+   "summary": "SELSKABSMEDDELELSE",
+   "article_text": "",
+   "source": "GlobeNewswire",
+   "category": "press",
+   "type": "press",
+   "sentiment": "neutral",
+   "domain": "globenewswire.com",
+   "published": "2026-12-21T09:54:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "342d8892c5b2",
+   "title": "SPDR Portfolio Developed World ex-US ETF declares semi-annual distribution of $0.545263",
+   "link": "https://seekingalpha.com/news/4684941-spdr-portfolio-developed-world-ex-us-etf-declares-semi-annual-distribution-of-0545263?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-21T09:53:30+00:00",
+   "tickers": [
+    "SPDW"
+   ]
+  },
+  {
+   "id": "e41ba1766221",
+   "title": "Goldman Sachs International Equity Income Fund Q3 2026 Commentary",
+   "link": "https://seekingalpha.com/article/4979373-goldman-sachs-international-equity-income-fund-q3-2026-commentary?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-21T09:50:00+00:00",
+   "tickers": [
+    "GS"
+   ]
+  },
   {
    "id": "f54d581cfc71",
    "title": "SPDR S&P MIDCAP 400 ETF Trust declares $2.3745 dividend",
@@ -8676,72 +8736,13 @@
    "domain": "seekingalpha.com",
    "published": "2026-12-21T04:50:59+00:00",
    "tickers": []
-  },
-  {
-   "id": "e14ffcdbae43",
-   "title": "SA Asks: Who would be most impacted by Nvidia's new revenue-sharing model? (NVDA)",
-   "link": "https://biztoc.com/x/53bbb0c76f4b975a?ref=rss",
-   "summary": "Last week, Bloomberg reported that Nvidia (NVDA) has proposed a new business model that would have it retain ownership of certain data center servers based overseas and share revenue with cloud providers. We asked Seeking Alpha analysts Bohdan Kucheriavyi,",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-21T04:50:59+00:00",
-   "tickers": [
-    "NVDA"
-   ]
-  },
-  {
-   "id": "b3aa1319c338",
-   "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
-   "link": "https://biztoc.com/x/baafadb3c56fa3e6?ref=rss",
-   "summary": "The fourth quarter has been stormy for the S&P 500 as the artificial intelligence trade grows more volatile, but income-paying stocks can offer portfolios some measure of protection in the new year. Just last week, the S&P 500 came close to turning negative for 2026. But where growth-oriented…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "dividend",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-21T04:50:51+00:00",
-   "tickers": []
-  },
-  {
-   "id": "8da19737b1af",
-   "title": "SpaceX Scrubs Starship’s Latest Launch",
-   "link": "https://biztoc.com/x/14e35e95be99c971?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-21T04:50:45+00:00",
-   "tickers": [
-    "SPCX"
-   ]
-  },
-  {
-   "id": "ce9e9f78b0ad",
-   "title": "Social Security sending out extra payment this month to some people: Here’s why",
-   "link": "https://biztoc.com/x/be2302cfbb010f4b?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-21T04:50:36+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
   "JIRE": "JPMorgan International Research Enhanced Equity ETF",
   "ETH": "Grayscale Ethereum Staking Mini ETF Shares",
   "CRL": "Charles River Laboratories International",
+  "SPDW": "SPDR Portfolio Developed World ex-US ETF",
   "DIA": "SPDR Dow Jones Industrial Average ETF",
   "BTC": "Grayscale Bitcoin Mini Trust (BTC)",
   "CGDV": "Capital Group Dividend Value ETF",
@@ -8789,7 +8790,6 @@
   "UWMC": "UWM Holdings",
   "GOOGL": "Google Cloud",
   "TSLA": "Supercharger",
-  "NVDA": "Grace Hopper",
   "CAT": "Caterpillar",
   "DLTR": "Dollar Tree",
   "NVS": "Novartis AG",
