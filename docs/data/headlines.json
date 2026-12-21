@@ -1,8 +1,22 @@
 {
- "generated": "2026-12-21T03:30:59.264816+00:00",
+ "generated": "2026-12-21T03:39:00.937629+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "0d794f87f9ba",
+   "title": "Nvidia customer Megaspeed could face further action in Singapore",
+   "link": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+   "summary": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "cnbc.com",
+   "published": "2026-12-21T03:35:31+00:00",
+   "tickers": []
+  },
   {
    "id": "a593294aa072",
    "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
@@ -44,6 +58,23 @@
    "domain": "nasdaq.com",
    "published": "2026-12-21T03:21:39+00:00",
    "tickers": []
+  },
+  {
+   "id": "94c09b2f2d66",
+   "title": "JPMorgan Chase’s $32 Billion Cushion Against Bad Loans",
+   "link": "https://www.nasdaq.com/articles/jpmorgan-chases-32-billion-cushion-against-bad-loans",
+   "summary": "Key PointsNet charge-offs are falling, and credit card losses have improved from a year ago.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-21T03:20:02+00:00",
+   "tickers": [
+    "JPM",
+    "JIRE"
+   ]
   },
   {
    "id": "610272f9788c",
@@ -1502,20 +1533,6 @@
    "sentiment": "neutral",
    "domain": "nasdaq.com",
    "published": "2026-12-21T02:03:49+00:00",
-   "tickers": []
-  },
-  {
-   "id": "0d794f87f9ba",
-   "title": "Nvidia customer Megaspeed could face further action in Singapore",
-   "link": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
-   "summary": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
-   "article_text": "",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "cnbc.com",
-   "published": "2026-12-21T02:02:34+00:00",
    "tickers": []
   },
   {
@@ -8765,25 +8782,10 @@
    "domain": "biztoc.com",
    "published": "2026-12-20T18:34:06+00:00",
    "tickers": []
-  },
-  {
-   "id": "84ea901eb408",
-   "title": "Avengers: Doomsday sets record for opening weekend",
-   "link": "https://biztoc.com/x/3f0b0511acaba652?ref=rss",
-   "summary": "Walt Disney's Avengers: Doomsday set a new record for the largest opening weekend in the United States, making $365 million from 4,020 North American movie theaters, and beating out the previous holde...",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-20T18:34:04+00:00",
-   "tickers": [
-    "DIS"
-   ]
   }
  ],
  "ticker_names": {
+  "JIRE": "JPMorgan International Research Enhanced Equity ETF",
   "VYMI": "Vanguard International High Dividend Yield ETF",
   "SPYM": "State Street SPDR Portfolio S&P 500 ETF",
   "DIA": "SPDR Dow Jones Industrial Average ETF",
@@ -8831,6 +8833,7 @@
   "GTLS": "Chart Industries",
   "IRTC": "iRhythm Holdings",
   "J": "Jacobs Solutions",
+  "JPM": "JPMorgan Chase &",
   "ASTS": "AST SpaceMobile",
   "BAC": "Bank of America",
   "DIS": "The Walt Disney",
