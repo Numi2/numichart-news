@@ -1,8 +1,52 @@
 {
- "generated": "2026-12-21T10:23:02.024501+00:00",
+ "generated": "2026-12-21T10:28:49.889257+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "6c97190884b5",
+   "title": "These 3 Blue Chips Are At High Risk To Cut Their Dividends In 2027",
+   "link": "https://seekingalpha.com/article/4979364-these-3-blue-chips-are-at-high-risk-to-cut-their-dividends-in-2027?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-21T10:26:58+00:00",
+   "tickers": []
+  },
+  {
+   "id": "6d9b9bd49d22",
+   "title": "S&P 500 headed for a fourth straight year of double-digit earnings growth",
+   "link": "https://seekingalpha.com/news/4684945-sp-500-headed-for-a-fourth-straight-year-of-double-digit-earnings-growth?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-21T10:21:17+00:00",
+   "tickers": []
+  },
+  {
+   "id": "4f7c6806005d",
+   "title": "The three hurdles holding back stocks are gone, says Morgan Stanley. Here’s where to put your money next.",
+   "link": "https://www.marketwatch.com/story/the-three-hurdles-holding-back-stocks-are-gone-says-morgan-stanley-heres-where-to-put-your-money-next-c109fccc?mod=mw_rss_topstories",
+   "summary": "The bond market has worked out before the Federal Reserve that it’s probably tightened enough already. The lag between yields topping and stocks bottoming is exactly the same as 2018, Morgan Stanley says.",
+   "article_text": "",
+   "source": "MarketWatch",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "marketwatch.com",
+   "published": "2026-12-21T10:21:00+00:00",
+   "tickers": [
+    "MS"
+   ]
+  },
   {
    "id": "53469148445f",
    "title": "Auction of mortgage covered bonds series 10F and 11F",
@@ -8699,50 +8743,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-21T05:36:45+00:00",
    "tickers": []
-  },
-  {
-   "id": "ae95bbe05e80",
-   "title": "Ukraine Steel Industry Counts Cost of Russia's Targeted Attacks",
-   "link": "https://biztoc.com/x/16ff1bc54e7dd5b4?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-21T05:36:43+00:00",
-   "tickers": []
-  },
-  {
-   "id": "bfec6ca17ce3",
-   "title": "Japan targets over 150 trillion yen in combined budget proposals, TBS reports",
-   "link": "https://biztoc.com/x/d9391247b5449090?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-21T05:36:43+00:00",
-   "tickers": []
-  },
-  {
-   "id": "515d14e5e778",
-   "title": "SpaceX: Starlink Can Replace the $42 Billion BEAD Program, So Cancel It",
-   "link": "https://biztoc.com/x/0b27aec19882b657?ref=rss",
-   "summary": "SpaceX used to be a participant in a $42.5 billion federal program to fund high-speed internet in underserved areas. But now the company says the US should cancel the program, arguing its Starlink satellite internet service can already fill the gap. “To be direct, the existence of Starlink…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-21T05:36:41+00:00",
-   "tickers": [
-    "SPCX"
-   ]
   }
  ],
  "ticker_names": {
@@ -8789,6 +8789,7 @@
   "TEL": "TE Connectivity",
   "IR": "Ingersoll Rand",
   "META": "Meta Platforms",
+  "MS": "Morgan Stanley",
   "EG": "Everest Group",
   "POST": "Post Holdings",
   "SMR": "NuScale Power",
