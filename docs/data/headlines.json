@@ -1,8 +1,55 @@
 {
- "generated": "2026-12-22T07:16:56.591146+00:00",
+ "generated": "2026-12-22T07:25:02.722776+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "adac6eac6d22",
+   "title": "Copenhagen Infrastructure Partners acquires 50% stake in 1.4 GW Scottish offshore wind project from SSE",
+   "link": "https://www.prnewswire.com/news-releases/copenhagen-infrastructure-partners-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse-302973432.html",
+   "summary": "The late-stage project has secured a 20-year, inflation-linked Contract for Difference (CfD) and is targeting final investment decision in the second half of 2027. LONDON, Dec. 22, 2026 /PRNewswire/ -- Copenhagen Infrastructure Partners (CIP), through its sixth flagship fund, Copenhagen...",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "prnewswire.com",
+   "published": "2026-12-22T07:19:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "3611aa5559ca",
+   "title": "GE Aerospace secures $9.54M Navy engineering order under propulsion component program",
+   "link": "https://seekingalpha.com/news/4685554-ge-aerospace-secures-954m-navy-engineering-order-under-propulsion-component-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "ma",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-22T07:18:46+00:00",
+   "tickers": [
+    "GE"
+   ]
+  },
+  {
+   "id": "c8df0464693b",
+   "title": "Cognizant expands Palo Alto Networks partnership to address AI security risks",
+   "link": "https://seekingalpha.com/news/4685569-cognizant-expands-palo-alto-networks-partnership-to-address-ai-security-risks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "ma",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-22T07:18:34+00:00",
+   "tickers": [
+    "PANW",
+    "CTSH"
+   ]
+  },
   {
    "id": "dc76c3ae4a6c",
    "title": "60 Degrees Pharmaceuticals prices ~$1.2M public offering at $0.75 per share",
@@ -43,6 +90,94 @@
    "sentiment": "neutral",
    "domain": "globenewswire.com",
    "published": "2026-12-22T07:15:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "d0e340361f1e",
+   "title": "Care Options for Kids Acquires Home to Stay, Expanding Home Nursing for Adults and Children",
+   "link": "https://www.prnewswire.com/news-releases/care-options-for-kids-acquires-home-to-stay-expanding-home-nursing-for-adults-and-children-302972786.html",
+   "summary": "Patients across eight Pennsylvania counties will continue receiving care from the Harrisburg and Chambersburg teams they know and trust. HARRISBURG, Pa., Dec. 22, 2026 /PRNewswire/ -- Care Options for Kids (COFK) announced today that it has acquired Home to Stay, Inc., a Pennsylvania...",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "prnewswire.com",
+   "published": "2026-12-22T07:15:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "31302fc96c27",
+   "title": "Cars.com stock rating cut by BTIG after Capital One acquisition deal",
+   "link": "https://www.investing.com/news/analyst-ratings/carscom-stock-rating-cut-by-btig-after-capital-one-acquisition-deal-93CH-5099586",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "investing.com",
+   "published": "2026-12-22T07:14:50+00:00",
+   "tickers": [
+    "COF"
+   ]
+  },
+  {
+   "id": "15abf31b5e70",
+   "title": "Piper Sandler upgrades Innovative Industrial Properties stock rating to Neutral on price decline",
+   "link": "https://www.investing.com/news/analyst-ratings/piper-sandler-upgrades-innovative-industrial-properties-stock-rating-to-neutral-on-price-decline-93CH-5099587",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2026-12-22T07:14:50+00:00",
+   "tickers": []
+  },
+  {
+   "id": "e48de8ff5792",
+   "title": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
+   "link": "https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2026-12-22T07:12:37+00:00",
+   "tickers": [
+    "INTC"
+   ]
+  },
+  {
+   "id": "d023b6640891",
+   "title": "UK economic growth in Q3 revised down to 0.6%, official data shows",
+   "link": "https://www.investing.com/news/economy-news/uk-economic-growth-in-q3-revised-down-to-06-official-data-shows-5099584",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-22T07:12:22+00:00",
+   "tickers": []
+  },
+  {
+   "id": "9dfad721d29f",
+   "title": "UK Q3 GDP growth revised down to 0.6%, misses forecast as living standards stall",
+   "link": "https://www.investing.com/news/economy-news/uk-q3-gdp-growth-revised-down-to-06-misses-forecast-as-living-standards-stall-5099583",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "earnings",
+   "sentiment": "negative",
+   "domain": "investing.com",
+   "published": "2026-12-22T07:08:09+00:00",
    "tickers": []
   },
   {
@@ -268,6 +403,20 @@
    "tickers": []
   },
   {
+   "id": "4963eaf21b1a",
+   "title": "Sweden retail sales flat in November, up 4.7% year-on-year",
+   "link": "https://www.investing.com/news/economic-indicators/sweden-retail-sales-flat-in-november-up-47-yearonyear-93CH-5099582",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-22T07:05:58+00:00",
+   "tickers": []
+  },
+  {
    "id": "95b536b58366",
    "title": "Why Parex Resources Looks More Attractive Than Ever",
    "link": "https://seekingalpha.com/article/4979585-why-parex-resources-looks-more-attractive-than-ever?source=feed_all_articles",
@@ -337,6 +486,104 @@
    "sentiment": "neutral",
    "domain": "globenewswire.com",
    "published": "2026-12-22T07:02:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "51588e40c9f5",
+   "title": "Oil holds gains as Middle East shipping attacks fuel supply concerns",
+   "link": "https://www.investing.com/news/commodities-news/oil-holds-gains-as-middle-east-shipping-attacks-fuel-supply-concerns-5099297",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2026-12-22T07:01:55+00:00",
+   "tickers": []
+  },
+  {
+   "id": "06e377f22363",
+   "title": "Casey’s General Stores CEO sells $5.29M in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/caseys-general-stores-ceo-sells-529m-in-company-stock-93CH-5099579",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-22T07:01:30+00:00",
+   "tickers": []
+  },
+  {
+   "id": "e77685ff3960",
+   "title": "Tarsus Pharmaceuticals chief medical officer sells $285,563 in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/tarsus-pharmaceuticals-chief-medical-officer-sells-285563-in-stock-93CH-5099578",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-22T07:01:15+00:00",
+   "tickers": []
+  },
+  {
+   "id": "21732921d6b0",
+   "title": "Italy warns of AI-driven cyberattacks during holiday season",
+   "link": "https://www.investing.com/news/stock-market-news/italy-warns-of-aidriven-cyberattacks-during-holiday-season-93CH-5099577",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "investing.com",
+   "published": "2026-12-22T07:01:11+00:00",
+   "tickers": []
+  },
+  {
+   "id": "328bf4018c41",
+   "title": "US House approves broad chips export-control legislation, sends bill to Trump",
+   "link": "https://www.investing.com/news/stock-market-news/us-house-to-vote-on-sweeping-chips-exportcontrol-legislation-5098584",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2026-12-22T07:00:43+00:00",
+   "tickers": []
+  },
+  {
+   "id": "190034795213",
+   "title": "Asian stocks under pressure as chipmakers retreat on U.S. export curbs",
+   "link": "https://www.investing.com/news/stock-market-news/asian-stocks-fall-as-chipmakers-retreat-after-us-exportcontrol-vote-5099441",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-22T07:00:41+00:00",
+   "tickers": []
+  },
+  {
+   "id": "3c00483c90f9",
+   "title": "Japan stocks lower at close of trade; Nikkei 225 down 0.69%",
+   "link": "https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-069-5099573",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "investing.com",
+   "published": "2026-12-22T07:00:05+00:00",
    "tickers": []
   },
   {
@@ -658,22 +905,6 @@
    "tickers": []
   },
   {
-   "id": "e48de8ff5792",
-   "title": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
-   "link": "https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "investing.com",
-   "published": "2026-12-22T06:48:19+00:00",
-   "tickers": [
-    "INTC"
-   ]
-  },
-  {
    "id": "43dcb3bcf5cc",
    "title": "EU and UK suspend EV tariffs for two years to aid carmakers",
    "link": "https://www.investing.com/news/economy-news/eu-and-uk-suspend-ev-tariffs-for-two-years-to-aid-carmakers-5099570",
@@ -801,7 +1032,7 @@
   },
   {
    "id": "a126378e30ee",
-   "title": "China summons CXMT, YMTC over US chip equipment curbs, Financial Times reports",
+   "title": "China summons CXMT, YMTC over U.S. chip equipment curbs, Financial Times reports",
    "link": "https://www.investing.com/news/stock-market-news/china-summons-cxmt-ymtc-over-us-chip-equipment-curbs-financial-times-reports-5099564",
    "summary": "",
    "article_text": "",
@@ -845,20 +1076,6 @@
     "JEF",
     "SIG"
    ]
-  },
-  {
-   "id": "328bf4018c41",
-   "title": "US House approves broad chips export-control legislation, sends bill to Trump",
-   "link": "https://www.investing.com/news/stock-market-news/us-house-to-vote-on-sweeping-chips-exportcontrol-legislation-5098584",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "investing.com",
-   "published": "2026-12-22T06:36:23+00:00",
-   "tickers": []
   },
   {
    "id": "5e09e70e4a19",
@@ -4291,20 +4508,6 @@
    "tickers": []
   },
   {
-   "id": "190034795213",
-   "title": "Asian stocks fall as chipmakers retreat after U.S. export-control vote",
-   "link": "https://www.investing.com/news/stock-market-news/asian-stocks-fall-as-chipmakers-retreat-after-us-exportcontrol-vote-5099441",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "negative",
-   "domain": "investing.com",
-   "published": "2026-12-22T04:12:21+00:00",
-   "tickers": []
-  },
-  {
    "id": "24df2bf18a4b",
    "title": "High Templar Tech: Valuations Make Up For The Uncertainty",
    "link": "https://seekingalpha.com/article/4979568-high-templar-tech-stock-valuations-make-up-for-uncertainty?source=feed_all_articles",
@@ -7569,20 +7772,6 @@
    ]
   },
   {
-   "id": "51588e40c9f5",
-   "title": "Oil holds gains as Middle East shipping attacks fuel supply concerns",
-   "link": "https://www.investing.com/news/commodities-news/oil-holds-gains-as-middle-east-shipping-attacks-fuel-supply-concerns-5099297",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "positive",
-   "domain": "investing.com",
-   "published": "2026-12-22T01:36:11+00:00",
-   "tickers": []
-  },
-  {
    "id": "768834bc015f",
    "title": "Parker-Hannifin: Excellent Earnings Can't Justify This Valuation",
    "link": "https://seekingalpha.com/article/4979551-parker-hannifin-stock-excellent-earnings-cant-justify-this-valuation?source=feed_all_articles",
@@ -8579,194 +8768,6 @@
    "sentiment": "neutral",
    "domain": "globenewswire.com",
    "published": "2026-12-22T01:00:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "5669830a8cbe",
-   "title": "Review & Preview: Rebound Repeat",
-   "link": "https://biztoc.com/x/38083ec9fdf4af4c?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-22T00:59:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "d4546e76977b",
-   "title": "Community Financial System, Inc. Enters New Employment Agreement with CEO and Approves Stock Repurchase Program",
-   "link": "https://www.nasdaq.com/articles/community-financial-system-inc-enters-new-employment-agreement-ceo-and-approves-stock",
-   "summary": "Community Financial System, Inc. and its banking subsidiary entered into a new Employment Agreement with President and Chief Executive Officer Dimitar A. Karaivanov, effective as of January 1, 2027. Under the agreement, Mr. Karaivanov will continue to serve through December 31, 2",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "dividend",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-22T00:58:32+00:00",
-   "tickers": []
-  },
-  {
-   "id": "b3b251cf2c5f",
-   "title": "Wetour Robotics Limited Completed the Closing of the PIPE and Received Net Proceeds of Approximately $4.8 million",
-   "link": "https://www.nasdaq.com/articles/wetour-robotics-limited-completed-closing-pipe-and-received-net-proceeds-approximately-48",
-   "summary": "On December 17, 2026, Wetour Robotics Limited completed the closing of the PIPE and received net proceeds of approximately $4.8 million. The transaction followed certain securities purchase agreements entered into with eleven investors.",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-22T00:58:28+00:00",
-   "tickers": []
-  },
-  {
-   "id": "4ae8f7537c3a",
-   "title": "TPG Inc. Approves Long-Term Incentive Awards for Executive Officers and Chairman",
-   "link": "https://www.nasdaq.com/articles/tpg-inc-approves-long-term-incentive-awards-executive-officers-and-chairman",
-   "summary": "On December 16, 2026, the independent Compensation Committee of the board of directors of TPG Inc. approved long-term incentive awards for Chief Executive Officer Jon Winkelried and founder and Chairman James Coulter. The awards were granted on December 17, 2026, in the form of r",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-22T00:58:28+00:00",
-   "tickers": [
-    "TPG"
-   ]
-  },
-  {
-   "id": "79b25bd3e60a",
-   "title": "KOITO to Exhibit at CES 2027",
-   "link": "https://www.prnewswire.com/news-releases/koito-to-exhibit-at-ces-2027-302973221.html",
-   "summary": "\"Communicating Through Light\": Light Becomes a Language Connecting AI, People, Vehicles and Infrastructure LAS VEGAS and NEW YORK and DETROIT, Dec. 21, 2026 /PRNewswire/ -- KOITO MANUFACTURING CO., LTD. (\"KOITO\"; Head Office: Shinagawa-ku, Tokyo; President: Michiaki Kato), together with...",
-   "article_text": "",
-   "source": "PR Newswire All",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "prnewswire.com",
-   "published": "2026-12-22T00:57:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "07f26bdcae10",
-   "title": "U.S. stock futures steady after Wall St rises for 4th consecutive session",
-   "link": "https://biztoc.com/x/4550d2768976c856?ref=rss",
-   "summary": "Investing.com-- U.S. stock futures were little changed on Monday evening after Wall Street advanced for a fourth consecutive session, with technology shares leading gains as investors looked for further signs of a year-end rally. S&P 500 Futures inched 0.1% higher to 7,424.0 points, while Nasdaq…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-22T00:55:56+00:00",
-   "tickers": [
-    "NDAQ"
-   ]
-  },
-  {
-   "id": "1038198e2b32",
-   "title": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
-   "link": "https://biztoc.com/x/abfe72e316adc87a?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-22T00:55:53+00:00",
-   "tickers": [
-    "SPCX"
-   ]
-  },
-  {
-   "id": "44950b96278a",
-   "title": "Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes",
-   "link": "https://www.nytimes.com/2026/12/21/well/medical-residents-hours-rest.html",
-   "summary": "A group that sets the standards for medical residency programs nationwide has proposed dropping some scheduling protections.",
-   "article_text": "",
-   "source": "NYT Business",
-   "category": "macro",
-   "type": "macro",
-   "sentiment": "neutral",
-   "domain": "nytimes.com",
-   "published": "2026-12-22T00:55:47+00:00",
-   "tickers": []
-  },
-  {
-   "id": "145b522dca08",
-   "title": "Stock futures tick higher as investors assess the tech rally's staying power: Live updates",
-   "link": "https://biztoc.com/x/a785c9c4edfe389f?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-22T00:55:39+00:00",
-   "tickers": []
-  },
-  {
-   "id": "9a5620ad273b",
-   "title": "Skydance Reorganizes Legal Department, Puts AI Adoption on Agenda",
-   "link": "https://biztoc.com/x/5bbb84c108a31160?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-22T00:55:37+00:00",
-   "tickers": []
-  },
-  {
-   "id": "39665fd0d273",
-   "title": "The arms race between software companies and hackers intensifies",
-   "link": "https://biztoc.com/x/70add1822f4f713e?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-22T00:55:36+00:00",
-   "tickers": []
-  },
-  {
-   "id": "853349ab6228",
-   "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-   "link": "https://biztoc.com/x/a78fc51dcc1515c1?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-22T00:55:32+00:00",
-   "tickers": []
-  },
-  {
-   "id": "c58544bc9d92",
-   "title": "Eddie Murphy and Dan Aykroyd Got Rich Shorting Orange Juice Futures in Trading Places. Here’s How the Trade Really Works",
-   "link": "https://biztoc.com/x/f89a54416f008968?ref=rss",
-   "summary": "Eddie Murphy and Dan Aykroyd Got Rich Shorting Orange Juice Futures in Trading Places. Here’s How the Trade Really Works In the final act of Trading Places, Louis Winthorpe III (Dan Aykroyd) and Billy Ray Valentine (Eddie Murphy) slip Randolph and Mortimer Duke a forged government report on the…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-22T00:55:32+00:00",
    "tickers": []
   }
  ],
