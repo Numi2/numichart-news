@@ -1,8 +1,50 @@
 {
- "generated": "2026-12-22T19:54:51.968406+00:00",
+ "generated": "2026-12-22T20:00:56.015120+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "66d692bb2d6a",
+   "title": "8-K - NexPoint Capital, Inc. (0001588272) (Filer)",
+   "link": "https://www.sec.gov/Archives/edgar/data/1588272/000119312526506722/0001193125-26-506722-index.htm",
+   "summary": "Filed: 2026-12-22 AccNo: 0001193125-26-506722 Size: 280 KB Item 8.01: Other Events",
+   "article_text": "",
+   "source": "SEC 8-K Filings",
+   "category": "filings",
+   "type": "8k",
+   "sentiment": "neutral",
+   "domain": "sec.gov",
+   "published": "2026-12-22T19:58:48+00:00",
+   "tickers": []
+  },
+  {
+   "id": "02efcf21b39d",
+   "title": "Grammarly and Authors Settle Lawsuit Over A.I. Tool",
+   "link": "https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html",
+   "summary": "A group of prominent writers had accused the company of appropriating their identities through an artificial intelligence editing service for users.",
+   "article_text": "",
+   "source": "NYT Business",
+   "category": "macro",
+   "type": "legal",
+   "sentiment": "negative",
+   "domain": "nytimes.com",
+   "published": "2026-12-22T19:58:03+00:00",
+   "tickers": []
+  },
+  {
+   "id": "5dd3f8d92fc1",
+   "title": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
+   "link": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
+   "summary": "Condos still offer a more affordable path to homeownership than detached homes, but buyers hoping for quickly rising property values may be disappointed.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "cnbc.com",
+   "published": "2026-12-22T19:55:42+00:00",
+   "tickers": []
+  },
   {
    "id": "eaee604b691e",
    "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
@@ -14,8 +56,85 @@
    "type": "downgrade",
    "sentiment": "negative",
    "domain": "cnbc.com",
-   "published": "2026-12-22T19:53:20+00:00",
+   "published": "2026-12-22T19:53:29+00:00",
    "tickers": []
+  },
+  {
+   "id": "37cdd67df3dd",
+   "title": "Chimera Investment's Series C Preferred Stock Shares Cross 14% Yield Mark",
+   "link": "https://www.nasdaq.com/articles/chimera-investments-series-c-preferred-stock-shares-cross-14-yield-mark",
+   "summary": "In trading on Tuesday, shares of Chimera Investment Corp's 7.75% Series C Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock (Symbol: CIM.PRC) were yielding above the 14% mark based on its quarterly dividend (annualized to $2.3004), with shares changing hands as low as",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-22T19:52:59+00:00",
+   "tickers": []
+  },
+  {
+   "id": "ac2cb9d311fd",
+   "title": "KeyCorp's Preferred Stock, Series F Crosses Above 8% Yield Territory",
+   "link": "https://www.nasdaq.com/articles/keycorps-preferred-stock-series-f-crosses-above-8-yield-territory",
+   "summary": "In trading on Tuesday, shares of KeyCorp's 5.650% Fixed Rate Perpetual Non-Cumulative Preferred Stock, Series F (Symbol: KEY.PRJ) were yielding above the 8% mark based on its quarterly dividend (annualized to $1.4125), with shares changing hands as low as $17.64 on the day.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-22T19:52:49+00:00",
+   "tickers": []
+  },
+  {
+   "id": "ed53637be28b",
+   "title": "Palantir: Taking The Frontier Labs Head-On With 2x Y/Y Revenue Growth",
+   "link": "https://seekingalpha.com/article/4979776-palantir-taking-the-frontier-labs-head-on-with-2x-yy-revenue-growth?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-22T19:50:51+00:00",
+   "tickers": [
+    "PLTR"
+   ]
+  },
+  {
+   "id": "534fd054f472",
+   "title": "Micron Just Delivered Another Record Quarter. But Wall Street Is Looking Beyond the Numbers.",
+   "link": "https://www.nasdaq.com/articles/micron-just-delivered-another-record-quarter-wall-street-looking-beyond-numbers",
+   "summary": "Key PointsAI demand is still accelerating.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-22T19:50:02+00:00",
+   "tickers": [
+    "MU"
+   ]
+  },
+  {
+   "id": "1cb6100e062e",
+   "title": "Google Announces New Update In Gemini",
+   "link": "https://www.nasdaq.com/articles/google-announces-new-update-gemini",
+   "summary": "(RTTNews) - Google (GOOG) announced a new update for Gemini, less than a week after Google updated Gemini for Home to make its responses less chatty. This update expands Ask Home's features and makes it easier for users to create smart home automations.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-22T19:49:27+00:00",
+   "tickers": [
+    "GOOG",
+    "GOOGL"
+   ]
   },
   {
    "id": "655d055f3329",
@@ -122,6 +241,20 @@
    "tickers": [
     "META"
    ]
+  },
+  {
+   "id": "b93413edbee1",
+   "title": "Neutron: 3 Key Takeaways for Long-Term Investors",
+   "link": "https://www.nasdaq.com/articles/neutron-3-key-takeaways-long-term-investors",
+   "summary": "Key PointsThird-quarter revenue grew 20% year-over-year to $361 million.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-22T19:45:01+00:00",
+   "tickers": []
   },
   {
    "id": "3990383c32da",
@@ -393,6 +526,37 @@
    "tickers": []
   },
   {
+   "id": "13fd8487995b",
+   "title": "Prediction: These Will Be SpaceX's and Tesla's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
+   "link": "https://www.nasdaq.com/articles/prediction-these-will-be-spacexs-and-teslas-stock-prices-year-end-2027-hint-only-1-buy",
+   "summary": "Key PointsSpaceX's long-term financing commitments could outlast some of its compute capacity contracts.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-22T19:42:01+00:00",
+   "tickers": [
+    "SPCX",
+    "TSLA"
+   ]
+  },
+  {
+   "id": "2cfd7a6294b0",
+   "title": "Flux Power: 3 Key Takeaways for Long-Term Investors",
+   "link": "https://www.nasdaq.com/articles/flux-power-3-key-takeaways-long-term-investors",
+   "summary": "Key PointsA paused major customer placed a new order through an OEM partner.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-22T19:42:01+00:00",
+   "tickers": []
+  },
+  {
    "id": "6a09c961ac53",
    "title": "SharkNinja shares buckle as FDA opens inquiry into CryoGlow masks",
    "link": "https://seekingalpha.com/news/4685919-sharkninja-shares-buckle-as-fda-opens-inquiry-into-cryoglow-masks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
@@ -423,20 +587,6 @@
    "tickers": [
     "KRYS"
    ]
-  },
-  {
-   "id": "02efcf21b39d",
-   "title": "Grammarly and Authors Settle Lawsuit Over A.I. Tool",
-   "link": "https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html",
-   "summary": "A group of prominent writers had accused the company of appropriating their identities through an artificial intelligence editing service for users.",
-   "article_text": "",
-   "source": "NYT Business",
-   "category": "macro",
-   "type": "legal",
-   "sentiment": "negative",
-   "domain": "nytimes.com",
-   "published": "2026-12-22T19:40:10+00:00",
-   "tickers": []
   },
   {
    "id": "48f7ca45958d",
@@ -553,6 +703,22 @@
    "tickers": []
   },
   {
+   "id": "1dfa66f46964",
+   "title": "Why ASML Holding Stock Slumped Today",
+   "link": "https://www.nasdaq.com/articles/why-asml-holding-stock-slumped-today",
+   "summary": "Key PointsCongress passed sweeping export control bills that have been sent to President Trump for signature.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-22T19:35:37+00:00",
+   "tickers": [
+    "ASML"
+   ]
+  },
+  {
    "id": "75f03ec57a71",
    "title": "Xerox: Sell The Short-Covering Pop - It's Not An Anti-AI Play",
    "link": "https://seekingalpha.com/article/4979772-xerox-sell-the-short-covering-pop-its-not-an-anti-ai-play?source=feed_all_articles",
@@ -571,7 +737,7 @@
    "title": "Stocks making the biggest moves Tuesday: Nvidia, Marvell, Cadence Design, ExxonMobil, SharkNinja & more",
    "link": "https://www.cnbc.com/2026/12/22/stocks-making-the-biggest-moves-premarket-tuesday-nvidia-amd-qualcomm-fmc-amrize.html",
    "summary": "Follow along as CNBC highlights the biggest moves of the day.",
-   "article_text": "Stocks making the biggest moves Tuesday: Nvidia, Marvell, Cadence Design, ExxonMobil, SharkNinja & more Skip Navigation Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu Attendees gather at the venue on the day of Nvidia's DC conference in Washington, DC, US, Dec. 1, 2026. Evelyn Hockstein | Reuters Nvidia shares — already under pressure after Congressional passage of new legislation to control the export of the most advanced semiconductors — slid further on Tuesday after S&P Global lowered its credit rating on the embattled chipmaker to AA-. The ratings agency pointed to \"potential export-control violations\" as a driver behind its decision. Elsewhere, oil majors rose alongside surging prices for crude. ExxonMobil , Chevron and ConocoPhillips were higher on the day. Agricultural chemical maker FMC slumped after suspending its quarterly dividend. Amrize climbed after activist investor Elliott Management disclosed a nearly 3.3% stake. Follow along as CNBC highlights the biggest moves of the day. 20 Min Ago SharkNinja slides almost 7% as FDA begins studies safety of LED face masks SharkNinja dropped almost 7% in mid afternoon trading Tuesday after the Food & Drug Administration said it would begin to evaluate safety concerns in connection with Shark Cryoglow & Shark Cryoglow Plus LED face masks. SharkNinja slides Tuesday — Scott Schnipper 2 Hours Ago Cadence Design heads for worst one-day loss since Covid lockdown of March 2020 Artificial intelligence chip designer Cadence Design Systems is having its worst day since March 16, 2020. Cadence fell as much as 13.2% Tuesday and as much as 13.4% the day the Covid lockdown began in 2020. Since closing at $54.60 on that March 16, 2020, Cadence has soared 417%. Cadence briefly fell as much as 13.2% Tuesday — Scott Schnipper, Tom Rotunno 2 Hours Ago Nvidia slide steepens as S&P downgrades credit rating Nvidia CEO Jensen Huang arrives on Capitol Hill for closed-door interviews with the House Foreign Affairs and China Select Committees on December 01, 2026 in Washington, DC. Win Mcnamee | Getty Images S&P Global cut its long-term issuer credit rating on Nvidia to AA- Tuesday, pointing to \"potential export-control violations\" and \"executive oversight.\" Shares of the embattled chip giant were already down as chip stocks came under pressure following the House's passage of a chips export controls measure. Nvidia was last down about 5% on the day. -- Darla Mercado 2 Hours Ago Oil majors rally Tuesday alongside surging prices for crude oil In an aerial view, oil storage tanks are seen at the rail-fed diesel base, Exxon/Mobil Wink Transloading facility on Aug. 13, 2026 in Wink, Texas. Brandon Bell | Getty Images The largest oil companies in the U.S. rallied Tuesday, benefiting from surging prices for U.S. and internationally-priced crude oil and outperforming a downturn in the broader market. ExxonMobil added 1.7%, Chevron climbed 1.8% and ConocoPhillips jumped 2.6% as West Texas Intermediate climbed $2.45 or 3.01% per barrel to $84.13, and Brent crude added $2.70, or 2.98%, to reach $93.31 a barrel amid stepped-up ship attacks in the Strait of Hormuz. — Scott Schnipper 3 Hours Ago Cybersecurity stocks take a breather from recent hot streak Traders locked in some of their gains from the cybersecurity sector's big rally, selling shares on Tuesday. The Global X Cybersecurity ETF (BUG) was on track to snap a five-day surge on Tuesday, dragged down by a 2% decline in Cloudflare , and 1% drops in Okta , Zscaler and CrowdStrike . Global X Cybersecurity ETF in the past five trading days -- Darla Mercado 3 Hours Ago Payroll services provider Paychex rises after earnings beat Shares of Paychex were up about 3% on Tuesday after the company reported fiscal second quarter results that surpassed estimates. Paychex on Tuesday Paychex earned $1.30 per share on an adjusted basis on $1.63 billion in revenue, while analysts polled by FactSet sought $1.28 per share and $1.62 billion. The company also narrowed its guidance for earnings growth in the fiscal year ending May 2027, calling for an increase of 8% to 9% year over year. That compares to its earlier growth forecast of 7% to 9% and the FactSet consensus estimate of 8.1%. -- Darla Mercado, Nick Wells 3 Hours Ago Chips ETF heads for third straight losing day A sell-off in semiconductor stocks, triggered by the House passing a package of bills aimed at tightening chip export controls, put the iShares Semiconductor ETF (SOXX) on course for a third straight losing day. The SOXX ETF was last down more than 5%. The iShares Semiconductor ETF (SOXX) on Tuesday Components dragging down the ETF included artificial intelligence chip player Cerebras Systems and Marvell Technology , each down about 9%. Monolithic Power Systems and Astera Labs shed more than 7%, while Teradyne slid 8%. -- Darla Mercado, Nick Wells 5 Hours Ago Hartford Insurance Group shares rise after Raymond James upgrade Shares of Hartford Insurance Group gained nearly 2% after Raymond James upgraded the $34 billion insurer to strong buy from outperform, with a price target of $150 that implies roughly 20% upside from Monday's close. \"We are upgrading HIG to Strong Buy, as its loss selections already reflect higher workers' compensation frequency, and its small and middlemarket business should remain relatively insulated from larger-account pricing pressure,\" analyst C. Gregory Peters wrote Tuesday. — Sarah Min 6 Hours Ago Gilead Sciences gains after FDA approval of blood cancer treatment Gilead Sciences is up 4% premarket Tuesday after the Food and Drug Administration approved the company's new treatment for blood cancer . Gilead agreed to acquire Arcellx, which initially developed the treatment, earlier this year in an $8 billion deal. Patients with persistent multiple myeloma who have tried other treatments are approved to use the the Gilead cell therapy, labeled Zenddyma. Gilead rallies on FDA approval — Toby Burns 6 Hours Ago Rare earths miners gain after chips export bill passes Shares of rare earths miners were higher early Tuesday after Congress approved legislation to tighten AI export controls . MP Materials was up by almost 5%, while USA Rare Earth and Critical Metals rose 2.5% and 3.5%, respectively. MP Materials over the past five days The Wall Street Journal said late Monday that Commerce Secretary Howard Lutnick in his appearance before the Senate Banking Committee last week urged caution on AI export controls, saying China could retaliate by limiting critical minerals exports and pressuring U.S. companies to fill any gaps created by Chinese export controls. — Davis Giangiulio 6 Hours Ago Voyager Technologies awarded contract from NASA Voyager Technologies signage outside the New York Stock Exchange (NYSE) during the company's initial public offering (IPO) in New York, US, on Wednesday, June 11, 2025. Michael Nagle | Bloomberg | Getty Images Voyager Technologies was more than 1% lower Tuesday after soaring 28% over the prior three days. Voyager won a $160 million contract Monday to provide a lunar lander in support of NASA's Commercial Lunar Payload Services and Moon Base program. \"While the company did not disclose the expected timing of revenue recognition, the award is expected to provide upside to the $150mn-$200mn Astrobotic contribution anticipated for 2027, as outlined during 3Q26 earnings,\" BTIG analysts led by Andre Madrid wrote Tuesday. BTIG reiterated a buy recommendation and $50 price target — implying more than 100% upside — on shares of Denver-based Voyager, which has a market capitalization of some $1.4 billion, according to FactSet data. — Paulina Likos, Scott Schnipper 6 Hours Ago Data center stocks fall as Washington moves to shut data center loophole and limit China access Coherent shares over the past three months Data center-related stocks sank early Tuesday as the U.S. moved to close a loophole that allows Chinese companies to access",
+   "article_text": "Stocks making the biggest moves Tuesday: Nvidia, Marvell, Cadence Design, ExxonMobil, SharkNinja & more Skip Navigation Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu Attendees gather at the venue on the day of Nvidia's DC conference in Washington, DC, US, Dec. 1, 2026. Evelyn Hockstein | Reuters Nvidia shares — already under pressure after Congressional passage of new legislation to control the export of the most advanced semiconductors — slid further on Tuesday after S&P Global lowered its credit rating on the embattled chipmaker to AA-. The ratings agency pointed to \"potential export-control violations\" as a driver behind its decision. Elsewhere, oil majors rose alongside surging prices for crude. ExxonMobil , Chevron and ConocoPhillips were higher on the day. Agricultural chemical maker FMC slumped after suspending its quarterly dividend. Amrize climbed after activist investor Elliott Management disclosed a nearly 3.3% stake. Follow along as CNBC highlights the biggest moves of the day. 24 Min Ago SharkNinja slides almost 7% as FDA begins studies safety of LED face masks SharkNinja dropped almost 7% in mid afternoon trading Tuesday after the Food & Drug Administration said it would begin to evaluate safety concerns in connection with Shark Cryoglow & Shark Cryoglow Plus LED face masks. SharkNinja slides Tuesday — Scott Schnipper 2 Hours Ago Cadence Design heads for worst one-day loss since Covid lockdown of March 2020 Artificial intelligence chip designer Cadence Design Systems is having its worst day since March 16, 2020. Cadence fell as much as 13.2% Tuesday and as much as 13.4% the day the Covid lockdown began in 2020. Since closing at $54.60 on that March 16, 2020, Cadence has soared 417%. Cadence briefly fell as much as 13.2% Tuesday — Scott Schnipper, Tom Rotunno 3 Hours Ago Nvidia slide steepens as S&P downgrades credit rating Nvidia CEO Jensen Huang arrives on Capitol Hill for closed-door interviews with the House Foreign Affairs and China Select Committees on December 01, 2026 in Washington, DC. Win Mcnamee | Getty Images S&P Global cut its long-term issuer credit rating on Nvidia to AA- Tuesday, pointing to \"potential export-control violations\" and \"executive oversight.\" Shares of the embattled chip giant were already down as chip stocks came under pressure following the House's passage of a chips export controls measure. Nvidia was last down about 5% on the day. -- Darla Mercado 3 Hours Ago Oil majors rally Tuesday alongside surging prices for crude oil In an aerial view, oil storage tanks are seen at the rail-fed diesel base, Exxon/Mobil Wink Transloading facility on Aug. 13, 2026 in Wink, Texas. Brandon Bell | Getty Images The largest oil companies in the U.S. rallied Tuesday, benefiting from surging prices for U.S. and internationally-priced crude oil and outperforming a downturn in the broader market. ExxonMobil added 1.7%, Chevron climbed 1.8% and ConocoPhillips jumped 2.6% as West Texas Intermediate climbed $2.45 or 3.01% per barrel to $84.13, and Brent crude added $2.70, or 2.98%, to reach $93.31 a barrel amid stepped-up ship attacks in the Strait of Hormuz. — Scott Schnipper 3 Hours Ago Cybersecurity stocks take a breather from recent hot streak Traders locked in some of their gains from the cybersecurity sector's big rally, selling shares on Tuesday. The Global X Cybersecurity ETF (BUG) was on track to snap a five-day surge on Tuesday, dragged down by a 2% decline in Cloudflare , and 1% drops in Okta , Zscaler and CrowdStrike . Global X Cybersecurity ETF in the past five trading days -- Darla Mercado 3 Hours Ago Payroll services provider Paychex rises after earnings beat Shares of Paychex were up about 3% on Tuesday after the company reported fiscal second quarter results that surpassed estimates. Paychex on Tuesday Paychex earned $1.30 per share on an adjusted basis on $1.63 billion in revenue, while analysts polled by FactSet sought $1.28 per share and $1.62 billion. The company also narrowed its guidance for earnings growth in the fiscal year ending May 2027, calling for an increase of 8% to 9% year over year. That compares to its earlier growth forecast of 7% to 9% and the FactSet consensus estimate of 8.1%. -- Darla Mercado, Nick Wells 3 Hours Ago Chips ETF heads for third straight losing day A sell-off in semiconductor stocks, triggered by the House passing a package of bills aimed at tightening chip export controls, put the iShares Semiconductor ETF (SOXX) on course for a third straight losing day. The SOXX ETF was last down more than 5%. The iShares Semiconductor ETF (SOXX) on Tuesday Components dragging down the ETF included artificial intelligence chip player Cerebras Systems and Marvell Technology , each down about 9%. Monolithic Power Systems and Astera Labs shed more than 7%, while Teradyne slid 8%. -- Darla Mercado, Nick Wells 5 Hours Ago Hartford Insurance Group shares rise after Raymond James upgrade Shares of Hartford Insurance Group gained nearly 2% after Raymond James upgraded the $34 billion insurer to strong buy from outperform, with a price target of $150 that implies roughly 20% upside from Monday's close. \"We are upgrading HIG to Strong Buy, as its loss selections already reflect higher workers' compensation frequency, and its small and middlemarket business should remain relatively insulated from larger-account pricing pressure,\" analyst C. Gregory Peters wrote Tuesday. — Sarah Min 6 Hours Ago Gilead Sciences gains after FDA approval of blood cancer treatment Gilead Sciences is up 4% premarket Tuesday after the Food and Drug Administration approved the company's new treatment for blood cancer . Gilead agreed to acquire Arcellx, which initially developed the treatment, earlier this year in an $8 billion deal. Patients with persistent multiple myeloma who have tried other treatments are approved to use the the Gilead cell therapy, labeled Zenddyma. Gilead rallies on FDA approval — Toby Burns 6 Hours Ago Rare earths miners gain after chips export bill passes Shares of rare earths miners were higher early Tuesday after Congress approved legislation to tighten AI export controls . MP Materials was up by almost 5%, while USA Rare Earth and Critical Metals rose 2.5% and 3.5%, respectively. MP Materials over the past five days The Wall Street Journal said late Monday that Commerce Secretary Howard Lutnick in his appearance before the Senate Banking Committee last week urged caution on AI export controls, saying China could retaliate by limiting critical minerals exports and pressuring U.S. companies to fill any gaps created by Chinese export controls. — Davis Giangiulio 6 Hours Ago Voyager Technologies awarded contract from NASA Voyager Technologies signage outside the New York Stock Exchange (NYSE) during the company's initial public offering (IPO) in New York, US, on Wednesday, June 11, 2025. Michael Nagle | Bloomberg | Getty Images Voyager Technologies was more than 1% lower Tuesday after soaring 28% over the prior three days. Voyager won a $160 million contract Monday to provide a lunar lander in support of NASA's Commercial Lunar Payload Services and Moon Base program. \"While the company did not disclose the expected timing of revenue recognition, the award is expected to provide upside to the $150mn-$200mn Astrobotic contribution anticipated for 2027, as outlined during 3Q26 earnings,\" BTIG analysts led by Andre Madrid wrote Tuesday. BTIG reiterated a buy recommendation and $50 price target — implying more than 100% upside — on shares of Denver-based Voyager, which has a market capitalization of some $1.4 billion, according to FactSet data. — Paulina Likos, Scott Schnipper 7 Hours Ago Data center stocks fall as Washington moves to shut data center loophole and limit China access Coherent shares over the past three months Data center-related stocks sank early Tuesday as the U.S. moved to close a loophole that allows Chinese companies to access",
    "source": "CNBC Top",
    "category": "markets",
    "type": "markets",
@@ -676,6 +842,22 @@
    "domain": "investing.com",
    "published": "2026-12-22T19:32:59+00:00",
    "tickers": []
+  },
+  {
+   "id": "beb36ed47e14",
+   "title": "Amazon Is 1 of the Best Large-Cap Growth Stocks to Buy in December and Hold for 20 Years",
+   "link": "https://www.nasdaq.com/articles/amazon-1-best-large-cap-growth-stocks-buy-december-and-hold-20-years",
+   "summary": "Key PointsCEO Andy Jassy thinks AWS could top $1 trillion in annual revenue over the next 10 to 20 years.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-22T19:32:01+00:00",
+   "tickers": [
+    "AMZN"
+   ]
   },
   {
    "id": "030b761a1227",
@@ -1172,9 +1354,9 @@
    "link": "https://www.nasdaq.com/articles/tuesday-12-22-insider-buying-report-bpre-mchp",
    "summary": "Bargain hunters are wise to pay careful attention to insider buying, because although there are many various reasons for an insider to sell a stock, presumably the only reason they would use their hard-earned dollars to make a purchase, is that they expect to make money. Today",
    "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
    "sentiment": "neutral",
    "domain": "nasdaq.com",
    "published": "2026-12-22T19:26:03+00:00",
@@ -1188,8 +1370,8 @@
    "link": "https://www.nasdaq.com/articles/reminder-power-corp-canadas-preferred-shares-series-d-goes-ex-dividend-soon",
    "summary": "On 12/24/26, Power Corp. of Canada's Non-Cumulative First Preferred Shares, Series D (TSX: POW-PRD.TO) will trade ex-dividend, for its quarterly dividend of $0.3125, payable on 1/15/27. As a percentage of POW.PRD's recent share price of $21.30, this dividend works out to approx",
    "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
+   "source": "NASDAQ Markets",
+   "category": "markets",
    "type": "dividend",
    "sentiment": "positive",
    "domain": "nasdaq.com",
@@ -1413,9 +1595,9 @@
    "link": "https://www.nasdaq.com/articles/tuesdays-etf-unusual-volume-femr",
    "summary": "The Fidelity Enhanced Emerging Markets ETF is seeing unusually high volume in afternoon trading Tuesday, with over 1.9 million shares traded versus three month average volume of about 90,000. Shares of FEMR were off about 1.6% on the day. Components of that ETF with the highes",
    "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
    "sentiment": "neutral",
    "domain": "nasdaq.com",
    "published": "2026-12-22T19:16:53+00:00",
@@ -7254,20 +7436,6 @@
    "tickers": []
   },
   {
-   "id": "5dd3f8d92fc1",
-   "title": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
-   "link": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
-   "summary": "Condos still offer a more affordable path to homeownership than detached homes, but buyers hoping for quickly rising property values may be disappointed.",
-   "article_text": "",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "cnbc.com",
-   "published": "2026-12-22T17:30:01+00:00",
-   "tickers": []
-  },
-  {
    "id": "c4126d98f5e0",
    "title": "/C O R R E C T I O N - Highland Opportunities and Income Fund/",
    "link": "https://www.prnewswire.com/news-releases/highland-opportunities-and-income-fund-announces-the-regular-monthly-distribution-302954544.html",
@@ -8752,170 +8920,6 @@
    "tickers": [
     "MSFT"
    ]
-  },
-  {
-   "id": "d323bfa66cd3",
-   "title": "Spain stocks higher at close of trade; IBEX 35 up 0.84%",
-   "link": "https://www.investing.com/news/stock-market-news/spain-stocks-higher-at-close-of-trade-ibex-35-up-084-5100703",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-22T17:08:49+00:00",
-   "tickers": []
-  },
-  {
-   "id": "7dd457c8d13c",
-   "title": "Track Group, Inc. Reports Fiscal 2026 Financial Results",
-   "link": "https://www.nasdaq.com/articles/track-group-inc-reports-fiscal-2026-financial-results",
-   "summary": "Track Group, Inc. reported its financial results for the fiscal year ended September 30, 2026, posting total revenue of $36.9 Million, an increase of approximately 4.9% over total revenue of $35.2M for the year ended September 30, 2025. Operating income for fiscal 2026 was $1.9M",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "earnings",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-22T17:08:46+00:00",
-   "tickers": []
-  },
-  {
-   "id": "a9f44338c6fb",
-   "title": "Tuesday Sector Laggards: Semiconductors, Electronic Equipment & Products",
-   "link": "https://www.nasdaq.com/articles/tuesday-sector-laggards-semiconductors-electronic-equipment-products",
-   "summary": "In trading on Tuesday, semiconductors shares were relative laggards, down on the day by about 6.1%. Helping drag down the group were shares of AXTI, down about 15.3% and shares of Everspin Technologies down about 13.6% on the day. Also lagging the market Tuesday are electronic",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-22T17:08:32+00:00",
-   "tickers": [
-    "AXTI"
-   ]
-  },
-  {
-   "id": "fc3d179e11cb",
-   "title": "Tuesday Sector Leaders: Oil & Gas Exploration & Production, Food Stocks",
-   "link": "https://www.nasdaq.com/articles/tuesday-sector-leaders-oil-gas-exploration-production-food-stocks",
-   "summary": "In trading on Tuesday, oil & gas exploration & production shares were relative leaders, up on the day by about 2.5%. Leading the group were shares of Kosmos Energy, up about 11.8% and shares of Gulfport Energy up about 4.6% on the day. Also showing relative strength ar",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-22T17:08:28+00:00",
-   "tickers": [
-    "GPOR"
-   ]
-  },
-  {
-   "id": "f0254c4f9d67",
-   "title": "Daily Dividend Report: SFBS,TRAK,PBHC,INBK,MOS",
-   "link": "https://www.nasdaq.com/articles/daily-dividend-report-sfbstrakpbhcinbkmos",
-   "summary": "ServisFirst Bancshares today announces: At a meeting held on December 21, 2026, its Board of Directors increased the company's quarterly cash dividend from $0.19 per share to $0.22 per share. The dividend is payable on January 12, 2027 to stockholders of record as of January 4,",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "dividend",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-22T17:08:25+00:00",
-   "tickers": [
-    "MOS"
-   ]
-  },
-  {
-   "id": "5c9a278de445",
-   "title": "8-K - Track Group, Inc. (0001045942) (Filer)",
-   "link": "https://www.sec.gov/Archives/edgar/data/1045942/000143774926040554/0001437749-26-040554-index.htm",
-   "summary": "Filed: 2026-12-22 AccNo: 0001437749-26-040554 Size: 350 KB Item 2.02: Results of Operations and Financial Condition Item 9.01: Financial Statements and Exhibits",
-   "article_text": "",
-   "source": "SEC 8-K Filings",
-   "category": "filings",
-   "type": "8k",
-   "sentiment": "neutral",
-   "domain": "sec.gov",
-   "published": "2026-12-22T17:07:42+00:00",
-   "tickers": []
-  },
-  {
-   "id": "b40f68ba4f24",
-   "title": "Noxilizer Highlights Advantages of Near-Ambient NO₂ Sterilization as New ISO 11040-8:2026 Standard Raises the Bar for Prefilled Syringes",
-   "link": "https://www.prnewswire.com/news-releases/noxilizer-highlights-advantages-of-near-ambient-no-sterilization-as-new-iso-11040-82026-standard-raises-the-bar-for-prefilled-syringes-302973799.html",
-   "summary": "New requirements addressing piston movement and sterile barrier integrity put greater focus on the pressure and thermal stresses created during sterilization. HANOVER, Md., Dec. 21, 2026 /PRNewswire/ -- Noxilizer, Inc., a leader in nitrogen dioxide (NO₂) sterilization technology, today...",
-   "article_text": "",
-   "source": "PR Newswire All",
-   "category": "press",
-   "type": "upgrade",
-   "sentiment": "positive",
-   "domain": "prnewswire.com",
-   "published": "2026-12-22T17:07:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "ff7522f47632",
-   "title": "2026 Marks Year of Momentum for Great American Rail-Trail",
-   "link": "https://www.prnewswire.com/news-releases/2026-marks-year-of-momentum-for-great-american-rail-trail-302973796.html",
-   "summary": "RTC celebrates progress that has been made on nearly 20% of the route since the iconic cross-country trail was announced in 2019 WASHINGTON, Dec. 22, 2026 /PRNewswire/ -- Rails to Trails Conservancy celebrated a year of momentum for the Great American Rail-Trail® in 2026, with new funding...",
-   "article_text": "",
-   "source": "PR Newswire All",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "prnewswire.com",
-   "published": "2026-12-22T17:06:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "142b0727c169",
-   "title": "Comfort Systems: Riding The AI Boom, But Too Risky For Me",
-   "link": "https://seekingalpha.com/article/4979733-comfort-systems-riding-ai-boom-but-too-risky-for-me?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-22T17:04:45+00:00",
-   "tickers": [
-    "FIX"
-   ]
-  },
-  {
-   "id": "8b43236450e6",
-   "title": "GM introduces OnStar AI assistant in 2027 Cadillac LYRIQ",
-   "link": "https://seekingalpha.com/news/4685862-gm-introduces-onstar-ai-assistant-in-2027-cadillac-lyriq?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha M&A",
-   "category": "ma",
-   "type": "ma",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-22T17:04:35+00:00",
-   "tickers": [
-    "GM"
-   ]
-  },
-  {
-   "id": "7e2d20725897",
-   "title": "New Study Reinforces IFPA's Call to Treat Water and Waste Systems as Food Safety Infrastructure",
-   "link": "https://www.prnewswire.com/news-releases/new-study-reinforces-ifpas-call-to-treat-water-and-waste-systems-as-food-safety-infrastructure-302973795.html",
-   "summary": "Center for Produce Safety findings support IFPA's call for monitoring and investment where municipal systems meet growing areas WASHINGTON, Dec. 22, 2026 /PRNewswire/ -- New research from the Center for Produce Safety (CPS) supports a central argument of the International Fresh Produce...",
-   "article_text": "",
-   "source": "PR Newswire All",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "prnewswire.com",
-   "published": "2026-12-22T17:04:00+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -9021,7 +9025,6 @@
   "CLSK": "CleanSpark",
   "F": "Ford Motor",
   "MNDY": "monday.com",
-  "MOS": "The Mosaic",
   "SN": "SharkNinja",
   "SPGI": "S&P Global",
   "UNM": "Unum Group",
@@ -9037,6 +9040,7 @@
   "BCS": "Barclays",
   "CCL": "Carnival",
   "DASH": "DoorDash",
+  "GOOG": "Alphabet",
   "BLSH": "Bullish",
   "CMCSA": "Comcast",
   "CMI": "Cummins",
