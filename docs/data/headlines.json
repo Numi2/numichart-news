@@ -1,8 +1,52 @@
 {
- "generated": "2026-12-22T08:19:38.160092+00:00",
+ "generated": "2026-12-22T08:29:15.717150+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "21a2bfd3ea5f",
+   "title": "Austin Gold to raise up to $2.21M at $0.4903 per share in private placement",
+   "link": "https://seekingalpha.com/news/4685567-austin-gold-to-raise-up-to-221m-at-04903-per-share-in-private-placement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-22T08:23:31+00:00",
+   "tickers": []
+  },
+  {
+   "id": "d72095bb7df7",
+   "title": "WPP taps former Dentsu finance chief Nick Priday as CFO",
+   "link": "https://seekingalpha.com/news/4685573-wpp-taps-former-dentsu-finance-chief-nick-priday-as-cfo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-22T08:21:21+00:00",
+   "tickers": []
+  },
+  {
+   "id": "e90c4b8ff3d5",
+   "title": "BlackRock Real Estate Securities Funds Q3 2026 Commentary",
+   "link": "https://seekingalpha.com/article/4979596-blackrock-real-estate-securities-funds-q3-2026-commentary?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-22T08:20:00+00:00",
+   "tickers": [
+    "BLK"
+   ]
+  },
   {
    "id": "f1c90b3ba984",
    "title": "ASML shares fall around 3% after House passes bill tightening AI export controls",
@@ -8721,48 +8765,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-22T02:12:33+00:00",
    "tickers": []
-  },
-  {
-   "id": "129c20c1c94a",
-   "title": "Cotton Closes Mixed on Monday, with Front Months Falling",
-   "link": "https://www.nasdaq.com/articles/cotton-closes-mixed-monday-front-months-falling",
-   "summary": "Cotton futures were down 53 to 222 points across the board on Monday, with deferreds up 14 to 88 points. Crude oil was up 77 cents per barrel on the session to $82.02, with the US dollar index $0.103 lower on the day. The Seam reported 21,284 bales sold on...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-22T02:11:38+00:00",
-   "tickers": []
-  },
-  {
-   "id": "1b33be5a8f1e",
-   "title": "Wheat Finds Spillover Support on Monday",
-   "link": "https://www.nasdaq.com/articles/wheat-finds-spillover-support-monday",
-   "summary": "The wheat complex posted Monday gains, with spillover support from the corn and beans on Monday. Chicago SRW futures were 7 to 10 1/2 cents in the green at the close. KC wheat futures were 6 3/4 to 9 cents higher across the board on Monday. MPLS Spring wheat futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-22T02:11:37+00:00",
-   "tickers": []
-  },
-  {
-   "id": "05dd9b8d682d",
-   "title": "LendingTree: 3 Key Takeaways for Long-Term Investors",
-   "link": "https://www.nasdaq.com/articles/lendingtree-3-key-takeaways-long-term-investors",
-   "summary": "Key PointsLendingTree generated $100 million in trailing 12-month free cash flow.",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-22T02:10:02+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8842,6 +8844,7 @@
   "WT": "WisdomTree",
   "MSFT": "Office 365",
   "DE": "John Deere",
+  "BLK": "BlackRock",
   "C": "Citigroup",
   "CME": "CME Group",
   "RBA": "RB Global",
