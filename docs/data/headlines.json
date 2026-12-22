@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-22T05:38:45.347643+00:00",
+ "generated": "2026-12-22T05:45:55.473754+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "79dfc58735be",
+   "title": "Trump slaps 100% tariff on anthracite coal imports on national security grounds",
+   "link": "https://seekingalpha.com/news/4685560-trump-slaps-100-tariff-on-anthracite-coal-imports-on-national-security-grounds?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "macro",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-22T05:38:08+00:00",
+   "tickers": []
+  },
+  {
+   "id": "7ac3ffb05b4a",
+   "title": "QYRO Collaborates with Central Saint Martins' MA Narrative Environments Students to Explore Human-Robot Interaction Through Design",
+   "link": "https://www.prnewswire.com/news-releases/qyro-collaborates-with-central-saint-martins-ma-narrative-environments-students-to-explore-human-robot-interaction-through-design-302973371.html",
+   "summary": "Co-dwelling: What Happens When Embodied Intelligence Enters the Home? LONDON, Dec. 22, 2026 /PRNewswire/ -- A seven-week collaboration between QYRO (formerly PrimeBOT) and MA Narrative Environments students at Central Saint Martins (CSM), University of the Arts London, concluded on...",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "press",
+   "sentiment": "neutral",
+   "domain": "prnewswire.com",
+   "published": "2026-12-22T05:37:00+00:00",
+   "tickers": [
+    "MA"
+   ]
+  },
   {
    "id": "398520e2fc45",
    "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
@@ -275,6 +305,20 @@
    "sentiment": "neutral",
    "domain": "prnewswire.com",
    "published": "2026-12-22T05:21:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "21d085e7c52c",
+   "title": "Skydance Had a Rough 2026. 1 Reason Why 2027 Could Get Worse",
+   "link": "https://www.nasdaq.com/articles/skydance-had-rough-2026-1-reason-why-2027-could-get-worse",
+   "summary": "Key PointsSkydance is down nearly 40% in 2026.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-22T05:20:01+00:00",
    "tickers": []
   },
   {
@@ -8762,50 +8806,6 @@
    "tickers": [
     "BX"
    ]
-  },
-  {
-   "id": "c865713b6f88",
-   "title": "Grocery Outlet Holding Corp. Enters into Amended and Restated Senior Secured Credit Facilities",
-   "link": "https://www.nasdaq.com/articles/grocery-outlet-holding-corp-enters-amended-and-restated-senior-secured-credit-facilities",
-   "summary": "Grocery Outlet Holding Corp. entered into an Amended and Restated Credit Agreement on December 18, 2026, with Bank of America, N.A. as administrative agent, collateral agent, letter of credit issuer and swingline lender, along with other financial institutions. The new agreement",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-21T23:49:16+00:00",
-   "tickers": [
-    "BAC"
-   ]
-  },
-  {
-   "id": "fda23d48e6d3",
-   "title": "Nike ends lifetime contract with NBA star Kevin Durant",
-   "link": "https://www.investing.com/news/stock-market-news/nike-ends-lifetime-contract-with-nba-star-kevin-durant-5099188",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-21T23:48:23+00:00",
-   "tickers": []
-  },
-  {
-   "id": "13cf9a4e1df8",
-   "title": "Hisense oživuje svoju víziu kuchyne ako spoločenského centra globálnym debutom PureSmart Duo v Dubaji",
-   "link": "https://www.prnewswire.com/news-releases/hisense-oivuje-svoju-viziu-kuchyne-ako-spoloenskeho-centra-globalnym-debutom-puresmart-duo-v-dubaji-302973199.html",
-   "summary": "QINGDAO, Čína, 22. december 2026 /PRNewswire/ -- Spoločnosť Hisense, popredná globálna značka spotrebnej elektroniky a domácich spotrebičov, predstavila v Dubaji svoju novú chladničku PureSmart Duo. Ide o jej svetovú premiéru, ktorá zároveň predstavuje ďalší míľnik vo vízii značky...",
-   "article_text": "",
-   "source": "PR Newswire All",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "prnewswire.com",
-   "published": "2026-12-21T23:46:00+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8896,6 +8896,7 @@
   "BX": "Blackstone",
   "CRM": "Salesforce",
   "F": "Ford Motor",
+  "MA": "Mastercard",
   "PBF": "PBF Energy",
   "MSFT": "Office 365",
   "DE": "John Deere",
