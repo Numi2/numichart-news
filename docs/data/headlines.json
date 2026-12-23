@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T10:32:18.842728+00:00",
+ "generated": "2026-12-23T10:38:53.903009+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -48,6 +48,20 @@
    "tickers": [
     "SPCX"
    ]
+  },
+  {
+   "id": "cd0bc6d703aa",
+   "title": "Scoop: New AI breakthroughs cut encryption's survival clock",
+   "link": "https://biztoc.com/x/2d94880d343265a8?ref=rss",
+   "summary": "Major security leaders are quietly preparing for the possibility that they have less than six months to move away from modern encryption, drastically shortening the runway many presumed they would have, sources tell Axios. Why it matters: A fresh wave of AI-assisted cryptography research is…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "biztoc.com",
+   "published": "2026-12-23T10:25:15+00:00",
+   "tickers": []
   },
   {
    "id": "e244c9613a95",
@@ -152,6 +166,22 @@
    ]
   },
   {
+   "id": "d36e0a21c779",
+   "title": "‘Our job is to say yes’: Democrats prepare to splinter Trump’s party with populism",
+   "link": "https://biztoc.com/x/930f94871ed6b68c?ref=rss",
+   "summary": "The News Next year won’t be easy for the Republican Party — because ascendant Democrats are ready to indulge President Donald Trump’s populist side. The GOP isn’t aligned on a single explanation for its stunning midterm defeats, but Democrats widely credit voters’ discontent with Trump’s handling…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-23T10:24:58+00:00",
+   "tickers": [
+    "NWSA"
+   ]
+  },
+  {
    "id": "f7ae1b799994",
    "title": "Energy's 2026 surprises: Oil turmoil, AI backlash and climate discord",
    "link": "https://biztoc.com/x/7be9e7f6d3f70aee?ref=rss",
@@ -221,6 +251,20 @@
    "sentiment": "neutral",
    "domain": "seekingalpha.com",
    "published": "2026-12-23T10:22:50+00:00",
+   "tickers": []
+  },
+  {
+   "id": "aafdaea30675",
+   "title": "Indian Shares Reverse Course To End Higher As Oil Prices Slide",
+   "link": "https://www.nasdaq.com/articles/indian-shares-reverse-course-end-higher-oil-prices-slide",
+   "summary": "(RTTNews) - Indian shares reversed early losses to end modestly higher on Wednesday after oil prices fell sharply amid hopes of de-escalation in Iran war.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-23T10:22:07+00:00",
    "tickers": []
   },
   {
@@ -8736,52 +8780,6 @@
     "SNPS",
     "CDNS"
    ]
-  },
-  {
-   "id": "7ecc2cd9b172",
-   "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
-   "link": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
-   "summary": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
-   "article_text": "",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "cnbc.com",
-   "published": "2026-12-23T04:45:19+00:00",
-   "tickers": []
-  },
-  {
-   "id": "9a9743dc4e77",
-   "title": "Gilead Sciences Shares Slip Overnight",
-   "link": "https://biztoc.com/x/6af897e760f71e77?ref=rss",
-   "summary": "Gilead Sciences shares edged lower overnight following FDA approval of its new cancer therapy, reversing some gains from the regular session.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-23T04:30:23+00:00",
-   "tickers": [
-    "GILD"
-   ]
-  },
-  {
-   "id": "382de1417e28",
-   "title": "Zohran Mamdani More Popular With Young Jewish Voters Than Shapiro or Ossoff",
-   "link": "https://biztoc.com/x/13b743cc324d3d4b?ref=rss",
-   "summary": "New York City Mayor Zohran Mamdani is more popular among younger Jewish Americans than two prominent Jewish Democrats, Pennsylvania Governor Josh Shapiro and Georgia Senator Jon Ossoff, according to a new poll. A University of Maryland-Ipsos survey found that 55 percent of Jewish Americans ages 18…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-23T04:30:20+00:00",
-   "tickers": [
-    "BPOP"
-   ]
   }
  ],
  "ticker_names": {
@@ -8831,7 +8829,6 @@
   "ANET": "Arista Networks",
   "CI": "The Cigna Group",
   "DIS": "The Walt Disney",
-  "GILD": "Gilead Sciences",
   "LMT": "Lockheed Martin",
   "TEL": "TE Connectivity",
   "META": "Meta Platforms",
@@ -8879,7 +8876,6 @@
   "SQ": "Cash App",
   "FOX": "Fox Corp",
   "BLSH": "Bullish",
-  "BPOP": "Popular",
   "CVNA": "Carvana",
   "CVX": "Chevron",
   "IVZ": "Invesco",
