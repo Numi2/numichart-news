@@ -1,8 +1,266 @@
 {
- "generated": "2026-12-23T11:21:19.248752+00:00",
+ "generated": "2026-12-23T11:27:36.890214+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "3155e78f07c9",
+   "title": "Aura Minerals secures copper-gold rights in Brazil’s Carajás",
+   "link": "https://www.investing.com/news/company-news/aura-minerals-secures-coppergold-rights-in-brazils-carajas-93CH-5102154",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2026-12-23T11:24:39+00:00",
+   "tickers": []
+  },
+  {
+   "id": "00d381386205",
+   "title": "Concord Acquisition Corp II extends deadline for business combination to 2027",
+   "link": "https://www.investing.com/news/sec-filings/concord-acquisition-corp-ii-extends-deadline-for-business-combination-to-2027-93CH-5102153",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-23T11:24:21+00:00",
+   "tickers": []
+  },
+  {
+   "id": "46f176e77970",
+   "title": "HP Inc.: Not Even A 29% Drop Could Break The Cash Flow Story (Rating Upgrade)",
+   "link": "https://seekingalpha.com/article/4979904-hp-inc-not-even-29-percent-drop-could-break-cash-flow-story-rating-upgrade?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-23T11:24:20+00:00",
+   "tickers": []
+  },
+  {
+   "id": "b253b37e8c0d",
+   "title": "8-K - AMASS BRANDS (0001851491) (Filer)",
+   "link": "https://www.sec.gov/Archives/edgar/data/1851491/000157587226000849/0001575872-26-000849-index.htm",
+   "summary": "Filed: 2026-12-23 AccNo: 0001575872-26-000849 Size: 333 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 5.07: Submission of Matters to a Vote of Security Holders Item 9.01: Financial Statements and Exhibits",
+   "article_text": "",
+   "source": "SEC 8-K Filings",
+   "category": "filings",
+   "type": "8k",
+   "sentiment": "neutral",
+   "domain": "sec.gov",
+   "published": "2026-12-23T11:21:48+00:00",
+   "tickers": []
+  },
+  {
+   "id": "f9d1f070f5fe",
+   "title": "New NOK 180 million order for GNSS On-Board Units",
+   "link": "https://www.globenewswire.com/news-release/2026/12/23/3426644/0/en/new-nok-180-million-order-for-gnss-on-board-units.html",
+   "summary": "NORBIT today announces that its Connectivity segment has entered into a new agreement to supply GNSS On-Board Units to an existing client.",
+   "article_text": "",
+   "source": "GlobeNewswire",
+   "category": "press",
+   "type": "press",
+   "sentiment": "neutral",
+   "domain": "globenewswire.com",
+   "published": "2026-12-23T11:21:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "5de198aca234",
+   "title": "Erste Group downgrades eBay stock rating on restructuring and GameStop deal risk",
+   "link": "https://www.investing.com/news/analyst-ratings/erste-group-downgrades-ebay-stock-rating-on-restructuring-and-gamestop-deal-risk-93CH-5102142",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "investing.com",
+   "published": "2026-12-23T11:20:50+00:00",
+   "tickers": [
+    "GME",
+    "EBAY"
+   ]
+  },
+  {
+   "id": "bb654224ff68",
+   "title": "Erste Group upgrades Broadcom stock rating on AI revenue surge",
+   "link": "https://www.investing.com/news/analyst-ratings/erste-group-upgrades-broadcom-stock-rating-on-ai-revenue-surge-93CH-5102140",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2026-12-23T11:20:46+00:00",
+   "tickers": [
+    "AVGO"
+   ]
+  },
+  {
+   "id": "780a01e80242",
+   "title": "SpaceX stock rating upgraded by Erste Group on AI and Starlink growth",
+   "link": "https://www.investing.com/news/analyst-ratings/spacex-stock-rating-upgraded-by-erste-group-on-ai-and-starlink-growth-93CH-5102141",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2026-12-23T11:20:46+00:00",
+   "tickers": [
+    "SPCX"
+   ]
+  },
+  {
+   "id": "12a4be5b58e5",
+   "title": "News Corp updates on ongoing $1 billion stock repurchase program",
+   "link": "https://www.investing.com/news/sec-filings/news-corp-updates-on-ongoing-1-billion-stock-repurchase-program-93CH-5102139",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "dividend",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2026-12-23T11:20:42+00:00",
+   "tickers": [
+    "NWSA"
+   ]
+  },
+  {
+   "id": "576b52866b26",
+   "title": "$1,000 Invested in SoFi Stock at Its 2022 Low Is Worth About $3,000, Even After This Year's Drop",
+   "link": "https://www.nasdaq.com/articles/1000-invested-sofi-stock-its-2022-low-worth-about-3000-even-after-years-drop",
+   "summary": "Key PointsShares of online bank SoFi Technologies soared coming out of 2022’s bear market.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-23T11:20:02+00:00",
+   "tickers": [
+    "SOFI"
+   ]
+  },
+  {
+   "id": "0196dd5e4806",
+   "title": "S&P 500 Sell-Off: Why History Says Doing Nothing Is Often the Best Investing Move",
+   "link": "https://www.nasdaq.com/articles/sp-500-sell-why-history-says-doing-nothing-often-best-investing-move",
+   "summary": "Key PointsThe Dow Jones Industrial Average rallied more than 1,000 points on Dec. 17, while the Nasdaq rose 972 points.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-23T11:20:02+00:00",
+   "tickers": [
+    "NDAQ"
+   ]
+  },
+  {
+   "id": "cc46d9130053",
+   "title": "Why Strategy's Lower Bitcoin Floor Isn't Good News for Stockholders",
+   "link": "https://www.nasdaq.com/articles/why-strategys-lower-bitcoin-floor-isnt-good-news-stockholders",
+   "summary": "Key PointsStrategy's \"Bitcoin floor\" fell to $16,152 from $25,414 in May.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-23T11:20:02+00:00",
+   "tickers": [
+    "MSTR",
+    "NWSA"
+   ]
+  },
+  {
+   "id": "5525fc1dd80c",
+   "title": "Aura Minerals Secures Exclusive Copper and Gold Rights in the Carajás Mineral Province in Brazil",
+   "link": "https://www.globenewswire.com/news-release/2026/12/23/3426643/0/en/aura-minerals-secures-exclusive-copper-and-gold-rights-in-the-caraj%C3%A1s-mineral-province-in-brazil.html",
+   "summary": "ROAD TOWN, British Virgin Islands, Dec. 23, 2026 (GLOBE NEWSWIRE) -- Aura Minerals Inc. (NASDAQ: AUGO and B3: AURA33) (“Aura” or the “Company”) is pleased to announce that its subsidiary Aura Carajás has entered into a definitive agreement (the \"Agreement\") with Ligga S.A. (\"Ligga\") securing exclusive rights to copper, gold and associated metals over four exploration-stage mineral rights totalling approximately 17,694.49 hectares in the Carajás Mineral Province, near Parauapebas, Pará State, Brazil. The mineral rights are located approximately 30 km from the Company's Carajás copper project. The area has been the subject of extensive historical work, including 45 diamond drill holes totalling 11,171 metres and geophysical surveys. Validation drilling at the Ponkan target intersected 53.0 metres at 0.71% Cu from 151.0 metres, including 9.0 metres at 1.26% Cu, and 30.0 metres at 0.70% Cu from 106.0 metres, including 11.0 metres at 1.08% Cu, both in hole PKN-DH092. Aura obtains these",
+   "article_text": "",
+   "source": "GlobeNewswire",
+   "category": "press",
+   "type": "press",
+   "sentiment": "positive",
+   "domain": "globenewswire.com",
+   "published": "2026-12-23T11:20:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "64abcf352af1",
+   "title": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
+   "link": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories",
+   "summary": "",
+   "article_text": "",
+   "source": "MarketWatch",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "negative",
+   "domain": "marketwatch.com",
+   "published": "2026-12-23T11:19:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "e5d61d08f190",
+   "title": "Analysis-Fertilizer maker CF faces dimmer outlook after Iran war windfall",
+   "link": "https://www.investing.com/news/stock-market-news/analysisfertilizer-maker-cf-faces-dimmer-outlook-after-iran-war-windfall-5102096",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "guidance",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-23T11:18:37+00:00",
+   "tickers": [
+    "CF"
+   ]
+  },
+  {
+   "id": "c7cce685d07f",
+   "title": "Trump to sign first farm bill since 2018 at Mar-a-Lago",
+   "link": "https://www.investing.com/news/commodities-news/trump-to-sign-first-farm-bill-since-2018-at-maralago-5102098",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-23T11:18:20+00:00",
+   "tickers": []
+  },
+  {
+   "id": "7fbd3f325fd2",
+   "title": "Verne, Pony.ai and Uber plan Berlin robotaxi testing in early 2027",
+   "link": "https://seekingalpha.com/news/4686034-verne-pony-ai-and-uber-plan-berlin-robotaxi-testing-in-early-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-23T11:18:13+00:00",
+   "tickers": [
+    "UBER"
+   ]
+  },
   {
    "id": "c1cdd9cce2d8",
    "title": "2027 Market Outlook: Wall Street's Long Golden Age Is Tarnished As We Enter A New Era",
@@ -15,6 +273,34 @@
    "sentiment": "neutral",
    "domain": "seekingalpha.com",
    "published": "2026-12-23T11:17:13+00:00",
+   "tickers": []
+  },
+  {
+   "id": "2e7e58f7df94",
+   "title": "Blueport Acquisition shareholders to vote on SingAuto business combination and Abu Dhabi asset sale",
+   "link": "https://www.investing.com/news/sec-filings/blueport-acquisition-shareholders-to-vote-on-singauto-business-combination-and-abu-dhabi-asset-sale-93CH-5102134",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-23T11:17:07+00:00",
+   "tickers": []
+  },
+  {
+   "id": "39136d7911d1",
+   "title": "AM Markets: China weighs chip curbs, Trump reviews bill, and more",
+   "link": "https://seekingalpha.com/news/4686030-am-markets-china-weighs-chip-curbs-trump-reviews-bill-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-23T11:16:33+00:00",
    "tickers": []
   },
   {
@@ -76,6 +362,34 @@
    "tickers": [
     "SPCX"
    ]
+  },
+  {
+   "id": "87c531088411",
+   "title": "TomTom launches €15 mln share buyback program; shares jump 5%",
+   "link": "https://www.investing.com/news/stock-market-news/tomtom-launches-15-mln-share-buyback-program-shares-jump-5-93CH-5102115",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "dividend",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2026-12-23T11:12:56+00:00",
+   "tickers": []
+  },
+  {
+   "id": "f39edc756853",
+   "title": "Major chip-gear makers facing revenue risks from tighter US curbs on China",
+   "link": "https://www.investing.com/news/stock-market-news/factboxmajor-chipgear-makers-facing-revenue-risks-from-tighter-us-curbs-on-china-5101454",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-23T11:12:33+00:00",
+   "tickers": []
   },
   {
    "id": "0e9efc3e7404",
@@ -580,6 +894,20 @@
    ]
   },
   {
+   "id": "2334bafcba02",
+   "title": "Kering drops to 10-year low as investors lose patience with Gucci turnaround",
+   "link": "https://www.investing.com/news/stock-market-news/kering-drops-to-10year-low-as-investors-lose-patience-with-gucci-turnaround-5102100",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "investing.com",
+   "published": "2026-12-23T11:07:43+00:00",
+   "tickers": []
+  },
+  {
    "id": "ca4a8f24d144",
    "title": "RoboSense Launches Safety Airy, the World's First 3D Safety LiDAR Certified by TÜV Rheinland",
    "link": "https://www.prnewswire.com/news-releases/robosense-launches-safety-airy-the-worlds-first-3d-safety-lidar-certified-by-tuv-rheinland-302974308.html",
@@ -636,6 +964,34 @@
    "sentiment": "neutral",
    "domain": "investing.com",
    "published": "2026-12-23T11:05:32+00:00",
+   "tickers": []
+  },
+  {
+   "id": "304d37fce7f6",
+   "title": "The S&P 500 Is Having a Rare Down December. History Says This Is What Happens in 2027.",
+   "link": "https://www.nasdaq.com/articles/sp-500-having-rare-down-december-history-says-what-happens-2027",
+   "summary": "Key PointsStocks slid sharply to start December.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-23T11:05:02+00:00",
+   "tickers": []
+  },
+  {
+   "id": "3ab6a28b44c6",
+   "title": "Nvidia Isn't the Only AI Stock Down 30%. Here Are 2 Others I'd Buy for 2027.",
+   "link": "https://www.nasdaq.com/articles/nvidia-isnt-only-ai-stock-down-30-here-are-2-others-id-buy-2027",
+   "summary": "Key PointsThe memory chip cycle may not wind down anytime soon.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-23T11:05:02+00:00",
    "tickers": []
   },
   {
@@ -813,20 +1169,6 @@
    "sentiment": "neutral",
    "domain": "investing.com",
    "published": "2026-12-23T11:00:54+00:00",
-   "tickers": []
-  },
-  {
-   "id": "f39edc756853",
-   "title": "Major chip-gear makers facing revenue risks from tighter US curbs on China",
-   "link": "https://www.investing.com/news/stock-market-news/factboxmajor-chipgear-makers-facing-revenue-risks-from-tighter-us-curbs-on-china-5101454",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-23T11:00:40+00:00",
    "tickers": []
   },
   {
@@ -1211,20 +1553,6 @@
    "sentiment": "neutral",
    "domain": "cnbc.com",
    "published": "2026-12-23T10:54:02+00:00",
-   "tickers": []
-  },
-  {
-   "id": "64abcf352af1",
-   "title": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
-   "link": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories",
-   "summary": "",
-   "article_text": "",
-   "source": "MarketWatch",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "negative",
-   "domain": "marketwatch.com",
-   "published": "2026-12-23T10:53:00+00:00",
    "tickers": []
   },
   {
@@ -8462,332 +8790,6 @@
    "domain": "globenewswire.com",
    "published": "2026-12-23T06:18:00+00:00",
    "tickers": []
-  },
-  {
-   "id": "b007af704b9d",
-   "title": "中金公司榮獲IFR Asia亞洲年度最佳投行，境外股權承銷業務重奪榜首",
-   "link": "https://www.globenewswire.com/news-release/2026/12/23/3426568/0/zh-hant/%E4%B8%AD%E9%87%91%E5%85%AC%E5%8F%B8%E6%A6%AE%E7%8D%B2ifr-asia%E4%BA%9E%E6%B4%B2%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3%E6%8A%95%E8%A1%8C-%E5%A2%83%E5%A4%96%E8%82%A1%E6%AC%8A%E6%89%BF%E9%8A%B7%E6%A5%AD%E5%8B%99%E9%87%8D%E5%A5%AA%E6%A6%9C%E9%A6%96.html",
-   "summary": "",
-   "article_text": "",
-   "source": "GlobeNewswire",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "globenewswire.com",
-   "published": "2026-12-23T06:18:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "db3e6067e372",
-   "title": "U.S. court finds FBI violated domestic surveillance rules",
-   "link": "https://www.cnbc.com/2026/12/23/us-court-finds-fbi-violated-domestic-surveillance-rules.html",
-   "summary": "U.S. intelligence officials released a court ruling showing that the FBI had violated rules governing a contentious domestic surveillance program.",
-   "article_text": "",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "cnbc.com",
-   "published": "2026-12-23T06:16:45+00:00",
-   "tickers": []
-  },
-  {
-   "id": "93aa4f3fcc66",
-   "title": "Boxlight approves 1-for-12 reverse split to regain Nasdaq bid price compliance",
-   "link": "https://seekingalpha.com/news/4685995-boxlight-approves-1-for-12-reverse-split-to-regain-nasdaq-bid-price-compliance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha M&A",
-   "category": "ma",
-   "type": "ma",
-   "sentiment": "positive",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-23T06:13:35+00:00",
-   "tickers": [
-    "NDAQ"
-   ]
-  },
-  {
-   "id": "42915d17df69",
-   "title": "2027 Outlook: Rotation Against AI To Continue, Buy Software Stocks",
-   "link": "https://seekingalpha.com/article/4979861-2027-outlook-rotation-against-ai-to-continue-buy-software-stocks?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "guidance",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-23T06:12:12+00:00",
-   "tickers": []
-  },
-  {
-   "id": "5e6be8cbc923",
-   "title": "SpaceX Conducts First Ever Recovery Of Entire Starship Rocket",
-   "link": "https://www.nasdaq.com/articles/spacex-conducts-first-ever-recovery-entire-starship-rocket",
-   "summary": "(RTTNews) - Space Exploration Technologies Corp. (SPCX), known as SpaceX, announced a milestone by recovering an entire Starship orbital rocket for the first time. The mission completed the first ever launch and return of a Super Heavy V3 booster.",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-23T06:09:44+00:00",
-   "tickers": [
-    "SPCX"
-   ]
-  },
-  {
-   "id": "2210af3c77bf",
-   "title": "Hogs Fall Lower on Tuesday with Pork Pressure",
-   "link": "https://www.nasdaq.com/articles/hogs-fall-lower-tuesday-pork-pressure",
-   "summary": "Lean hog futures were down on Tuesday, pressured by new lows in the pork cutout and falling 55 cents to $1.77. USDA’s national base hog price was reported at $34.55 on Tuesday afternoon, up 33 cents from their prior number. The CME Lean Hog Index was down 60 cents on...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-23T06:09:13+00:00",
-   "tickers": [
-    "CME"
-   ]
-  },
-  {
-   "id": "a04523b24541",
-   "title": "Bitmine Immersion Technologies (BMNR) annuncia che le partecipazioni in ETH hanno raggiunto 6.116.000 token e che il valore complessivo delle disponibilità in criptovalute, liquidità e titoli negoziabili ammonta a 9,8 miliardi di dollari",
-   "link": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-annuncia-che-le-partecipazioni-in-eth-hanno-raggiunto-6-116-000-token-e-che-il-valore-complessivo-delle-disponibilita-in-criptovalute-liquidita-e-titoli-negoziabili-ammonta-a-9-8-miliardi-di--302974199.html",
-   "summary": "Bitmine possiede il 5,00% dell'offerta complessiva di ETH, pari a 122,3 milioni di token, raggiungendo in soli 17 mesi il 100% dell'obiettivo \"Alchemy of 5%\" Bitmine ha riacquistato nell'ultima settimana 10.276 azioni privilegiate perpetue BMNP al 9,5%, a un prezzo medio di 94,51 dollari...",
-   "article_text": "",
-   "source": "PR Newswire Fin",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "prnewswire.com",
-   "published": "2026-12-23T06:09:00+00:00",
-   "tickers": [
-    "BMNR",
-    "ETH"
-   ]
-  },
-  {
-   "id": "d9b8daf979ae",
-   "title": "Baird initiates Avalyn Pharma stock with Outperform, $75 target",
-   "link": "https://www.investing.com/news/analyst-ratings/baird-initiates-avalyn-pharma-stock-with-outperform-75-target-93CH-5101967",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "positive",
-   "domain": "investing.com",
-   "published": "2026-12-23T06:07:02+00:00",
-   "tickers": []
-  },
-  {
-   "id": "ff3d071ed00b",
-   "title": "Mitsubishi Electric invests in Starlab Space to target post-ISS commercial resupply",
-   "link": "https://seekingalpha.com/news/4685999-mitsubishi-electric-invests-in-starlab-space-to-target-post-iss-commercial-resupply?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha M&A",
-   "category": "ma",
-   "type": "ma",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-23T06:04:08+00:00",
-   "tickers": []
-  },
-  {
-   "id": "b403f9a5b2c4",
-   "title": "WA power outages continue after snow interrupts big travel week",
-   "link": "https://biztoc.com/x/da8cc865f7332607?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-23T06:03:47+00:00",
-   "tickers": []
-  },
-  {
-   "id": "58d0b6f22516",
-   "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
-   "link": "https://biztoc.com/x/632ba3cfc7951ee4?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-23T06:03:36+00:00",
-   "tickers": []
-  },
-  {
-   "id": "add94d756836",
-   "title": "Data-Center Developers Scorned in the U.S. See a Welcome Mat in Canada",
-   "link": "https://biztoc.com/x/78b228611ecb9613?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-23T06:03:22+00:00",
-   "tickers": []
-  },
-  {
-   "id": "aab9e5ef87b6",
-   "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
-   "link": "https://biztoc.com/x/614ba587fbf67722?ref=rss",
-   "summary": "Vercel Security Checkpoint cle1::1798005771-9ZOy6kfbgKaof4b464d1S0RrIbDjOsgx-223da0f33d71",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-23T06:03:16+00:00",
-   "tickers": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "dcc23cc87dac",
-   "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
-   "link": "https://biztoc.com/x/6ec6aae8f8530e91?ref=rss",
-   "summary": "In today's newsletter, Anthropic's cryptography research sends Zcash soaring; Circle makes $300 million bet on onchain derivatives with Variational; and more.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-23T06:03:16+00:00",
-   "tickers": []
-  },
-  {
-   "id": "fd4ed25daa7f",
-   "title": "This S&P 500 Stock Is Up 745% in 2026, and It Doesn't Make Chips",
-   "link": "https://biztoc.com/x/c51b51644ecafefe?ref=rss",
-   "summary": "Wall Street spent 2026 chasing artificial intelligence (AI), yet the S&P 500's top stock sells no chips, servers, or software. Its shares are up about 745% from their 2025 close. The company behind the rally lost $2.79 billion in the 12 months through September, despite a profitable third quarter.…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-23T06:03:14+00:00",
-   "tickers": []
-  },
-  {
-   "id": "3769bf38b16d",
-   "title": "Kyiv death toll rises to 2, number of injured to 18",
-   "link": "https://biztoc.com/x/1524198edd46b89e?ref=rss",
-   "summary": "The death toll from Russia's overnight attack on Kyiv has risen to two, while the number of injured increased to 18, Ukrainian outlet Suspilne News reported.All the fires caused by the attack were ext...",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-23T06:03:12+00:00",
-   "tickers": [
-    "NWSA"
-   ]
-  },
-  {
-   "id": "7c99fd0cada8",
-   "title": "Sam Altman Quietly Building Giant Doomsday Compound",
-   "link": "https://biztoc.com/x/b0ae3c68a759a2cf?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-23T06:03:09+00:00",
-   "tickers": []
-  },
-  {
-   "id": "ae497a927c1f",
-   "title": "Hedge Fund Indus Eyes More Japan Tech Stocks After Buying Dip",
-   "link": "https://biztoc.com/x/1dc0236ee7f407bb?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-23T06:03:09+00:00",
-   "tickers": []
-  },
-  {
-   "id": "7612f16b77b3",
-   "title": "Amtrak suspends rail service between Portland, Seattle due to severe weather",
-   "link": "https://biztoc.com/x/d96e809b7c8406a4?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-12-23T06:03:08+00:00",
-   "tickers": []
-  },
-  {
-   "id": "343a99c58143",
-   "title": "Stock Looks Rich Against Its Earnings Outlook",
-   "link": "https://biztoc.com/x/fce6b270e7af4076?ref=rss",
-   "summary": "IonQ has been on a volatile ride, with big swings in the share price now forcing a closer look at what investors are actually paying for its earnings. After a strong multi year move and fresh headlines around quantum security and commercial demand, the question is whether the current valuation…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "guidance",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-23T06:03:05+00:00",
-   "tickers": [
-    "IONQ"
-   ]
-  },
-  {
-   "id": "ab5e847ba35c",
-   "title": "Matt Clifford on where the food is good and why",
-   "link": "https://biztoc.com/x/de8b862a60cbb01c?ref=rss",
-   "summary": "Borrowing an approach from the economist Joel Waldfogel, I ran this for 87 cuisines, using ~280,000 restaurant listings in 25 countries and adjusting for migration and distance. Then I added three opinion-based measures: YouGov asked 25,000 people in 24 countries whether they liked the cuisines…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-23T06:03:04+00:00",
-   "tickers": []
-  },
-  {
-   "id": "f183eb2ea568",
-   "title": "S&P 500’s Rebound Is Not An All-Clear Signal Yet, But This Market Strategist Sees Opportunity In Media Stocks Like NFLX And LYV",
-   "link": "https://biztoc.com/x/04b6300832c6f945?ref=rss",
-   "summary": "Davidson says the S&P 500 needs to break key technical levels before confirming a sustained recovery. - Davidson sees media and entertainment companies gaining from AI-driven productivity, increased leisure time and restructuring. - North American box office revenue is set to exceed $10 billion in…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-23T06:03:04+00:00",
-   "tickers": [
-    "NFLX",
-    "LYV"
-   ]
   }
  ],
  "ticker_names": {
@@ -8804,10 +8806,10 @@
   "SIL": "Global X Silver Miners ETF",
   "ICE": "Intercontinental Exchange",
   "JEF": "Jefferies Financial Group",
-  "LYV": "Live Nation Entertainment",
   "CFG": "Citizens Financial Group",
   "GS": "The Goldman Sachs Group",
   "AMD": "Advanced Micro Devices",
+  "CF": "CF Industries Holdings",
   "NBIX": "Neurocrine Biosciences",
   "USO": "United States Oil Fund",
   "VZ": "Verizon Communications",
@@ -8828,6 +8830,7 @@
   "DELL": "Dell Technologies",
   "LPX": "Louisiana-Pacific",
   "MU": "Micron Technology",
+  "SOFI": "SoFi Technologies",
   "TXN": "Texas Instruments",
   "UBER": "Uber Technologies",
   "BWXT": "BWX Technologies",
@@ -8878,12 +8881,13 @@
   "PARA": "Paramount+",
   "BLK": "BlackRock",
   "C": "Citigroup",
-  "CME": "CME Group",
   "OS": "OneStream",
   "ADBE": "Photoshop",
   "NWSA": "News Corp",
+  "AVGO": "Broadcom",
   "BCS": "Barclays",
   "FTNT": "Fortinet",
+  "GME": "GameStop",
   "GOOG": "Alphabet",
   "SQ": "Cash App",
   "FOX": "Fox Corp",
@@ -8903,7 +8907,7 @@
   "INTC": "Intel",
   "KKR": "KKR &",
   "DAVE": "Dave",
-  "IONQ": "IonQ",
+  "EBAY": "eBay",
   "OKTA": "Okta",
   "T": "AT&T",
   "TREX": "Trex"
