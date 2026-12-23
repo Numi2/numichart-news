@@ -1,8 +1,53 @@
 {
- "generated": "2026-12-23T08:46:13.752077+00:00",
+ "generated": "2026-12-23T08:52:38.252358+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "cc9003a8a266",
+   "title": "Nxera Pharma’s Partner Neurocrine Biosciences Doses First Patient in Phase 2 Trial of NBI-1117567 for Cognitive Impairment in Alzheimer’s Disease",
+   "link": "https://www.globenewswire.com/news-release/2026/12/23/3426585/0/en/nxera-pharma-s-partner-neurocrine-biosciences-doses-first-patient-in-phase-2-trial-of-nbi-1117567-for-cognitive-impairment-in-alzheimer-s-disease.html",
+   "summary": "Tokyo, Japan and Cambridge, UK, 23 December 2026 – Nxera Pharma Co., Ltd. (“Nxera” or “the Company”; TSE 4565) announces that its partner Neurocrine Biosciences Inc. (“Neurocrine”; Nasdaq: NBIX) has dosed the first patient in a Phase 2 clinical study of NBI-1117567 (“NBI-’567”) in adults with mild to moderate Alzheimer’s disease.",
+   "article_text": "",
+   "source": "GlobeNewswire",
+   "category": "press",
+   "type": "fda",
+   "sentiment": "neutral",
+   "domain": "globenewswire.com",
+   "published": "2026-12-23T08:48:00+00:00",
+   "tickers": [
+    "NBIX",
+    "NDAQ"
+   ]
+  },
+  {
+   "id": "39a5423e2287",
+   "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+   "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+   "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "cnbc.com",
+   "published": "2026-12-23T08:46:15+00:00",
+   "tickers": []
+  },
+  {
+   "id": "b8bb94664c23",
+   "title": "Answers To 3 Key Questions About Yields, The Fed, And AI Debt",
+   "link": "https://seekingalpha.com/article/4979882-answers-to-3-key-questions-about-yields-fed-ai-debt?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "macro",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-23T08:45:00+00:00",
+   "tickers": []
+  },
   {
    "id": "19b01e1d8b3a",
    "title": "Super Micro Computer: An Undervalued Play On The AI Server Boom",
@@ -3737,20 +3782,6 @@
    "sentiment": "negative",
    "domain": "investing.com",
    "published": "2026-12-23T06:00:04+00:00",
-   "tickers": []
-  },
-  {
-   "id": "39a5423e2287",
-   "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-   "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
-   "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
-   "article_text": "",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "cnbc.com",
-   "published": "2026-12-23T06:00:01+00:00",
    "tickers": []
   },
   {
@@ -8756,36 +8787,6 @@
    "domain": "investing.com",
    "published": "2026-12-23T01:44:29+00:00",
    "tickers": []
-  },
-  {
-   "id": "0e470b824503",
-   "title": "GTCR nears deal to acquire Applied Systems from Hellman & Friedman - Reuters",
-   "link": "https://www.investing.com/news/stock-market-news/gtcr-nears-deal-to-acquire-applied-systems-from-hellman--friedman--reuters-5101782",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "ma",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-23T01:43:20+00:00",
-   "tickers": [
-    "AMAT"
-   ]
-  },
-  {
-   "id": "50286a474906",
-   "title": "Robbins LLP Urges GOF Stockholders Who Lost Money Investing in Guggenheim Strategic Opportunities Fund to Contact the Firm for Information About Leading the Class Action",
-   "link": "https://www.prnewswire.com/news-releases/robbins-llp-urges-gof-stockholders-who-lost-money-investing-in-guggenheim-strategic-opportunities-fund-to-contact-the-firm-for-information-about-leading-the-class-action-302974020.html",
-   "summary": "SAN DIEGO, Dec. 22, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all persons and entities that purchased or otherwise acquired Guggenheim Strategic Opportunities Fund (NYSE: GOF): (a) common stock in connection...",
-   "article_text": "",
-   "source": "PR Newswire All",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "prnewswire.com",
-   "published": "2026-12-23T01:43:00+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8812,6 +8813,7 @@
   "AMD": "Advanced Micro Devices",
   "CDNS": "Cadence Design Systems",
   "CHTR": "Charter Communications",
+  "NBIX": "Neurocrine Biosciences",
   "USO": "United States Oil Fund",
   "VZ": "Verizon Communications",
   "WBD": "Warner Bros. Discovery",
@@ -8828,7 +8830,6 @@
   "PANW": "Palo Alto Networks",
   "SPOT": "Spotify Technology",
   "RBLX": "Roblox Corporation",
-  "AMAT": "Applied Materials",
   "HOOD": "Robinhood Markets",
   "LPX": "Louisiana-Pacific",
   "MU": "Micron Technology",
