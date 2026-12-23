@@ -1,15 +1,63 @@
 {
- "generated": "2026-12-23T03:38:24.626212+00:00",
+ "generated": "2026-12-23T03:45:30.332693+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "16f1870ccfd3",
+   "title": "KB Home expects 2,000-2,100 Q1 2027 deliveries while targeting $20,000 cost reduction per home",
+   "link": "https://seekingalpha.com/news/4685987-kb-home-expects-2000minus-2100-q1-2027-deliveries-while-targeting-20000-cost-reduction-per?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-23T03:39:56+00:00",
+   "tickers": [
+    "KBH"
+   ]
+  },
+  {
+   "id": "d6c983208720",
+   "title": "FDL: Proven Dividend Strength, But Growth Risks Are Rising",
+   "link": "https://seekingalpha.com/article/4979845-fdl-proven-dividend-strength-but-growth-risks-are-rising?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "dividend",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-23T03:39:40+00:00",
+   "tickers": [
+    "FDL"
+   ]
+  },
+  {
+   "id": "ebaad1085e8b",
+   "title": "KB Home (KBH) Q4 2026 Earnings Call Transcript",
+   "link": "https://seekingalpha.com/article/4979820-kb-home-kbh-q4-2026-earnings-call-transcript?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-23T03:38:59+00:00",
+   "tickers": [
+    "KBH"
+   ]
+  },
   {
    "id": "d12ae694a242",
    "title": "JETRO and Coolwater Capital Announce Third Japan Fund Accelerator Cohort, Expanding to Corporate Venture Capital",
    "link": "https://www.prnewswire.com/news-releases/jetro-and-coolwater-capital-announce-third-japan-fund-accelerator-cohort-expanding-to-corporate-venture-capital-302974158.html",
    "summary": "15 funds join in 2026, bringing the total to 46 over three years as alumni reach fundraising milestones TOKYO, Dec. 22, 2026 /PRNewswire/ -- The Japan External Trade Organization (JETRO) and Coolwater Capital announced the third cohort of the J-StarX Tokyo Fund Accelerator. This year's...",
    "article_text": "",
-   "source": "PR Newswire Fin",
+   "source": "PR Newswire All",
    "category": "press",
    "type": "press",
    "sentiment": "neutral",
@@ -8840,50 +8888,6 @@
    "tickers": [
     "CRCL"
    ]
-  },
-  {
-   "id": "66721ec9313a",
-   "title": "BWX Technologies, Inc. Announces New $375 Million Share Repurchase Authorization",
-   "link": "https://www.nasdaq.com/articles/bwx-technologies-inc-announces-new-375-million-share-repurchase-authorization",
-   "summary": "On December 22, 2026, BWX Technologies, Inc. announced that its Board of Directors approved a new share repurchase authorization in an aggregate amount of $375 million following the completion of the Company's existing share repurchase authorization.",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "dividend",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-22T22:39:40+00:00",
-   "tickers": [
-    "BWXT"
-   ]
-  },
-  {
-   "id": "aebc705f2aa9",
-   "title": "Yext, Inc. Held Special Meeting of Stockholders on December 22, 2026",
-   "link": "https://www.nasdaq.com/articles/yext-inc-held-special-meeting-stockholders-december-22-2026",
-   "summary": "On December 22, 2026, Yext, Inc. held a special meeting of stockholders. Stockholders of record of the Company’s common stock at the close of business on November 12, 2026 were entitled to vote at the Special Meeting.",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-22T22:39:40+00:00",
-   "tickers": []
-  },
-  {
-   "id": "c48d40e58f08",
-   "title": "TOMI Environmental Solutions, Inc. Reports Voting Results and Approval of the 2026 Equity Incentive Plan at Annual Meeting",
-   "link": "https://www.nasdaq.com/articles/tomi-environmental-solutions-inc-reports-voting-results-and-approval-2026-equity-incentive",
-   "summary": "On December 18, 2026, TOMI Environmental Solutions, Inc. held its 2026 annual meeting of shareholders, where the company's shareholders approved the TOMI Environmental Solutions, Inc. 2026 Equity Incentive Plan, which provides for the issuance of up to 3,500,000 shares of the com",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "earnings",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-22T22:39:39+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8901,6 +8905,7 @@
   "SCHB": "Schwab U.S. Broad Market ETF",
   "WST": "West Pharmaceutical Services",
   "CHH": "Choice Hotels International",
+  "FDL": "First Trust Morningstar ETF",
   "FXI": "iShares China Large-Cap ETF",
   "QQQ": "Invesco QQQ Trust, Series 1",
   "SSNC": "SS&C Technologies Holdings",
@@ -8938,7 +8943,6 @@
   "UBER": "Uber Technologies",
   "VERA": "Vera Therapeutics",
   "ALK": "Alaska Air Group",
-  "BWXT": "BWX Technologies",
   "EXK": "Endeavour Silver",
   "GD": "General Dynamics",
   "NSC": "Norfolk Southern",
