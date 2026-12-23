@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-23T06:45:22.102207+00:00",
+ "generated": "2026-12-23T06:51:56.193539+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "712f27e66008",
+   "title": "Sailfish Royalty declares $1.00 special dividend",
+   "link": "https://seekingalpha.com/news/4686001-sailfish-royalty-declares-100-special-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "dividend",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-23T06:48:51+00:00",
+   "tickers": []
+  },
+  {
+   "id": "665029971e17",
+   "title": "Asia markets diverge: Nikkei falls on BOJ rate-hike signals; Hang Seng jumps on Intel AI chip news",
+   "link": "https://seekingalpha.com/news/4685988-asia-markets-diverge-nikkei-falls-on-boj-rate-hike-signals-hang-seng-jumps-on-intel-ai-chip-news?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-23T06:42:38+00:00",
+   "tickers": [
+    "INTC"
+   ]
+  },
   {
    "id": "fcef8f04a7fe",
    "title": "Midstream 2027 EBITDA Guidance Builds On Strong 2026",
@@ -15,6 +45,20 @@
    "sentiment": "positive",
    "domain": "seekingalpha.com",
    "published": "2026-12-23T06:40:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "55ce6d877e40",
+   "title": "Stocks stumble as sweeping US chip curbs revive AI doubts",
+   "link": "https://www.investing.com/news/economy-news/asia-stocks-edge-higher-as-trump-casts-doubts-on-sweeping-chip-curbs-5101875",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-23T06:36:23+00:00",
    "tickers": []
   },
   {
@@ -181,6 +225,22 @@
    "tickers": []
   },
   {
+   "id": "fc3766f80fb3",
+   "title": "Tencent, Alibaba gain on reports of potential $22 bln Intel AI chip deal",
+   "link": "https://www.investing.com/news/stock-market-news/tencent-alibaba-gain-on-reports-of-potential-22-bln-intel-ai-chip-deal-5101971",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "ma",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2026-12-23T06:32:22+00:00",
+   "tickers": [
+    "INTC"
+   ]
+  },
+  {
    "id": "5e007736791e",
    "title": "Neo Performance Materials: I'm Not Buying Europe's Answer For Rare Earths",
    "link": "https://seekingalpha.com/article/4979864-neo-performance-materials-im-not-buying-europe-answer-for-rare-earths?source=feed_all_articles",
@@ -192,6 +252,20 @@
    "sentiment": "neutral",
    "domain": "seekingalpha.com",
    "published": "2026-12-23T06:31:10+00:00",
+   "tickers": []
+  },
+  {
+   "id": "63e128464df4",
+   "title": "Japan raises FY2027 growth outlook, banking on food tax cut, investment push",
+   "link": "https://www.investing.com/news/economy-news/japan-raises-fy2027-growth-outlook-banking-on-food-tax-cut-investment-push-5101970",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2026-12-23T06:30:24+00:00",
    "tickers": []
   },
   {
@@ -226,6 +300,20 @@
    "tickers": [
     "AAPL"
    ]
+  },
+  {
+   "id": "26e31337dd97",
+   "title": "Analysis-Dollar may wrong-foot bears again in 2027, investors say",
+   "link": "https://www.investing.com/news/economy-news/analysisdollar-may-wrongfoot-bears-again-in-2027-investors-say-5101965",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-23T06:24:40+00:00",
+   "tickers": []
   },
   {
    "id": "23ab307e2eec",
@@ -428,20 +516,6 @@
    "sentiment": "negative",
    "domain": "investing.com",
    "published": "2026-12-23T06:12:38+00:00",
-   "tickers": []
-  },
-  {
-   "id": "26e31337dd97",
-   "title": "Analysis-Dollar may wrong-foot bears again in 2027, investors say",
-   "link": "https://www.investing.com/news/economy-news/analysisdollar-may-wrongfoot-bears-again-in-2027-investors-say-5101965",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-23T06:12:24+00:00",
    "tickers": []
   },
   {
@@ -3255,20 +3329,6 @@
    "sentiment": "neutral",
    "domain": "nasdaq.com",
    "published": "2026-12-23T03:58:50+00:00",
-   "tickers": []
-  },
-  {
-   "id": "55ce6d877e40",
-   "title": "Stocks stumble as sweeping US chip curbs rattle sentiment",
-   "link": "https://www.investing.com/news/economy-news/asia-stocks-edge-higher-as-trump-casts-doubts-on-sweeping-chip-curbs-5101875",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-23T03:54:25+00:00",
    "tickers": []
   },
   {
@@ -8770,65 +8830,6 @@
    "domain": "nasdaq.com",
    "published": "2026-12-23T00:09:22+00:00",
    "tickers": []
-  },
-  {
-   "id": "d9218cacf24b",
-   "title": "Krispy Kreme, Inc. Completes Sale of Canadian Operations",
-   "link": "https://www.nasdaq.com/articles/krispy-kreme-inc-completes-sale-canadian-operations",
-   "summary": "Krispy Kreme, Inc. announced that its subsidiary KK Canada Holdings, LLC completed the sale of all outstanding shares of KK Canada HoldCo ULC to KKDC Acquisition Inc., an Ontario corporation formed as a special purpose vehicle by affiliates of Obelysk Inc. of Toronto, Ontario. Th",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-23T00:09:21+00:00",
-   "tickers": []
-  },
-  {
-   "id": "9df083232aee",
-   "title": "Wednesday's big stock stories: What’s likely to move the market in the next trading session",
-   "link": "https://www.cnbc.com/2026/12/22/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html",
-   "summary": "The S&P 500 snapped a four-day rally on Tuesday as chip stocks sold off after Congress passed an AI chip export control measure.",
-   "article_text": "",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "cnbc.com",
-   "published": "2026-12-23T00:08:45+00:00",
-   "tickers": []
-  },
-  {
-   "id": "3a8f088a78d7",
-   "title": "News Wrap: Winter weather and storms make travel treacherous",
-   "link": "https://biztoc.com/x/8f915f8de26e8207?ref=rss",
-   "summary": "In our news wrap Tuesday, a massive winter storm stretching from Arizona to the upper Midwest is pushing east and threatening holiday travel plans for millions, a federal judge has ordered the release of a woman arrested by ICE at Seattle-Tacoma Airport last month and the NBA's board of governors…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-23T00:07:39+00:00",
-   "tickers": [
-    "NWSA",
-    "ICE"
-   ]
-  },
-  {
-   "id": "e4cf6a3f2d67",
-   "title": "How AI will reshape dealmaking jobs in 2027",
-   "link": "https://biztoc.com/x/25ad31b627bfd9be?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-23T00:07:30+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8847,7 +8848,6 @@
   "FDL": "First Trust Morningstar ETF",
   "FXI": "iShares China Large-Cap ETF",
   "QQQ": "Invesco QQQ Trust, Series 1",
-  "ICE": "Intercontinental Exchange",
   "LYV": "Live Nation Entertainment",
   "CFG": "Citizens Financial Group",
   "IWM": "iShares Russell 2000 ETF",
