@@ -1,8 +1,36 @@
 {
- "generated": "2026-12-24T19:16:31.097966+00:00",
+ "generated": "2026-12-24T19:24:19.978949+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "07ebf9c927fb",
+   "title": "Northcliff Resources announces C$10.3M private placement financing",
+   "link": "https://seekingalpha.com/news/4686687-northcliff-resources-announces-c-10_3m-private-placement-financing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-24T19:20:20+00:00",
+   "tickers": []
+  },
+  {
+   "id": "45339d67cf92",
+   "title": "Diesel Prices Dip Below $5 for First Time in Months",
+   "link": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html",
+   "summary": "Warmer than usual weather and increased refinery production are suppressing the price, but it is still 33 percent higher than at the start of the Iran war.",
+   "article_text": "",
+   "source": "NYT Business",
+   "category": "macro",
+   "type": "macro",
+   "sentiment": "neutral",
+   "domain": "nytimes.com",
+   "published": "2026-12-24T19:15:20+00:00",
+   "tickers": []
+  },
   {
    "id": "2a67ad0a9cda",
    "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
@@ -267,20 +295,6 @@
    ]
   },
   {
-   "id": "45339d67cf92",
-   "title": "Diesel Prices Dip Below $5 for First Time in Months",
-   "link": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html",
-   "summary": "Warmer than usual weather and increased refinery production are suppressing the price, but it is still 33 percent higher than at the start of the Iran war.",
-   "article_text": "",
-   "source": "NYT Business",
-   "category": "macro",
-   "type": "macro",
-   "sentiment": "neutral",
-   "domain": "nytimes.com",
-   "published": "2026-12-24T19:07:32+00:00",
-   "tickers": []
-  },
-  {
    "id": "861ee1cfec7b",
    "title": "Anthropic stock soars past $2 trillion as its AI agents put each other to work",
    "link": "https://www.investing.com/news/stock-market-news/anthropic-stock-soars-past-2-trillion-as-its-ai-agents-put-each-other-to-work-5103968",
@@ -379,6 +393,69 @@
    "domain": "cnbc.com",
    "published": "2026-12-24T18:59:08+00:00",
    "tickers": []
+  },
+  {
+   "id": "85e740cfefed",
+   "title": "Coffee Prices Supported by Brazil Weather Concerns",
+   "link": "https://www.nasdaq.com/articles/coffee-prices-supported-brazil-weather-concerns",
+   "summary": "March arabica coffee (KCH26 ) is down -0.45 (-0.15%) today, and March ICE robusta coffee (RMH27 ) closed up +32 (+1.12%). Coffee prices are mixed today, with arabica falling from a 2-month high and robusta posting a 3-week high. Concerns that dry conditions in Brazil could hamper the coffee crop's...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-24T18:56:17+00:00",
+   "tickers": [
+    "ICE"
+   ]
+  },
+  {
+   "id": "fe3d7706aa0d",
+   "title": "Dollar Falls on Stock Strength and Crude Oil Weakness",
+   "link": "https://www.nasdaq.com/articles/dollar-falls-stock-strength-and-crude-oil-weakness-0",
+   "summary": "The dollar index (DXY00 ) is down by -0.35% today. The dollar is under pressure today as strong equity markets erode demand for dollar liquidity. Also, today’s weakness in WTI crude oil is dovish for Fed policy and negative for the dollar. Losses in the dollar are limited today after...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-24T18:56:17+00:00",
+   "tickers": []
+  },
+  {
+   "id": "8a818bcd8c3d",
+   "title": "Wheat Facing Pre-Christmas Pressure",
+   "link": "https://www.nasdaq.com/articles/wheat-facing-pre-christmas-pressure",
+   "summary": "Wheat is showing slight Thursday morning losses. The wheat complex posted Wednesday gains across the three markets. Chicago SRW futures are 1 to 2 cents lower across the front months on Thursday. KC wheat futures are 2 to 3 cent in the red on the session. MPLS Spring wheat futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-24T18:56:17+00:00",
+   "tickers": []
+  },
+  {
+   "id": "9017dec46cd0",
+   "title": "Stocks Supported by US-China Trade Truce Extension",
+   "link": "https://www.nasdaq.com/articles/stocks-supported-us-china-trade-truce-extension",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) is up +0.49% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up +0.56%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +0.54%. March E-mini S&P futures (ESH27 ) are up +0.52%, and March E-mini Nasdaq futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-24T18:56:16+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
   },
   {
    "id": "e1631f82db35",
@@ -626,6 +703,113 @@
    "tickers": []
   },
   {
+   "id": "23275e926746",
+   "title": "5 Reasons Why Energy Transfer Is My Favorite High-Yield Dividend Stock for 2027",
+   "link": "https://www.nasdaq.com/articles/5-reasons-why-energy-transfer-my-favorite-high-yield-dividend-stock-2027",
+   "summary": "Key PointsEnergy Transfer's high yield is backed by a robust coverage ratio, solid balance sheet, and predictable business model.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "dividend",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-24T18:50:02+00:00",
+   "tickers": []
+  },
+  {
+   "id": "b1de628d75d2",
+   "title": "Sugar Prices Consolidate in Thin Holiday Trade",
+   "link": "https://www.nasdaq.com/articles/sugar-prices-consolidate-thin-holiday-trade",
+   "summary": "March NY world sugar #11 (SBH27 ) is down -0.11 (-0.62%) today, and March London ICE white sugar #5 (SWH27 ) closed down -3.60 (-0.70%). Sugar prices are lower today as they consolidate between last month’s 4-month high and 7-week low. Sugar has support after Conab, Brazil’s official crop forecasting...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-24T18:50:01+00:00",
+   "tickers": [
+    "ICE"
+   ]
+  },
+  {
+   "id": "8e41a782a1b0",
+   "title": "Cotton Posting Christmas Eve Weakness",
+   "link": "https://www.nasdaq.com/articles/cotton-posting-christmas-eve-weakness",
+   "summary": "Cotton futures are showing 65 to 72 point losses in the front months on Thursday’s midday. Crude oil is down $0.43 per barrel on the session to $80.86, with the US dollar index $0.284 lower on the day. The market will close early today for Christmas Eve, with Friday off...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-24T18:50:01+00:00",
+   "tickers": []
+  },
+  {
+   "id": "8b06f9c0aec9",
+   "title": "Hogs Fading Lower Following Increased Hog Inventory",
+   "link": "https://www.nasdaq.com/articles/hogs-fading-lower-following-increased-hog-inventory",
+   "summary": "Lean hog futures are bouncing from sharp losses at the Thursday open with contracts still 37 to 57 cents lower at midday. USDA’s national base hog price was reported at $34.29 on Thursday morning. The CME Lean Hog Index was down 49 cents on December 22 at $53.34. The market...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-24T18:50:01+00:00",
+   "tickers": [
+    "CME"
+   ]
+  },
+  {
+   "id": "bddf65a12c48",
+   "title": "Cattle Bulls on a Buying Spree Ahead of Christmas Eve Close",
+   "link": "https://www.nasdaq.com/articles/cattle-bulls-buying-spree-ahead-christmas-eve-close",
+   "summary": "Live cattle futures are in rally mode ahead of the Christmas holiday, with contracts up $2.70 to $3.35 at midday on the Christmas Eve session. Cash trade has seen early southern sales at $216, up 2, with dressed trade in NE up $7 to $335. The Thursday morning Fed Cattle...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-24T18:50:01+00:00",
+   "tickers": [
+    "NE"
+   ]
+  },
+  {
+   "id": "d45dc8fff9c4",
+   "title": "Cocoa Prices Supported by West African Crop Concerns",
+   "link": "https://www.nasdaq.com/articles/cocoa-prices-supported-west-african-crop-concerns",
+   "summary": "March ICE NY cocoa (CCH27 ) is down -37 (-0.65%) today, and March ICE London cocoa #7 (CAH27 ) closed up +43 (+0.90%). Cocoa prices are mixed today, with London cocoa climbing to a 3.75-month high. Cocoa prices have support on West African crop concerns after reports that seasonal Harmattan...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-24T18:50:00+00:00",
+   "tickers": [
+    "WST",
+    "ICE"
+   ]
+  },
+  {
+   "id": "8feff94460ed",
+   "title": "Crude Oil Prices Pressured as Supplies Flow Through the Middle East",
+   "link": "https://www.nasdaq.com/articles/crude-oil-prices-pressured-supplies-flow-through-middle-east",
+   "summary": "February WTI crude oil (CLG27 ) is down -0.44 (-0.54%) today, and February RBOB gasoline (RBG27 ) is down -0.0337 (-1.36%). Crude oil and gasoline prices are moving lower today, adding to Wednesday’s plunge, as Middle Eastern tensions eased after President Trump said there are no immediate plans to attack...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-24T18:50:00+00:00",
+   "tickers": []
+  },
+  {
    "id": "1125dc76fbaf",
    "title": "Trump signs memo seeking ways to prevent offshoring of white-collar jobs",
    "link": "https://www.investing.com/news/stock-market-news/trump-signs-memo-seeking-ways-to-prevent-offshoring-of-whitecollar-jobs-5104011",
@@ -666,58 +850,6 @@
    "domain": "seekingalpha.com",
    "published": "2026-12-24T18:45:00+00:00",
    "tickers": []
-  },
-  {
-   "id": "d45dc8fff9c4",
-   "title": "Cocoa Prices Supported by West African Crop Concerns",
-   "link": "https://www.nasdaq.com/articles/cocoa-prices-supported-west-african-crop-concerns",
-   "summary": "March ICE NY cocoa (CCH27 ) is down -37 (-0.65%) today, and March ICE London cocoa #7 (CAH27 ) closed up +43 (+0.90%). Cocoa prices are mixed today, with London cocoa climbing to a 3.75-month high. Cocoa prices have support on West African crop concerns after reports that seasonal Harmattan...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-24T18:44:18+00:00",
-   "tickers": [
-    "WST",
-    "ICE"
-   ]
-  },
-  {
-   "id": "9017dec46cd0",
-   "title": "Stocks Supported by US-China Trade Truce Extension",
-   "link": "https://www.nasdaq.com/articles/stocks-supported-us-china-trade-truce-extension",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) is up +0.49% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up +0.56%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +0.54%. March E-mini S&P futures (ESH27 ) are up +0.52%, and March E-mini Nasdaq futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-24T18:44:18+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
-   ]
-  },
-  {
-   "id": "85e740cfefed",
-   "title": "Coffee Prices Supported by Brazil Weather Concerns",
-   "link": "https://www.nasdaq.com/articles/coffee-prices-supported-brazil-weather-concerns",
-   "summary": "March arabica coffee (KCH26 ) is down -0.45 (-0.15%) today, and March ICE robusta coffee (RMH27 ) closed up +32 (+1.12%). Coffee prices are mixed today, with arabica falling from a 2-month high and robusta posting a 3-week high. Concerns that dry conditions in Brazil could hamper the coffee crop's...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-24T18:44:18+00:00",
-   "tickers": [
-    "ICE"
-   ]
   },
   {
    "id": "322103d37a92",
@@ -1130,20 +1262,6 @@
    "tickers": []
   },
   {
-   "id": "fe3d7706aa0d",
-   "title": "Dollar Falls on Stock Strength and Crude Oil Weakness",
-   "link": "https://www.nasdaq.com/articles/dollar-falls-stock-strength-and-crude-oil-weakness-0",
-   "summary": "The dollar index (DXY00 ) is down by -0.35% today. The dollar is under pressure today as strong equity markets erode demand for dollar liquidity. Also, today’s weakness in WTI crude oil is dovish for Fed policy and negative for the dollar. Losses in the dollar are limited today after...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-24T18:33:57+00:00",
-   "tickers": []
-  },
-  {
    "id": "5c6b0ca7523d",
    "title": "This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond",
    "link": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
@@ -1169,20 +1287,6 @@
    "sentiment": "positive",
    "domain": "investing.com",
    "published": "2026-12-24T18:31:06+00:00",
-   "tickers": []
-  },
-  {
-   "id": "8feff94460ed",
-   "title": "Crude Oil Prices Pressured as Supplies Flow Through the Middle East",
-   "link": "https://www.nasdaq.com/articles/crude-oil-prices-pressured-supplies-flow-through-middle-east",
-   "summary": "February WTI crude oil (CLG27 ) is down -0.44 (-0.54%) today, and February RBOB gasoline (RBG27 ) is down -0.0337 (-1.36%). Crude oil and gasoline prices are moving lower today, adding to Wednesday’s plunge, as Middle Eastern tensions eased after President Trump said there are no immediate plans to attack...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-24T18:29:53+00:00",
    "tickers": []
   },
   {
@@ -8833,111 +8937,6 @@
    "tickers": [
     "AAPL"
    ]
-  },
-  {
-   "id": "592ba34307b0",
-   "title": "LME Caps Key Aluminum Spread Further to Ease Historic Squeeze",
-   "link": "https://biztoc.com/x/a79110460f4ee726?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-24T15:31:33+00:00",
-   "tickers": []
-  },
-  {
-   "id": "29a946efe2d6",
-   "title": "Palo Alto Networks Stock Faces New Risks After Cybersecurity Buying Spree",
-   "link": "https://biztoc.com/x/0485561199adb37a?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-24T15:31:31+00:00",
-   "tickers": [
-    "PANW"
-   ]
-  },
-  {
-   "id": "f8f999d6c417",
-   "title": "Newly Democratic-Led City Council Blocks ICE Agents From Firing Range",
-   "link": "https://biztoc.com/x/08a76ae846a0598a?ref=rss",
-   "summary": "A freshly elected Democratic majority on a California city council has voted to terminate a city agreement that allowed Immigration and Customs Enforcement (ICE) agents and other federal immigration personnel to train at a city-owned firing range. The Escondido City Council in San Diego County…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-24T15:31:27+00:00",
-   "tickers": [
-    "ICE",
-    "RRC"
-   ]
-  },
-  {
-   "id": "04f86789c8f8",
-   "title": "No Signs of Christmas Eve Selloff in Sight. It's Not 2018",
-   "link": "https://biztoc.com/x/1acf6fd76ed881dd?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-24T15:31:24+00:00",
-   "tickers": []
-  },
-  {
-   "id": "07ffeea387dc",
-   "title": "What I got wrong in 2026",
-   "link": "https://biztoc.com/x/e114c077d4d574e3?ref=rss",
-   "summary": "As reporters, we sweat small things. If we spell your name wrong or say dollars when we mean euros, we correct it. But as Semafor’s Editor-in-Chief Ben Smith wrote this week, we are less reliable auditors of “narrative violations,” when events clash with envisioned storylines. Business and finance…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-24T15:31:24+00:00",
-   "tickers": []
-  },
-  {
-   "id": "761f39a21ea7",
-   "title": "Memory Bears Think the Party’s Over. I Can’t Stop Buying SanDisk Anyway",
-   "link": "https://biztoc.com/x/2fe2a48836b9b80f?ref=rss",
-   "summary": "Memory Bears Think the Party’s Over. I Can’t Stop Buying SanDisk Anyway I added to my SanDisk (NASDAQ:SNDK | SNDK Price Prediction) position during the November selloff and again in December. Today the stock posted a -6% move to $86.34. Memory bears say the cycle has peaked, yet SanDisk is a…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-24T15:31:24+00:00",
-   "tickers": [
-    "SNDK"
-   ]
-  },
-  {
-   "id": "8b5f368181ba",
-   "title": "My baby is 7 months old and won't remember his first Christmas. I'm taking the pressure off myself to make it perfect",
-   "link": "https://biztoc.com/x/48038c08a102d8c8?ref=rss",
-   "summary": "These holidays will be the author's baby's first. Courtesy of the author As a first-time mom, I've felt pressure to make every one of my baby's milestones special. I realized my son won't remember his first Christmas, and that's taken some pressure off. I'm focusing on enjoying our first Christmas…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-24T15:31:23+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -9012,7 +9011,6 @@
   "DIS": "The Walt Disney",
   "KRYS": "Krystal Biotech",
   "LMT": "Lockheed Martin",
-  "RRC": "Range Resources",
   "TRGP": "Targa Resources",
   "VIK": "Viking Holdings",
   "AMT": "American Tower",
@@ -9084,7 +9082,6 @@
   "LGN": "Legence",
   "MRNA": "Moderna",
   "SCI": "Service",
-  "SNDK": "Sandisk",
   "VTRS": "Viatris",
   "WMT": "Walmart",
   "NFLX": "Netflix",
