@@ -1,8 +1,82 @@
 {
- "generated": "2026-12-24T12:51:11.666643+00:00",
+ "generated": "2026-12-24T12:57:37.702478+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "f85cf2a7c3f7",
+   "title": "Stock futures gain as investors bet on Santa rally in shortened session: Live updates",
+   "link": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+   "summary": "Investors are encouraged by the extended trade truce, which is a small thaw in increasingly chilly conditions between the U.S.-China chip trade.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "positive",
+   "domain": "cnbc.com",
+   "published": "2026-12-24T12:54:03+00:00",
+   "tickers": []
+  },
+  {
+   "id": "bcd2da57ad09",
+   "title": "CreatorGroup and Founder Raoul Plickat Announce Complete Exit from CopeCart After Nine Years",
+   "link": "https://www.prnewswire.com/news-releases/creatorgroup-and-founder-raoul-plickat-announce-complete-exit-from-copecart-after-nine-years-302974786.html",
+   "summary": "DUBAI, UAE, Dec. 24, 2026 /PRNewswire/ -- CreatorGroup and its founder, Raoul Plickat, announce the complete divestment of their ownership stake in CopeCart earlier this year, marking the successful conclusion of a nine-year entrepreneurial chapter. CopeCart was founded by Plickat in...",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "press",
+   "sentiment": "neutral",
+   "domain": "prnewswire.com",
+   "published": "2026-12-24T12:54:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "fb04279d673d",
+   "title": "Anglo American extends Chile copper mine suspension by 15 days over toxic spills",
+   "link": "https://seekingalpha.com/news/4686591-anglo-american-extends-chile-copper-mine-suspension-by-15-days-over-toxic-spills?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-24T12:53:30+00:00",
+   "tickers": []
+  },
+  {
+   "id": "5ec598caf487",
+   "title": "Adobe Q4 Earnings: Management Admits Customer Loss (Rating Downgrade)",
+   "link": "https://seekingalpha.com/article/4980165-adobe-4q-earnings-management-admits-customer-loss-rating-downgrade?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-24T12:51:41+00:00",
+   "tickers": [
+    "ADBE"
+   ]
+  },
+  {
+   "id": "1d176b271e16",
+   "title": "Jabil: The Quiet AI Winner Behind Hyperscalers",
+   "link": "https://seekingalpha.com/article/4980164-jabil-the-quiet-ai-winner-behind-hyperscalers?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-24T12:51:06+00:00",
+   "tickers": [
+    "JBL"
+   ]
+  },
   {
    "id": "3dc33676ba31",
    "title": "You could have over $400 in unused perks hiding in your subscriptions",
@@ -15,20 +89,6 @@
    "sentiment": "neutral",
    "domain": "marketwatch.com",
    "published": "2026-12-24T12:48:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "f85cf2a7c3f7",
-   "title": "Stock futures gain as investors bet on Santa rally in shortened session: Live updates",
-   "link": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
-   "summary": "Investors are encouraged by the extended trade truce, which is a small thaw in increasingly chilly conditions between the U.S.-China chip trade.",
-   "article_text": "",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "positive",
-   "domain": "cnbc.com",
-   "published": "2026-12-24T12:45:42+00:00",
    "tickers": []
   },
   {
@@ -602,6 +662,25 @@
    ]
   },
   {
+   "id": "9acd95e1238c",
+   "title": "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions",
+   "link": "https://www.nasdaq.com/articles/stocks-finish-higher-positive-us-economic-news-and-easing-trade-tensions",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed up +0.82% on Wednesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.65%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +1.22%. March E-mini S&P futures (ESH27 ) rose +0.82%, and March E-mini Nasdaq futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-24T12:39:02+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "NWSA",
+    "SPY"
+   ]
+  },
+  {
    "id": "373bfda1acf0",
    "title": "Unitec Fibres H1 FY27 slides: revenue up 8.5%, Valsad plant near launch",
    "link": "https://www.investing.com/news/company-news/unitec-fibres-h1-fy27-slides-revenue-up-85-valsad-plant-near-launch-93CH-5103818",
@@ -642,6 +721,25 @@
    "domain": "prnewswire.com",
    "published": "2026-12-24T12:35:00+00:00",
    "tickers": []
+  },
+  {
+   "id": "2e4409986433",
+   "title": "3 Power Giants Just Raised Their Dividends—And One AI Play Doubled Its Payout",
+   "link": "https://www.nasdaq.com/articles/3-power-giants-just-raised-their-dividends-and-one-ai-play-doubled-its-payout",
+   "summary": "Income investors looking for high yields or rapid dividend growth have new reasons to pay attention to the U.S. power industry. Three key players—Edison International (NYSE: EIX), PG&E (NYSE: PCG), and GE Vernova (NYSE: GEV)—recently boosted their dividends. Edison now offers a",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-24T12:35:00+00:00",
+   "tickers": [
+    "EIX",
+    "PCG",
+    "GEV",
+    "PG"
+   ]
   },
   {
    "id": "26b58636383f",
@@ -1165,25 +1263,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-24T12:24:45+00:00",
    "tickers": []
-  },
-  {
-   "id": "9acd95e1238c",
-   "title": "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions",
-   "link": "https://www.nasdaq.com/articles/stocks-finish-higher-positive-us-economic-news-and-easing-trade-tensions",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed up +0.82% on Wednesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.65%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +1.22%. March E-mini S&P futures (ESH27 ) rose +0.82%, and March E-mini Nasdaq futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-24T12:24:37+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "NWSA",
-    "SPY"
-   ]
   },
   {
    "id": "84dc4cde7491",
@@ -8700,78 +8779,6 @@
    "domain": "seekingalpha.com",
    "published": "2026-12-24T07:39:45+00:00",
    "tickers": []
-  },
-  {
-   "id": "39dcce665b37",
-   "title": "Primax and Foxconn Technology Establish Strategic Collaboration to Bring Taiwanese Service Robots to the Japanese Market",
-   "link": "https://www.prnewswire.com/news-releases/primax-and-foxconn-technology-establish-strategic-collaboration-to-bring-taiwanese-service-robots-to-the-japanese-market-302974718.html",
-   "summary": "The first Taiwan-designed and -manufactured service robot powered by Taiwan-developed AI chips is set to enter Japan's hospitality market in 2027, showcasing Taiwan's Physical AI capabilities. TAIPEI, Dec. 24, 2026 /PRNewswire/ -- Primax Electronics Ltd. (TWSE: 4915) and Foxconn...",
-   "article_text": "",
-   "source": "PR Newswire All",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "prnewswire.com",
-   "published": "2026-12-24T07:39:00+00:00",
-   "tickers": [
-    "SCI"
-   ]
-  },
-  {
-   "id": "a818a5d442ce",
-   "title": "Frost & Sullivan: Huawei Site Power heeft het grootste marktaandeel op de wereldwijde markt voor telecomstroomvoorziening",
-   "link": "https://www.prnewswire.com/news-releases/frost--sullivan-huawei-site-power-heeft-het-grootste-marktaandeel-op-de-wereldwijde-markt-voor-telecomstroomvoorziening-302974716.html",
-   "summary": "SHENZHEN, China, 24 december 2026 /PRNewswire/ -- Uit het nieuwe rapport van Frost & Sullivan, Telecom DC Power Systems, Global, 2025–2035, blijkt dat Huawei Site Power in 2025 het grootste marktaandeel had op de wereldwijde markt voor telecomstroomvoorziening. Dit marktaandeel...",
-   "article_text": "",
-   "source": "PR Newswire All",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "prnewswire.com",
-   "published": "2026-12-24T07:37:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "0ee272ff65c4",
-   "title": "Frost & Sullivan: Huawei Site Power, Global Telekom Güç Sistemleri Pazar Payında 1. Sırada",
-   "link": "https://www.prnewswire.com/news-releases/frost--sullivan-huawei-site-power-global-telekom-guc-sistemleri-pazar-paynda-1-srada-302974717.html",
-   "summary": "SHENZHEN, Çin, 24 Aralık 2026 /PRNewswire/ -- Frost & Sullivan'ın, Telekom DC Güç Sistemleri, Global 2025–2035 başlıklı yeni raporunda, Huawei Site Power 2025 yılında küresel telekom güç pazar payında 1. sırada yer alıyor. Bu pay, Huawei'nin saha gücü, lityum pil depolama ve akıllı...",
-   "article_text": "",
-   "source": "PR Newswire All",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "prnewswire.com",
-   "published": "2026-12-24T07:37:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "0d6d8d537a95",
-   "title": "EssilorLuxottica buys Canada's New Look Vision Group, adding nearly 500 North American stores",
-   "link": "https://biztoc.com/x/78ed50fc7091c20c?ref=rss",
-   "summary": "The Italian-French group EssilorLuxottica is acquiring New Look Vision Group, a Canadian retailer with revenues of €380 million and nearly 500 stores",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-24T07:31:54+00:00",
-   "tickers": []
-  },
-  {
-   "id": "83279bf6926a",
-   "title": "Russia extends grain export duty freeze to March",
-   "link": "https://biztoc.com/x/6d620dd1cb2730cf?ref=rss",
-   "summary": "The Russian government extended until March 31, 2027, a moratorium on floating export duties on wheat, corn and barley, aiming to support agricultural producers facing difficulties exporting their pro...",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-24T07:31:51+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8792,8 +8799,10 @@
   "HALO": "Halozyme Therapeutics",
   "ALHC": "Alignment Healthcare",
   "CRWD": "CrowdStrike Holdings",
+  "EIX": "Edison International",
   "LW": "Lamb Weston Holdings",
   "MCHP": "Microchip Technology",
+  "PG": "The Procter & Gamble",
   "SMCI": "Super Micro Computer",
   "SPG": "Simon Property Group",
   "VOYG": "Voyager Technologies",
@@ -8860,6 +8869,7 @@
   "SNX": "TD SYNNEX",
   "TE": "T1 Energy",
   "TRP": "TC Energy",
+  "ADBE": "Photoshop",
   "NWSA": "News Corp",
   "APPF": "AppFolio",
   "AVGO": "Broadcom",
@@ -8889,6 +8899,7 @@
   "MAS": "Masco",
   "DAVE": "Dave",
   "FLEX": "Flex",
+  "PCG": "PG&E",
   "V": "Visa"
  }
 }
