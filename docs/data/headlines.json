@@ -1,8 +1,54 @@
 {
- "generated": "2026-12-25T08:16:30.119339+00:00",
+ "generated": "2026-12-25T08:26:24.958775+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "0c0781808219",
+   "title": "PULS: Solid Ultra Short-Term Bond ETF, Favorable Market Conditions",
+   "link": "https://seekingalpha.com/article/4980289-puls-solid-ultra-short-term-bond-etf-favorable-market-conditions?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-25T08:23:38+00:00",
+   "tickers": [
+    "PULS"
+   ]
+  },
+  {
+   "id": "3e40348fa7d1",
+   "title": "Mortgage Rates Above 7%, Slumping Home Sales and Squeezed Buyers: Why 2027 Could Be Another Tough Year for Housing",
+   "link": "https://biztoc.com/x/7bfad14210a994dd?ref=rss",
+   "summary": "Mortgage Rates Above 7%, Slumping Home Sales and Squeezed Buyers: Why 2027 Could Be Another Tough Year for Housing Compass International Holdings (NYSE:COMP) Chief Economist Mike Simonsen expects mortgage rates to average about 7% in 2027, with home sales and buyer demand continuing to face…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "macro",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-25T08:18:09+00:00",
+   "tickers": [
+    "COMP"
+   ]
+  },
+  {
+   "id": "84caed95e827",
+   "title": "China urges US not to implement chip export restrictions",
+   "link": "https://biztoc.com/x/6e210deecec09b71?ref=rss",
+   "summary": "China on Thursday urged the United States to stop the implementation of legislation restricting artificial intelligence chip exports, warning that it would take countermeasures otherwise.Foreign Minis...",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-25T08:17:49+00:00",
+   "tickers": []
+  },
   {
    "id": "6e28863fd657",
    "title": "Stock Sees Fair Value Lift As Analysts Raise Targets On Security Solutions",
@@ -8762,54 +8808,6 @@
     "WST",
     "ICE"
    ]
-  },
-  {
-   "id": "85e740cfefed",
-   "title": "Coffee Prices Supported by Brazil Weather Concerns",
-   "link": "https://www.nasdaq.com/articles/coffee-prices-supported-brazil-weather-concerns",
-   "summary": "March arabica coffee (KCH26 ) is down -0.45 (-0.15%) today, and March ICE robusta coffee (RMH27 ) closed up +32 (+1.12%). Coffee prices are mixed today, with arabica falling from a 2-month high and robusta posting a 3-week high. Concerns that dry conditions in Brazil could hamper the coffee crop's...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-24T20:01:21+00:00",
-   "tickers": [
-    "ICE"
-   ]
-  },
-  {
-   "id": "f62c921d14c0",
-   "title": "US state attorneys general urge regulators to reject Dave’s bank charter bid",
-   "link": "https://www.investing.com/news/stock-market-news/us-state-attorneys-general-urge-regulators-to-reject-daves-bank-charter-bid-5104028",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-24T20:00:34+00:00",
-   "tickers": [
-    "DAVE"
-   ]
-  },
-  {
-   "id": "73b57d81f925",
-   "title": "Ford warns gas leak tied to 2 deaths on Bronco, Escape SUVs can also occur while moving",
-   "link": "https://www.investing.com/news/stock-market-news/ford-warns-gas-leak-tied-to-2-deaths-on-bronco-escape-suvs-can-also-occur-while-moving-5103985",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "negative",
-   "domain": "investing.com",
-   "published": "2026-12-24T20:00:19+00:00",
-   "tickers": [
-    "F"
-   ]
   }
  ],
  "ticker_names": {
@@ -8831,6 +8829,7 @@
   "FBIN": "Fortune Brands Innovations",
   "ICE": "Intercontinental Exchange",
   "IWV": "iShares Russell 3000 Fund",
+  "PULS": "PGIM Ultra Short Bond ETF",
   "REGN": "Regeneron Pharmaceuticals",
   "TD": "The Toronto-Dominion Bank",
   "IVV": "iShares Core S&P 500 ETF",
@@ -8929,7 +8928,6 @@
   "AA": "Alcoa",
   "FDX": "FedEx",
   "INTC": "Intel",
-  "DAVE": "Dave",
   "MSCI": "MSCI"
  }
 }
