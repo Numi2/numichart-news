@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T01:14:49.658452+00:00",
+ "generated": "2026-12-25T01:21:32.808707+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -174,6 +174,22 @@
    "domain": "nasdaq.com",
    "published": "2026-12-25T01:04:27+00:00",
    "tickers": []
+  },
+  {
+   "id": "60aa705438ff",
+   "title": "Goldman Sachs Alternatives to take control of South Korea’s TMAP Mobility in $449 million deal",
+   "link": "https://www.investing.com/news/stock-market-news/goldman-sachs-to-take-control-of-south-koreas-tmap-mobility-in-449-million-deal-5103710",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-25T01:00:25+00:00",
+   "tickers": [
+    "GS"
+   ]
   },
   {
    "id": "8f7a33efabaf",
@@ -8826,28 +8842,10 @@
    "domain": "biztoc.com",
    "published": "2026-12-24T17:51:16+00:00",
    "tickers": []
-  },
-  {
-   "id": "d3cbce861921",
-   "title": "JPMorgan Says Broadcom Is a Top Semiconductor Pick for 2027. What This Means for AVGO Stock",
-   "link": "https://biztoc.com/x/8250e36868b821a2?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-24T17:51:13+00:00",
-   "tickers": [
-    "AVGO",
-    "JIRE"
-   ]
   }
  ],
  "ticker_names": {
   "SPTM": "State Street SPDR Portfolio S&P 1500 Composite Stock Market ETF",
-  "JIRE": "JPMorgan International Research Enhanced Equity ETF",
   "XLV": "State Street Health Care Select Sector SPDR ETF",
   "VYMI": "Vanguard International High Dividend Yield ETF",
   "ETH": "Grayscale Ethereum Staking Mini ETF Shares",
