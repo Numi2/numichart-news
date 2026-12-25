@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T08:32:37.189503+00:00",
+ "generated": "2026-12-25T08:38:25.514851+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -47,6 +47,37 @@
    "sentiment": "neutral",
    "domain": "biztoc.com",
    "published": "2026-12-25T08:17:49+00:00",
+   "tickers": []
+  },
+  {
+   "id": "6254f85108a0",
+   "title": "Toyota Names Yoichi Miyazaki CEO, Asia Region; Appoints Masando Hashimoto As EVP & COO, Toyota Asia",
+   "link": "https://www.nasdaq.com/articles/toyota-names-yoichi-miyazaki-ceo-asia-region-appoints-masando-hashimoto-evp-coo-toyota",
+   "summary": "(RTTNews) - Toyota Motor (TM, TYT.L, 7203.T) announced revisions to some of the executive and senior professional / senior management employee changes announced on November 5, 2026. Yoichi Miyazaki, TMC's Executive Vice President in charge of regional management, will also serve",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-25T08:09:53+00:00",
+   "tickers": [
+    "TM",
+    "TMC"
+   ]
+  },
+  {
+   "id": "040442f60349",
+   "title": "Chinese yuan weakens as U.S. chip restrictions spur trade war fears",
+   "link": "https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Forex",
+   "category": "fx",
+   "type": "fx",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-25T08:07:09+00:00",
    "tickers": []
   },
   {
@@ -8777,37 +8808,6 @@
    "domain": "nasdaq.com",
    "published": "2026-12-24T20:05:01+00:00",
    "tickers": []
-  },
-  {
-   "id": "d2574dd3ed8d",
-   "title": "Global Leading Indicators, November 2026 - Downturn Underway",
-   "link": "https://seekingalpha.com/article/4980252-global-leading-indicators-november-2026-downturn-underway?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-24T20:02:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "d45dc8fff9c4",
-   "title": "Cocoa Prices Supported by West African Crop Concerns",
-   "link": "https://www.nasdaq.com/articles/cocoa-prices-supported-west-african-crop-concerns",
-   "summary": "March ICE NY cocoa (CCH27 ) is down -37 (-0.65%) today, and March ICE London cocoa #7 (CAH27 ) closed up +43 (+0.90%). Cocoa prices are mixed today, with London cocoa climbing to a 3.75-month high. Cocoa prices have support on West African crop concerns after reports that seasonal Harmattan...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-24T20:01:21+00:00",
-   "tickers": [
-    "WST",
-    "ICE"
-   ]
   }
  ],
  "ticker_names": {
@@ -8869,6 +8869,7 @@
   "META": "Meta Platforms",
   "MS": "Morgan Stanley",
   "RIOT": "Riot Platforms",
+  "TMC": "TMC the metals",
   "USAR": "USA Rare Earth",
   "NET": "Cloudflare Inc",
   "GWW": "W.W. Grainger",
@@ -8880,6 +8881,7 @@
   "MO": "Altria Group",
   "SPY": "SPDR S&P 500",
   "STT": "State Street",
+  "TM": "Toyota Motor",
   "GOOGL": "Google Cloud",
   "TSLA": "Supercharger",
   "NVDA": "Grace Hopper",
