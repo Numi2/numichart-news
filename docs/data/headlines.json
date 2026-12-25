@@ -1,8 +1,22 @@
 {
- "generated": "2026-12-25T17:38:05.310656+00:00",
+ "generated": "2026-12-25T17:43:52.688667+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "a91f0c4e1008",
+   "title": "Corgi 3-12 Month T-Bill ETF declares $0.111 dividend",
+   "link": "https://seekingalpha.com/news/4686731-corgi-3minus-12-month-t-bill-etf-declares-0_111-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "dividend",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-25T17:42:04+00:00",
+   "tickers": []
+  },
   {
    "id": "87dabae9a402",
    "title": "SoftBank’s $500B Ohio data center bet tested by unit IPO pause: Bloomberg",
@@ -15,6 +29,20 @@
    "sentiment": "neutral",
    "domain": "seekingalpha.com",
    "published": "2026-12-25T17:22:38+00:00",
+   "tickers": []
+  },
+  {
+   "id": "fd0c090730a1",
+   "title": "Did the Santa Rally Come Early? The S&P 500 Is Up 6.6% Since Dec. 15.",
+   "link": "https://www.nasdaq.com/articles/did-santa-rally-come-early-sp-500-66-dec-15",
+   "summary": "Key PointsThe S&P 500 tends to deliver higher-than-average returns in the last few trading days of December and the first days of January.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-25T17:20:02+00:00",
    "tickers": []
   },
   {
@@ -250,6 +278,20 @@
    "sentiment": "neutral",
    "domain": "biztoc.com",
    "published": "2026-12-25T17:18:49+00:00",
+   "tickers": []
+  },
+  {
+   "id": "a44b6116521e",
+   "title": "US military says no major long-range attacks reported during Ukraine ceasefire",
+   "link": "https://www.investing.com/news/commodities-news/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say-5104074",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-25T17:18:43+00:00",
    "tickers": []
   },
   {
@@ -6656,20 +6698,6 @@
    ]
   },
   {
-   "id": "a44b6116521e",
-   "title": "Russia and Ukraine swap accusations over Christmas ceasefire",
-   "link": "https://www.investing.com/news/commodities-news/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say-5104074",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-25T11:18:20+00:00",
-   "tickers": []
-  },
-  {
    "id": "868e135b51d8",
    "title": "13-Week Money Supply Growth Comes In At 5.8%",
    "link": "https://seekingalpha.com/article/4980301-13-week-money-supply-growth-comes-in-5-8-percent?source=feed_all_articles",
@@ -8844,36 +8872,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-25T08:33:23+00:00",
    "tickers": []
-  },
-  {
-   "id": "a1555d69e32e",
-   "title": "Bitcoin nears $50k as crypto extends Christmas rebound",
-   "link": "https://biztoc.com/x/def8c293c150fcb5?ref=rss",
-   "summary": "Investing.com-- Bitcoin rose on Friday, extending a rebound from earlier this week as broader gains in risk-driven assets helped spur gains in cryptocurrencies. Some optimism over progress in quantum-resistant cryptography also cheered crypto prices, especially as the Bitcoin and Ethereum…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-25T08:33:20+00:00",
-   "tickers": []
-  },
-  {
-   "id": "7ef83f4b6fc3",
-   "title": "Corebridge Financial (CRBG) Stock Looks Fairly Valued Right Now",
-   "link": "https://biztoc.com/x/febcb6f2c9e7da8f?ref=rss",
-   "summary": "Corebridge Financial has delivered a 66.6% share price return over the past three years, which puts fresh attention on whether the current valuation is supported by the returns the business earns on its capital. With the stock recently closing at US$32.95 and a large merger on the horizon, the…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-25T08:33:16+00:00",
-   "tickers": [
-    "CRBG"
-   ]
   }
  ],
  "ticker_names": {
@@ -8910,7 +8908,6 @@
   "COF": "Capital One Financial",
   "MIRM": "Mirum Pharmaceuticals",
   "PLTR": "Palantir Technologies",
-  "CRBG": "Corebridge Financial",
   "CRWD": "CrowdStrike Holdings",
   "EIX": "Edison International",
   "OXY": "Occidental Petroleum",
