@@ -1,8 +1,52 @@
 {
- "generated": "2026-12-25T07:13:52.708703+00:00",
+ "generated": "2026-12-25T07:21:14.316818+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "08f933771c86",
+   "title": "VGIT: Comparable Yields Available At Even Lower Duration",
+   "link": "https://seekingalpha.com/article/4980285-vgit-comparable-yields-available-at-even-lower-duration?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-25T07:18:58+00:00",
+   "tickers": [
+    "VGIT"
+   ]
+  },
+  {
+   "id": "cbdc76a9f1c9",
+   "title": "Bekaert: Update on the Liquidity Agreement",
+   "link": "https://www.globenewswire.com/news-release/2026/12/25/3427384/0/en/bekaert-update-on-the-liquidity-agreement.html",
+   "summary": "Update on the Liquidity Agreement",
+   "article_text": "",
+   "source": "GlobeNewswire",
+   "category": "press",
+   "type": "press",
+   "sentiment": "neutral",
+   "domain": "globenewswire.com",
+   "published": "2026-12-25T07:15:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "6a03b0a429e8",
+   "title": "Bekaert: Update over de Liquiditeitsovereenkomst",
+   "link": "https://www.globenewswire.com/news-release/2026/12/25/3427384/0/nl/bekaert-update-over-de-liquiditeitsovereenkomst.html",
+   "summary": "Update over de Liquiditeitsovereenkomst",
+   "article_text": "",
+   "source": "GlobeNewswire",
+   "category": "press",
+   "type": "press",
+   "sentiment": "neutral",
+   "domain": "globenewswire.com",
+   "published": "2026-12-25T07:15:00+00:00",
+   "tickers": []
+  },
   {
    "id": "b9c99ffb604f",
    "title": "Charley Ellis on the Power of Compounding",
@@ -15,6 +59,20 @@
    "sentiment": "neutral",
    "domain": "biztoc.com",
    "published": "2026-12-25T07:12:19+00:00",
+   "tickers": []
+  },
+  {
+   "id": "4c81f352ae49",
+   "title": "Japan stocks lower at close of trade; Nikkei 225 down 0.59%",
+   "link": "https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-059-5104070",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "investing.com",
+   "published": "2026-12-25T07:05:04+00:00",
    "tickers": []
   },
   {
@@ -8749,64 +8807,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-24T19:40:00+00:00",
    "tickers": []
-  },
-  {
-   "id": "50a4615c4919",
-   "title": "Diesel drops below $5 a gallon for first time since July, easing inflation fears",
-   "link": "https://biztoc.com/x/df1ab3dd04a3b7e8?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "macro",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-12-24T19:39:59+00:00",
-   "tickers": []
-  },
-  {
-   "id": "806f90778596",
-   "title": "Your Business May Have Less Value the More It Depends on You",
-   "link": "https://biztoc.com/x/9f230481d80d34e4?ref=rss",
-   "summary": "Founders should measure their leadership effectiveness by what their businesses can accomplish without their direct involvement.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-24T19:39:53+00:00",
-   "tickers": []
-  },
-  {
-   "id": "f5050e065c09",
-   "title": "Pezeshkian rejects French cyberattack accusations",
-   "link": "https://biztoc.com/x/4bfc88fd1d255769?ref=rss",
-   "summary": "Iranian President Masoud Pezeshkian denied accusations that Tehran was behind cyberattacks in France on Thursday, deeming the allegations \"baseless and unfounded.\" \"The Islamic Republic of Iran has ne...",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-24T19:39:52+00:00",
-   "tickers": []
-  },
-  {
-   "id": "fcc0e7288a2a",
-   "title": "Here's What a $5,000 Investment in SpaceX Could Be Worth by 2030",
-   "link": "https://biztoc.com/x/8bff64feb94e3746?ref=rss",
-   "summary": "Space Exploration Technologies (SPCX +0.15%) is an interesting stock to study. Most people would hear \"SpaceX\" and think of it as a futuristic company trying to pioneer space travel, which it is. However, that's not the full picture. Instead, it's quickly transforming into an artificial…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-24T19:39:51+00:00",
-   "tickers": [
-    "SPCX"
-   ]
   }
  ],
  "ticker_names": {
@@ -8814,6 +8814,7 @@
   "VYMI": "Vanguard International High Dividend Yield ETF",
   "ETH": "Grayscale Ethereum Staking Mini ETF Shares",
   "IAGG": "iShares International Aggregate Bond Fund",
+  "VGIT": "Vanguard Intermediate-Term Treasury ETF",
   "BNDX": "Vanguard Total International Bond ETF",
   "DIA": "SPDR Dow Jones Industrial Average ETF",
   "VT": "Vanguard Total World Stock Index ETF",
