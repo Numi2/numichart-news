@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T19:52:53.478021+00:00",
+ "generated": "2026-12-26T19:59:41.324792+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -74,6 +74,41 @@
    "domain": "biztoc.com",
    "published": "2026-12-26T19:42:22+00:00",
    "tickers": []
+  },
+  {
+   "id": "8f7a33efabaf",
+   "title": "Stocks Settle Higher in a Holiday-Shortened Session",
+   "link": "https://www.nasdaq.com/articles/stocks-settle-higher-holiday-shortened-session",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed up +0.71% on Thursday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.86%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +0.50%. March E-mini S&P futures (ESH27 ) rose +0.70%, and March E-mini Nasdaq futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-26T19:33:04+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
+  },
+  {
+   "id": "6d7cb960c752",
+   "title": "Why USA Rare Earth Stock Surged 19.7% This Week",
+   "link": "https://www.nasdaq.com/articles/why-usa-rare-earth-stock-surged-197-week",
+   "summary": "Key PointsUSA Rare Earth shares gained 19.7% this week as pending defense magnet restrictions sparked interest in domestic rare-earth supply chains.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-26T19:28:39+00:00",
+   "tickers": [
+    "USAR"
+   ]
   },
   {
    "id": "9fa5a9d7aaef",
@@ -442,6 +477,22 @@
    "domain": "biztoc.com",
    "published": "2026-12-26T19:11:41+00:00",
    "tickers": []
+  },
+  {
+   "id": "86b881a80228",
+   "title": "Should You Be a &quot;Cash Maxxer&quot; or Yield-Chaser With Your Savings? Here's Why the S&amp;P 500 Could Be a Better Choice.",
+   "link": "https://www.nasdaq.com/articles/should-you-be-cash-maxxer-or-yield-chaser-your-savings-heres-why-sp-500-could-be-better",
+   "summary": "Key PointsWith some of the best savings accounts now paying up to 4.60% APY, some investors are actively seeking higher-APY savings accounts.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-26T19:05:01+00:00",
+   "tickers": [
+    "CHH"
+   ]
   },
   {
    "id": "9501dab6e202",
@@ -2909,25 +2960,6 @@
    "published": "2026-12-26T16:12:31+00:00",
    "tickers": [
     "MP"
-   ]
-  },
-  {
-   "id": "8f7a33efabaf",
-   "title": "Stocks Settle Higher in a Holiday-Shortened Session",
-   "link": "https://www.nasdaq.com/articles/stocks-settle-higher-holiday-shortened-session",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed up +0.71% on Thursday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.86%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +0.50%. March E-mini S&P futures (ESH27 ) rose +0.70%, and March E-mini Nasdaq futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-26T16:10:44+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
    ]
   },
   {
@@ -8816,34 +8848,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-26T09:13:01+00:00",
    "tickers": []
-  },
-  {
-   "id": "04efd9a809c6",
-   "title": "Adam Schiff Calls Prediction Markets' NFL Contracts Illegal Sports Bets",
-   "link": "https://biztoc.com/x/731b278c43f913d9?ref=rss",
-   "summary": "Adam Schiff challenges prediction markets' NFL contracts, arguing they constitute illegal sports betting and violate state laws.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-26T09:12:57+00:00",
-   "tickers": []
-  },
-  {
-   "id": "07d5096e65a1",
-   "title": "A Meat Stick Brand Had $500,000 in Debt and Almost Lost Its Maine Farm. Then It Made 1 Crucial Change",
-   "link": "https://biztoc.com/x/deb83a40a284c010?ref=rss",
-   "summary": "After risking their family farm to build Singing Pastures, Holly and John Arbuckle redesigned their meat snacks and found success with major retailers.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-26T09:12:56+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8861,6 +8865,7 @@
   "SCHD": "Schwab US Dividend Equity ETF",
   "VIG": "Vanguard Div Appreciation ETF",
   "WST": "West Pharmaceutical Services",
+  "CHH": "Choice Hotels International",
   "QQQ": "Invesco QQQ Trust, Series 1",
   "SPHQ": "Invesco S&P 500 Quality ETF",
   "STX": "Seagate Technology Holdings",
@@ -8905,6 +8910,7 @@
   "LNT": "Alliant Energy",
   "META": "Meta Platforms",
   "MS": "Morgan Stanley",
+  "USAR": "USA Rare Earth",
   "JOBY": "Joby Aviation",
   "KO": "The Coca-Cola",
   "POST": "Post Holdings",
