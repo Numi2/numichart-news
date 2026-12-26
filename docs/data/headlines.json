@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-26T12:45:00.543971+00:00",
+ "generated": "2026-12-26T12:51:24.660287+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "f43a2e5a22e5",
+   "title": "Trump Struck Twice On A Saturday; A Cuba Weekend Could Be Coming Next",
+   "link": "https://seekingalpha.com/article/4980383-trump-struck-twice-on-a-saturday-a-cuba-weekend-could-be-coming-next?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-26T12:49:39+00:00",
+   "tickers": []
+  },
+  {
+   "id": "1ce9840c20fa",
+   "title": "Visa: A Never-Sell Stock, But I'd Wait For A Pullback (Rating Downgrade)",
+   "link": "https://seekingalpha.com/article/4979968-visa-a-never-sell-stock-but-id-wait-for-a-pullback-rating-downgrade?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-26T12:45:00+00:00",
+   "tickers": [
+    "V"
+   ]
+  },
   {
    "id": "d4d06da35c00",
    "title": "These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries",
@@ -8782,34 +8812,6 @@
    "tickers": [
     "POOL"
    ]
-  },
-  {
-   "id": "c67f0be2fbc0",
-   "title": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History",
-   "link": "https://www.nasdaq.com/articles/prediction-nvidia-stock-will-make-move-after-its-next-earnings-report-according-history",
-   "summary": "Key PointsCongress has voted to curb sales of powerful AI chips to dozens of companies that may have been passing them on to China.",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "earnings",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-25T20:28:02+00:00",
-   "tickers": []
-  },
-  {
-   "id": "96bb42ed4f8a",
-   "title": "He Runs His Own $900,000 401(k) at 72 and Feels as Sharp as Ever. New Research Finds Nest Eggs Like His End Up Nearly 30% Smaller by the Time Anyone Says the Word Dementia",
-   "link": "https://biztoc.com/x/ced807efb1085c1e?ref=rss",
-   "summary": "He Runs His Own $900,000 401(k) at 72 and Feels as Sharp as Ever. New Research Finds Nest Eggs Like His End Up Nearly 30% Smaller by the Time Anyone Says the Word Dementia Consider a hypothetical 72-year-old who runs his own $900,000 401(k), picks his own funds and has never missed a bill. He…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-25T20:24:29+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8931,6 +8933,7 @@
   "TEX": "Terex",
   "DAVE": "Dave",
   "POOL": "Pool",
+  "V": "Visa",
   "SAAB": "Saab"
  }
 }
