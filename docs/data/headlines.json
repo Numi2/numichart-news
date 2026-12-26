@@ -1,8 +1,25 @@
 {
- "generated": "2026-12-26T14:32:53.013944+00:00",
+ "generated": "2026-12-26T14:38:27.491632+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "a3ed7bb98857",
+   "title": "Lumentum: With Or Without Marvell, This Is Not The End",
+   "link": "https://seekingalpha.com/article/4980396-lumentum-with-or-without-marvell-this-is-not-end?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-26T14:31:40+00:00",
+   "tickers": [
+    "LITE",
+    "MRVL"
+   ]
+  },
   {
    "id": "b425af8ae10f",
    "title": "MNTK Investors Have Opportunity to Lead Montauk Renewables, Inc. Securities Fraud Lawsuit",
@@ -385,6 +402,25 @@
    "domain": "seekingalpha.com",
    "published": "2026-12-26T14:15:00+00:00",
    "tickers": []
+  },
+  {
+   "id": "8f7a33efabaf",
+   "title": "Stocks Settle Higher in a Holiday-Shortened Session",
+   "link": "https://www.nasdaq.com/articles/stocks-settle-higher-holiday-shortened-session",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed up +0.71% on Thursday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.86%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +0.50%. March E-mini S&P futures (ESH27 ) rose +0.70%, and March E-mini Nasdaq futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-26T14:12:06+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
   },
   {
    "id": "80385b57cfea",
@@ -1444,25 +1480,6 @@
    "domain": "investing.com",
    "published": "2026-12-26T13:18:04+00:00",
    "tickers": []
-  },
-  {
-   "id": "8f7a33efabaf",
-   "title": "Stocks Settle Higher in a Holiday-Shortened Session",
-   "link": "https://www.nasdaq.com/articles/stocks-settle-higher-holiday-shortened-session",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed up +0.71% on Thursday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.86%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +0.50%. March E-mini S&P futures (ESH27 ) rose +0.70%, and March E-mini Nasdaq futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-26T13:14:39+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
-   ]
   },
   {
    "id": "348db8968e3c",
@@ -8813,22 +8830,6 @@
    "tickers": [
     "ASML"
    ]
-  },
-  {
-   "id": "ecd8e2e33585",
-   "title": "Forced to work 80-hour weeks, SpaceX employee suffering from arthritis, died by suicide",
-   "link": "https://biztoc.com/x/eac4e557f73a4118?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-25T23:28:47+00:00",
-   "tickers": [
-    "SPCX"
-   ]
   }
  ],
  "ticker_names": {
@@ -8864,6 +8865,7 @@
   "PTON": "Peloton Interactive",
   "BEN": "Franklin Resources",
   "BRK-A": "Berkshire Hathaway",
+  "MRVL": "Marvell Technology",
   "PANW": "Palo Alto Networks",
   "TYL": "Tyler Technologies",
   "CL": "Colgate-Palmolive",
