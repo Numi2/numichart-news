@@ -1,8 +1,43 @@
 {
- "generated": "2026-12-26T16:14:00.402529+00:00",
+ "generated": "2026-12-26T16:20:53.402950+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "8ba6d23adad1",
+   "title": "FDHY: Factor Screening Beats HYG And Peers",
+   "link": "https://seekingalpha.com/article/4980398-fdhy-factor-screening-beats-hyg-and-peers?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-26T16:17:22+00:00",
+   "tickers": [
+    "HYG"
+   ]
+  },
+  {
+   "id": "8f7a33efabaf",
+   "title": "Stocks Settle Higher in a Holiday-Shortened Session",
+   "link": "https://www.nasdaq.com/articles/stocks-settle-higher-holiday-shortened-session",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed up +0.71% on Thursday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.86%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +0.50%. March E-mini S&P futures (ESH27 ) rose +0.70%, and March E-mini Nasdaq futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-26T16:10:44+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
+  },
   {
    "id": "950df977d93d",
    "title": "China May Owe Uyghur Muslims $2 Billion in Reparations",
@@ -104,6 +139,22 @@
    "domain": "biztoc.com",
    "published": "2026-12-26T16:07:38+00:00",
    "tickers": []
+  },
+  {
+   "id": "3da285896160",
+   "title": "Russian LNG tankers race to reach EU ports ahead of Jan. 1 ban, Bloomberg reports",
+   "link": "https://www.investing.com/news/commodities-news/russian-lng-tankers-race-to-reach-eu-ports-ahead-of-jan-1-ban-bloomberg-reports-5104159",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-26T16:04:27+00:00",
+   "tickers": [
+    "LNG"
+   ]
   },
   {
    "id": "628316a52a68",
@@ -337,25 +388,6 @@
    "domain": "seekingalpha.com",
    "published": "2026-12-26T15:45:41+00:00",
    "tickers": []
-  },
-  {
-   "id": "8f7a33efabaf",
-   "title": "Stocks Settle Higher in a Holiday-Shortened Session",
-   "link": "https://www.nasdaq.com/articles/stocks-settle-higher-holiday-shortened-session",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed up +0.71% on Thursday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.86%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +0.50%. March E-mini S&P futures (ESH27 ) rose +0.70%, and March E-mini Nasdaq futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-26T15:45:12+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
-   ]
   },
   {
    "id": "5c6b0ca7523d",
@@ -8799,41 +8831,12 @@
    "tickers": [
     "BLK"
    ]
-  },
-  {
-   "id": "b4426974bbbb",
-   "title": "He Sells His $250,000 House at 70 to Live on Social Security and a $100,000 Condo, the Fallback Dave Ramsey Once Floated. Then He Goes Condo Shopping",
-   "link": "https://biztoc.com/x/4481531f6badf8c1?ref=rss",
-   "summary": "He Sells His $250,000 House at 70 to Live on Social Security and a $100,000 Condo, the Fallback Dave Ramsey Once Floated. Then He Goes Condo Shopping A hypothetical 70-year-old homeowner with little in savings sells his $250,000 house, banks the check, and only then starts touring condos. The plan…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-26T02:33:32+00:00",
-   "tickers": [
-    "DAVE"
-   ]
-  },
-  {
-   "id": "29b11071bab6",
-   "title": "China Threatens Retaliation Over US Chip Export Crackdown",
-   "link": "https://biztoc.com/x/41c880b3a73eb4c0?ref=rss",
-   "summary": "China threatens retaliation over US chip export restrictions, raising fears of rare earth shortages and supply chain disruptions.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-26T02:33:31+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
   "JIRE": "JPMorgan International Research Enhanced Equity ETF",
   "VYMI": "Vanguard International High Dividend Yield ETF",
+  "HYG": "iShares iBoxx $ High Yield Corporate Bond ETF",
   "CEF": "Sprott Physical Gold and Silver Trust Units",
   "ETH": "Grayscale Ethereum Staking Mini ETF Shares",
   "EDV": "Vanguard Extended Duration Treasury ETF",
@@ -8881,6 +8884,7 @@
   "BAC": "Bank of America",
   "DIS": "The Walt Disney",
   "EXP": "Eagle Materials",
+  "LNG": "Cheniere Energy",
   "PYPL": "PayPal Holdings",
   "BTU": "Peabody Energy",
   "GM": "General Motors",
