@@ -1,8 +1,52 @@
 {
- "generated": "2026-12-26T01:41:09.984295+00:00",
+ "generated": "2026-12-26T01:47:05.640004+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "326e938327b7",
+   "title": "TCW Transform Systems ETF Q3 2026 Commentary",
+   "link": "https://seekingalpha.com/article/4980331-tcw-transform-systems-etf-q3-2026-commentary?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-26T01:40:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "22e978efbf34",
+   "title": "Cotton Posts Christmas Eve Weakness",
+   "link": "https://www.nasdaq.com/articles/cotton-posts-christmas-eve-weakness",
+   "summary": "Cotton futures were 8 to 128 points lower across most contracts on Thursday, with March down 363 points for the week. Crude oil was down $0.66 per barrel on the session to $80.63, with the US dollar index $0.304 lower on the day. The market will be closed on Friday...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-26T01:34:51+00:00",
+   "tickers": []
+  },
+  {
+   "id": "313b46f7164b",
+   "title": "Dry Brazil Weather Supports Coffee Prices",
+   "link": "https://www.nasdaq.com/articles/dry-brazil-weather-supports-coffee-prices",
+   "summary": "March arabica coffee (KCH26 ) closed down -2.30 (-0.78%) on Thursday, and March ICE robusta coffee (RMH27 ) closed up +32 (+1.12%). Coffee prices settled mixed on Thursday, with arabica falling from a 2-month high and robusta posting a 3-week high. Concerns that dry conditions in Brazil could hamper the...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-26T01:34:51+00:00",
+   "tickers": [
+    "ICE"
+   ]
+  },
   {
    "id": "802b3fa68624",
    "title": "Stock Could Be A Bargain At Today’s Price",
@@ -880,20 +924,6 @@
    "tickers": []
   },
   {
-   "id": "22e978efbf34",
-   "title": "Cotton Posts Christmas Eve Weakness",
-   "link": "https://www.nasdaq.com/articles/cotton-posts-christmas-eve-weakness",
-   "summary": "Cotton futures were 8 to 128 points lower across most contracts on Thursday, with March down 363 points for the week. Crude oil was down $0.66 per barrel on the session to $80.63, with the US dollar index $0.304 lower on the day. The market will be closed on Friday...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-25T23:43:10+00:00",
-   "tickers": []
-  },
-  {
    "id": "3974be81598a",
    "title": "Soybeans Fade into the Christmas Eve Close",
    "link": "https://www.nasdaq.com/articles/soybeans-fade-christmas-eve-close",
@@ -906,22 +936,6 @@
    "domain": "nasdaq.com",
    "published": "2026-12-25T23:43:10+00:00",
    "tickers": []
-  },
-  {
-   "id": "313b46f7164b",
-   "title": "Dry Brazil Weather Supports Coffee Prices",
-   "link": "https://www.nasdaq.com/articles/dry-brazil-weather-supports-coffee-prices",
-   "summary": "March arabica coffee (KCH26 ) closed down -2.30 (-0.78%) on Thursday, and March ICE robusta coffee (RMH27 ) closed up +32 (+1.12%). Coffee prices settled mixed on Thursday, with arabica falling from a 2-month high and robusta posting a 3-week high. Concerns that dry conditions in Brazil could hamper the...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-25T23:43:09+00:00",
-   "tickers": [
-    "ICE"
-   ]
   },
   {
    "id": "322103d37a92",
@@ -8892,22 +8906,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-25T13:57:48+00:00",
    "tickers": []
-  },
-  {
-   "id": "1a725844d4aa",
-   "title": "Stock Still Looks Undervalued As Cash Flow Recovers",
-   "link": "https://biztoc.com/x/00212dafd9afe5db?ref=rss",
-   "summary": "NIKE has shed a large chunk of its market value in recent years, and the stock is now trading near levels that prompt a fresh look at what investors are really paying for in terms of cash generation. With sentiment pulled around by high profile endorsement changes and cost cuts, the open question…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-25T13:57:41+00:00",
-   "tickers": [
-    "NKE"
-   ]
   }
  ],
  "ticker_names": {
@@ -9060,7 +9058,6 @@
   "TEX": "Terex",
   "XPEV": "XPeng",
   "DAVE": "Dave",
-  "NKE": "NIKE",
   "OKTA": "Okta",
   "POOL": "Pool",
   "T": "AT&T",
