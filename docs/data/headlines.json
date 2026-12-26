@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T23:03:24.982349+00:00",
+ "generated": "2026-12-26T23:11:30.314101+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -259,6 +259,22 @@
    "tickers": []
   },
   {
+   "id": "5afac582d37a",
+   "title": "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the &quot;Magnificent Seven&quot; Stocks",
+   "link": "https://www.nasdaq.com/articles/meet-unstoppable-vanguard-etf-569-its-portfolio-parked-magnificent-seven-stocks",
+   "summary": "Key PointsThe \"Magnificent Seven\" refers to a group of technology stocks that typically outperform the rest of the market over the long term.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-26T22:35:02+00:00",
+   "tickers": [
+    "VYMI"
+   ]
+  },
+  {
    "id": "313b46f7164b",
    "title": "Dry Brazil Weather Supports Coffee Prices",
    "link": "https://www.nasdaq.com/articles/dry-brazil-weather-supports-coffee-prices",
@@ -432,6 +448,23 @@
    "published": "2026-12-26T22:21:26+00:00",
    "tickers": [
     "COIN"
+   ]
+  },
+  {
+   "id": "d8ef9d3fe3e2",
+   "title": "Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027",
+   "link": "https://www.nasdaq.com/articles/crypto-market-today-dec-26-crypto-markets-show-signs-life-bitcoin-holds-near-50000-heading",
+   "summary": "Cryptocurrency markets remained relatively stable Saturday following a modest holiday rebound that briefly pushed Bitcoin above $50,000. Bitcoin (CRYPTO:BTC) slipped 0.99% to $49,362.21, while Ethereum (CRYPTO:ETH) declined 0.76% to $1,575.82 and Solana (CRYPTO:SOL) fell 1.97% to",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-26T22:16:03+00:00",
+   "tickers": [
+    "BTC",
+    "ETH"
    ]
   },
   {
@@ -8880,36 +8913,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-26T12:17:24+00:00",
    "tickers": []
-  },
-  {
-   "id": "3f4615e8a86b",
-   "title": "SpaceX’s Historic Starship Double Catch Changes the Reusability Game, But the Hardest Test Is Still Ahead",
-   "link": "https://biztoc.com/x/4a28fb7f2cd62112?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-26T12:17:21+00:00",
-   "tickers": [
-    "SPCX"
-   ]
-  },
-  {
-   "id": "8c0de13f8223",
-   "title": "Pass the brine! Pickle juice drinks prove popular this Christmas",
-   "link": "https://biztoc.com/x/7612d0ee5d3186e9?ref=rss",
-   "summary": "Drinks incorporating ‘complex flavours’ take off as people opt for alcohol-free alternatives to sweet soft drinks Pickles on a burger: classic. In a deli sandwich: essential. But as a soft drink flavour? Surely not. Yet pickle-flavoured drinks are in demand this Christmas as adults opt for…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-26T12:17:16+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8922,6 +8925,7 @@
   "IAGG": "iShares International Aggregate Bond Fund",
   "DIA": "SPDR Dow Jones Industrial Average ETF",
   "QYLD": "Global X NASDAQ 100 Covered Call ETF",
+  "BTC": "Grayscale Bitcoin Mini Trust (BTC)",
   "TSM": "Taiwan Semiconductor Manufacturing",
   "RSP": "Invesco S&P 500 Equal Weight ETF",
   "SCHF": "Schwab International Equity ETF",
