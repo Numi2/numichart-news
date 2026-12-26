@@ -1,8 +1,24 @@
 {
- "generated": "2026-12-26T08:36:26.292206+00:00",
+ "generated": "2026-12-26T08:42:34.272830+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "21fd0443c157",
+   "title": "A Contrarian View On Interest Rates - Selectively Add EDV",
+   "link": "https://seekingalpha.com/article/4980367-a-contrarian-view-on-interest-rates-selectively-add-edv?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "macro",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-26T08:39:17+00:00",
+   "tickers": [
+    "EDV"
+   ]
+  },
   {
    "id": "8d8f8789d915",
    "title": "Israel Wants Democrats Back on Its Side as New PM Gadi Eisenkot Courts Jeffries, Schumer Amid Concerns Over…",
@@ -8865,25 +8881,12 @@
    "tickers": [
     "POST"
    ]
-  },
-  {
-   "id": "fdd35a645bb5",
-   "title": "Lazard U.S. High Yield Portfolio Q3 2026 Commentary",
-   "link": "https://seekingalpha.com/article/4980328-lazard-us-high-yield-portfolio-q3-2026-commentary?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "earnings",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-25T16:40:00+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
   "VYMI": "Vanguard International High Dividend Yield ETF",
   "IAGG": "iShares International Aggregate Bond Fund",
+  "EDV": "Vanguard Extended Duration Treasury ETF",
   "DIA": "SPDR Dow Jones Industrial Average ETF",
   "AGG": "iShares Core U.S. Aggregate Bond ETF",
   "BTC": "Grayscale Bitcoin Mini Trust (BTC)",
