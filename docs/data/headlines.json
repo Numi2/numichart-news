@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T03:52:06.983613+00:00",
+ "generated": "2026-12-26T03:58:51.709975+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -93,6 +93,20 @@
    "tickers": []
   },
   {
+   "id": "4fa68b7bf004",
+   "title": "Gabelli Closed-End Funds: Q3 2026 Insights From Value Portfolio Managers",
+   "link": "https://seekingalpha.com/article/4980351-gabelli-closed-end-funds-q3-2026-insights-from-value-portfolio-managers?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-26T03:50:00+00:00",
+   "tickers": []
+  },
+  {
    "id": "a038d191697d",
    "title": "NNN REIT: Pick Up This High-Yielding REIT Deal",
    "link": "https://seekingalpha.com/article/4980342-nnn-reit-pick-up-this-high-yielding-reit-deal?source=feed_all_articles",
@@ -142,18 +156,23 @@
    ]
   },
   {
-   "id": "07bef78862f5",
-   "title": "PCN: Positioned For Rate Hikes, But Returns Will Likely Still Disappoint",
-   "link": "https://seekingalpha.com/article/4980338-pcn-positioned-for-rate-hikes-but-returns-will-likely-still-disappoint?source=feed_all_articles",
-   "summary": "",
+   "id": "8f7a33efabaf",
+   "title": "Stocks Settle Higher in a Holiday-Shortened Session",
+   "link": "https://www.nasdaq.com/articles/stocks-settle-higher-holiday-shortened-session",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed up +0.71% on Thursday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.86%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +0.50%. March E-mini S&P futures (ESH27 ) rose +0.70%, and March E-mini Nasdaq futures...",
    "article_text": "",
-   "source": "Seeking Alpha",
+   "source": "NASDAQ Stocks",
    "category": "stocks",
-   "type": "upgrade",
-   "sentiment": "positive",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-26T03:27:40+00:00",
-   "tickers": []
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-26T03:32:36+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
   },
   {
    "id": "313b46f7164b",
@@ -166,10 +185,24 @@
    "type": "stocks",
    "sentiment": "neutral",
    "domain": "nasdaq.com",
-   "published": "2026-12-26T03:26:11+00:00",
+   "published": "2026-12-26T03:32:35+00:00",
    "tickers": [
     "ICE"
    ]
+  },
+  {
+   "id": "07bef78862f5",
+   "title": "PCN: Positioned For Rate Hikes, But Returns Will Likely Still Disappoint",
+   "link": "https://seekingalpha.com/article/4980338-pcn-positioned-for-rate-hikes-but-returns-will-likely-still-disappoint?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-26T03:27:40+00:00",
+   "tickers": []
   },
   {
    "id": "889c9c8101b6",
@@ -2446,25 +2479,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-25T22:57:55+00:00",
    "tickers": []
-  },
-  {
-   "id": "8f7a33efabaf",
-   "title": "Stocks Settle Higher in a Holiday-Shortened Session",
-   "link": "https://www.nasdaq.com/articles/stocks-settle-higher-holiday-shortened-session",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed up +0.71% on Thursday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.86%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +0.50%. March E-mini S&P futures (ESH27 ) rose +0.70%, and March E-mini Nasdaq futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-25T22:57:12+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
-   ]
   },
   {
    "id": "9be98d0d9c84",
@@ -8888,22 +8902,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-25T14:59:31+00:00",
    "tickers": []
-  },
-  {
-   "id": "581b39b53b70",
-   "title": "Pope Leo is so worried about AI it's even in his Christmas sermon",
-   "link": "https://biztoc.com/x/c659e1e2c5cb2ce7?ref=rss",
-   "summary": "Pope Leo exhorted the ‌world in a fervent Christmas message to 'wake up' to risks from artificial intelligence and to human suffering in Ukraine and Gaza. #News #Reuters #Newsfeed #PopeLeo #ChristmasMessage #ArtificialIntelligence #UkraineWar #Gaza Read the story here: 👉 Subscribe: Keep up with…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-25T14:59:30+00:00",
-   "tickers": [
-    "NWSA"
-   ]
   }
  ],
  "ticker_names": {
