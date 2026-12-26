@@ -1,8 +1,22 @@
 {
- "generated": "2026-12-26T23:17:04.459234+00:00",
+ "generated": "2026-12-26T23:24:23.306577+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "adcb55bb655e",
+   "title": "Corn Slips Lower into the Christmas Holiday",
+   "link": "https://www.nasdaq.com/articles/corn-slips-lower-christmas-holiday",
+   "summary": "Corn futures slipped into the Thursday close, with Christmas Eve trade showing steady to 1 ½ cent losses. March still held up for a 4 ½ cent gain on the short week. The CmdtyView national average Cash Corn price was down 1 1/4 cent at $4.13 1/2. The market will...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-26T23:15:13+00:00",
+   "tickers": []
+  },
   {
    "id": "18f70ec794e0",
    "title": "SRXH Investors Have Opportunity to Lead SRX Global Inc. f/k/a SRx Health Solutions, Inc. Securities Lawsuit",
@@ -16,6 +30,38 @@
    "domain": "prnewswire.com",
    "published": "2026-12-26T23:13:00+00:00",
    "tickers": []
+  },
+  {
+   "id": "5f24de086ece",
+   "title": "3 Key Takeaways Investors Should Know About Embraer Stock",
+   "link": "https://www.nasdaq.com/articles/3-key-takeaways-investors-should-know-about-embraer-stock",
+   "summary": "Key PointsEmbraer raised 2026 revenue guidance to between $8.4 billion and $8.6 billion.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-26T23:10:36+00:00",
+   "tickers": [
+    "EMBJ"
+   ]
+  },
+  {
+   "id": "b6af13da79e7",
+   "title": "A 3% Position in Palantir Stock 4 Years Ago Could Be a Third of a Portfolio Today. Here's How Much I'd Keep.",
+   "link": "https://www.nasdaq.com/articles/3-position-palantir-stock-4-years-ago-could-be-third-portfolio-today-heres-how-much-id",
+   "summary": "Key PointsA 3% position in Palantir stock four years ago could easily account for a third of a portfolio today.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-26T23:07:02+00:00",
+   "tickers": [
+    "PLTR"
+   ]
   },
   {
    "id": "addb4df295d2",
@@ -8871,50 +8917,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-26T12:17:36+00:00",
    "tickers": []
-  },
-  {
-   "id": "a72a89529a87",
-   "title": "The Stock Market Is Flashing 4 Warning Signs At Once. Here's How I'd Invest $1,000 Right Now",
-   "link": "https://biztoc.com/x/52b1803f12718f93?ref=rss",
-   "summary": "Bank of America tracks 10 signs that tend to appear before the S&P 500 peaks ahead of a bear market (a 20% decline from the top). Four are currently flashing, while three more are getting close. That's ominous. In the seven market tops since 1990, an average of seven signs flashed before the…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-12-26T12:17:35+00:00",
-   "tickers": [
-    "BAC"
-   ]
-  },
-  {
-   "id": "cd3f52d71049",
-   "title": "6 Startup Ideas That Make a 4-Day Workweek Possible, Even When You’re the Boss",
-   "link": "https://biztoc.com/x/2e4389a2044f4d25?ref=rss",
-   "summary": "A shorter workweek starts with choosing the right kind of business. Explore six startup ideas and the scheduling trade-offs founders should consider.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-26T12:17:32+00:00",
-   "tickers": []
-  },
-  {
-   "id": "4ef521c20b45",
-   "title": "How AI is \"dramatically\" redefining the way Congress does its work",
-   "link": "https://biztoc.com/x/219a7fb8cce95bf8?ref=rss",
-   "summary": "AI has generated such an \"explosion\" of bills on Capitol Hill that Congress will need to drastically ramp up its hiring just to keep pace, Axios has learned. Why it matters: Widespread AI use is forcing congressional administrators to rethink fundamental questions about how the institution…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-26T12:17:30+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -9035,6 +9037,7 @@
   "GOOG": "Alphabet",
   "SNAP": "Snapchat",
   "BLSH": "Bullish",
+  "EMBJ": "Embraer",
   "FTV": "Fortive",
   "IVZ": "Invesco",
   "KBH": "KB Home",
