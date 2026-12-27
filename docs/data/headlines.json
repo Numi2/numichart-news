@@ -1,8 +1,36 @@
 {
- "generated": "2026-12-27T14:31:06.537201+00:00",
+ "generated": "2026-12-27T14:37:02.153260+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "61f126122c02",
+   "title": "Netlist: A Promising Second Act, But A Complicated Valuation",
+   "link": "https://seekingalpha.com/article/4980471-netlist-a-promising-second-act-but-a-complicated-valuation?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-27T14:30:16+00:00",
+   "tickers": []
+  },
+  {
+   "id": "f0324bb670e3",
+   "title": "Sky Harbour: Even A 12% Development Yield Leaves Little Upside",
+   "link": "https://seekingalpha.com/article/4980470-sky-harbour-even-a-12-percent-development-yield-leaves-little-upside?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-27T14:29:24+00:00",
+   "tickers": []
+  },
   {
    "id": "dca8636c6ef3",
    "title": "Billionaire Bill Ackman's Largest Outside Holding Is Uber Stock. Here's Why",
@@ -506,6 +534,22 @@
    "published": "2026-12-27T14:00:00+00:00",
    "tickers": [
     "BALL"
+   ]
+  },
+  {
+   "id": "efb4b7ea1a4b",
+   "title": "Franco-Nevada Q3: Revenue Up 13% on Higher Prices",
+   "link": "https://www.nasdaq.com/articles/franco-nevada-q3-revenue-13-higher-prices",
+   "summary": "Key PointsFranco-Nevada raised full-year diversified revenue guidance to $300 million to $330 million.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-27T13:59:06+00:00",
+   "tickers": [
+    "FNV"
    ]
   },
   {
@@ -8709,50 +8753,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-27T00:40:05+00:00",
    "tickers": []
-  },
-  {
-   "id": "7169829e2f75",
-   "title": "This North Korean Face-Stealing Hack Was a Masterpiece of Evil",
-   "link": "https://biztoc.com/x/0cb7ab1ef8f16481?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-27T00:34:36+00:00",
-   "tickers": []
-  },
-  {
-   "id": "c8369c978c24",
-   "title": "3 Key Takeaways Investors Should Know About Archer Aviation Stock",
-   "link": "https://biztoc.com/x/b23b54c4958aa1f3?ref=rss",
-   "summary": "On its third-quarter 2026 earnings call, held on Nov. 9, Archer Aviation (NYSE:ACHR) announced it received a Market Survey Special Airworthiness Certificate from the Federal Aviation Administration (FAA) for its Midnight electric aircraft. Clear regulatory progress and revenue diversification help…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-27T00:34:34+00:00",
-   "tickers": [
-    "ACHR"
-   ]
-  },
-  {
-   "id": "c39faca1f093",
-   "title": "Congress Passes Bill to Stop Fraudsters From Filing Fake Tax Returns in Your Name. It Now Heads to Trump",
-   "link": "https://biztoc.com/x/4fdd77cf0acc30b1?ref=rss",
-   "summary": "Quick Read The House passed a bipartisan tax package in a 355-9 vote that includes new safeguards against fraudulent tax returns. More than 500,000 victims of tax-related identity theft were waiting an average of",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-27T00:34:27+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8795,7 +8795,6 @@
   "GTLS": "Chart Industries",
   "RCAT": "Red Cat Holdings",
   "THC": "Tenet Healthcare",
-  "ACHR": "Archer Aviation",
   "ANET": "Arista Networks",
   "BG": "Bunge Global SA",
   "COIN": "Coinbase Global",
@@ -8810,6 +8809,7 @@
   "MS": "Morgan Stanley",
   "TTD": "The Trade Desk",
   "EG": "Everest Group",
+  "FNV": "Franco-Nevada",
   "KO": "The Coca-Cola",
   "O": "Realty Income",
   "POST": "Post Holdings",
