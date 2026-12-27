@@ -1,8 +1,41 @@
 {
- "generated": "2026-12-27T13:56:14.797187+00:00",
+ "generated": "2026-12-27T14:02:05.832953+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "d4561aaa2975",
+   "title": "A Rally Before The Ball Drops",
+   "link": "https://seekingalpha.com/article/4980453-rally-before-ball-drops?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-27T14:00:00+00:00",
+   "tickers": [
+    "BALL"
+   ]
+  },
+  {
+   "id": "df05f58b8f43",
+   "title": "Damora Therapeutics: Why Incyte's 96% Response Rate Makes Me Bullish",
+   "link": "https://seekingalpha.com/article/4980469-damora-therapeutics-why-incytes-96-percent-response-rate-makes-me-bullish?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "macro",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-27T13:56:31+00:00",
+   "tickers": [
+    "BLSH",
+    "INCY"
+   ]
+  },
   {
    "id": "efbcd05b2605",
    "title": "Ameresco: Almost Twice The Backlog, Still A Hold",
@@ -8719,36 +8752,6 @@
    "domain": "nasdaq.com",
    "published": "2026-12-26T23:15:13+00:00",
    "tickers": []
-  },
-  {
-   "id": "18f70ec794e0",
-   "title": "SRXH Investors Have Opportunity to Lead SRX Global Inc. f/k/a SRx Health Solutions, Inc. Securities Lawsuit",
-   "link": "https://www.prnewswire.com/news-releases/srxh-investors-have-opportunity-to-lead-srx-global-inc-fka-srx-health-solutions-inc-securities-lawsuit-302974654.html",
-   "summary": "NEW YORK, Dec. 26, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, reminds purchasers of common stock of SRX Global Inc. f/k/a SRx Health Solutions, Inc. (NYSE: SRXH) pursuant and/or traceable to the Offering Documents issued in connection with SRX's...",
-   "article_text": "",
-   "source": "PR Newswire All",
-   "category": "press",
-   "type": "legal",
-   "sentiment": "negative",
-   "domain": "prnewswire.com",
-   "published": "2026-12-26T23:13:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "5f24de086ece",
-   "title": "3 Key Takeaways Investors Should Know About Embraer Stock",
-   "link": "https://www.nasdaq.com/articles/3-key-takeaways-investors-should-know-about-embraer-stock",
-   "summary": "Key PointsEmbraer raised 2026 revenue guidance to between $8.4 billion and $8.6 billion.",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-26T23:10:36+00:00",
-   "tickers": [
-    "EMBJ"
-   ]
   }
  ],
  "ticker_names": {
@@ -8853,12 +8856,14 @@
   "PEP": "PepsiCo",
   "SCI": "Service",
   "NFLX": "Netflix",
+  "INCY": "Incyte",
   "KSS": "Kohl's",
   "NDAQ": "Nasdaq",
   "ORCL": "Oracle",
   "PATH": "UiPath",
   "SPCX": "SpaceX",
   "NE": "Noble",
+  "BALL": "Ball",
   "DAVE": "Dave",
   "LYFT": "Lyft",
   "OKLO": "Oklo"
