@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T22:12:17.726419+00:00",
+ "generated": "2026-12-27T22:18:42.556111+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -106,20 +106,6 @@
    "sentiment": "neutral",
    "domain": "biztoc.com",
    "published": "2026-12-27T22:00:15+00:00",
-   "tickers": []
-  },
-  {
-   "id": "8a818bcd8c3d",
-   "title": "Wheat Facing Pre-Christmas Pressure",
-   "link": "https://www.nasdaq.com/articles/wheat-facing-pre-christmas-pressure",
-   "summary": "Wheat is showing slight Thursday morning losses. The wheat complex posted Wednesday gains across the three markets. Chicago SRW futures are 1 to 2 cents lower across the front months on Thursday. KC wheat futures are 2 to 3 cent in the red on the session. MPLS Spring wheat futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-27T21:55:55+00:00",
    "tickers": []
   },
   {
@@ -8832,6 +8818,22 @@
    "domain": "biztoc.com",
    "published": "2026-12-27T13:06:47+00:00",
    "tickers": []
+  },
+  {
+   "id": "ffeaa8704d3b",
+   "title": "EG INVESTOR DEADLINE TOMORROW: Everest Group, Ltd. Investors with Substantial Losses May Seek to Lead Class Action Lawsuit",
+   "link": "https://www.prnewswire.com/news-releases/eg-investor-deadline-tomorrow-everest-group-ltd-investors-with-substantial-losses-may-seek-to-lead-class-action-lawsuit-302974581.html",
+   "summary": "SAN DIEGO, Dec. 27, 2026 /PRNewswire/ -- Robbins Geller Rudman & Dowd LLP announces that purchasers or acquirers of Everest Group, Ltd. (NYSE: EG) common stock between February 8, 2024 and October 27, 2025, both dates inclusive (the \"Class Period\"), have until tomorrow, Monday, December...",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "legal",
+   "sentiment": "negative",
+   "domain": "prnewswire.com",
+   "published": "2026-12-27T13:00:00+00:00",
+   "tickers": [
+    "EG"
+   ]
   }
  ],
  "ticker_names": {
@@ -8899,6 +8901,7 @@
   "QBTS": "D-Wave Quantum",
   "CB": "Chubb Limited",
   "CSCO": "Cisco Systems",
+  "EG": "Everest Group",
   "FNV": "Franco-Nevada",
   "KO": "The Coca-Cola",
   "LLY": "Eli Lilly and",
