@@ -1,8 +1,24 @@
 {
- "generated": "2026-12-27T08:06:58.722259+00:00",
+ "generated": "2026-12-27T08:18:21.674313+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "008c7f6e917c",
+   "title": "UBS names top small- and mid-cap biotech picks for 2027",
+   "link": "https://www.investing.com/news/stock-market-news/ubs-names-top-small-and-midcap-biotech-picks-for-2027-5104186",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2026-12-27T08:04:11+00:00",
+   "tickers": [
+    "UBS"
+   ]
+  },
   {
    "id": "d16af224e00f",
    "title": "DUG Technology (ASX:DUG) Fell While Profit Rose",
@@ -8817,22 +8833,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-26T17:09:35+00:00",
    "tickers": []
-  },
-  {
-   "id": "437143567d5a",
-   "title": "Storms pause as skies reload for early week impact on East and West coasts",
-   "link": "https://biztoc.com/x/fadae93bf7ffce47?ref=rss",
-   "summary": "Severe weather that ravaged holiday travel for days largely took a weekend breather before new storms were expected to snarl travel plans and deal a second blow to start the new week in coastal communities still recovering from hard rains, winds, floods and a plunge in temperatures.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-26T17:09:34+00:00",
-   "tickers": [
-    "WST"
-   ]
   }
  ],
  "ticker_names": {
@@ -8912,6 +8912,7 @@
   "LRCX": "Lam Research",
   "SPY": "SPDR S&P 500",
   "STT": "State Street",
+  "UBS": "UBS Group AG",
   "UUUU": "Energy Fuels",
   "GOOGL": "Google Cloud",
   "TSLA": "Supercharger",
