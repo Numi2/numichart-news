@@ -1,8 +1,24 @@
 {
- "generated": "2026-12-27T20:56:45.019152+00:00",
+ "generated": "2026-12-27T21:03:54.019888+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "815ef5c3cfa4",
+   "title": "The Trump PROBLEM Vance faces in potential presidential run",
+   "link": "https://biztoc.com/x/eb644557d2538559?ref=rss",
+   "summary": "MS NOW's Jake Taylor explains why JD Vance's position as Trump's vice president poses a challenge for him as he prepares for ...",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-27T21:00:03+00:00",
+   "tickers": [
+    "MS"
+   ]
+  },
   {
    "id": "638d5facadb2",
    "title": "Ethereum Price at Risk as Annual Chain Fees Plunge 66% After Fusaka Upgrade",
@@ -192,6 +208,25 @@
    "domain": "biztoc.com",
    "published": "2026-12-27T20:47:16+00:00",
    "tickers": []
+  },
+  {
+   "id": "8f7a33efabaf",
+   "title": "Stocks Settle Higher in a Holiday-Shortened Session",
+   "link": "https://www.nasdaq.com/articles/stocks-settle-higher-holiday-shortened-session",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed up +0.71% on Thursday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.86%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +0.50%. March E-mini S&P futures (ESH27 ) rose +0.70%, and March E-mini Nasdaq futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-27T20:39:15+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
   },
   {
    "id": "b51b18f5a190",
@@ -1492,25 +1527,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-27T19:14:53+00:00",
    "tickers": []
-  },
-  {
-   "id": "8f7a33efabaf",
-   "title": "Stocks Settle Higher in a Holiday-Shortened Session",
-   "link": "https://www.nasdaq.com/articles/stocks-settle-higher-holiday-shortened-session",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed up +0.71% on Thursday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.86%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +0.50%. March E-mini S&P futures (ESH27 ) rose +0.70%, and March E-mini Nasdaq futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-27T19:10:11+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
-   ]
   },
   {
    "id": "4a806bba55a9",
@@ -8810,20 +8826,6 @@
    "domain": "seekingalpha.com",
    "published": "2026-12-27T12:05:00+00:00",
    "tickers": []
-  },
-  {
-   "id": "749eb23dc332",
-   "title": "Gladstone Land Grants Solar Options on 5,600 Acres",
-   "link": "https://www.nasdaq.com/articles/gladstone-land-grants-solar-options-5600-acres",
-   "summary": "Key PointsGladstone Land modified farm leases to participate in crop share upside.",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-27T12:01:41+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8888,6 +8890,7 @@
   "RRC": "Range Resources",
   "WDC": "Western Digital",
   "META": "Meta Platforms",
+  "MS": "Morgan Stanley",
   "QBTS": "D-Wave Quantum",
   "CB": "Chubb Limited",
   "CSCO": "Cisco Systems",
