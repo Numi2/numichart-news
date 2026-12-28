@@ -1,8 +1,25 @@
 {
- "generated": "2026-12-28T11:53:56.241647+00:00",
+ "generated": "2026-12-28T11:59:57.939152+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "54d2b4a15029",
+   "title": "Hyatt Hotels is a top pick at Goldman Sachs for 2027",
+   "link": "https://seekingalpha.com/news/4686815-hyatt-hotels-is-a-top-pick-at-goldman-sachs-for-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "ma",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-28T11:53:45+00:00",
+   "tickers": [
+    "H",
+    "GS"
+   ]
+  },
   {
    "id": "5392f51dd2ed",
    "title": "Materials stocks with the highest relative strength index readings in 2026",
@@ -8706,22 +8723,6 @@
    "domain": "nasdaq.com",
    "published": "2026-12-28T06:25:20+00:00",
    "tickers": []
-  },
-  {
-   "id": "b114fba322b6",
-   "title": "Sumitomo Mitsui stock rating reiterated by UBS on YES BANK stake plan",
-   "link": "https://www.investing.com/news/analyst-ratings/sumitomo-mitsui-stock-rating-reiterated-by-ubs-on-yes-bank-stake-plan-93CH-5104267",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-28T06:20:48+00:00",
-   "tickers": [
-    "UBS"
-   ]
   }
  ],
  "ticker_names": {
@@ -8763,11 +8764,11 @@
   "SMR": "NuScale Power",
   "WFC": "Wells Fargo &",
   "MSTR": "MicroStrategy",
+  "H": "Hyatt Hotels",
   "KGC": "Kinross Gold",
   "NBIS": "Nebius Group",
   "SPY": "SPDR S&P 500",
   "STT": "State Street",
-  "UBS": "UBS Group AG",
   "UUUU": "Energy Fuels",
   "GOOGL": "Google Cloud",
   "NVDA": "Grace Hopper",
