@@ -1,8 +1,24 @@
 {
- "generated": "2026-12-28T05:39:41.349557+00:00",
+ "generated": "2026-12-28T05:45:43.781354+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "85848bf161f3",
+   "title": "Google bars Gemini from helping crack encryption",
+   "link": "https://seekingalpha.com/news/4686767-google-bars-gemini-from-helping-crack-encryption?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-28T05:39:44+00:00",
+   "tickers": [
+    "GOOGL"
+   ]
+  },
   {
    "id": "542ceb1b2ae1",
    "title": "Twilio: The Stock Is Down, But Its AI Opportunity Is Expanding",
@@ -8771,23 +8787,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-27T18:29:03+00:00",
    "tickers": []
-  },
-  {
-   "id": "1c4d0452a22e",
-   "title": "Blood test giant's data breach exposes 2.45 million patients",
-   "link": "https://biztoc.com/x/602e578d6e00e155?ref=rss",
-   "summary": "If you've ever rolled up your sleeve for bloodwork, you'll want to pay close attention to this. A massive Quest Diagnostics data breach has exposed sensitive information belonging to approximately 2.45 million people. Depending on the patient, a hacker may have gained access to everything from…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-27T18:29:01+00:00",
-   "tickers": [
-    "DGX",
-    "META"
-   ]
   }
  ],
  "ticker_names": {
@@ -8828,7 +8827,6 @@
   "PANW": "Palo Alto Networks",
   "SCHW": "The Charles Schwab",
   "AU": "AngloGold Ashanti",
-  "DGX": "Quest Diagnostics",
   "HOOD": "Robinhood Markets",
   "JNJ": "Johnson & Johnson",
   "MU": "Micron Technology",
