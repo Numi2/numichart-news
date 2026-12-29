@@ -1,8 +1,24 @@
 {
- "generated": "2026-12-29T06:53:45.322914+00:00",
+ "generated": "2026-12-29T06:59:46.771009+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "4c4f6119e21d",
+   "title": "Stock Climbs Over 6% Overnight: What's Fueling the Surge",
+   "link": "https://biztoc.com/x/887fd43fe5024681?ref=rss",
+   "summary": "IonQ shares rose 6.09% overnight after joining the S&P MidCap 400, effective Jan. 4, 2027, despite a 4.74% regular-session drop.",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "positive",
+   "domain": "biztoc.com",
+   "published": "2026-12-29T06:54:38+00:00",
+   "tickers": [
+    "IONQ"
+   ]
+  },
   {
    "id": "74d730f88fa0",
    "title": "Northern Tax-Advantaged Ultra-Short Fixed Income Fund Q3 2026 Commentary",
@@ -15,6 +31,20 @@
    "sentiment": "neutral",
    "domain": "seekingalpha.com",
    "published": "2026-12-29T06:50:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "349946a60df7",
+   "title": "Trump Says US Launched ‘Precision Strike’ Against Cuba",
+   "link": "https://biztoc.com/x/4ce840dbd3e394ef?ref=rss",
+   "summary": "President Donald Trump said Monday the US launched an airstrike on military sites in Cuba to neutralize a perceived threat to ...",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "positive",
+   "domain": "biztoc.com",
+   "published": "2026-12-29T06:46:48+00:00",
    "tickers": []
   },
   {
@@ -8724,36 +8754,6 @@
    "tickers": [
     "UAA"
    ]
-  },
-  {
-   "id": "75d058dde92d",
-   "title": "Reddit CEO Steve Huffman sells $1.96 million in company stock",
-   "link": "https://www.investing.com/news/insider-trading-news/reddit-ceo-steve-huffman-sells-196-million-in-company-stock-93CH-5105425",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-28T23:15:57+00:00",
-   "tickers": [
-    "RDDT"
-   ]
-  },
-  {
-   "id": "b39e1ce1a97c",
-   "title": "Funicular Funds buys $463,230 of Abeona Therapeutics stock",
-   "link": "https://www.investing.com/news/insider-trading-news/funicular-funds-buys-463230-of-abeona-therapeutics-stock-93CH-5105423",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-28T23:15:49+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8861,7 +8861,6 @@
   "NFLX": "Netflix",
   "KVUE": "Kenvue",
   "NDAQ": "Nasdaq",
-  "RDDT": "Reddit",
   "SPCX": "SpaceX",
   "APTV": "Aptiv",
   "INTC": "Intel",
