@@ -1,8 +1,83 @@
 {
- "generated": "2026-12-29T18:46:45.437086+00:00",
+ "generated": "2026-12-29T18:53:19.398425+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "2bb9c64cbf2b",
+   "title": "8-K - Isiah Enterprises, Inc. (0001622244) (Filer)",
+   "link": "https://www.sec.gov/Archives/edgar/data/1622244/000149315226058576/0001493152-26-058576-index.htm",
+   "summary": "Filed: 2026-12-29 AccNo: 0001493152-26-058576 Size: 215 KB Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
+   "article_text": "",
+   "source": "SEC 8-K Filings",
+   "category": "filings",
+   "type": "8k",
+   "sentiment": "neutral",
+   "domain": "sec.gov",
+   "published": "2026-12-29T18:50:33+00:00",
+   "tickers": []
+  },
+  {
+   "id": "47c07f7342f6",
+   "title": "Tradr Announces Liquidation of 11 Leveraged ETFs",
+   "link": "https://www.prnewswire.com/news-releases/tradr-announces-liquidation-of-11-leveraged-etfs-302976006.html",
+   "summary": "NEW YORK, Dec. 29, 2026 /PRNewswire/ -- Tradr ETFs, a provider of ETFs designed for sophisticated investors and professional traders, today announced that a plan of liquidation has been approved for the following funds: Tradr 2X Short AMZN Daily ETF (Cboe: AMZO) Tradr 2X Short APLD Daily...",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "press",
+   "sentiment": "neutral",
+   "domain": "prnewswire.com",
+   "published": "2026-12-29T18:50:00+00:00",
+   "tickers": [
+    "AMZN",
+    "APLD"
+   ]
+  },
+  {
+   "id": "26fa14e06cc8",
+   "title": "Stocks falter for a second day as Treasury yields rise: Live updates",
+   "link": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
+   "summary": "U.S. stocks fell on Tuesday, while Treasury yields moved higher as investors readied to wrap up the final trading week of 2026.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "positive",
+   "domain": "cnbc.com",
+   "published": "2026-12-29T18:49:15+00:00",
+   "tickers": []
+  },
+  {
+   "id": "64a9eeeaaaf1",
+   "title": "Shinhan Financial: Internal And External Tailwinds Make It A 'Buy'",
+   "link": "https://seekingalpha.com/article/4980915-shinhan-financial-internal-and-external-tailwinds-make-it-a-buy?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-29T18:47:06+00:00",
+   "tickers": []
+  },
+  {
+   "id": "424add2319c1",
+   "title": "Cytokinetics: A Growing Threat To Camzyos, But At What Cost",
+   "link": "https://seekingalpha.com/article/4980914-cytokinetics-a-growing-threat-to-camzyos-but-at-what-cost?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-29T18:46:47+00:00",
+   "tickers": [
+    "CYTK"
+   ]
+  },
   {
    "id": "cee2881c16d6",
    "title": "Rosen Law Firm Encourages BillionToOne, Inc. Investors to Inquire About Securities Class Action Investigation - BLLN",
@@ -28,6 +103,20 @@
    "type": "press",
    "sentiment": "neutral",
    "domain": "prnewswire.com",
+   "published": "2026-12-29T18:43:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "8c2933716e48",
+   "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
+   "link": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+   "summary": "After ripping off the fastest pace of growth in three years, the U.S. economy appears due for a big letdown in the waning months of 2026: potentially no growth at all.",
+   "article_text": "",
+   "source": "MarketWatch",
+   "category": "markets",
+   "type": "macro",
+   "sentiment": "neutral",
+   "domain": "marketwatch.com",
    "published": "2026-12-29T18:43:00+00:00",
    "tickers": []
   },
@@ -675,6 +764,20 @@
    "tickers": [
     "JEF"
    ]
+  },
+  {
+   "id": "a488d9aef994",
+   "title": "T3 Defense's Tiltan Software Engineering And NEX42 To Introduce SILOS And TOPS-NX Studio",
+   "link": "https://www.nasdaq.com/articles/t3-defenses-tiltan-software-engineering-and-nex42-introduce-silos-and-tops-nx-studio",
+   "summary": "(RTTNews) - T3 Defense (DFNS) subsidiary Tiltan Software Engineering partnered with Germany- and Israel-based NEX42 to expand its presence in Germany's defense market as part of the company's European growth strategy.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-29T18:25:09+00:00",
+   "tickers": []
   },
   {
    "id": "89c6d619839b",
@@ -2322,20 +2425,6 @@
    "tickers": [
     "SPCX"
    ]
-  },
-  {
-   "id": "26fa14e06cc8",
-   "title": "Stocks falter for a second day as Treasury yields rise: Live updates",
-   "link": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
-   "summary": "U.S. stocks fell on Tuesday, while Treasury yields moved higher as investors readied to wrap up the final trading week of 2026.",
-   "article_text": "",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "positive",
-   "domain": "cnbc.com",
-   "published": "2026-12-29T17:47:36+00:00",
-   "tickers": []
   },
   {
    "id": "fe3c3b8299bc",
@@ -8839,94 +8928,6 @@
    "domain": "seekingalpha.com",
    "published": "2026-12-29T15:42:07+00:00",
    "tickers": []
-  },
-  {
-   "id": "7e5cad42fb07",
-   "title": "RBC Bearings Is Doing Great, But Not Great Enough For Takeoff",
-   "link": "https://seekingalpha.com/article/4980859-rbc-bearings-is-doing-great-but-not-great-enough-for-takeoff?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-29T15:41:33+00:00",
-   "tickers": [
-    "RBC"
-   ]
-  },
-  {
-   "id": "4465ae5ff20e",
-   "title": "Cotton Posting Early Tuesday Weakness",
-   "link": "https://www.nasdaq.com/articles/cotton-posting-early-tuesday-weakness",
-   "summary": "Cotton prices down 8 to 21 points early in most contracts, with July the exception. Futures closed the Tuesday session with contracts falling 399 to the 400 point limit in the nearbys, as other contracts were down 109 to 149 points. Much of that was due to the Sunday night...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-29T15:41:01+00:00",
-   "tickers": []
-  },
-  {
-   "id": "253ecbb4c9e5",
-   "title": "American Ocean Minerals loses 15% as recent gains cool",
-   "link": "https://seekingalpha.com/news/4687271-american-ocean-minerals-loses-15-percent-as-recent-gains-cool?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha M&A",
-   "category": "ma",
-   "type": "ma",
-   "sentiment": "positive",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-29T15:40:20+00:00",
-   "tickers": []
-  },
-  {
-   "id": "e52756dcd4a0",
-   "title": "8-K - Federal Home Loan Bank of Chicago (0001331451) (Filer)",
-   "link": "https://www.sec.gov/Archives/edgar/data/1331451/000133145126000247/0001331451-26-000247-index.htm",
-   "summary": "Filed: 2026-12-29 AccNo: 0001331451-26-000247 Size: 172 KB Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant",
-   "article_text": "",
-   "source": "SEC 8-K Filings",
-   "category": "filings",
-   "type": "8k",
-   "sentiment": "neutral",
-   "domain": "sec.gov",
-   "published": "2026-12-29T15:39:18+00:00",
-   "tickers": []
-  },
-  {
-   "id": "95dcea6d36f3",
-   "title": "Bankrupt pizza chain closes the concept it was betting its future on",
-   "link": "https://biztoc.com/x/2f11f50fe26b435e?ref=rss",
-   "summary": "Somewhere between its launch in the 1980s as a pioneering brick oven pizza chain, Bertucci’s lost its magic. The chain, which grew from a single location to nearly 100 restaurants, didn’t file for bankruptcy three times in seven years because it stopped being good. Instead, brick-oven pizza went…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-12-29T15:39:10+00:00",
-   "tickers": []
-  },
-  {
-   "id": "7f3f22eb8bda",
-   "title": "Ondas Stock Climbs on $15 Million Order for Combat-Tested Robots",
-   "link": "https://biztoc.com/x/533ad1cd39a0cf17?ref=rss",
-   "summary": "Ondas shares are trading higher Tuesday after the company secured a $15 million follow-on order for its IRONWAVE robotic defense system.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-29T15:39:08+00:00",
-   "tickers": [
-    "ONDS"
-   ]
   }
  ],
  "ticker_names": {
@@ -8998,6 +8999,7 @@
   "GE": "General Electric",
   "MARA": "Marathon Digital",
   "AGNC": "AGNC Investment",
+  "APLD": "Applied Digital",
   "COIN": "Coinbase Global",
   "CRML": "Critical Metals",
   "DIS": "The Walt Disney",
@@ -9016,8 +9018,8 @@
   "SMR": "NuScale Power",
   "WFC": "Wells Fargo &",
   "MSTR": "MicroStrategy",
+  "CYTK": "Cytokinetics",
   "DVN": "Devon Energy",
-  "RBC": "RBC Bearings",
   "SPY": "SPDR S&P 500",
   "STT": "State Street",
   "GOOGL": "Google Cloud",
@@ -9086,7 +9088,6 @@
   "APTV": "Aptiv",
   "KEX": "Kirby",
   "NE": "Noble",
-  "ONDS": "Ondas",
   "FLEX": "Flex",
   "IONQ": "IonQ",
   "MSCI": "MSCI",
