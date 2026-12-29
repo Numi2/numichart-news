@@ -1,8 +1,36 @@
 {
- "generated": "2026-12-29T04:26:44.176739+00:00",
+ "generated": "2026-12-29T04:44:19.891122+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "906aea6065e2",
+   "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+   "link": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+   "summary": "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "cnbc.com",
+   "published": "2026-12-29T04:42:42+00:00",
+   "tickers": []
+  },
+  {
+   "id": "744d598b7120",
+   "title": "Adecoagro: High Leverage Masks Significant Potential Upside",
+   "link": "https://seekingalpha.com/article/4980710-adecoagro-high-leverage-masks-significant-potential-upside?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-29T04:35:37+00:00",
+   "tickers": []
+  },
   {
    "id": "c16d8ae7378e",
    "title": "D-Link Expands 5G and 4G Mobile Hotspot Range as AI Fuels Cybersecurity Concerns",
@@ -117,6 +145,39 @@
    "sentiment": "neutral",
    "domain": "investing.com",
    "published": "2026-12-29T04:17:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "a5ba2be2b869",
+   "title": "Stocks Settle Lower on US-China Tensions and US Strike on Cuba",
+   "link": "https://www.nasdaq.com/articles/stocks-settle-lower-us-china-tensions-and-us-strike-cuba",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed down -0.16% on Monday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.11%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -0.28%. March E-mini S&P futures (ESH27 ) fell -0.14%, and March E-mini Nasdaq futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-29T04:15:48+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
+  },
+  {
+   "id": "b93b61a5a3ee",
+   "title": "Wheat Falls Lower on Monday",
+   "link": "https://www.nasdaq.com/articles/wheat-falls-lower-monday-1",
+   "summary": "The wheat complex was weakness across the three markets on Monday. Chicago SRW futures saw losses of 10 ¾ to 12 ¼ cents on the session. KC wheat futures faced losses of 12 to 13 cents to kick off the last week of the year. MPLS Spring wheat futures were...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-29T04:15:48+00:00",
    "tickers": []
   },
   {
@@ -403,39 +464,6 @@
    "sentiment": "neutral",
    "domain": "cnbc.com",
    "published": "2026-12-29T03:59:33+00:00",
-   "tickers": []
-  },
-  {
-   "id": "a5ba2be2b869",
-   "title": "Stocks Settle Lower on US-China Tensions and US Strike on Cuba",
-   "link": "https://www.nasdaq.com/articles/stocks-settle-lower-us-china-tensions-and-us-strike-cuba",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed down -0.16% on Monday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.11%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -0.28%. March E-mini S&P futures (ESH27 ) fell -0.14%, and March E-mini Nasdaq futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-29T03:56:36+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
-   ]
-  },
-  {
-   "id": "906aea6065e2",
-   "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to the test",
-   "link": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
-   "summary": "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing.",
-   "article_text": "",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "cnbc.com",
-   "published": "2026-12-29T03:55:19+00:00",
    "tickers": []
   },
   {
@@ -1841,20 +1869,6 @@
    "tickers": [
     "VG"
    ]
-  },
-  {
-   "id": "b93b61a5a3ee",
-   "title": "Wheat Falls Lower on Monday",
-   "link": "https://www.nasdaq.com/articles/wheat-falls-lower-monday-1",
-   "summary": "The wheat complex was weakness across the three markets on Monday. Chicago SRW futures saw losses of 10 ¾ to 12 ¼ cents on the session. KC wheat futures faced losses of 12 to 13 cents to kick off the last week of the year. MPLS Spring wheat futures were...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-29T02:23:53+00:00",
-   "tickers": []
   },
   {
    "id": "93789565853e",
@@ -8766,20 +8780,6 @@
    "sentiment": "neutral",
    "domain": "sec.gov",
    "published": "2026-12-28T22:15:14+00:00",
-   "tickers": []
-  },
-  {
-   "id": "bccfb46810d0",
-   "title": "Oil mixed as global surplus fears outweigh renewed Middle East tensions",
-   "link": "https://www.investing.com/news/commodities-news/oil-slips-below-90-as-iran-rules-out-talks-hormuz-attacks-persist-5104226",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-28T22:14:05+00:00",
    "tickers": []
   }
  ],
