@@ -1,8 +1,57 @@
 {
- "generated": "2026-12-30T02:41:20.493187+00:00",
+ "generated": "2026-12-30T02:47:08.787052+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "dc8fd26f5586",
+   "title": "Wheat Rebounds on Tuesday",
+   "link": "https://www.nasdaq.com/articles/wheat-rebounds-tuesday",
+   "summary": "The wheat complex posted strength across the three markets on Tuesday. Chicago SRW futures were 7 ¼ to 10 ¼ cents in the green at the close. KC wheat futures were up 8 to 9 cents on the session. MPLS Spring wheat futures saw fractional to 1 ¾ cent gains...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-30T02:35:13+00:00",
+   "tickers": []
+  },
+  {
+   "id": "e631ac4cfca1",
+   "title": "Stocks Finish Lower on Tech Weakness and Higher Bond Yields",
+   "link": "https://www.nasdaq.com/articles/stocks-finish-lower-tech-weakness-and-higher-bond-yields",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed down -0.34% on Tuesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.05%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -0.60%. March E-mini S&P futures (ESH27 ) fell -0.36%, and March E-mini Nasdaq futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-30T02:35:13+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
+  },
+  {
+   "id": "6cab78ce9242",
+   "title": "Short Covering Boosts NY Sugar Prices",
+   "link": "https://www.nasdaq.com/articles/short-covering-boosts-ny-sugar-prices",
+   "summary": "March NY world sugar #11 (SBH27 ) closed up +0.08 (+0.47%) on Tuesday, and March London ICE white sugar #5 (SWH27 ) closed down -11.10 (-2.17%). Sugar prices settled mixed on Tuesday, with London sugar falling to a 3-week low. Short covering emerged in NY sugar Tuesday after India’s Food...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-30T02:35:12+00:00",
+   "tickers": [
+    "ICE"
+   ]
+  },
   {
    "id": "b41394d523d4",
    "title": "NAVER D2SF Invests in OpenGraph Labs, a Physical AI Data Startup",
@@ -262,6 +311,36 @@
    "published": "2026-12-30T02:16:16+00:00",
    "tickers": [
     "POET"
+   ]
+  },
+  {
+   "id": "aa4add738d39",
+   "title": "Soybeans Hold Tuesday Gains After Reported Chinese Buying",
+   "link": "https://www.nasdaq.com/articles/soybeans-hold-tuesday-gains-after-reported-chinese-buying",
+   "summary": "Soybeans took some of the Monday weakness back on Tuesday, closing with gains of 3 ¾ to 9 cents across the board. Some contracts were 8 to 9 cents of the intraday highs. The cmdtyView national average Cash Bean price was up 5 3/4 cents at $12.08 1/4. Soymeal futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "earnings",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-30T02:16:13+00:00",
+   "tickers": []
+  },
+  {
+   "id": "7cfd65d944f7",
+   "title": "NY Sugar Rebounds as India Boosts Sugar Imports",
+   "link": "https://www.nasdaq.com/articles/ny-sugar-rebounds-india-boosts-sugar-imports",
+   "summary": "March NY world sugar #11 (SBH27 ) is up +0.06 (+0.35%) today, and March London ICE white sugar #5 (SWH27 ) is down -10.60 (-2.07%). Sugar prices are mixed today, with London sugar falling to a 3-week low. Short covering emerged in NY sugar today after India’s Food Ministry said...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-30T02:16:13+00:00",
+   "tickers": [
+    "ICE"
    ]
   },
   {
@@ -555,36 +634,6 @@
    "domain": "investing.com",
    "published": "2026-12-30T02:09:46+00:00",
    "tickers": []
-  },
-  {
-   "id": "aa4add738d39",
-   "title": "Soybeans Hold Tuesday Gains After Reported Chinese Buying",
-   "link": "https://www.nasdaq.com/articles/soybeans-hold-tuesday-gains-after-reported-chinese-buying",
-   "summary": "Soybeans took some of the Monday weakness back on Tuesday, closing with gains of 3 ¾ to 9 cents across the board. Some contracts were 8 to 9 cents of the intraday highs. The cmdtyView national average Cash Bean price was up 5 3/4 cents at $12.08 1/4. Soymeal futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "earnings",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-30T02:08:13+00:00",
-   "tickers": []
-  },
-  {
-   "id": "6cab78ce9242",
-   "title": "Short Covering Boosts NY Sugar Prices",
-   "link": "https://www.nasdaq.com/articles/short-covering-boosts-ny-sugar-prices",
-   "summary": "March NY world sugar #11 (SBH27 ) closed up +0.08 (+0.47%) on Tuesday, and March London ICE white sugar #5 (SWH27 ) closed down -11.10 (-2.17%). Sugar prices settled mixed on Tuesday, with London sugar falling to a 3-week low. Short covering emerged in NY sugar Tuesday after India’s Food...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "upgrade",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-30T02:08:12+00:00",
-   "tickers": [
-    "ICE"
-   ]
   },
   {
    "id": "ccc5cc5a6d73",
@@ -944,22 +993,6 @@
    ]
   },
   {
-   "id": "7cfd65d944f7",
-   "title": "NY Sugar Rebounds as India Boosts Sugar Imports",
-   "link": "https://www.nasdaq.com/articles/ny-sugar-rebounds-india-boosts-sugar-imports",
-   "summary": "March NY world sugar #11 (SBH27 ) is up +0.06 (+0.35%) today, and March London ICE white sugar #5 (SWH27 ) is down -10.60 (-2.07%). Sugar prices are mixed today, with London sugar falling to a 3-week low. Short covering emerged in NY sugar today after India’s Food Ministry said...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "upgrade",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-30T01:39:48+00:00",
-   "tickers": [
-    "ICE"
-   ]
-  },
-  {
    "id": "e713ace6c93d",
    "title": "Corn Holding onto Tuesday Gains at Midday",
    "link": "https://www.nasdaq.com/articles/corn-holding-tuesday-gains-midday",
@@ -1222,20 +1255,6 @@
    "tickers": []
   },
   {
-   "id": "dc8fd26f5586",
-   "title": "Wheat Rebounds on Tuesday",
-   "link": "https://www.nasdaq.com/articles/wheat-rebounds-tuesday",
-   "summary": "The wheat complex posted strength across the three markets on Tuesday. Chicago SRW futures were 7 ¼ to 10 ¼ cents in the green at the close. KC wheat futures were up 8 to 9 cents on the session. MPLS Spring wheat futures saw fractional to 1 ¾ cent gains...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-30T01:30:36+00:00",
-   "tickers": []
-  },
-  {
    "id": "50d4c3f4ffff",
    "title": "Cotton Falls on Tuesday, with Outside Pressure",
    "link": "https://www.nasdaq.com/articles/cotton-falls-tuesday-outside-pressure",
@@ -1248,25 +1267,6 @@
    "domain": "nasdaq.com",
    "published": "2026-12-30T01:30:36+00:00",
    "tickers": []
-  },
-  {
-   "id": "e631ac4cfca1",
-   "title": "Stocks Finish Lower on Tech Weakness and Higher Bond Yields",
-   "link": "https://www.nasdaq.com/articles/stocks-finish-lower-tech-weakness-and-higher-bond-yields",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed down -0.34% on Tuesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.05%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -0.60%. March E-mini S&P futures (ESH27 ) fell -0.36%, and March E-mini Nasdaq futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-30T01:30:36+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
-   ]
   },
   {
    "id": "c0ef4d0cbc1c",
