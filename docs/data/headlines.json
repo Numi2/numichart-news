@@ -1,8 +1,27 @@
 {
- "generated": "2026-12-30T10:23:36.210883+00:00",
+ "generated": "2026-12-30T10:30:18.128314+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "9af80babd825",
+   "title": "Meet the Cornerstone Quantum Computing Stock Billionaires Have Piled Into for 2027 (It's Not IonQ, Rigetti Computing, or D-Wave Quantum!)",
+   "link": "https://www.nasdaq.com/articles/meet-cornerstone-quantum-computing-stock-billionaires-have-piled-2027-its-not-ionq-rigetti",
+   "summary": "Key PointsQuantum computing is an up to $2.7 trillion global addressable opportunity by 2035.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-30T10:21:02+00:00",
+   "tickers": [
+    "QUBT",
+    "RGTI",
+    "QBTS",
+    "IONQ"
+   ]
+  },
   {
    "id": "a373705853ba",
    "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
@@ -16,6 +35,22 @@
    "domain": "nytimes.com",
    "published": "2026-12-30T10:18:27+00:00",
    "tickers": []
+  },
+  {
+   "id": "1e6e9fbacb17",
+   "title": "SpaceX Just Made History. The Stock Will Do This in 2027, According to Wall Street.",
+   "link": "https://www.nasdaq.com/articles/spacex-just-made-history-stock-will-do-2027-according-wall-street",
+   "summary": "Key PointsSpaceX made history in December with the successful recovery of an entire orbital launch system.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-30T10:18:01+00:00",
+   "tickers": [
+    "SPCX"
+   ]
   },
   {
    "id": "bcbdd04e6420",
@@ -8796,36 +8831,6 @@
    "tickers": [
     "ECG"
    ]
-  },
-  {
-   "id": "18ed18b2df27",
-   "title": "‘Totally Dumb and Wrong’: Meta AI Chief Alexandr Wang Apologizes Over Leaked Remarks on AI Replacing Humans,…",
-   "link": "https://biztoc.com/x/0be0a0e851ee01cb?ref=rss",
-   "summary": "Meta AI chief Alexandr Wang apologized for his controversial AI remarks, saying they were taken out of context.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-30T03:42:54+00:00",
-   "tickers": [
-    "META"
-   ]
-  },
-  {
-   "id": "a0ec324f6458",
-   "title": "Trump Will ‘Torch His Own Successor’: Anthony Scaramucci Warns of 2028 Defeat for JD Vance, Marco Rubio —…",
-   "link": "https://biztoc.com/x/103637c0c92c52b7?ref=rss",
-   "summary": "SkyBridge Capital founder Anthony Scaramucci said on Tuesday, December 29, that a Democrat will take the White House in 2028 unless circumstances change dramatically.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-12-30T03:42:51+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8860,6 +8865,7 @@
   "JNJ": "Johnson & Johnson",
   "MU": "Micron Technology",
   "QUBT": "Quantum Computing",
+  "RGTI": "Rigetti Computing",
   "SOFI": "SoFi Technologies",
   "AR": "Antero Resources",
   "GTLS": "Chart Industries",
@@ -8879,6 +8885,7 @@
   "META": "Meta Platforms",
   "MS": "Morgan Stanley",
   "OTIS": "Otis Worldwide",
+  "QBTS": "D-Wave Quantum",
   "USAR": "USA Rare Earth",
   "KO": "The Coca-Cola",
   "POST": "Post Holdings",
