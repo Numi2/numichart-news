@@ -1,8 +1,41 @@
 {
- "generated": "2026-12-30T22:37:46.646224+00:00",
+ "generated": "2026-12-30T22:43:54.807344+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "dc9d006c48f9",
+   "title": "Brinker International: Chili's Traffic Gains And Faster Restaurant Openings Can Drive Further Upside",
+   "link": "https://seekingalpha.com/article/4981179-brinker-chilis-traffic-gains-and-faster-restaurant-openings-can-drive-further-upside?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-30T22:39:31+00:00",
+   "tickers": [
+    "EAT",
+    "QSR"
+   ]
+  },
+  {
+   "id": "9c797993973c",
+   "title": "NVDA DEADLINE ALERT: Hagens Berman Updates NVIDIA Corporation (NASDAQ: NVDA) Investors on New Reporting Regarding Extended Payment Terms Amid Securities Class Action and Regulatory Scrutiny",
+   "link": "https://www.prnewswire.com/news-releases/nvda-deadline-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-on-new-reporting-regarding-extended-payment-terms-amid-securities-class-action-and-regulatory-scrutiny-302976563.html",
+   "summary": "SAN FRANCISCO, Dec. 30, 2026 /PRNewswire/ -- Hagens Berman alerts investors in NVIDIA Corporation (NASDAQ: NVDA) to new reporting examining Nvidia's use of extended payment terms—including agreements giving major customers up to 364 days to pay for high-end AI chips—as the firm continues...",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "press",
+   "sentiment": "neutral",
+   "domain": "prnewswire.com",
+   "published": "2026-12-30T22:38:00+00:00",
+   "tickers": [
+    "NVDA"
+   ]
+  },
   {
    "id": "9fc9a9434784",
    "title": "ServiceNow (NOW) Faces Securities Class Action Amid Surprise cRPO Sequential Growth Slowdown, $42 Billion Market Value Erased - Hagens Berman",
@@ -583,6 +616,20 @@
    "sentiment": "neutral",
    "domain": "sec.gov",
    "published": "2026-12-30T22:22:39+00:00",
+   "tickers": []
+  },
+  {
+   "id": "64af2b3e8b9a",
+   "title": "We're putting AI solutions against AI attacks, says Cato Network's Etay Maor",
+   "link": "https://www.cnbc.com/video/2026/12/30/were-putting-ai-solutions-against-ai-attacks-says-cato-networks-etay-maor.html",
+   "summary": "Etay Maor, Cato Networks senior security strategy director, joins 'Fast Money' to discuss the 2027 outlook on the cyber trade.",
+   "article_text": "",
+   "source": "CNBC Investing",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "cnbc.com",
+   "published": "2026-12-30T22:22:27+00:00",
    "tickers": []
   },
   {
@@ -8833,48 +8880,6 @@
     "NYT",
     "SPCX"
    ]
-  },
-  {
-   "id": "77aef40b3c98",
-   "title": "8-K - Macquarie Energy Transition Infrastructure Fund, L.P. (0002062936) (Filer)",
-   "link": "https://www.sec.gov/Archives/edgar/data/2062936/000119312526515011/0001193125-26-515011-index.htm",
-   "summary": "Filed: 2026-12-30 AccNo: 0001193125-26-515011 Size: 187 KB Item 3.02: Unregistered Sales of Equity Securities Item 7.01: Regulation FD Disclosure",
-   "article_text": "",
-   "source": "SEC 8-K Filings",
-   "category": "filings",
-   "type": "8k",
-   "sentiment": "neutral",
-   "domain": "sec.gov",
-   "published": "2026-12-30T19:42:04+00:00",
-   "tickers": []
-  },
-  {
-   "id": "a4d1a6b7e232",
-   "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
-   "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
-   "summary": "The Federal Reserve was so worried about unyielding U.S. inflation in early December that top officials signaled they were willing to raise interest rates more aggressively to send a clear message to the public they were determined to slow the rise in prices.",
-   "article_text": "",
-   "source": "MarketWatch",
-   "category": "markets",
-   "type": "upgrade",
-   "sentiment": "positive",
-   "domain": "marketwatch.com",
-   "published": "2026-12-30T19:42:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "7e32e9039c82",
-   "title": "This AI Infrastructure Company Is Betting on Light to Solve a Growing Data Center Problem",
-   "link": "https://www.nasdaq.com/articles/ai-infrastructure-company-betting-light-solve-growing-data-center-problem",
-   "summary": "Key PointsAs AI models grow larger, moving data between chips becomes increasingly demanding.",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-30T19:42:00+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8903,6 +8908,7 @@
   "MDLZ": "Mondelez International",
   "TECK": "Teck Resources Limited",
   "AMH": "American Homes 4 Rent",
+  "EAT": "Brinker International",
   "PLTR": "Palantir Technologies",
   "ALHC": "Alignment Healthcare",
   "BMY": "Bristol-Myers Squibb",
