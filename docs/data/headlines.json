@@ -1,8 +1,67 @@
 {
- "generated": "2026-12-30T16:44:27.134251+00:00",
+ "generated": "2026-12-30T16:50:50.347702+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "fe2881ea27d0",
+   "title": "Stocks fall for a third day as SpaceX pressures tech trade; Wall Street awaits Fed minutes: Live updates",
+   "link": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+   "summary": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remain in the green for the period.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "macro",
+   "sentiment": "negative",
+   "domain": "cnbc.com",
+   "published": "2026-12-30T16:49:08+00:00",
+   "tickers": [
+    "NDAQ",
+    "SPCX"
+   ]
+  },
+  {
+   "id": "ab480a2599ed",
+   "title": "8-K - ChampionsGate Acquisition Corp (0002024460) (Filer)",
+   "link": "https://www.sec.gov/Archives/edgar/data/2024460/000121390026133916/0001213900-26-133916-index.htm",
+   "summary": "Filed: 2026-12-30 AccNo: 0001213900-26-133916 Size: 256 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+   "article_text": "",
+   "source": "SEC 8-K Filings",
+   "category": "filings",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "sec.gov",
+   "published": "2026-12-30T16:45:21+00:00",
+   "tickers": []
+  },
+  {
+   "id": "2c2ba0dd1003",
+   "title": "Issue of new VINCI shares, reserved for group employees in France in the context of its savings plan",
+   "link": "https://www.globenewswire.com/news-release/2026/12/30/3428592/0/en/issue-of-new-vinci-shares-reserved-for-group-employees-in-france-in-the-context-of-its-savings-plan.html",
+   "summary": "A public limited company (société anonyme) with a share capital of €1,422,542,075.00Registered office: 1973 boulevard de la Défense - 92000 NanterreRegistration number: 552 037 806 RCS Nanterrewww.vinci.comShareholders relations department: actionnaires@vinci.com____________________________________",
+   "article_text": "",
+   "source": "GlobeNewswire",
+   "category": "press",
+   "type": "press",
+   "sentiment": "neutral",
+   "domain": "globenewswire.com",
+   "published": "2026-12-30T16:45:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "433ecbf9d285",
+   "title": "Emission d’actions nouvelles de VINCI réservée aux salariés du Groupe en France dans le cadre de son plan d’épargne",
+   "link": "https://www.globenewswire.com/news-release/2026/12/30/3428592/0/fr/emission-d-actions-nouvelles-de-vinci-r%C3%A9serv%C3%A9e-aux-salari%C3%A9s-du-groupe-en-france-dans-le-cadre-de-son-plan-d-%C3%A9pargne.html",
+   "summary": "Société anonyme au capital de 1 422 542 075,00 €Siège social : 1973 boulevard de la Défense - 92000 Nanterre552 037 806 RCS Nanterrewww.vinci.comService relations actionnaires : actionnaires@vinci.com____________________________________________",
+   "article_text": "",
+   "source": "GlobeNewswire",
+   "category": "press",
+   "type": "press",
+   "sentiment": "neutral",
+   "domain": "globenewswire.com",
+   "published": "2026-12-30T16:45:00+00:00",
+   "tickers": []
+  },
   {
    "id": "7cc8e4fad6d9",
    "title": "Bandago Data Breach Investigation: Edelson Lechtzin LLP Probes Class Action Claims After Driver's License, Payment Card, and Social Security Information Is Exposed",
@@ -116,6 +175,23 @@
    "tickers": []
   },
   {
+   "id": "07a36b8f3a9f",
+   "title": "SpaceX, Tesla employee cut off from Anthropic AI models over Grok training: report",
+   "link": "https://seekingalpha.com/news/4687601-anthropic-cuts-off-spacex-tesla-access-to-ai-models-over-alleged-misuse-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-30T16:40:54+00:00",
+   "tickers": [
+    "SPCX",
+    "TSLA"
+   ]
+  },
+  {
    "id": "369c62bd480b",
    "title": "Steve Liesman: The president has more power to lower rates more quickly than the Fed",
    "link": "https://www.cnbc.com/video/2026/12/28/steve-liesman-the-president-has-more-power-to-lower-rates-more-quickly-than-the-fed.html",
@@ -128,6 +204,22 @@
    "domain": "cnbc.com",
    "published": "2026-12-30T16:40:38+00:00",
    "tickers": []
+  },
+  {
+   "id": "e1b1cf5cfbac",
+   "title": "Snap to add teen safeguards under settlement with U.S. states",
+   "link": "https://seekingalpha.com/news/4687614-snap-to-add-teen-safeguards-under-settlement-with-us-states?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "legal",
+   "sentiment": "negative",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-30T16:40:35+00:00",
+   "tickers": [
+    "SNAP"
+   ]
   },
   {
    "id": "169bf82c5da7",
@@ -187,23 +279,6 @@
    "published": "2026-12-30T16:39:12+00:00",
    "tickers": [
     "ONDS"
-   ]
-  },
-  {
-   "id": "07a36b8f3a9f",
-   "title": "SpaceX, Tesla employee cut off from Anthropic AI models over Grok training: report",
-   "link": "https://seekingalpha.com/news/4687601-anthropic-cuts-off-spacex-tesla-access-to-ai-models-over-alleged-misuse-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha M&A",
-   "category": "ma",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-30T16:39:12+00:00",
-   "tickers": [
-    "SPCX",
-    "TSLA"
    ]
   },
   {
@@ -321,36 +396,6 @@
    "tickers": []
   },
   {
-   "id": "e857717023ac",
-   "title": "Corn Ticking Higher on Wednesday Morning",
-   "link": "https://www.nasdaq.com/articles/corn-ticking-higher-wednesday-morning",
-   "summary": "Corn prices are fractionally higher to kick off the last Wednesday of 2026. Futures rallied back from the Monday losses, as contracts closed with gains of 5 ¾ to 8 ½ cents across the board. Open interest was up 5,058 contracts on Tuesday, suggesting new buying. News is light for...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-30T16:37:30+00:00",
-   "tickers": [
-    "NWSA"
-   ]
-  },
-  {
-   "id": "b7300e7fb4e7",
-   "title": "Wheat Holding Steady on Wednesday Morning",
-   "link": "https://www.nasdaq.com/articles/wheat-holding-steady-wednesday-morning",
-   "summary": "Wheat is showing fractionally mixed trade on Wednesday AM. The wheat complex posted strength across the three markets on Tuesday. Chicago SRW futures were 7 ¼ to 10 ¼ cents in the green at the close. Open interest was up 1,560 contracts on Tuesday. KC wheat futures were up 8...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-30T16:37:30+00:00",
-   "tickers": []
-  },
-  {
    "id": "d65cf9624f98",
    "title": "Stocks Inch Higher in Thin Holiday Trade",
    "link": "https://www.nasdaq.com/articles/stocks-inch-higher-thin-holiday-trade",
@@ -370,41 +415,6 @@
    ]
   },
   {
-   "id": "e631ac4cfca1",
-   "title": "Stocks Finish Lower on Tech Weakness and Higher Bond Yields",
-   "link": "https://www.nasdaq.com/articles/stocks-finish-lower-tech-weakness-and-higher-bond-yields",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed down -0.34% on Tuesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.05%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -0.60%. March E-mini S&P futures (ESH27 ) fell -0.36%, and March E-mini Nasdaq futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-30T16:37:29+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
-   ]
-  },
-  {
-   "id": "c0ef4d0cbc1c",
-   "title": "Dollar Strength and Ample ICE Inventories Hammer Cocoa Prices",
-   "link": "https://www.nasdaq.com/articles/dollar-strength-and-ample-ice-inventories-hammer-cocoa-prices",
-   "summary": "March ICE NY cocoa (CCH27 ) closed down -111 (-1.97%) on Tuesday, and March ICE London cocoa #7 (CAH27 ) closed down -172 (-3.57%). Cocoa prices fell to 1-week lows on Tuesday and settled sharply lower, weighed down by a stronger dollar. The dollar index ($DXY ) rallied to a...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-30T16:37:29+00:00",
-   "tickers": [
-    "ICE"
-   ]
-  },
-  {
    "id": "6cab78ce9242",
    "title": "Short Covering Boosts NY Sugar Prices",
    "link": "https://www.nasdaq.com/articles/short-covering-boosts-ny-sugar-prices",
@@ -418,23 +428,6 @@
    "published": "2026-12-30T16:37:29+00:00",
    "tickers": [
     "ICE"
-   ]
-  },
-  {
-   "id": "fe2881ea27d0",
-   "title": "Stocks fall for a third day as SpaceX pressures tech trade; Wall Street awaits Fed minutes: Live updates",
-   "link": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
-   "summary": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remain in the green for the period.",
-   "article_text": "",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "macro",
-   "sentiment": "negative",
-   "domain": "cnbc.com",
-   "published": "2026-12-30T16:37:23+00:00",
-   "tickers": [
-    "NDAQ",
-    "SPCX"
    ]
   },
   {
@@ -1026,20 +1019,6 @@
    "tickers": []
   },
   {
-   "id": "7c79a4249699",
-   "title": "Cotton Trading Back Higher on Wednesday Morning",
-   "link": "https://www.nasdaq.com/articles/cotton-trading-back-higher-wednesday-morning",
-   "summary": "Cotton price action is up 38 to 55 points early on Wednesday. Futures were 58 to 116 points lower across the board on Tuesday. Crude oil was down $1.14 per barrel on the session to $78.75, with the US dollar index $0.396 higher on the day. The Seam reported just...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-30T16:32:04+00:00",
-   "tickers": []
-  },
-  {
    "id": "648c70ee6b83",
    "title": "Dollar retains global lead despite gradual shift in reserves",
    "link": "https://seekingalpha.com/news/4687625-dollar-retains-global-lead-despite-gradual-shift-in-reserves?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
@@ -1317,6 +1296,55 @@
    "domain": "investing.com",
    "published": "2026-12-30T16:24:06+00:00",
    "tickers": []
+  },
+  {
+   "id": "7c79a4249699",
+   "title": "Cotton Trading Back Higher on Wednesday Morning",
+   "link": "https://www.nasdaq.com/articles/cotton-trading-back-higher-wednesday-morning",
+   "summary": "Cotton price action is up 38 to 55 points early on Wednesday. Futures were 58 to 116 points lower across the board on Tuesday. Crude oil was down $1.14 per barrel on the session to $78.75, with the US dollar index $0.396 higher on the day. The Seam reported just...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-30T16:23:10+00:00",
+   "tickers": []
+  },
+  {
+   "id": "e857717023ac",
+   "title": "Corn Ticking Higher on Wednesday Morning",
+   "link": "https://www.nasdaq.com/articles/corn-ticking-higher-wednesday-morning",
+   "summary": "Corn prices are fractionally higher to kick off the last Wednesday of 2026. Futures rallied back from the Monday losses, as contracts closed with gains of 5 ¾ to 8 ½ cents across the board. Open interest was up 5,058 contracts on Tuesday, suggesting new buying. News is light for...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-30T16:23:09+00:00",
+   "tickers": [
+    "NWSA"
+   ]
+  },
+  {
+   "id": "e631ac4cfca1",
+   "title": "Stocks Finish Lower on Tech Weakness and Higher Bond Yields",
+   "link": "https://www.nasdaq.com/articles/stocks-finish-lower-tech-weakness-and-higher-bond-yields",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed down -0.34% on Tuesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.05%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -0.60%. March E-mini S&P futures (ESH27 ) fell -0.36%, and March E-mini Nasdaq futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-30T16:23:09+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
   },
   {
    "id": "43d53ee35849",
@@ -1800,6 +1828,20 @@
    "sentiment": "neutral",
    "domain": "investing.com",
    "published": "2026-12-30T16:13:56+00:00",
+   "tickers": []
+  },
+  {
+   "id": "b7300e7fb4e7",
+   "title": "Wheat Holding Steady on Wednesday Morning",
+   "link": "https://www.nasdaq.com/articles/wheat-holding-steady-wednesday-morning",
+   "summary": "Wheat is showing fractionally mixed trade on Wednesday AM. The wheat complex posted strength across the three markets on Tuesday. Chicago SRW futures were 7 ¼ to 10 ¼ cents in the green at the close. Open interest was up 1,560 contracts on Tuesday. KC wheat futures were up 8...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-30T16:13:52+00:00",
    "tickers": []
   },
   {
@@ -2734,6 +2776,22 @@
    "domain": "sec.gov",
    "published": "2026-12-30T16:00:42+00:00",
    "tickers": []
+  },
+  {
+   "id": "c0ef4d0cbc1c",
+   "title": "Dollar Strength and Ample ICE Inventories Hammer Cocoa Prices",
+   "link": "https://www.nasdaq.com/articles/dollar-strength-and-ample-ice-inventories-hammer-cocoa-prices",
+   "summary": "March ICE NY cocoa (CCH27 ) closed down -111 (-1.97%) on Tuesday, and March ICE London cocoa #7 (CAH27 ) closed down -172 (-3.57%). Cocoa prices fell to 1-week lows on Tuesday and settled sharply lower, weighed down by a stronger dollar. The dollar index ($DXY ) rallied to a...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-30T16:00:29+00:00",
+   "tickers": [
+    "ICE"
+   ]
   },
   {
    "id": "74c752abf9cd",
@@ -8855,67 +8913,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-30T14:28:44+00:00",
    "tickers": []
-  },
-  {
-   "id": "992d9e6b8a0c",
-   "title": "Pudu Robotics Secures Approximately US$150 Million in New Funding, Post-Money Valuation Exceeds US$2 Billion",
-   "link": "https://biztoc.com/x/8b15ed6264cc692d?ref=rss",
-   "summary": "SHENZHEN, China, Dec. 30, 2026 /CNW/ -- Pudu Robotics, a global leader in commercial robotics, today announced that it has secured approximately US$150",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-30T14:28:43+00:00",
-   "tickers": [
-    "POST"
-   ]
-  },
-  {
-   "id": "b49739d1e7b2",
-   "title": "Nigeria Central Bank Sees Lower Yields, Firmer Naira in 2027",
-   "link": "https://biztoc.com/x/6412e7fdeb2ac82c?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-12-30T14:28:41+00:00",
-   "tickers": []
-  },
-  {
-   "id": "28e13541baaf",
-   "title": "Pharma sector to expand AI use in clinical trials despite modest gains: Globaldata",
-   "link": "https://www.investing.com/news/stock-market-news/pharma-sector-to-expand-ai-use-in-clinical-trials-despite-modest-gains-globaldata-5107444",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "investing.com",
-   "published": "2026-12-30T14:28:21+00:00",
-   "tickers": []
-  },
-  {
-   "id": "7335a0cd375f",
-   "title": "Amazon is the only hyperscaler beating the Nasdaq-100 in 2026",
-   "link": "https://seekingalpha.com/news/4687570-amazon-is-the-only-hyperscaler-beating-the-nasdaqminus-100-in-2026?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha M&A",
-   "category": "ma",
-   "type": "ma",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-30T14:27:23+00:00",
-   "tickers": [
-    "NDAQ",
-    "AMZN"
-   ]
   }
  ],
  "ticker_names": {
