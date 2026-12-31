@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-31T01:43:16.495794+00:00",
+ "generated": "2026-12-31T01:49:51.782756+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "b6e0e3433eb2",
+   "title": "Hyundai and Kia to Pay $80 Million Settlement Over Fire-Prone Engines",
+   "link": "https://www.nytimes.com/2026/12/30/automobiles/kia-hyundai-settlement-engine-fire-risk.html",
+   "summary": "A 50-state investigation found that the companies knew of defects, but that they waited for several years before recalling 2.5 million vehicles.",
+   "article_text": "",
+   "source": "NYT Business",
+   "category": "macro",
+   "type": "legal",
+   "sentiment": "negative",
+   "domain": "nytimes.com",
+   "published": "2026-12-31T01:42:44+00:00",
+   "tickers": []
+  },
+  {
+   "id": "04df7884d95f",
+   "title": "DYNF: Robust Factor Mix, Long-Term Outperformance Support Buy Rating",
+   "link": "https://seekingalpha.com/article/4981195-dynf-robust-factor-mix-long-term-outperformance-support-buy-rating?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-31T01:40:29+00:00",
+   "tickers": [
+    "DYNF"
+   ]
+  },
   {
    "id": "0ab3514a7cbe",
    "title": "Variation to CEO Employment Agreement",
@@ -6505,20 +6535,6 @@
    ]
   },
   {
-   "id": "b6e0e3433eb2",
-   "title": "Hyundai and Kia to Pay $80 Million Settlement Over Fire-Prone Engines",
-   "link": "https://www.nytimes.com/2026/12/30/automobiles/kia-hyundai-settlement-engine-fire-risk.html",
-   "summary": "A 50-state investigation found that the companies knew of defects, but that they waited for several years before recalling 2.5 million vehicles.",
-   "article_text": "",
-   "source": "NYT Business",
-   "category": "macro",
-   "type": "legal",
-   "sentiment": "negative",
-   "domain": "nytimes.com",
-   "published": "2026-12-30T21:59:11+00:00",
-   "tickers": []
-  },
-  {
    "id": "9e31798efd2f",
    "title": "8-K - CitroTech Inc. (0000894556) (Filer)",
    "link": "https://www.sec.gov/Archives/edgar/data/894556/000168316826009826/0001683168-26-009826-index.htm",
@@ -8802,24 +8818,11 @@
     "NDAQ",
     "WTFC"
    ]
-  },
-  {
-   "id": "041be58d8112",
-   "title": "Richardson Electronics Announces Date of Second Quarter Fiscal Year 2027 Conference Call",
-   "link": "https://www.globenewswire.com/news-release/2026/12/30/3428660/0/en/richardson-electronics-announces-date-of-second-quarter-fiscal-year-2027-conference-call.html",
-   "summary": "LAFOX, Ill., Dec. 30, 2026 (GLOBE NEWSWIRE) -- Richardson Electronics, Ltd. (NASDAQ: RELL) plans to release its financial results for its second quarter ended November 28, 2026 after the close of business on Wednesday, January 6, 2027. The release will be distributed by GlobeNewswire and will be available on the Company’s website at www.rell.com.",
-   "article_text": "",
-   "source": "GlobeNewswire",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "globenewswire.com",
-   "published": "2026-12-30T21:15:00+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
   "JIRE": "JPMorgan International Research Enhanced Equity ETF",
+  "DYNF": "iShares U.S. Equity Factor Rotation Active ETF",
   "ETH": "Grayscale Ethereum Staking Mini ETF Shares",
   "IGV": "iShares Expanded Tech-Software Sector ETF",
   "DIA": "SPDR Dow Jones Industrial Average ETF",
