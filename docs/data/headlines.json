@@ -1,8 +1,36 @@
 {
- "generated": "2026-12-31T07:23:03.071192+00:00",
+ "generated": "2026-12-31T07:29:01.081804+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "f425edfe4f81",
+   "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
+   "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
+   "summary": "The measure locks China, the world’s largest auto exporter, out of the U.S. market until at least 2042.",
+   "article_text": "",
+   "source": "NYT Business",
+   "category": "macro",
+   "type": "macro",
+   "sentiment": "neutral",
+   "domain": "nytimes.com",
+   "published": "2026-12-31T07:25:54+00:00",
+   "tickers": []
+  },
+  {
+   "id": "9274dc457e42",
+   "title": "Trump imposes 15% import duty on refined copper from January 1",
+   "link": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Forex",
+   "category": "fx",
+   "type": "fx",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2026-12-31T07:24:21+00:00",
+   "tickers": []
+  },
   {
    "id": "2176d0cdd23b",
    "title": "Venture Global: Guidance Raised Again, But 2027 Is The Real Test",
@@ -34,17 +62,17 @@
    "tickers": []
   },
   {
-   "id": "f425edfe4f81",
-   "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
-   "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
-   "summary": "The measure locks China, the world’s largest auto exporter, out of the U.S. market until at least 2042.",
+   "id": "05d5f0ed9536",
+   "title": "Syncona secures £75 mln revolving credit facility with Metro Bank",
+   "link": "https://www.investing.com/news/stock-market-news/syncona-secures-75-mln-revolving-credit-facility-with-metro-bank-5108498",
+   "summary": "",
    "article_text": "",
-   "source": "NYT Business",
-   "category": "macro",
-   "type": "macro",
-   "sentiment": "neutral",
-   "domain": "nytimes.com",
-   "published": "2026-12-31T07:16:11+00:00",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2026-12-31T07:18:55+00:00",
    "tickers": []
   },
   {
@@ -261,6 +289,22 @@
    "published": "2026-12-31T07:11:05+00:00",
    "tickers": [
     "WST"
+   ]
+  },
+  {
+   "id": "f95dada560fd",
+   "title": "2 Customers Brought In More Than Half of SpaceX's Revenue Last Quarter",
+   "link": "https://www.nasdaq.com/articles/2-customers-brought-more-half-spacexs-revenue-last-quarter",
+   "summary": "Key PointsOne customer generates two-thirds of the AI segment’s revenue.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-31T07:10:02+00:00",
+   "tickers": [
+    "SPCX"
    ]
   },
   {
@@ -1407,20 +1451,6 @@
    "sentiment": "positive",
    "domain": "investing.com",
    "published": "2026-12-31T06:12:43+00:00",
-   "tickers": []
-  },
-  {
-   "id": "9274dc457e42",
-   "title": "Trump imposes 15% tariff on refined copper imports from January 1",
-   "link": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Forex",
-   "category": "fx",
-   "type": "macro",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-31T06:12:26+00:00",
    "tickers": []
   },
   {
@@ -8764,37 +8794,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-30T23:44:44+00:00",
    "tickers": []
-  },
-  {
-   "id": "2200b137de21",
-   "title": "Okta Stock And 2 Identity Plays In The Digital Safety Compliance Shift",
-   "link": "https://biztoc.com/x/de56aa6d5575fe13?ref=rss",
-   "summary": "Social media just received a legal shock, and it did not come from a product launch or an earnings call. Snap's child safety settlement has pushed online safety, identity checks, and compliance tech from the sidelines into the spotlight. That pressure can create fresh demand for digital safety…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-30T23:44:41+00:00",
-   "tickers": [
-    "OKTA",
-    "SNAP"
-   ]
-  },
-  {
-   "id": "e9d6dee56004",
-   "title": "Oregon will see a slate of new laws in 2027. Here’s what to know",
-   "link": "https://biztoc.com/x/a45d2497147a32fb?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-30T23:44:40+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8905,7 +8904,6 @@
   "INTC": "Intel",
   "NE": "Noble",
   "IEX": "IDEX",
-  "OKTA": "Okta",
   "V": "Visa"
  }
 }
