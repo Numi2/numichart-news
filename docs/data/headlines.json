@@ -1,8 +1,36 @@
 {
- "generated": "2026-12-31T16:34:50.002642+00:00",
+ "generated": "2026-12-31T16:42:00.485826+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "e7321e8b832c",
+   "title": "8-K - Advasa Holdings, Inc. (0002084227) (Filer)",
+   "link": "https://www.sec.gov/Archives/edgar/data/2084227/000149315226058982/0001493152-26-058982-index.htm",
+   "summary": "Filed: 2026-12-31 AccNo: 0001493152-26-058982 Size: 228 KB Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year Item 9.01: Financial Statements and Exhibits",
+   "article_text": "",
+   "source": "SEC 8-K Filings",
+   "category": "filings",
+   "type": "8k",
+   "sentiment": "neutral",
+   "domain": "sec.gov",
+   "published": "2026-12-31T16:35:59+00:00",
+   "tickers": []
+  },
+  {
+   "id": "dc82c5834a57",
+   "title": "Correction: Correction: ACTEOS : Rapport financier semestriel S1 2026",
+   "link": "https://www.globenewswire.com/news-release/2026/12/31/3428915/0/fr/correction-correction-acteos-rapport-financier-semestriel-s1-2026.html",
+   "summary": "Rapport Financier Semestriel",
+   "article_text": "",
+   "source": "GlobeNewswire",
+   "category": "press",
+   "type": "press",
+   "sentiment": "neutral",
+   "domain": "globenewswire.com",
+   "published": "2026-12-31T16:35:00+00:00",
+   "tickers": []
+  },
   {
    "id": "af20955a95b8",
    "title": "Arcus Biosciences: Casdatifan Intrigues, But Its Track Record Makes Me Skeptical",
@@ -29,6 +57,20 @@
    "sentiment": "positive",
    "domain": "seekingalpha.com",
    "published": "2026-12-31T16:30:49+00:00",
+   "tickers": []
+  },
+  {
+   "id": "54853dc1f0ab",
+   "title": "Midday Need to Know: Oil prices spike, copper surges & more",
+   "link": "https://seekingalpha.com/news/4687853-midday-need-to-know-oil-prices-spike-copper-surges-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "ma",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-31T16:30:23+00:00",
    "tickers": []
   },
   {
@@ -102,6 +144,40 @@
    "tickers": []
   },
   {
+   "id": "8a7613b0fc09",
+   "title": "XLF, AGGM: Big ETF Outflows",
+   "link": "https://www.nasdaq.com/articles/xlf-aggm-big-etf-outflows",
+   "summary": "Looking at units outstanding versus one week prior within the universe of ETFs covered at ETF Channel, the biggest outflow was seen in the State Street Financial Select Sector SPDR ETF, where 17,000,000 units were destroyed, or a 1.9% decrease week over week. Among the largest",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-31T16:28:13+00:00",
+   "tickers": [
+    "XLF",
+    "STT"
+   ]
+  },
+  {
+   "id": "df5c6dd03c10",
+   "title": "NVDL, LRCC: Big ETF Inflows",
+   "link": "https://www.nasdaq.com/articles/nvdl-lrcc-big-etf-inflows",
+   "summary": "Comparing units outstanding versus one week ago at the coverage universe of ETFs at ETF Channel, the biggest inflow was seen in the GraniteShares 2x Long NVDA Daily ETF, which added 22,240,000 units, or a 13.5% increase week over week. And on a percentage change basis, the ET",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-31T16:28:00+00:00",
+   "tickers": [
+    "NVDL",
+    "NVDA"
+   ]
+  },
+  {
    "id": "69986fb842eb",
    "title": "Peloton Used to Mock the Gym. Now It’s Central to the Company’s Revival",
    "link": "https://biztoc.com/x/f621136016ff0b76?ref=rss",
@@ -115,6 +191,25 @@
    "published": "2026-12-31T16:27:31+00:00",
    "tickers": [
     "AAPL"
+   ]
+  },
+  {
+   "id": "8d3659da2479",
+   "title": "Nasdaq 100 Movers: MDLN, MSTR",
+   "link": "https://www.nasdaq.com/articles/nasdaq-100-movers-mdln-mstr",
+   "summary": "In early trading on Thursday, shares of Strategy topped the list of the day's best performing components of the Nasdaq 100 index, trading up 7.0%. Year to date, Strategy has lost about 56.1% of its value. And the worst performing Nasdaq 100 component thus far on the day is Med",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-31T16:26:59+00:00",
+   "tickers": [
+    "MSTR",
+    "QQQ",
+    "NDAQ",
+    "MDLN"
    ]
   },
   {
@@ -444,6 +539,23 @@
    "tickers": []
   },
   {
+   "id": "2a34b3668502",
+   "title": "S&P 500 Movers: NCLH, FCX",
+   "link": "https://www.nasdaq.com/articles/sp-500-movers-nclh-fcx",
+   "summary": "In early trading on Thursday, shares of Freeport-McMoran Copper & Gold topped the list of the day's best performing components of the S&P 500 index, trading up 13.2%. Year to date, Freeport-McMoran Copper & Gold registers a 11.6% gain. And the worst performing S&am",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-31T16:26:09+00:00",
+   "tickers": [
+    "NCLH",
+    "FCX"
+   ]
+  },
+  {
    "id": "4e4b4b10fae7",
    "title": "Fed injects $20.5B in repo facility ahead of year-end",
    "link": "https://biztoc.com/x/6b1f203ee94a4e76?ref=rss",
@@ -486,6 +598,23 @@
    "tickers": []
   },
   {
+   "id": "9050250de311",
+   "title": "Dow Movers: HD, CVX",
+   "link": "https://www.nasdaq.com/articles/dow-movers-hd-cvx",
+   "summary": "In early trading on Thursday, shares of Chevron topped the list of the day's best performing Dow Jones Industrial Average components, trading up 0.4%. Year to date, Chevron registers a 40.4% gain. And the worst performing Dow component thus far on the day is Home Depot, tradin",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-31T16:25:13+00:00",
+   "tickers": [
+    "HD",
+    "CVX"
+   ]
+  },
+  {
    "id": "8326397fb247",
    "title": "The Last Free Layoff: AI And Layoffs As A Game Theory Problem",
    "link": "https://seekingalpha.com/article/4981331-last-free-layoff-ai-and-layoffs-as-game-theory-problem?source=feed_all_articles",
@@ -511,6 +640,50 @@
    "sentiment": "neutral",
    "domain": "sec.gov",
    "published": "2026-12-31T16:22:37+00:00",
+   "tickers": []
+  },
+  {
+   "id": "f1a6a4842e94",
+   "title": "Beyond SpaceX. This Space Stock Is Building a Space Empire of Its Own.",
+   "link": "https://www.nasdaq.com/articles/beyond-spacex-space-stock-building-space-empire-its-own",
+   "summary": "Key PointsRocket Lab recently completed its acquisition of satellite communications company Iridium.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-31T16:21:02+00:00",
+   "tickers": [
+    "SPCX"
+   ]
+  },
+  {
+   "id": "cd6bcb9a4962",
+   "title": "My Top 3 Under-the-Radar AI Stocks for 2027",
+   "link": "https://www.nasdaq.com/articles/my-top-3-under-radar-ai-stocks-2027",
+   "summary": "Key PointsCerebras has a big opportunity with fast inference.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-31T16:21:02+00:00",
+   "tickers": []
+  },
+  {
+   "id": "18ec1838910e",
+   "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+   "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+   "summary": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "cnbc.com",
+   "published": "2026-12-31T16:20:46+00:00",
    "tickers": []
   },
   {
@@ -1688,9 +1861,9 @@
    "link": "https://www.nasdaq.com/articles/su-february-2027-options-begin-trading",
    "summary": "Investors in Suncor Energy Inc (Symbol: SU) saw new options become available today, for the February 2027 expiration. At Stock Options Channel, our YieldBoost formula has looked up and down the SU options chain for the new February 2027 contracts and identified one put and one",
    "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
    "sentiment": "neutral",
    "domain": "nasdaq.com",
    "published": "2026-12-31T15:58:57+00:00",
@@ -1704,9 +1877,9 @@
    "link": "https://www.nasdaq.com/articles/interesting-xlv-put-and-call-options-february-2027",
    "summary": "Investors in Select Sector SPDR Trust - State Street Health Care Select Sector SPDR ETF (Symbol: XLV) saw new options become available today, for the February 2027 expiration. At Stock Options Channel, our YieldBoost formula has looked up and down the XLV options chain for the",
    "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
    "sentiment": "neutral",
    "domain": "nasdaq.com",
    "published": "2026-12-31T15:58:55+00:00",
@@ -1721,9 +1894,9 @@
    "link": "https://www.nasdaq.com/articles/interesting-bsx-put-and-call-options-february-2027",
    "summary": "Investors in Boston Scientific Corp. (Symbol: BSX) saw new options become available today, for the February 2027 expiration. At Stock Options Channel, our YieldBoost formula has looked up and down the BSX options chain for the new February 2027 contracts and identified one put",
    "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
    "sentiment": "neutral",
    "domain": "nasdaq.com",
    "published": "2026-12-31T15:58:53+00:00",
@@ -1737,9 +1910,9 @@
    "link": "https://www.nasdaq.com/articles/february-2027-options-now-available-select-sector-spdr-trust-state-street-financial-select",
    "summary": "Investors in Select Sector SPDR Trust - State Street Financial Select Sector SPDR ETF (Symbol: XLF) saw new options begin trading today, for the February 2027 expiration. At Stock Options Channel, our YieldBoost formula has looked up and down the XLF options chain for the new",
    "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
    "sentiment": "neutral",
    "domain": "nasdaq.com",
    "published": "2026-12-31T15:58:52+00:00",
@@ -1754,9 +1927,9 @@
    "link": "https://www.nasdaq.com/articles/interesting-dhi-put-and-call-options-february-2027",
    "summary": "Investors in Horton Inc (Symbol: DHI) saw new options become available today, for the February 2027 expiration. At Stock Options Channel, our YieldBoost formula has looked up and down the DHI options chain for the new February 2027 contracts and identified one put and one call",
    "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
    "sentiment": "neutral",
    "domain": "nasdaq.com",
    "published": "2026-12-31T15:58:50+00:00",
@@ -8703,180 +8876,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-31T13:52:42+00:00",
    "tickers": []
-  },
-  {
-   "id": "2f41d9a04c40",
-   "title": "I visited one of the top-rated beaches in the US. It transported me to the Caribbean coast where I grew up",
-   "link": "https://biztoc.com/x/1ea4a362aeaa2266?ref=rss",
-   "summary": "South of Sarasota, Florida, Siesta Key is a small, quiet beach town — and one of the top-rated US beaches. Kristine Villarroel/Business Insider Siesta Key has been ranked the US' top beach by outlets like TripAdvisor and US News & World Report. The beach on Florida's Gulf Coast features…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-31T13:52:41+00:00",
-   "tickers": [
-    "NWSA"
-   ]
-  },
-  {
-   "id": "366193df2d19",
-   "title": "Economic calendar: Weekly jobless claims are year’s final major data point",
-   "link": "https://biztoc.com/x/ebfe1fb6ced6f6e1?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-31T13:52:41+00:00",
-   "tickers": []
-  },
-  {
-   "id": "f5d1b205bc4d",
-   "title": "Southern Copper Gains As US Refined Copper Tariffs Near",
-   "link": "https://biztoc.com/x/f714f21e2b64bc47?ref=rss",
-   "summary": "Southern Copper shares rise premarket as copper futures jump after President Donald Trump imposes a 15% tariff on refined copper imports.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-31T13:52:41+00:00",
-   "tickers": [
-    "SCCO"
-   ]
-  },
-  {
-   "id": "4aebd58ccefd",
-   "title": "CrowdStrike vs. Palantir: Cyber Survival vs. Cult Multiple—One Stock Is About to Get Re-Rated",
-   "link": "https://biztoc.com/x/92008ac5d608603a?ref=rss",
-   "summary": "CrowdStrike vs. Palantir: Cyber Survival vs. Cult Multiple—One Stock Is About to Get Re-Rated CrowdStrike (NASDAQ:CRWD | CRWD Price Prediction) and Palantir Technologies (NASDAQ:PLTR) just posted their tenth consecutive[1] EPS beats, but their quarters point in different directions. CrowdStrike…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-31T13:52:40+00:00",
-   "tickers": [
-    "PLTR",
-    "CRWD"
-   ]
-  },
-  {
-   "id": "aaa79ae0d367",
-   "title": "USAF Tankers & Navy Sub-Hunter Circle East Cuba As Focus Shifts To GTMO Base & Maritime Chokepoints",
-   "link": "https://biztoc.com/x/f28e802f30848858?ref=rss",
-   "summary": "USAF Tankers & Navy Sub-Hunter Circle East Cuba As Focus Shifts To GTMO Base & Maritime Chokepoints Open-source intelligence (OSINT) accounts on X are using publicly available Automatic Dependent Surveillance-Broadcast (ADS-B) data from flight-tracking websites such as Flightradar24 to piece…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-31T13:52:37+00:00",
-   "tickers": []
-  },
-  {
-   "id": "4ae5c8ba14e5",
-   "title": "What You Need To Know Ahead of Church & Dwight's Earnings Release",
-   "link": "https://biztoc.com/x/9943a978f7964a4b?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-31T13:52:37+00:00",
-   "tickers": [
-    "CHD"
-   ]
-  },
-  {
-   "id": "ff77d3704bc1",
-   "title": "DaVita's Q4 2026 Earnings: What to Expect",
-   "link": "https://biztoc.com/x/ed8bc91a8fc9c763?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "earnings",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-31T13:52:35+00:00",
-   "tickers": [
-    "DVA"
-   ]
-  },
-  {
-   "id": "68bd1b47114e",
-   "title": "Judge rejects Google, Meta and TikTok bid to block California youth social media law",
-   "link": "https://biztoc.com/x/e7bd6cc53283bd50?ref=rss",
-   "summary": "A federal judge has rejected a bid by Google, Meta and TikTok to block California from enforcing a new state law that aims to rein in excessive social media use by children and teens – paving the way for new limitations on the companies to take effect on 1 January. In a 61-page order on Wednesday,…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-31T13:52:34+00:00",
-   "tickers": [
-    "GOOGL",
-    "META"
-   ]
-  },
-  {
-   "id": "7b83235dce50",
-   "title": "Prediction: TSMC Stock Will Double on This Date",
-   "link": "https://biztoc.com/x/0bc6afe84598e2a9?ref=rss",
-   "summary": "Prediction: TSMC Stock Will Double on This Date Taiwan Semiconductor Manufacturing (NYSE:TSM | TSM Price Prediction) will close at or above $682.76, which is double today’s price of $341.38, on or before December 31, 2030. The first checkpoint is the Q4 2026 earnings report, expected January 21,…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-31T13:52:33+00:00",
-   "tickers": [
-    "TSM"
-   ]
-  },
-  {
-   "id": "b5b24a62e8c8",
-   "title": "US Initial Jobless Claims Muted at 188,000 in Christmas Week",
-   "link": "https://biztoc.com/x/5dec1f1b80d95752?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-31T13:52:29+00:00",
-   "tickers": []
-  },
-  {
-   "id": "76fd27a91e01",
-   "title": "Trump Signs Chinese Vehicle Ban To Protect GM, Ford",
-   "link": "https://biztoc.com/x/9383d583fc4e0893?ref=rss",
-   "summary": "President Donald Trump signed into law a bill would protect GM, Ford and Tesla from Chinese competition. The post Trump Signs Chinese Vehicle Ban To Protect GM, Ford appeared first on Investor's Business Daily.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-31T13:52:27+00:00",
-   "tickers": [
-    "TSLA",
-    "F",
-    "GM"
-   ]
   }
  ],
  "ticker_names": {
@@ -8886,13 +8885,14 @@
   "XLF": "State Street Financial Select Sector SPDR ETF",
   "IAGG": "iShares International Aggregate Bond Fund",
   "DIA": "SPDR Dow Jones Industrial Average ETF",
+  "NVDL": "GraniteShares 2x Long NVDA Daily ETF",
   "AAPU": "Direxion Daily AAPL Bull 2X Shares",
   "BTC": "Grayscale Bitcoin Mini Trust (BTC)",
   "IEI": "iShares 3-7 Year Treasury Bond ETF",
   "JEPI": "JPMorgan Equity Premium Income ETF",
   "TECL": "Direxion Technology Bull 3X Shares",
-  "TSM": "Taiwan Semiconductor Manufacturing",
   "QSR": "Restaurant Brands International",
+  "NCLH": "Norwegian Cruise Line Holdings",
   "SPYI": "NEOS S&P 500 High Income ETF",
   "WST": "West Pharmaceutical Services",
   "QQQ": "Invesco QQQ Trust, Series 1",
@@ -8937,7 +8937,6 @@
   "GE": "General Electric",
   "ANET": "Arista Networks",
   "BAC": "Bank of America",
-  "CHD": "Church & Dwight",
   "COIN": "Coinbase Global",
   "DECK": "Deckers Outdoor",
   "DIS": "The Walt Disney",
@@ -8945,11 +8944,11 @@
   "LNG": "Cheniere Energy",
   "MRCY": "Mercury Systems",
   "PWR": "Quanta Services",
-  "SCCO": "Southern Copper",
   "CCK": "Crown Holdings",
   "CSIQ": "Canadian Solar",
   "EXAS": "Exact Sciences",
   "GM": "General Motors",
+  "HD": "The Home Depot",
   "META": "Meta Platforms",
   "MS": "Morgan Stanley",
   "PLNT": "Planet Fitness",
@@ -9003,6 +9002,7 @@
   "AES": "The AES",
   "BLSH": "Bullish",
   "CTVA": "Corteva",
+  "CVX": "Chevron",
   "EMBJ": "Embraer",
   "HUBS": "HubSpot",
   "IVZ": "Invesco",
@@ -9014,7 +9014,6 @@
   "SYK": "Stryker",
   "NFLX": "Netflix",
   "ABNB": "Airbnb",
-  "DVA": "DaVita",
   "M": "Macy's",
   "NDAQ": "Nasdaq",
   "ORCL": "Oracle",
