@@ -1,8 +1,50 @@
 {
- "generated": "2026-12-31T22:26:10.396385+00:00",
+ "generated": "2026-12-31T22:32:18.672908+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "79178c25a96b",
+   "title": "8-K - Eos SENOLYTIX, Inc. (0001574235) (Filer)",
+   "link": "https://www.sec.gov/Archives/edgar/data/1574235/000149315226059136/0001493152-26-059136-index.htm",
+   "summary": "Filed: 2026-12-31 AccNo: 0001493152-26-059136 Size: 5 MB Item 1.01: Entry into a Material Definitive Agreement Item 1.02: Termination of a Material Definitive Agreement Item 2.01: Completion of Acquisition or Disposition of Assets Item 3.02: Unregistered Sales of Equity Securities Item 3.03: Material Modifications to Rights of Security Holders Item 5.01: Changes in Control of Registrant Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
+   "article_text": "",
+   "source": "SEC 8-K Filings",
+   "category": "filings",
+   "type": "8k",
+   "sentiment": "neutral",
+   "domain": "sec.gov",
+   "published": "2026-12-31T22:28:55+00:00",
+   "tickers": []
+  },
+  {
+   "id": "99551714e101",
+   "title": "8-K - PATRIOT NATIONAL BANCORP INC (0001098146) (Filer)",
+   "link": "https://www.sec.gov/Archives/edgar/data/1098146/000143774926040994/0001437749-26-040994-index.htm",
+   "summary": "Filed: 2026-12-31 AccNo: 0001437749-26-040994 Size: 505 KB Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
+   "article_text": "",
+   "source": "SEC 8-K Filings",
+   "category": "filings",
+   "type": "8k",
+   "sentiment": "neutral",
+   "domain": "sec.gov",
+   "published": "2026-12-31T22:25:47+00:00",
+   "tickers": []
+  },
+  {
+   "id": "d327e54ffae0",
+   "title": "8-K - Silexion Therapeutics Corp (0002022416) (Filer)",
+   "link": "https://www.sec.gov/Archives/edgar/data/2022416/000117891326005965/0001178913-26-005965-index.htm",
+   "summary": "Filed: 2026-12-31 AccNo: 0001178913-26-005965 Size: 248 KB Item 8.01: Other Events",
+   "article_text": "",
+   "source": "SEC 8-K Filings",
+   "category": "filings",
+   "type": "8k",
+   "sentiment": "neutral",
+   "domain": "sec.gov",
+   "published": "2026-12-31T22:25:42+00:00",
+   "tickers": []
+  },
   {
    "id": "19971e06bc6a",
    "title": "8-K - MANGOCEUTICALS, INC. (0001938046) (Filer)",
@@ -74,6 +116,69 @@
    "tickers": []
   },
   {
+   "id": "fb55c72ff6f2",
+   "title": "Graham Holdings Needs A Divorce",
+   "link": "https://seekingalpha.com/article/4981387-graham-holdings-needs-a-divorce?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-31T22:21:54+00:00",
+   "tickers": []
+  },
+  {
+   "id": "a557d8a65b16",
+   "title": "Robusta Coffee Rebounds as ICE Inventories Fall",
+   "link": "https://www.nasdaq.com/articles/robusta-coffee-rebounds-ice-inventories-fall",
+   "summary": "March arabica coffee (KCH26 ) closed down -1.75 (-0.62%) on Thursday, and March ICE robusta coffee (RMH27 ) closed up +15 (+0.55%). Coffee prices settled mixed on Thursday, with robusta recovering from a 1.5-week low. Dollar strength today is weighing on most commodity prices, including coffee, after the dollar index...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-31T22:21:40+00:00",
+   "tickers": [
+    "ICE"
+   ]
+  },
+  {
+   "id": "d557246d71a4",
+   "title": "Robust Storage and Warm US Weather Push Nat-Gas Prices Lower",
+   "link": "https://www.nasdaq.com/articles/robust-storage-and-warm-us-weather-push-nat-gas-prices-lower",
+   "summary": "February Nymex natural gas (NGG27 ) closed down -0.059 (-2.15%) on Thursday. Nat-gas prices sold off to a 2-month low on Thursday and settled sharply lower on a smaller-than-expected draw in weekly nat-gas storage. The EIA reported that nat-gas inventories fell by -79 bcf in the week ended December 25,...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-31T22:21:40+00:00",
+   "tickers": []
+  },
+  {
+   "id": "d92bf5271dd9",
+   "title": "Stocks Retreat as Crude Prices and Bond Yields Jump",
+   "link": "https://www.nasdaq.com/articles/stocks-retreat-crude-prices-and-bond-yields-jump",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) is down -0.65% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.67%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -0.73%. March E-mini S&P futures (ESH27 ) are down -0.65%, and March E-mini Nasdaq futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-31T22:21:40+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
+  },
+  {
    "id": "ee444050d556",
    "title": "Trump to hit Canadian cars and parts with 35% tariff",
    "link": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
@@ -86,6 +191,300 @@
    "domain": "ft.com",
    "published": "2026-12-31T22:21:23+00:00",
    "tickers": []
+  },
+  {
+   "id": "6213024875ff",
+   "title": "Gran Tierra Energy Inc. Announces Appointment of New Director",
+   "link": "https://biztoc.com/x/3788993cebd09430?ref=rss",
+   "summary": "CALGARY, Alberta, Dec. 31, 2026 (GLOBE NEWSWIRE) -- Gran Tierra Energy Inc. (“Gran Tierra” or the “Company”) (NYSE American:GTE) (TSX:GTE) (LSE:GTE) is",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-31T22:21:15+00:00",
+   "tickers": []
+  },
+  {
+   "id": "38eacafb08ba",
+   "title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
+   "link": "https://biztoc.com/x/6e11dc201160b8e0?ref=rss",
+   "summary": "",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "positive",
+   "domain": "biztoc.com",
+   "published": "2026-12-31T22:21:10+00:00",
+   "tickers": []
+  },
+  {
+   "id": "9aa350aec040",
+   "title": "Trump to slap 35% tariff on Canadian cars and auto parts",
+   "link": "https://biztoc.com/x/1e6c9dabc7d45471?ref=rss",
+   "summary": "The White House on Thursday said it would hit Canadian cars and auto parts imported to the United States with a 35% tariff, marking President Donald Trump’s latest escalation against America’s northern neighbor. The duty was lower than his initial threat of a 50% tariff and did not immediately…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "macro",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-31T22:21:08+00:00",
+   "tickers": []
+  },
+  {
+   "id": "ae2fff6af4cc",
+   "title": "Home of NYC’s New Year’s Eve Ball Drop Wants to Be a Year-Round Destination",
+   "link": "https://biztoc.com/x/a7ed284c3932bff1?ref=rss",
+   "summary": "New York City didn’t always drop a ball on New Year’s Eve. A new exhibit explores the history of the ball and how advancements in technology have allowed for a larger and more dynamic way to ring in the new year. Norah Mulinda has more ---------- Like this video? Subscribe Bloomberg News is the…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "negative",
+   "domain": "biztoc.com",
+   "published": "2026-12-31T22:21:08+00:00",
+   "tickers": [
+    "BALL",
+    "NWSA"
+   ]
+  },
+  {
+   "id": "1cbf5c96f721",
+   "title": "Prediction: A $10,000 Investment in Nvidia on the First Trading Day of 2027 Will Be Worth This Much by Year's End",
+   "link": "https://biztoc.com/x/e1e7cdc905a1b247?ref=rss",
+   "summary": "By Brett Schafer – Key Points - Nvidia's stock is down 44% from its peak due to the various scandals around its exports and its CEO, as well as concerns about the outlook for the AI build-out. - The company is guiding for strong revenue growth in 2027 and trades today at a cheap valuation. - A…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-31T22:21:06+00:00",
+   "tickers": []
+  },
+  {
+   "id": "776e3d2cf438",
+   "title": "26 Minutes To Decide: Pentagon Says China Is Getting Closer To \"Launch On Warning\" Nuclear Posture",
+   "link": "https://biztoc.com/x/193ed95bf8c30625?ref=rss",
+   "summary": "26 Minutes To Decide: Pentagon Says China Is Getting Closer To \"Launch On Warning\" Nuclear Posture In 1960, America's early warning radar reported a Soviet missile strike. It was the Moon. Luckily, nobody pushed the button back then. We mention it because the Pentagon now thinks China is getting…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "negative",
+   "domain": "biztoc.com",
+   "published": "2026-12-31T22:21:06+00:00",
+   "tickers": []
+  },
+  {
+   "id": "49c8c18bba81",
+   "title": "Lundin Gold Share Capital and Voting Rights Update",
+   "link": "https://biztoc.com/x/9f4d9cefdcc8a904?ref=rss",
+   "summary": "VANCOUVER, BC, Dec. 31, 2026 /CNW/ -- Lundin Gold Inc. (TSX: LUG; Nasdaq Stockholm: LUG; OTCQX: LUGDF) (\"Lundin Gold\" or the \"Company\") reports the",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-31T22:21:06+00:00",
+   "tickers": [
+    "NDAQ",
+    "BC"
+   ]
+  },
+  {
+   "id": "870128a09e43",
+   "title": "Smart Financial Resolutions. Plus, More Top Stories",
+   "link": "https://biztoc.com/x/3923eee037ef7a6b?ref=rss",
+   "summary": "",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "positive",
+   "domain": "biztoc.com",
+   "published": "2026-12-31T22:21:05+00:00",
+   "tickers": []
+  },
+  {
+   "id": "19bd3561a8c3",
+   "title": "AI labs hire outside safety auditors under White House accord",
+   "link": "https://biztoc.com/x/8724fba70145e6c5?ref=rss",
+   "summary": "OpenAI, Anthropic, Meta, and other major tech companies have tapped independent firms to monitor their AI safety as part of a non-binding accord they signed with the White House earlier this year, Director of National Intelligence Jay Clayton told Semafor Thursday. As signatories to the White…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-31T22:21:02+00:00",
+   "tickers": [
+    "META"
+   ]
+  },
+  {
+   "id": "8284f6cebc41",
+   "title": "Paxton's 293-Page Legacy Omits Historic Impeachment After Talarico Defeat",
+   "link": "https://biztoc.com/x/bb6ca60e0faeff4d?ref=rss",
+   "summary": "Texas Attorney General Ken Paxton is leaving office with a 293-page history of his administration that celebrates more than a decade of legal victories while omitting one of the most consequential events of his tenure. Published as Paxton prepared to leave office Thursday following his November…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-31T22:21:02+00:00",
+   "tickers": []
+  },
+  {
+   "id": "3a0220b4efcd",
+   "title": "Avalanche hits Himalayan village in Kashmir after heavy snowfall, killing at least 65 people",
+   "link": "https://biztoc.com/x/d834691163d4a8b5?ref=rss",
+   "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday. Jitendra Singh, the minister of science and technology and earth sciences, told reporters that recovering the bodies had proved challenging due to bad weather…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-31T22:21:02+00:00",
+   "tickers": []
+  },
+  {
+   "id": "3efd63da7813",
+   "title": "ServiceNow stands out on this list of stocks expected to recover in 2027",
+   "link": "https://biztoc.com/x/815470a5c1475d31?ref=rss",
+   "summary": "",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-31T22:21:01+00:00",
+   "tickers": []
+  },
+  {
+   "id": "00b91e62c078",
+   "title": "PIMCO Canada Corp. Announces Quarterly and Annual Distributions for PIMCO Canada Exchange Traded Series",
+   "link": "https://biztoc.com/x/43d721db4ec06aca?ref=rss",
+   "summary": "Not for distribution to United States newswire services or for dissemination in the United States TORONTO -- PIMCO Canada Corp. (“PIMCO Canada”) today",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-31T22:21:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "7aa4fd3a6731",
+   "title": "AI Boosters Would Rather Not Discuss AI Slurping the Marrow Out of Humanity",
+   "link": "https://biztoc.com/x/80054c6a8191e042?ref=rss",
+   "summary": "",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-31T22:20:56+00:00",
+   "tickers": []
+  },
+  {
+   "id": "3c9386a710b9",
+   "title": "Canada Advised Stashing Emergency Cash. Then Came a Record Dash to the Bank",
+   "link": "https://biztoc.com/x/f3513d79c372bcfa?ref=rss",
+   "summary": "Dollars in circulation surged after Ottawa advised keeping cash in case of AI-assisted cyberattacks on financial firms.",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-31T22:20:56+00:00",
+   "tickers": []
+  },
+  {
+   "id": "5f72f83d33dc",
+   "title": "MindWalk Receives Nasdaq Notice Regarding Minimum Bid Price Requirement",
+   "link": "https://biztoc.com/x/bace132e9f4c18e9?ref=rss",
+   "summary": "No immediate effect on the listing or trading of MindWalk’s common shares; MindWalk has until June 28, 2027 to regain compliance AUSTIN, Texas -- MindWalk",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-31T22:20:55+00:00",
+   "tickers": [
+    "NDAQ"
+   ]
+  },
+  {
+   "id": "c3808b35eb58",
+   "title": "Hamilton ETFs Confirms 2026 Annual Non-Cash Distributions",
+   "link": "https://biztoc.com/x/14372b6b17cf7c2f?ref=rss",
+   "summary": "TORONTO -- Hamilton Capital Partners Inc. (“Hamilton ETFs”) confirmed today the annual non-cash distributions (“Non-Cash Distributions”) for its suite of",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-31T22:20:52+00:00",
+   "tickers": []
+  },
+  {
+   "id": "c1aa6796b8d0",
+   "title": "SoFi Stock Has Fallen 50% Despite Adding Millions of New Members and Jim Cramer Still Isn’t Buying It",
+   "link": "https://biztoc.com/x/976dec292991f2b0?ref=rss",
+   "summary": "SoFi Stock Has Fallen 50% Despite Adding Millions of New Members and Jim Cramer Still Isn’t Buying It Jim Cramer has a short answer for fintech shareholders who are hoping for a rebound. A TheStreet report published Dec. 30, 2026, says the Mad Money host described SoFi Technologies (NASDAQ:SOFI |…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-31T22:20:52+00:00",
+   "tickers": [
+    "SOFI"
+   ]
+  },
+  {
+   "id": "95486773804b",
+   "title": "What JD Vance Has Said About Abdul El-Sayed as Senator Takes Quran Oath",
+   "link": "https://biztoc.com/x/6916dbb750e2f1c2?ref=rss",
+   "summary": "Vice President JD Vance is set to swear in Michigan Senator-elect Abdul El-Sayed on the Quran over the weekend, after their bitter feud on the campaign trail shifted into a more cordial relationship. Vance is set to administer the oath of office for incoming senators on Sunday, when the new…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-31T22:20:44+00:00",
+   "tickers": []
+  },
+  {
+   "id": "be642675b440",
+   "title": "Under Armour and 4 More Stocks See Action From Activist Investors",
+   "link": "https://biztoc.com/x/5299d24a48854617?ref=rss",
+   "summary": "",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2026-12-31T22:20:43+00:00",
+   "tickers": [
+    "UAA"
+   ]
   },
   {
    "id": "a8c1822c5c22",
@@ -246,6 +645,34 @@
    ]
   },
   {
+   "id": "ec619627d35b",
+   "title": "BKFI Crowded With Sellers",
+   "link": "https://www.nasdaq.com/articles/bkfi-crowded-sellers",
+   "summary": "In trading on Thursday, shares of the BNY Mellon Active Core Bond ETF (Symbol: BKFI) entered into oversold territory, changing hands as low as $22.57 per share. We define oversold territory using the Relative Strength Index, or RSI, which is a technical analysis indicator used",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-31T22:09:42+00:00",
+   "tickers": []
+  },
+  {
+   "id": "1b3d89d3c833",
+   "title": "Bluemonte Core Bond Getting Very Oversold",
+   "link": "https://www.nasdaq.com/articles/bluemonte-core-bond-getting-very-oversold",
+   "summary": "In trading on Thursday, shares of the Bluemonte Core Bond ETF (Symbol: BDBT) entered into oversold territory, changing hands as low as $24.005 per share. We define oversold territory using the Relative Strength Index, or RSI, which is a technical analysis indicator used to meas",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-31T22:09:39+00:00",
+   "tickers": []
+  },
+  {
    "id": "69671fd4a686",
    "title": "Petrox Resources closes first tranche of private placement at $0.08",
    "link": "https://www.investing.com/news/company-news/petrox-resources-closes-first-tranche-of-private-placement-at-008-93CH-5109352",
@@ -260,6 +687,73 @@
    "tickers": []
   },
   {
+   "id": "75bf7eeef9ed",
+   "title": "Sugar Prices Supported by Strength in Crude Oil",
+   "link": "https://www.nasdaq.com/articles/sugar-prices-supported-strength-crude-oil",
+   "summary": "March NY world sugar #11 (SBH27 ) closed up +0.03 (+0.18%) on Thursday, and March London ICE white sugar #5 (SWH27 ) closed up +4.30 (+0.87%). Sugar prices recovered from early losses on Thursday and settled higher as short covering emerged in sugar futures after WTI crude oil prices (CLG27...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-31T22:08:10+00:00",
+   "tickers": [
+    "ICE"
+   ]
+  },
+  {
+   "id": "db2711e4a764",
+   "title": "Dollar Strength Pressures Coffee Prices",
+   "link": "https://www.nasdaq.com/articles/dollar-strength-pressures-coffee-prices",
+   "summary": "March arabica coffee (KCH26 ) is down -2.35 (-0.83%) today, and March ICE robusta coffee (RMH27 ) is up +10 (+0.35%). Coffee prices are mixed today, with robusta recovering from a 1.5-week low. Dollar strength today is weighing on most commodity prices, including coffee, after the dollar index ($DXY )...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-31T22:08:10+00:00",
+   "tickers": [
+    "ICE"
+   ]
+  },
+  {
+   "id": "0cd0c7aa07dc",
+   "title": "Sugar Prices Rebound as Crude Oil Surges",
+   "link": "https://www.nasdaq.com/articles/sugar-prices-rebound-crude-oil-surges",
+   "summary": "March NY world sugar #11 (SBH27 ) is up +0.12 (+0.71%) today, and March London ICE white sugar #5 (SWH27 ) is up +6.40 (+1.29%). Sugar prices recovered from early losses today and moved higher as short covering emerged in sugar futures after WTI crude oil prices (CLG27 ) surged...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-31T22:08:10+00:00",
+   "tickers": [
+    "ICE"
+   ]
+  },
+  {
+   "id": "f579593edd6b",
+   "title": "Stocks Slump on Soaring Crude Prices and Bond Yields",
+   "link": "https://www.nasdaq.com/articles/stocks-slump-soaring-crude-prices-and-bond-yields",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) is down -0.98% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.94%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -1.23%. March E-mini S&P futures (ESH27 ) are down -1.00%, and March E-mini Nasdaq futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-31T22:08:09+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
+  },
+  {
    "id": "683f70b697cf",
    "title": "8-K - ARBOR REALTY TRUST INC (0001253986) (Filer)",
    "link": "https://www.sec.gov/Archives/edgar/data/1253986/000125398626000072/0001253986-26-000072-index.htm",
@@ -271,6 +765,78 @@
    "sentiment": "neutral",
    "domain": "sec.gov",
    "published": "2026-12-31T22:07:38+00:00",
+   "tickers": []
+  },
+  {
+   "id": "1a8ad745aeb1",
+   "title": "Oversold Conditions For National Bankshares (NKSH)",
+   "link": "https://www.nasdaq.com/articles/oversold-conditions-national-bankshares-nksh",
+   "summary": "Legendary investor Warren Buffett advises to be fearful when others are greedy, and be greedy when others are fearful. One way we can try to measure the level of fear in a given stock is through a technical analysis indicator called the Relative Strength Index, or RSI, which me",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-31T22:07:14+00:00",
+   "tickers": []
+  },
+  {
+   "id": "a299a3eaad02",
+   "title": "RSI Alert: Merchants Bancorp (MBINL) Now Oversold",
+   "link": "https://www.nasdaq.com/articles/rsi-alert-merchants-bancorp-mbinl-now-oversold",
+   "summary": "Legendary investor Warren Buffett advises to be fearful when others are greedy, and be greedy when others are fearful. One way we can try to measure the level of fear in a given stock is through a technical analysis indicator called the Relative Strength Index, or RSI, which me",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-31T22:07:08+00:00",
+   "tickers": []
+  },
+  {
+   "id": "34bb885bb7e2",
+   "title": "Relative Strength Alert For Warby Parker",
+   "link": "https://www.nasdaq.com/articles/relative-strength-alert-warby-parker",
+   "summary": "Legendary investor Warren Buffett advises to be fearful when others are greedy, and be greedy when others are fearful. One way we can try to measure the level of fear in a given stock is through a technical analysis indicator called the Relative Strength Index, or RSI, which me",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-31T22:06:57+00:00",
+   "tickers": [
+    "WRBY"
+   ]
+  },
+  {
+   "id": "2f7384335e81",
+   "title": "KeyCorp is Now Oversold (KEY)",
+   "link": "https://www.nasdaq.com/articles/keycorp-now-oversold-key",
+   "summary": "Legendary investor Warren Buffett advises to be fearful when others are greedy, and be greedy when others are fearful. One way we can try to measure the level of fear in a given stock is through a technical analysis indicator called the Relative Strength Index, or RSI, which me",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-31T22:06:46+00:00",
+   "tickers": []
+  },
+  {
+   "id": "47e9791ba120",
+   "title": "Core Molding Technologies Enters Oversold Territory (CMT)",
+   "link": "https://www.nasdaq.com/articles/core-molding-technologies-enters-oversold-territory-cmt",
+   "summary": "Legendary investor Warren Buffett advises to be fearful when others are greedy, and be greedy when others are fearful. One way we can try to measure the level of fear in a given stock is through a technical analysis indicator called the Relative Strength Index, or RSI, which me",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-31T22:06:33+00:00",
    "tickers": []
   },
   {
@@ -315,6 +881,20 @@
    "sentiment": "neutral",
    "domain": "investing.com",
    "published": "2026-12-31T22:06:20+00:00",
+   "tickers": []
+  },
+  {
+   "id": "4778186bf649",
+   "title": "Trump hikes Canada auto tariffs to 35%",
+   "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+   "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "cnbc.com",
+   "published": "2026-12-31T22:06:02+00:00",
    "tickers": []
   },
   {
@@ -1146,7 +1726,7 @@
    "type": "markets",
    "sentiment": "neutral",
    "domain": "nasdaq.com",
-   "published": "2026-12-31T21:58:57+00:00",
+   "published": "2026-12-31T21:58:56+00:00",
    "tickers": [
     "AME"
    ]
@@ -1194,7 +1774,7 @@
    "type": "markets",
    "sentiment": "neutral",
    "domain": "nasdaq.com",
-   "published": "2026-12-31T21:58:40+00:00",
+   "published": "2026-12-31T21:58:39+00:00",
    "tickers": []
   },
   {
@@ -1724,71 +2304,6 @@
    "tickers": []
   },
   {
-   "id": "75bf7eeef9ed",
-   "title": "Sugar Prices Supported by Strength in Crude Oil",
-   "link": "https://www.nasdaq.com/articles/sugar-prices-supported-strength-crude-oil",
-   "summary": "March NY world sugar #11 (SBH27 ) closed up +0.03 (+0.18%) on Thursday, and March London ICE white sugar #5 (SWH27 ) closed up +4.30 (+0.87%). Sugar prices recovered from early losses on Thursday and settled higher as short covering emerged in sugar futures after WTI crude oil prices (CLG27...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-31T21:45:47+00:00",
-   "tickers": [
-    "ICE"
-   ]
-  },
-  {
-   "id": "a557d8a65b16",
-   "title": "Robusta Coffee Rebounds as ICE Inventories Fall",
-   "link": "https://www.nasdaq.com/articles/robusta-coffee-rebounds-ice-inventories-fall",
-   "summary": "March arabica coffee (KCH26 ) closed down -1.75 (-0.62%) on Thursday, and March ICE robusta coffee (RMH27 ) closed up +15 (+0.55%). Coffee prices settled mixed on Thursday, with robusta recovering from a 1.5-week low. Dollar strength today is weighing on most commodity prices, including coffee, after the dollar index...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-31T21:45:47+00:00",
-   "tickers": [
-    "ICE"
-   ]
-  },
-  {
-   "id": "f579593edd6b",
-   "title": "Stocks Slump on Soaring Crude Prices and Bond Yields",
-   "link": "https://www.nasdaq.com/articles/stocks-slump-soaring-crude-prices-and-bond-yields",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) is down -0.98% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.94%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -1.23%. March E-mini S&P futures (ESH27 ) are down -1.00%, and March E-mini Nasdaq futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-31T21:45:47+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
-   ]
-  },
-  {
-   "id": "d557246d71a4",
-   "title": "Robust Storage and Warm US Weather Push Nat-Gas Prices Lower",
-   "link": "https://www.nasdaq.com/articles/robust-storage-and-warm-us-weather-push-nat-gas-prices-lower",
-   "summary": "February Nymex natural gas (NGG27 ) closed down -0.059 (-2.15%) on Thursday. Nat-gas prices sold off to a 2-month low on Thursday and settled sharply lower on a smaller-than-expected draw in weekly nat-gas storage. The EIA reported that nat-gas inventories fell by -79 bcf in the week ended December 25,...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-31T21:45:47+00:00",
-   "tickers": []
-  },
-  {
    "id": "0ccc81530964",
    "title": "Damora Therapeutics issues warrant to Paramora Holding for up to 977,328 shares",
    "link": "https://www.investing.com/news/sec-filings/damora-therapeutics-issues-warrant-to-paramora-holding-for-up-to-977328-shares-93CH-5109285",
@@ -1948,41 +2463,6 @@
    "published": "2026-12-31T21:40:23+00:00",
    "tickers": [
     "ICE"
-   ]
-  },
-  {
-   "id": "db2711e4a764",
-   "title": "Dollar Strength Pressures Coffee Prices",
-   "link": "https://www.nasdaq.com/articles/dollar-strength-pressures-coffee-prices",
-   "summary": "March arabica coffee (KCH26 ) is down -2.35 (-0.83%) today, and March ICE robusta coffee (RMH27 ) is up +10 (+0.35%). Coffee prices are mixed today, with robusta recovering from a 1.5-week low. Dollar strength today is weighing on most commodity prices, including coffee, after the dollar index ($DXY )...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-31T21:40:23+00:00",
-   "tickers": [
-    "ICE"
-   ]
-  },
-  {
-   "id": "d92bf5271dd9",
-   "title": "Stocks Retreat as Crude Prices and Bond Yields Jump",
-   "link": "https://www.nasdaq.com/articles/stocks-retreat-crude-prices-and-bond-yields-jump",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) is down -0.65% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.67%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -0.73%. March E-mini S&P futures (ESH27 ) are down -0.65%, and March E-mini Nasdaq futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-31T21:40:22+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
    ]
   },
   {
@@ -8020,22 +8500,6 @@
    "tickers": []
   },
   {
-   "id": "0cd0c7aa07dc",
-   "title": "Sugar Prices Rebound as Crude Oil Surges",
-   "link": "https://www.nasdaq.com/articles/sugar-prices-rebound-crude-oil-surges",
-   "summary": "March NY world sugar #11 (SBH27 ) is up +0.12 (+0.71%) today, and March London ICE white sugar #5 (SWH27 ) is up +6.40 (+1.29%). Sugar prices recovered from early losses today and moved higher as short covering emerged in sugar futures after WTI crude oil prices (CLG27 ) surged...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-31T19:05:32+00:00",
-   "tickers": [
-    "ICE"
-   ]
-  },
-  {
    "id": "555d75097bee",
    "title": "8-K - Palisades Venture Inc. (0002010982) (Filer)",
    "link": "https://www.sec.gov/Archives/edgar/data/2010982/000168316826009839/0001683168-26-009839-index.htm",
@@ -8322,491 +8786,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-31T19:00:13+00:00",
    "tickers": []
-  },
-  {
-   "id": "8df8323eaed1",
-   "title": "Harvest ETFs Announces Final Annual 2026 Reinvested Harvest High Income Shares ETFs Distributions",
-   "link": "https://biztoc.com/x/cab39aefce4bb6f5?ref=rss",
-   "summary": "OAKVILLE, Ontario -- Harvest Portfolios Group Inc. (“Harvest”) announces the final annual reinvested distributions for Harvest High Income Shares ETFs",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-31T19:00:12+00:00",
-   "tickers": []
-  },
-  {
-   "id": "587baf66dd85",
-   "title": "The Company Behind Your Credit Score Is 2026’s Worst S&P 500 Stock. It Still Turned $1,000 Into More Than $4,500 in a Decade",
-   "link": "https://biztoc.com/x/f71baec61ac31638?ref=rss",
-   "summary": "The Company Behind Your Credit Score Is 2026’s Worst S&P 500 Stock. It Still Turned $1,000 Into More Than $4,500 in a Decade Fair Isaac (NYSE:FICO | FICO Price Prediction), the company behind the FICO credit score, was down 64.23% in 2026 through the December 30 close. A Redstone Markets ranking…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-31T19:00:10+00:00",
-   "tickers": [
-    "FICO"
-   ]
-  },
-  {
-   "id": "431e665be7b1",
-   "title": "Evergy: Data Centers Turned A Sleepy Utility Into A Growth Story",
-   "link": "https://seekingalpha.com/article/4981367-evergy-data-centers-turned-a-sleepy-utility-into-a-growth-story?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-31T19:00:04+00:00",
-   "tickers": [
-    "EVRG"
-   ]
-  },
-  {
-   "id": "cb3709be637b",
-   "title": "Maniformer Supplies Simulation Assets Behind RoboColiseum II, the Benchmark Used in GPT-Ada's 58.4 Robotics Score",
-   "link": "https://www.prnewswire.com/news-releases/maniformer-supplies-simulation-assets-behind-robocoliseum-ii-the-benchmark-used-in-gpt-adas-58-4-robotics-score-302976391.html",
-   "summary": "Maniformer's simulation, teleoperation and human-centric data helps developers measure robotic capabilities and train models to handle unfamiliar tasks. SHANGHAI, Dec. 31, 2026 /PRNewswire/ -- Maniformer, a physical AI data platform, today confirmed it supplied high-fidelity 3D simulation...",
-   "article_text": "",
-   "source": "PR Newswire All",
-   "category": "press",
-   "type": "press",
-   "sentiment": "neutral",
-   "domain": "prnewswire.com",
-   "published": "2026-12-31T19:00:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "1d16cdf234f7",
-   "title": "Prudential Financial: Now Is Still Not The Time To Buy",
-   "link": "https://seekingalpha.com/article/4981329-prudential-financial-now-is-still-not-the-time-to-buy?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "ma",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-31T19:00:00+00:00",
-   "tickers": [
-    "PRU"
-   ]
-  },
-  {
-   "id": "c218a28be2ca",
-   "title": "8-K/A - Wells Fargo Commercial Mortgage Trust 2026-5C9 (0002133003) (Filer)",
-   "link": "https://www.sec.gov/Archives/edgar/data/2133003/000153949726003443/0001539497-26-003443-index.htm",
-   "summary": "Filed: 2026-12-31 AccNo: 0001539497-26-003443 Size: 3 MB Item 9.01: Financial Statements and Exhibits",
-   "article_text": "",
-   "source": "SEC 8-K Filings",
-   "category": "filings",
-   "type": "8k",
-   "sentiment": "neutral",
-   "domain": "sec.gov",
-   "published": "2026-12-31T18:58:53+00:00",
-   "tickers": [
-    "WFC"
-   ]
-  },
-  {
-   "id": "ed19d9bf1181",
-   "title": "JetBlue and Frontier plunge over 11% as oil’s surge hits airline and cruise stocks",
-   "link": "https://www.investing.com/news/stock-market-news/jetblue-and-frontier-plunge-over-11-as-oils-surge-hits-airline-and-cruise-stocks-5109014",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-31T18:56:05+00:00",
-   "tickers": []
-  },
-  {
-   "id": "25b79f4a7586",
-   "title": "8-K - ZeroStack Corp. (0001790169) (Filer)",
-   "link": "https://www.sec.gov/Archives/edgar/data/1790169/000106299326006718/0001062993-26-006718-index.htm",
-   "summary": "Filed: 2026-12-31 AccNo: 0001062993-26-006718 Size: 245 KB Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
-   "article_text": "",
-   "source": "SEC 8-K Filings",
-   "category": "filings",
-   "type": "8k",
-   "sentiment": "neutral",
-   "domain": "sec.gov",
-   "published": "2026-12-31T18:56:02+00:00",
-   "tickers": []
-  },
-  {
-   "id": "56738f894f19",
-   "title": "Thursday 12/31 Insider Buying Report: VTS, OFG",
-   "link": "https://www.nasdaq.com/articles/thursday-12-31-insider-buying-report-vts-ofg",
-   "summary": "Bargain hunters are wise to pay careful attention to insider buying, because although there are many various reasons for an insider to sell a stock, presumably the only reason they would use their hard-earned dollars to make a purchase, is that they expect to make money. Today",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-31T18:55:20+00:00",
-   "tickers": []
-  },
-  {
-   "id": "ac94e2e5bb6c",
-   "title": "Prediction: The 1 Energy Stock That SpaceX's AI Spending Will Make a Winner By 2030.",
-   "link": "https://www.nasdaq.com/articles/prediction-1-energy-stock-spacexs-ai-spending-will-make-winner-2030",
-   "summary": "Key PointsSpaceX could contract up to 4.3 GW of power from Bloom Energy.",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-31T18:55:02+00:00",
-   "tickers": [
-    "SPCX"
-   ]
-  },
-  {
-   "id": "9274dc457e42",
-   "title": "Trump hits refined copper imports with 15% tariff",
-   "link": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Forex",
-   "category": "fx",
-   "type": "macro",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-31T18:54:20+00:00",
-   "tickers": []
-  },
-  {
-   "id": "106d29ea2a0e",
-   "title": "Federal Realty Investment Trust's Series C Preferred Shares About To Put More Money In Your Pocket",
-   "link": "https://www.nasdaq.com/articles/federal-realty-investment-trusts-series-c-preferred-shares-about-put-more-money-your",
-   "summary": "On 1/4/27, Federal Realty Investment Trust's 5.000% Series C Cumulative Redeemable Preferred Share (Symbol: FRT.PRC) will trade ex-dividend, for its quarterly dividend of $0.3125, payable on 1/15/27. As a percentage of FRT.PRC's recent share price of $18.02, this dividend work",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-31T18:53:09+00:00",
-   "tickers": [
-    "FRT"
-   ]
-  },
-  {
-   "id": "ca21349f7b27",
-   "title": "Noteworthy Thursday Option Activity: FCX, MSFT, AXP",
-   "link": "https://www.nasdaq.com/articles/noteworthy-thursday-option-activity-fcx-msft-axp",
-   "summary": "Looking at options trading activity among components of the S&P 500 index, there is noteworthy activity today in Freeport-McMoran Copper & Gold (Symbol: FCX), where a total volume of 123,125 contracts has been traded thus far today, a contract volume which is representat",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-31T18:52:33+00:00",
-   "tickers": [
-    "FCX",
-    "MSFT",
-    "AXP"
-   ]
-  },
-  {
-   "id": "d349e3212918",
-   "title": "Saul Centers' Series E Preferred Stock About To Put More Money In Your Pocket",
-   "link": "https://www.nasdaq.com/articles/saul-centers-series-e-preferred-stock-about-put-more-money-your-pocket",
-   "summary": "On 1/4/27, Saul Centers Inc's 6.000% Series E Cumulative Redeemable Preferred Stock (Symbol: BFS.PRE) will trade ex-dividend, for its quarterly dividend of $0.375, payable on 1/15/27. As a percentage of BFS.PRE's recent share price of $19.93, this dividend works out to approxim",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-31T18:52:31+00:00",
-   "tickers": []
-  },
-  {
-   "id": "2d549648cca6",
-   "title": "American Express: One Of The Best Times Ever To Buy (Rating Upgrade)",
-   "link": "https://seekingalpha.com/article/4981366-american-express-one-of-the-best-times-ever-to-buy-rating-upgrade?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "upgrade",
-   "sentiment": "positive",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-31T18:52:14+00:00",
-   "tickers": [
-    "AXP"
-   ]
-  },
-  {
-   "id": "1ec7248a1833",
-   "title": "Dollar Jumps with Crude Prices and T-Note Yields",
-   "link": "https://www.nasdaq.com/articles/dollar-jumps-crude-prices-and-t-note-yields",
-   "summary": "The dollar index (DXY00 ) rallied to a fresh 1.75-year high today and is up +0.16%. Soaring crude oil prices and T-note yields today are supporting the dollar. WTI crude oil is up more than +6%, which boosts inflation expectations and could prompt the Fed to tighten monetary policy, a...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-31T18:48:10+00:00",
-   "tickers": []
-  },
-  {
-   "id": "10d443da930a",
-   "title": "Investor Dan Niles likes these four stocks in 2027 — and cash. Here's why",
-   "link": "https://www.cnbc.com/2026/12/31/investor-dan-niles-likes-these-stocks-in-2027-and-cash-heres-why.html",
-   "summary": "Niles Investment Management founder Dan Niles recommends investors buy some three-month T-bills and pick up shares of Google, Apple, Amazon and Meta.",
-   "article_text": "Investor Dan Niles likes these stocks in 2027 — and cash. Here's why Skip Navigation Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu Investors in the new year should scoop up several \"Magnificent Seven\" stocks and hold some cash as well, according to Dan Niles, founder and portfolio manager of Niles Investment Management. \"You're going to end up with some really exciting names you can buy in the March quarter,\" Niles told CNBC's \" Squawk on the Street \" on Thursday. \"Google, Apple, Amazon, Meta could all be in that group.\" The investor noted that the broader market will likely struggle in the first quarter of 2027, largely due to a series of expected rate hikes by the Federal Reserve and other economic headwinds. However, several Big Tech companies could see their shares surge after those roadblocks clear, he said. Meta Platforms is likely to benefit from lower semiconductor prices and its rumored release of a frontier AI model in 2027, Niles said. Meanwhile, Amazon's e-commerce business is poised to benefit from a boom in physical AI, he added. Niles also noted that Apple may rally on new product releases, while Google-parent Alphabet could gain ground as it better monetizes its search vertical. Apple and Amazon are up 24% and 16%, respectively, in 2026, while Meta has climbed 5.5%. Alphabet has tumbled about 11% year to date. AAPL META,GOOGL,AMZN YTD mountain Niles' 2027 top picks as 2026 wraps up Beyond stocks, 3-month T-bills could serve as a defensive shield in the year ahead, making them a good buy, Niles said. \"[There are several] things that are going to show up in [the first quarter] that are going to be problematic, so for me, it's not going to surprise me if I'm net short at some point [in the first quarter], which means more shorts and longs, obviously, and sitting on a high degree of cash,\" the investor told CNBC. To be sure, Niles' top picks for 2026 were a mixed bag. Two of his picks, Nike and Boeing, dropped 49% and 27%, respectively for the year. Cisco System, meanwhile, rallied 74%. Impinj also advanced more than 9%. His last pick for 2026 was Apple. Forget AI. This ETF that tracks oil shipping costs was the best trade of 2026 Spencer Kimball U.S. stocks outperformed the rest of the world in 2026. Will they keep dominating in 2027? Liz Napolitano Bank of America's Subramanian kept her head while many around her lost theirs calling the S&P 500 in 2026 Scott Schnipper Read More",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "cnbc.com",
-   "published": "2026-12-31T18:48:04+00:00",
-   "tickers": [
-    "GOOGL",
-    "AMZN",
-    "AAPL",
-    "META"
-   ]
-  },
-  {
-   "id": "c99928648b48",
-   "title": "The Bancorp Inc stock hits 52-week low at 43.43 USD",
-   "link": "https://www.investing.com/news/company-news/the-bancorp-inc-stock-hits-52week-low-at-4343-usd-93CH-5109013",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-31T18:47:42+00:00",
-   "tickers": []
-  },
-  {
-   "id": "0673b7d82267",
-   "title": "Energy Stocks Climb, Cruise Lines and Airlines Sink as Oil Spikes on Iran Report",
-   "link": "https://biztoc.com/x/87e137563031a2e6?ref=rss",
-   "summary": "Oil prices jumped nearly 6% on Iran strike fears, boosting producers but hitting airlines and cruise stocks as Middle East supply risks intensified.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-31T18:45:30+00:00",
-   "tickers": []
-  },
-  {
-   "id": "795b49aac293",
-   "title": "Amazon to add 24 more Leo satellites on January 7",
-   "link": "https://biztoc.com/x/24a4bcb21e2322c0?ref=rss",
-   "summary": "Amazon.com Inc. announced in an update on Thursday that 24 more Leo satellites will be added to the orbit with SpaceX's Falcon 9 rocket on January 7, expanding its low Earth orbit satellite network, w...",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-31T18:45:22+00:00",
-   "tickers": [
-    "AMZN",
-    "SPCX"
-   ]
-  },
-  {
-   "id": "5e9d2268ad37",
-   "title": "The Typical American Homeowner Has $230K in Home Equity. How Much of Their Wealth Is Tied Up in Housing? -…",
-   "link": "https://biztoc.com/x/98df2511cdbace3f?ref=rss",
-   "summary": "Quick Read Gains in housing wealth have not been evenly distributed across income groups, even as median home equity reached a record high. Homeowners carrying substantial consumer debt are more likely to borrow",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-31T18:45:19+00:00",
-   "tickers": []
-  },
-  {
-   "id": "510421176594",
-   "title": "Rogue agents, data centers, the Huang affair: 3 themes that defined AI in 2026",
-   "link": "https://biztoc.com/x/2cef737e760a18c3?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-31T18:45:17+00:00",
-   "tickers": []
-  },
-  {
-   "id": "53dd76ff9486",
-   "title": "This Technology Stock Could Be Approaching a Major Turning Point",
-   "link": "https://biztoc.com/x/acff2b98c72839de?ref=rss",
-   "summary": "This Technology Stock Could Be Approaching a Major Turning Point Marvell Technology (NASDAQ:MRVL | MRVL Price Prediction) has turned itself into one of the purest connectivity plays on the AI buildout. Data Center now makes up 84%[1] of revenue, and that segment grew 75% year over year to $2.65…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-31T18:45:16+00:00",
-   "tickers": [
-    "MRVL"
-   ]
-  },
-  {
-   "id": "56a2afd1dfa7",
-   "title": "Trump’s Jaw-Dropping Reaction to Sex-Mad CEO’s Mistress Revealed",
-   "link": "https://biztoc.com/x/bef6aecaabca2028?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-31T18:45:15+00:00",
-   "tickers": []
-  },
-  {
-   "id": "c9198f8ef32c",
-   "title": "Datadog Stock Drops After Hackers Breach Partner Systems",
-   "link": "https://biztoc.com/x/6a8e1baf5c9562a5?ref=rss",
-   "summary": "Datadog shares are trading lower Thursday after reports that an unauthorized party breached a company system and obtained partner data.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2026-12-31T18:45:15+00:00",
-   "tickers": [
-    "DDOG"
-   ]
-  },
-  {
-   "id": "7a0d15b1f014",
-   "title": "ANT Stock Alert: What to Know as Dario Amodei Says Anthropic Just Defeated Hacking Attempts",
-   "link": "https://biztoc.com/x/7abe7b0edb1d307b?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-31T18:45:13+00:00",
-   "tickers": []
-  },
-  {
-   "id": "a0c521fb15a5",
-   "title": "Most Read Stories of 2026–From Our Benzinga Contributor Network - SPDR Gold Shares (ARCA:GLD), Tesla…",
-   "link": "https://biztoc.com/x/57096cee05e20cfd?ref=rss",
-   "summary": "Here are some of the stories that captured readers' attention in 2026.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-31T18:45:13+00:00",
-   "tickers": [
-    "GLD",
-    "TSLA"
-   ]
-  },
-  {
-   "id": "ae80e258dbac",
-   "title": "KHC, PINS, AMD: Checking In on November's Unusual Options Bets",
-   "link": "https://biztoc.com/x/bf01794e7793163c?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-31T18:45:12+00:00",
-   "tickers": [
-    "AMD",
-    "KHC",
-    "PINS"
-   ]
-  },
-  {
-   "id": "ef9e8bb9f4b9",
-   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-   "link": "https://biztoc.com/x/b7268653c0ab74d1?ref=rss",
-   "summary": "It’s been a rough year for some AI startups. In October, chatbot platform Character.ai filed for bankruptcy just five years after its founding. Since then, OpenAI-backed note-taking app Mem has announced it will close in January. Vibe-coding startup Rocket set its shutdown for Dec. 31, rival…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-31T18:45:12+00:00",
-   "tickers": []
-  },
-  {
-   "id": "ccae8427ec2f",
-   "title": "3 Magnificent High-Yield Dividend Stocks to Buy That Are Near Their 52-Week Lows",
-   "link": "https://biztoc.com/x/5fc735596e4a5b00?ref=rss",
-   "summary": "The past year has been a brutal stretch for many packaged food and beverage companies. They're all dealing with similar challenges: soft sales volumes, financially strapped consumers, and soaring input costs. As a result, several prominent consumer staples stocks are trading near their 52-week…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "ma",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-31T18:45:11+00:00",
-   "tickers": []
-  },
-  {
-   "id": "78daad935949",
-   "title": "Prepare For New Lows",
-   "link": "https://seekingalpha.com/article/4981364-prepare-for-new-lows?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-31T18:45:10+00:00",
-   "tickers": []
-  },
-  {
-   "id": "5764680f9e34",
-   "title": "Unemployment benefit applications rise slightly but stay near historic lows",
-   "link": "https://biztoc.com/x/a3124dad67016462?ref=rss",
-   "summary": "Despite widespread fears of layoffs stemming from the adoption of AI, the job market has been stable this year, with the unemployment rate at an historically low 4%.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "macro",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-31T18:45:09+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8835,7 +8814,6 @@
   "AMPX": "Amprius Technologies",
   "ASB": "Associated Banc-Corp",
   "AWK": "American Water Works",
-  "PRU": "Prudential Financial",
   "SHW": "The Sherwin-Williams",
   "SMCI": "Super Micro Computer",
   "FITB": "Fifth Third Bancorp",
@@ -8845,22 +8823,19 @@
   "ISRG": "Intuitive Surgical",
   "LUNR": "Intuitive Machines",
   "LUV": "Southwest Airlines",
-  "MRVL": "Marvell Technology",
   "NYT": "The New York Times",
   "AMAT": "Applied Materials",
   "GFL": "GFL Environmental",
   "MU": "Micron Technology",
+  "SOFI": "SoFi Technologies",
   "UBER": "Uber Technologies",
-  "AXP": "American Express",
   "FCX": "Freeport-McMoRan",
-  "GLD": "SPDR Gold Shares",
   "RCAT": "Red Cat Holdings",
   "ACHR": "Archer Aviation",
   "BAC": "Bank of America",
   "COIN": "Coinbase Global",
   "DAL": "Delta Air Lines",
   "ELV": "Elevance Health",
-  "KHC": "The Kraft Heinz",
   "ONTO": "Onto Innovation",
   "PH": "Parker-Hannifin",
   "TXRH": "Texas Roadhouse",
@@ -8875,13 +8850,14 @@
   "POST": "Post Holdings",
   "WFC": "Wells Fargo &",
   "MSTR": "MicroStrategy",
-  "PINS": "Pinterest Inc",
   "ADC": "Agree Realty",
   "ASML": "ASML Holding",
   "BF-B": "Brown-Forman",
   "HQY": "HealthEquity",
   "IREN": "IREN Limited",
   "SPY": "SPDR S&P 500",
+  "UAA": "Under Armour",
+  "WRBY": "Warby Parker",
   "GOOGL": "Google Cloud",
   "TSLA": "Supercharger",
   "NVDA": "Grace Hopper",
@@ -8895,7 +8871,6 @@
   "BN": "Brookfield",
   "BX": "Blackstone",
   "F": "Ford Motor",
-  "FICO": "Fair Isaac",
   "RKLB": "Rocket Lab",
   "STLA": "Stellantis",
   "WT": "WisdomTree",
@@ -8919,7 +8894,6 @@
   "SCI": "Service",
   "ABBV": "AbbVie",
   "AME": "AMETEK",
-  "EVRG": "Evergy",
   "INTU": "Intuit",
   "NDAQ": "Nasdaq",
   "RMD": "ResMed",
