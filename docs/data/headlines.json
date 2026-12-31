@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T18:38:27.146861+00:00",
+ "generated": "2026-12-31T18:44:36.558238+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -14,8 +14,152 @@
    "type": "downgrade",
    "sentiment": "negative",
    "domain": "cnbc.com",
-   "published": "2026-12-31T18:36:43+00:00",
+   "published": "2026-12-31T18:43:02+00:00",
    "tickers": []
+  },
+  {
+   "id": "f579593edd6b",
+   "title": "Stocks Slump on Soaring Crude Prices and Bond Yields",
+   "link": "https://www.nasdaq.com/articles/stocks-slump-soaring-crude-prices-and-bond-yields",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) is down -0.98% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.94%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -1.23%. March E-mini S&P futures (ESH27 ) are down -1.00%, and March E-mini Nasdaq futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-31T18:41:51+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
+  },
+  {
+   "id": "093f2ec274db",
+   "title": "Stocks Settle Lower as AI Worries Dampen Market Sentiment",
+   "link": "https://www.nasdaq.com/articles/stocks-settle-lower-ai-worries-dampen-market-sentiment",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed down -0.84% on Wednesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.98%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -0.72%. March E-mini S&P futures (ESH27 ) fell -0.92%, and March E-mini Nasdaq futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-31T18:41:51+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
+  },
+  {
+   "id": "9ca97541b037",
+   "title": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
+   "link": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
+   "summary": "Reports that President Trump is considering a resumption of attacks have jolted oil traders.",
+   "article_text": "",
+   "source": "NYT Business",
+   "category": "macro",
+   "type": "macro",
+   "sentiment": "positive",
+   "domain": "nytimes.com",
+   "published": "2026-12-31T18:41:12+00:00",
+   "tickers": []
+  },
+  {
+   "id": "69efb06decb1",
+   "title": "Seagate: Now That The Mania Is Over, Dive In (Upgrade)",
+   "link": "https://seekingalpha.com/article/4981361-seagate-now-that-the-mania-is-over-dive-in-upgrade?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-31T18:36:51+00:00",
+   "tickers": [
+    "STX"
+   ]
+  },
+  {
+   "id": "bc9020c446c2",
+   "title": "Crude Prices Soar as the US May Resume Attacks on Iran",
+   "link": "https://www.nasdaq.com/articles/crude-prices-soar-us-may-resume-attacks-iran",
+   "summary": "February WTI crude oil (CLG27 ) is up +4.71 (+6.17%) today, and February RBOB gasoline (RBG27 ) is up +0.0984 (+4.08%). Crude oil and gasoline prices are soaring today, with gasoline posting a 1-week high. Crude prices surged today on concerns over escalation of the US-Iran war after a report...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-31T18:35:29+00:00",
+   "tickers": []
+  },
+  {
+   "id": "db2711e4a764",
+   "title": "Dollar Strength Pressures Coffee Prices",
+   "link": "https://www.nasdaq.com/articles/dollar-strength-pressures-coffee-prices",
+   "summary": "March arabica coffee (KCH26 ) is down -2.35 (-0.83%) today, and March ICE robusta coffee (RMH27 ) is up +10 (+0.35%). Coffee prices are mixed today, with robusta recovering from a 1.5-week low. Dollar strength today is weighing on most commodity prices, including coffee, after the dollar index ($DXY )...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-31T18:35:29+00:00",
+   "tickers": [
+    "ICE"
+   ]
+  },
+  {
+   "id": "c59f253a2756",
+   "title": "Dollar Strength and Easing Supply Concerns Undercut Cocoa Prices",
+   "link": "https://www.nasdaq.com/articles/dollar-strength-and-easing-supply-concerns-undercut-cocoa-prices",
+   "summary": "March ICE NY cocoa (CCH27 ) is down -161 (-3.03%) today, and March ICE London cocoa #7 (CAH27 ) is down -111 (-2.48%). Cocoa prices extended this week’s decline today and dropped to 2-week lows. Dollar strength today is undercutting cocoa prices after the dollar index ($DXY ) climbed to...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2026-12-31T18:35:29+00:00",
+   "tickers": [
+    "ICE"
+   ]
+  },
+  {
+   "id": "1ec7248a1833",
+   "title": "Dollar Jumps with Crude Prices and T-Note Yields",
+   "link": "https://www.nasdaq.com/articles/dollar-jumps-crude-prices-and-t-note-yields",
+   "summary": "The dollar index (DXY00 ) rallied to a fresh 1.75-year high today and is up +0.16%. Soaring crude oil prices and T-note yields today are supporting the dollar. WTI crude oil is up more than +6%, which boosts inflation expectations and could prompt the Fed to tighten monetary policy, a...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2026-12-31T18:35:28+00:00",
+   "tickers": []
+  },
+  {
+   "id": "0cced8102752",
+   "title": "Airbnb: Delivers For Now, But Don't Sleep On The Risks -- Sell",
+   "link": "https://seekingalpha.com/article/4981360-airbnb-delivers-for-now-but-dont-sleep-on-the-risks-sell?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2026-12-31T18:33:27+00:00",
+   "tickers": [
+    "ABNB"
+   ]
   },
   {
    "id": "d21e850e0d8b",
@@ -314,11 +458,25 @@
    "tickers": []
   },
   {
+   "id": "7d1cbd1217df",
+   "title": "Wheat Kicking Off New Years Eve with Modest Losses",
+   "link": "https://www.nasdaq.com/articles/wheat-kicking-new-years-eve-modest-losses",
+   "summary": "Wheat is showing fractional to 3 cent losses so far to start the last trade day of the year. The complex ended the Wednesday session on a higher note. Chicago SRW futures closed with gains of 1 1/2 to 2 3/4 cents. Open interest was up 6,311 contracts on Wednesday....",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2026-12-31T18:28:50+00:00",
+   "tickers": []
+  },
+  {
    "id": "64b0ad02341d",
    "title": "Stocks making the biggest moves Thursday: Moderna, Freeport-McMoRan, Anthropic, United Airlines & more",
    "link": "https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html",
    "summary": "Follow along as CNBC highlights the biggest moves of the day.",
-   "article_text": "Stocks moving the most today: Live updates Skip Navigation Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu David L. Ryan | Boston Globe | Getty Images Cybersecurity stocks took a breather from their hot streak on Thursday, with the Global X Cybersecurity ETF (BUG) pulling back from the 52-week high it just notched a day earlier. Okta and Palo Alto Networks also retreated. Freeport-McMoRan rallied after President Donald Trump issued a 15% tariff on refined copper, while United Airlines struggled amid rising oil prices. Follow along as CNBC highlights the biggest moves of the day. 52 Min Ago Datadog dips after news report of a system breach Cloud monitoring company Datadog dropped in midday trading after The Information reported that an unauthorized party hacked into its system earlier this week. Shares were last down 4%. Datadog in Thursday's trading The hacker was able to access sensitive information, according to The Information , which cited a security notice Datadog sent to a partner network company. The firm has since removed the third party's access and Datadog found no evidence that the hacker made changs to any accounts, The Information found. — Darla Mercado 59 Min Ago Cybersecurity stocks take a breather from recent run Cybersecurity names pulled back from their recent highs on Thursday as traders pocketed some of their gains. The Global X Cybersecurity ETF (BUG) was down 2%, while Palo Alto Networks and Okta dropped 2% and 3%, respectively. All three reached new 52-week highs on Wednesday and have been trending higher amid growing fears of cyberattacks driven by artificial intelligence. Global X Cybersecurity ETF (BUG) in 2026 All three are on pace for massive gains in 2026, with BUG having more than doubled, while Palo Alto heads for a 176% advance and Okta is on track to rise more than 180%. — Darla Mercado 1 Hour Ago Traders shun AI trade as market goes risk-off on New Year's Eve Stocks of companies linked to the artificial intelligence trade tumbled on Thursday as investors backed away from riskier corners of the market. Anthropic , the maker of Claude, dropped more than 6%. Neocloud giant CoreWeave and data center power play Bloom Energy slid 4% and 3%, respectively. Memory chip maker Micron Technology dropped 2%. iShares A.I. Innovation and Tech Active ETF (BAI) in Thursday's trading The iShares A.I. Innovation and Tech Active ETF (BAI) fell about 2%. — Darla Mercado 1 Hour Ago Moderna slides in final day of trading as investors cash in on big 2026 advance It's been a wildly successful year for Moderna shareholders, and a few are taking some chips off the table. Moderna shares have surged more than 700% in 2026, making it the biggest winner in the S&P 500. Drivers of the stock as of late include the cancer vaccine Moderna has been working on with Merck and its promising early signs in a bladder cancer trial. The stock was last down about 4% in midday trading. Moderna in 2026 — Darla Mercado 4 Hours Ago Bitcoin's rebound pushes Coinbase, Robinhood and Strategy higher Samuel Boivin | Nurphoto | Getty Images On New Year's eve, Bitcoin edged over 5% in the premarket to be priced at $50,789.15. Following Bitcoin's rebound, Coinbase was up over 5%, bitcoin treasury and business intelligence company Strategy gained over 6.6% and Robinhood edged over 1.2%. — Ananya Chetia 6 Hours Ago SEC filings show Xcel Energy enters 20-year agreement with unnamed hyperscaler Electric and national gas company Xcel Energy gained over 2% after regulatory filing shows the company is in a 20-year electric service agreement with an unnamed hyperscaler for AI data center buildout. The deal will have an incremental $8 billion capital investment. — Ananya Chetia 6 Hours Ago Airline and cruise stocks decline following oil prices spike Airline and cruise stocks declined after oil prices edged higher following reports that President Donald Trump was heavily considering striking Iran again. Shares for United Airlines and American Airlines declined over 2%. Shares for Southwest Airlines , Delta and cruise companies Carnival Corporation and Royal Caribbean Cruises slid over 1.4%. Norwegian Cruise Line Holdings fell nearly 2%. — Ananya Chetia 6 Hours Ago Metal markets edge higher following Trump's 15% tariff on refined copper Stocks tied to metals jumped after President Donald Trump issued a 15% tariff on refined copper on Wednesday, calling copper imports a national security threat to the country. Metals company Freeport-McMoRan surged over 10% while Southern Copper Corporation popped 7.29% Shares for Teck Resources , which manages copper and zinc operations, gained over 5.5% while Australian based BHP Group Limited , which produces metals like copper and nickel, edged over 4%. — Ananya Chetia 6 Hours Ago Oil prices swing higher after reports of Trump considering striking Iran; energy stocks rise Oil prices jumped after the New York Times reported on Wednesday night that President Donald Trump was heavily considering strikes on Iran again. Global benchmark Brent crude oil futures gained nearly 6% to trade at $89.38 per barrel by 6:42 a.m. ET. U.S. West Texas Intermediate futures added 6.12% to trade at $80.98 per barrel. Those moves boosted energy stocks. EOG Resources popped more than 3% premarket, while APA and ConocoPhillips advanced more than 2% each. — Ananya Chetia",
+   "article_text": "Stocks moving the most today: Live updates Skip Navigation Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu David L. Ryan | Boston Globe | Getty Images Cybersecurity stocks took a breather from their hot streak on Thursday, with the Global X Cybersecurity ETF (BUG) pulling back from the 52-week high it just notched a day earlier. Okta and Palo Alto Networks also retreated. Freeport-McMoRan rallied after President Donald Trump issued a 15% tariff on refined copper, while United Airlines struggled amid rising oil prices. Follow along as CNBC highlights the biggest moves of the day. 58 Min Ago Datadog dips after news report of a system breach Cloud monitoring company Datadog dropped in midday trading after The Information reported that an unauthorized party hacked into its system earlier this week. Shares were last down 4%. Datadog in Thursday's trading The hacker was able to access sensitive information, according to The Information , which cited a security notice Datadog sent to a partner network company. The firm has since removed the third party's access and Datadog found no evidence that the hacker made changs to any accounts, The Information found. — Darla Mercado 1 Hour Ago Cybersecurity stocks take a breather from recent run Cybersecurity names pulled back from their recent highs on Thursday as traders pocketed some of their gains. The Global X Cybersecurity ETF (BUG) was down 2%, while Palo Alto Networks and Okta dropped 2% and 3%, respectively. All three reached new 52-week highs on Wednesday and have been trending higher amid growing fears of cyberattacks driven by artificial intelligence. Global X Cybersecurity ETF (BUG) in 2026 All three are on pace for massive gains in 2026, with BUG having more than doubled, while Palo Alto heads for a 176% advance and Okta is on track to rise more than 180%. — Darla Mercado 1 Hour Ago Traders shun AI trade as market goes risk-off on New Year's Eve Stocks of companies linked to the artificial intelligence trade tumbled on Thursday as investors backed away from riskier corners of the market. Anthropic , the maker of Claude, dropped more than 6%. Neocloud giant CoreWeave and data center power play Bloom Energy slid 4% and 3%, respectively. Memory chip maker Micron Technology dropped 2%. iShares A.I. Innovation and Tech Active ETF (BAI) in Thursday's trading The iShares A.I. Innovation and Tech Active ETF (BAI) fell about 2%. — Darla Mercado 1 Hour Ago Moderna slides in final day of trading as investors cash in on big 2026 advance It's been a wildly successful year for Moderna shareholders, and a few are taking some chips off the table. Moderna shares have surged more than 700% in 2026, making it the biggest winner in the S&P 500. Drivers of the stock as of late include the cancer vaccine Moderna has been working on with Merck and its promising early signs in a bladder cancer trial. The stock was last down about 4% in midday trading. Moderna in 2026 — Darla Mercado 4 Hours Ago Bitcoin's rebound pushes Coinbase, Robinhood and Strategy higher Samuel Boivin | Nurphoto | Getty Images On New Year's eve, Bitcoin edged over 5% in the premarket to be priced at $50,789.15. Following Bitcoin's rebound, Coinbase was up over 5%, bitcoin treasury and business intelligence company Strategy gained over 6.6% and Robinhood edged over 1.2%. — Ananya Chetia 6 Hours Ago SEC filings show Xcel Energy enters 20-year agreement with unnamed hyperscaler Electric and national gas company Xcel Energy gained over 2% after regulatory filing shows the company is in a 20-year electric service agreement with an unnamed hyperscaler for AI data center buildout. The deal will have an incremental $8 billion capital investment. — Ananya Chetia 6 Hours Ago Airline and cruise stocks decline following oil prices spike Airline and cruise stocks declined after oil prices edged higher following reports that President Donald Trump was heavily considering striking Iran again. Shares for United Airlines and American Airlines declined over 2%. Shares for Southwest Airlines , Delta and cruise companies Carnival Corporation and Royal Caribbean Cruises slid over 1.4%. Norwegian Cruise Line Holdings fell nearly 2%. — Ananya Chetia 6 Hours Ago Metal markets edge higher following Trump's 15% tariff on refined copper Stocks tied to metals jumped after President Donald Trump issued a 15% tariff on refined copper on Wednesday, calling copper imports a national security threat to the country. Metals company Freeport-McMoRan surged over 10% while Southern Copper Corporation popped 7.29% Shares for Teck Resources , which manages copper and zinc operations, gained over 5.5% while Australian based BHP Group Limited , which produces metals like copper and nickel, edged over 4%. — Ananya Chetia 6 Hours Ago Oil prices swing higher after reports of Trump considering striking Iran; energy stocks rise Oil prices jumped after the New York Times reported on Wednesday night that President Donald Trump was heavily considering strikes on Iran again. Global benchmark Brent crude oil futures gained nearly 6% to trade at $89.38 per barrel by 6:42 a.m. ET. U.S. West Texas Intermediate futures added 6.12% to trade at $80.98 per barrel. Those moves boosted energy stocks. EOG Resources popped more than 3% premarket, while APA and ConocoPhillips advanced more than 2% each. — Ananya Chetia",
    "source": "CNBC Top",
    "category": "markets",
    "type": "markets",
@@ -328,36 +486,6 @@
    "tickers": [
     "FCX",
     "MRNA"
-   ]
-  },
-  {
-   "id": "bc9020c446c2",
-   "title": "Crude Prices Soar as the US May Resume Attacks on Iran",
-   "link": "https://www.nasdaq.com/articles/crude-prices-soar-us-may-resume-attacks-iran",
-   "summary": "February WTI crude oil (CLG27 ) is up +4.71 (+6.17%) today, and February RBOB gasoline (RBG27 ) is up +0.0984 (+4.08%). Crude oil and gasoline prices are soaring today, with gasoline posting a 1-week high. Crude prices surged today on concerns over escalation of the US-Iran war after a report...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-31T18:22:44+00:00",
-   "tickers": []
-  },
-  {
-   "id": "db2711e4a764",
-   "title": "Dollar Strength Pressures Coffee Prices",
-   "link": "https://www.nasdaq.com/articles/dollar-strength-pressures-coffee-prices",
-   "summary": "March arabica coffee (KCH26 ) is down -2.35 (-0.83%) today, and March ICE robusta coffee (RMH27 ) is up +10 (+0.35%). Coffee prices are mixed today, with robusta recovering from a 1.5-week low. Dollar strength today is weighing on most commodity prices, including coffee, after the dollar index ($DXY )...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-31T18:22:44+00:00",
-   "tickers": [
-    "ICE"
    ]
   },
   {
@@ -484,25 +612,6 @@
    "category": "stocks",
    "type": "stocks",
    "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-31T18:16:30+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
-   ]
-  },
-  {
-   "id": "f579593edd6b",
-   "title": "Stocks Slump on Soaring Crude Prices and Bond Yields",
-   "link": "https://www.nasdaq.com/articles/stocks-slump-soaring-crude-prices-and-bond-yields",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) is down -0.98% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.94%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -1.23%. March E-mini S&P futures (ESH27 ) are down -1.00%, and March E-mini Nasdaq futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "negative",
    "domain": "nasdaq.com",
    "published": "2026-12-31T18:16:30+00:00",
    "tickers": [
@@ -957,20 +1066,6 @@
    "sentiment": "neutral",
    "domain": "nasdaq.com",
    "published": "2026-12-31T18:11:02+00:00",
-   "tickers": []
-  },
-  {
-   "id": "7d1cbd1217df",
-   "title": "Wheat Kicking Off New Years Eve with Modest Losses",
-   "link": "https://www.nasdaq.com/articles/wheat-kicking-new-years-eve-modest-losses",
-   "summary": "Wheat is showing fractional to 3 cent losses so far to start the last trade day of the year. The complex ended the Wednesday session on a higher note. Chicago SRW futures closed with gains of 1 1/2 to 2 3/4 cents. Open interest was up 6,311 contracts on Wednesday....",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-31T18:10:47+00:00",
    "tickers": []
   },
   {
@@ -2213,20 +2308,6 @@
    ]
   },
   {
-   "id": "1ec7248a1833",
-   "title": "Dollar Jumps with Crude Prices and T-Note Yields",
-   "link": "https://www.nasdaq.com/articles/dollar-jumps-crude-prices-and-t-note-yields",
-   "summary": "The dollar index (DXY00 ) rallied to a fresh 1.75-year high today and is up +0.16%. Soaring crude oil prices and T-note yields today are supporting the dollar. WTI crude oil is up more than +6%, which boosts inflation expectations and could prompt the Fed to tighten monetary policy, a...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-31T17:40:22+00:00",
-   "tickers": []
-  },
-  {
    "id": "7a23514de518",
    "title": "Sugar Prices Fall on Weakness in the Brazilian Real and Crude Oil",
    "link": "https://www.nasdaq.com/articles/sugar-prices-fall-weakness-brazilian-real-and-crude-oil",
@@ -2362,25 +2443,6 @@
    "published": "2026-12-31T17:35:57+00:00",
    "tickers": [
     "NDAQ"
-   ]
-  },
-  {
-   "id": "093f2ec274db",
-   "title": "Stocks Settle Lower as AI Worries Dampen Market Sentiment",
-   "link": "https://www.nasdaq.com/articles/stocks-settle-lower-ai-worries-dampen-market-sentiment",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed down -0.84% on Wednesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.98%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -0.72%. March E-mini S&P futures (ESH27 ) fell -0.92%, and March E-mini Nasdaq futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2026-12-31T17:35:01+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
    ]
   },
   {
@@ -3710,20 +3772,6 @@
    "tickers": [
     "F"
    ]
-  },
-  {
-   "id": "9ca97541b037",
-   "title": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
-   "link": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
-   "summary": "Reports that President Trump is considering a resumption of attacks have jolted oil traders.",
-   "article_text": "",
-   "source": "NYT Business",
-   "category": "macro",
-   "type": "macro",
-   "sentiment": "positive",
-   "domain": "nytimes.com",
-   "published": "2026-12-31T17:04:56+00:00",
-   "tickers": []
   },
   {
    "id": "0937d3257c8d",
@@ -8832,50 +8880,6 @@
    "domain": "globenewswire.com",
    "published": "2026-12-31T15:15:00+00:00",
    "tickers": []
-  },
-  {
-   "id": "c24ba50f9a02",
-   "title": "Why PepsiCo Is One Of My Top Picks For A Flight To Safety In 2027",
-   "link": "https://seekingalpha.com/article/4981317-why-pepsico-is-one-of-my-top-picks-for-a-flight-to-safety-in-2027?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-31T15:13:29+00:00",
-   "tickers": [
-    "PEP"
-   ]
-  },
-  {
-   "id": "99bec53a5cb5",
-   "title": "Firstsun Capital Bancorp stock hits 52-week low at 31.78 USD",
-   "link": "https://www.investing.com/news/company-news/firstsun-capital-bancorp-stock-hits-52week-low-at-3178-usd-93CH-5108877",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-31T15:13:15+00:00",
-   "tickers": []
-  },
-  {
-   "id": "41c1d11846dd",
-   "title": "Slide Insurance stock gets Hold rating, $23 price target from Freedom Broker",
-   "link": "https://www.investing.com/news/analyst-ratings/slide-insurance-stock-gets-hold-rating-23-price-target-from-freedom-broker-93CH-5108875",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "analyst",
-   "sentiment": "negative",
-   "domain": "investing.com",
-   "published": "2026-12-31T15:12:57+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8897,6 +8901,7 @@
   "WST": "West Pharmaceutical Services",
   "IYW": "iShares U.S. Technology ETF",
   "QQQ": "Invesco QQQ Trust, Series 1",
+  "STX": "Seagate Technology Holdings",
   "COPX": "Global X Copper Miners ETF",
   "FBIN": "Fortune Brands Innovations",
   "ICE": "Intercontinental Exchange",
@@ -9008,12 +9013,12 @@
   "MDLN": "Medline",
   "MRK": "Merck &",
   "MRNA": "Moderna",
-  "PEP": "PepsiCo",
   "PSN": "Parsons",
   "SCI": "Service",
   "SNDK": "Sandisk",
   "SYK": "Stryker",
   "WMT": "Walmart",
+  "ABNB": "Airbnb",
   "NDAQ": "Nasdaq",
   "ORCL": "Oracle",
   "RMD": "ResMed",
