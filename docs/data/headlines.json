@@ -1,8 +1,22 @@
 {
- "generated": "2027-01-01T04:51:24.487218+00:00",
+ "generated": "2027-01-01T04:58:09.018474+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "661686624827",
+   "title": "NIO says Dec EV deliveries fall 26%",
+   "link": "https://www.investing.com/news/stock-market-news/nio-says-dec-ev-deliveries-fall-26-93CH-5109637",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "investing.com",
+   "published": "2027-01-01T04:46:07+00:00",
+   "tickers": []
+  },
   {
    "id": "e0af8d14278f",
    "title": "Gucci owner Kering dumped more than 150,000 handbags, shoes and other luxury goods last year",
@@ -32,6 +46,22 @@
    "tickers": []
   },
   {
+   "id": "e624995eed53",
+   "title": "Li Auto December deliveries fall 6%",
+   "link": "https://www.investing.com/news/stock-market-news/li-auto-december-deliveries-fall-6-93CH-5109636",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "investing.com",
+   "published": "2027-01-01T04:45:42+00:00",
+   "tickers": [
+    "LI"
+   ]
+  },
+  {
    "id": "0736c031d750",
    "title": "His Grandmother Bought 28 Gold Coins for About $8,100 Two Days Before the Year 2000 and Hid Them in a Flour Tin. Her 44-Year-Old Grandson Found Them Worth About $101,800",
    "link": "https://biztoc.com/x/a3dad074642292cb?ref=rss",
@@ -42,6 +72,20 @@
    "type": "aggregator",
    "sentiment": "neutral",
    "domain": "biztoc.com",
+   "published": "2027-01-01T04:45:39+00:00",
+   "tickers": []
+  },
+  {
+   "id": "b1e3e66ff890",
+   "title": "XPENG says Dec deliveries jump 61%",
+   "link": "https://www.investing.com/news/stock-market-news/xpeng-says-dec-deliveries-jump-61-93CH-5109635",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "investing.com",
    "published": "2027-01-01T04:45:39+00:00",
    "tickers": []
   },
@@ -128,6 +172,41 @@
    "domain": "seekingalpha.com",
    "published": "2027-01-01T04:44:00+00:00",
    "tickers": []
+  },
+  {
+   "id": "412a5d57c42b",
+   "title": "Stocks Settle Lower as Crude Oil Surges on Iran War Fears",
+   "link": "https://www.nasdaq.com/articles/stocks-settle-lower-crude-oil-surges-iran-war-fears",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed down -0.90% on Thursday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.88%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -1.06%. March E-mini S&P futures (ESH27 ) fell -1.00%, and March E-mini Nasdaq futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2027-01-01T04:42:35+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
+  },
+  {
+   "id": "f416572cb180",
+   "title": "A DEA Judge Just Rattled Marijuana Stocks. Here's Everything Tilray Investors Need to Know",
+   "link": "https://www.nasdaq.com/articles/dea-judge-just-rattled-marijuana-stocks-heres-everything-tilray-investors-need-know",
+   "summary": "Key PointsThe U.S. has been working to change the legal status of marijuana at the Federal level.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2027-01-01T04:35:02+00:00",
+   "tickers": [
+    "TLRY"
+   ]
   },
   {
    "id": "f6c1f2dcf47b",
@@ -233,25 +312,6 @@
    "published": "2027-01-01T04:23:34+00:00",
    "tickers": [
     "CME"
-   ]
-  },
-  {
-   "id": "412a5d57c42b",
-   "title": "Stocks Settle Lower as Crude Oil Surges on Iran War Fears",
-   "link": "https://www.nasdaq.com/articles/stocks-settle-lower-crude-oil-surges-iran-war-fears",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed down -0.90% on Thursday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.88%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -1.06%. March E-mini S&P futures (ESH27 ) fell -1.00%, and March E-mini Nasdaq futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2027-01-01T04:17:11+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
    ]
   },
   {
@@ -8695,64 +8755,6 @@
    "published": "2026-12-31T21:19:03+00:00",
    "tickers": [
     "FTAI"
-   ]
-  },
-  {
-   "id": "a24cb1196a76",
-   "title": "The Year Ahead in AI: More Agents, IPOs and Wake-Up Calls",
-   "link": "https://biztoc.com/x/290e6519e9e58fc8?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-31T21:19:02+00:00",
-   "tickers": []
-  },
-  {
-   "id": "fa7bb7ad7774",
-   "title": "Trump taps EPA boss Lee Zeldin for acting UN ambassador",
-   "link": "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html",
-   "summary": "Zeldin, a former New York congressman who served on the House Foreign Affairs Committee, has served as EPA administrator since January 2025.",
-   "article_text": "",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "cnbc.com",
-   "published": "2026-12-31T21:18:51+00:00",
-   "tickers": []
-  },
-  {
-   "id": "ea084c09ac22",
-   "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
-   "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
-   "summary": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
-   "article_text": "",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "ma",
-   "sentiment": "neutral",
-   "domain": "cnbc.com",
-   "published": "2026-12-31T21:18:13+00:00",
-   "tickers": []
-  },
-  {
-   "id": "bbc452f77ed0",
-   "title": "America's Car-Mart to delist from Nasdaq",
-   "link": "https://seekingalpha.com/news/4687874-americas-car-mart-to-delist-from-nasdaq?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha M&A",
-   "category": "ma",
-   "type": "ma",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2026-12-31T21:18:00+00:00",
-   "tickers": [
-    "NDAQ"
    ]
   }
  ],
