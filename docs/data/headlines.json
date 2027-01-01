@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T22:12:04.416572+00:00",
+ "generated": "2027-01-01T22:18:36.889202+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -213,6 +213,22 @@
    "domain": "nasdaq.com",
    "published": "2027-01-01T21:57:02+00:00",
    "tickers": []
+  },
+  {
+   "id": "8c57058c75b2",
+   "title": "Citi’s top U.S. multi-industry and engineering and construction stock picks",
+   "link": "https://www.investing.com/news/analyst-ratings/citis-top-us-multiindustry-and-engineering-and-construction-stock-picks-5109719",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2027-01-01T21:54:27+00:00",
+   "tickers": [
+    "C"
+   ]
   },
   {
    "id": "0e3ade09e861",
@@ -8873,22 +8889,6 @@
    "tickers": [
     "BA"
    ]
-  },
-  {
-   "id": "f49853a54f3d",
-   "title": "Microsoft: The AI Payoff Is Starting To Show (Rating Upgrade)",
-   "link": "https://seekingalpha.com/article/4981433-microsoft-the-ai-payoff-is-starting-to-show-rating-upgrade?source=feed_all_articles",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha",
-   "category": "stocks",
-   "type": "upgrade",
-   "sentiment": "positive",
-   "domain": "seekingalpha.com",
-   "published": "2027-01-01T13:04:15+00:00",
-   "tickers": [
-    "MSFT"
-   ]
   }
  ],
  "ticker_names": {
@@ -8991,6 +8991,7 @@
   "SPGI": "S&P Global",
   "MSFT": "Office 365",
   "PARA": "Paramount+",
+  "C": "Citigroup",
   "CRWV": "CoreWeave",
   "HRB": "H&R Block",
   "SNOW": "Snowflake",
