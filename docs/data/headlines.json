@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T17:30:38.156517+00:00",
+ "generated": "2027-01-01T17:37:18.774686+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -14,7 +14,7 @@
    "type": "markets",
    "sentiment": "neutral",
    "domain": "cnbc.com",
-   "published": "2027-01-01T17:28:55+00:00",
+   "published": "2027-01-01T17:29:19+00:00",
    "tickers": []
   },
   {
@@ -301,6 +301,23 @@
    "domain": "biztoc.com",
    "published": "2027-01-01T17:20:55+00:00",
    "tickers": []
+  },
+  {
+   "id": "d2b857641b4e",
+   "title": "3 Quantum Computing Stocks That Could Help Make You a Fortune",
+   "link": "https://www.nasdaq.com/articles/3-quantum-computing-stocks-could-help-make-you-fortune",
+   "summary": "Key PointsIonQ builds trapped-ion quantum computers, and its contracted revenue has more than doubled to $1.2 billion.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2027-01-01T17:20:02+00:00",
+   "tickers": [
+    "QUBT",
+    "FBIN"
+   ]
   },
   {
    "id": "85148ac76d59",
@@ -8885,20 +8902,6 @@
    "domain": "biztoc.com",
    "published": "2027-01-01T09:08:10+00:00",
    "tickers": []
-  },
-  {
-   "id": "0ff32b5866e4",
-   "title": "NATO Offers Japan Joint Defense Procurement Pact, Angering China",
-   "link": "https://biztoc.com/x/b7c150372e5b7e88?ref=rss",
-   "summary": "NATO Offers Japan Joint Defense Procurement Pact, Angering China China's anger boils anytime the words NATO and Japan appear in the same headline, as happened several years ago when the Western military alliance briefly proposed, but then shelved, plans to open a liaison office in Tokyo. That…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2027-01-01T09:08:01+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8911,6 +8914,7 @@
   "SCHD": "Schwab US Dividend Equity ETF",
   "WST": "West Pharmaceutical Services",
   "FIGR": "Figure Technology Solutions",
+  "FBIN": "Fortune Brands Innovations",
   "GS": "The Goldman Sachs Group",
   "ADM": "Archer-Daniels-Midland",
   "AMD": "Advanced Micro Devices",
@@ -8940,6 +8944,7 @@
   "FLY": "Firefly Aerospace",
   "MU": "Micron Technology",
   "OLED": "Universal Display",
+  "QUBT": "Quantum Computing",
   "RIVN": "Rivian Automotive",
   "AR": "Antero Resources",
   "AXP": "American Express",
