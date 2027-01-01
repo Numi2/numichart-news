@@ -1,8 +1,22 @@
 {
- "generated": "2027-01-01T01:20:38.771510+00:00",
+ "generated": "2027-01-01T01:28:03.485570+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "a8c1822c5c22",
+   "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+   "link": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+   "summary": "The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.",
+   "article_text": "",
+   "source": "NYT Business",
+   "category": "macro",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "nytimes.com",
+   "published": "2027-01-01T01:16:43+00:00",
+   "tickers": []
+  },
   {
    "id": "9495826744c9",
    "title": "Stalled Revenue Outlook Might Change The Case For Investing In Trade Desk Stock (TTD)",
@@ -167,6 +181,99 @@
    ]
   },
   {
+   "id": "70e03ebdb213",
+   "title": "Wheat Falls Lower on the Final Day of 2026",
+   "link": "https://www.nasdaq.com/articles/wheat-falls-lower-final-day-2026",
+   "summary": "The wheat complex faded lower into year-end. Chicago SRW futures saw fractional to 3 ¼ cent losses, with March down 2 ½ cents on the week. KC wheat futures were 1 to 2 cents lower on New Years Eve for a weekly loss of 3 cents. MPLS Spring wheat futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2027-01-01T01:06:36+00:00",
+   "tickers": []
+  },
+  {
+   "id": "2e5ff28f759b",
+   "title": "Corn Fades into the 2026 Close",
+   "link": "https://www.nasdaq.com/articles/corn-fades-2026-close",
+   "summary": "Corn futures closed out the last day of 2026 with contracts fractionally to 2 cents in the red, as the March contract was down 3 ¾ cents on the week. The CmdtyView national average Cash Corn price was down 1 1/4 cents at $4.10 3/4. The market will be closed...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2027-01-01T01:06:36+00:00",
+   "tickers": []
+  },
+  {
+   "id": "d1d968388602",
+   "title": "Cotton Posts Mixed Trade to Close the Year",
+   "link": "https://www.nasdaq.com/articles/cotton-posts-mixed-trade-close-year",
+   "summary": "Cotton futures were mixed at the Thursday close, with front months down 16 to 19 points and other contracts up 6 to 49 points. March was down 387 points on the week. Crude oil was up $4.28 per barrel on the session to $80.64, with the US dollar index $0.492...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2027-01-01T01:06:36+00:00",
+   "tickers": []
+  },
+  {
+   "id": "5e2e6edd249b",
+   "title": "Soybeans Post New Years Eve Gains, Following Bean Oil Strength and Export Business",
+   "link": "https://www.nasdaq.com/articles/soybeans-post-new-years-eve-gains-following-bean-oil-strength-and-export-business",
+   "summary": "Soybeans rounded out 2026 trade with contracts up 4 ¼ to 12 ¼ cents across the board Thursday, as January rallied back late in the week for just a ½ cent loss on the week. The cmdtyView national average Cash Bean price was up 9 1/2 cents at $12.20 3/4....",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2027-01-01T01:06:36+00:00",
+   "tickers": [
+    "POST"
+   ]
+  },
+  {
+   "id": "75bf7eeef9ed",
+   "title": "Sugar Prices Supported by Strength in Crude Oil",
+   "link": "https://www.nasdaq.com/articles/sugar-prices-supported-strength-crude-oil",
+   "summary": "March NY world sugar #11 (SBH27 ) closed up +0.03 (+0.18%) on Thursday, and March London ICE white sugar #5 (SWH27 ) closed up +4.30 (+0.87%). Sugar prices recovered from early losses on Thursday and settled higher as short covering emerged in sugar futures after WTI crude oil prices (CLG27...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2027-01-01T01:06:35+00:00",
+   "tickers": [
+    "ICE"
+   ]
+  },
+  {
+   "id": "412a5d57c42b",
+   "title": "Stocks Settle Lower as Crude Oil Surges on Iran War Fears",
+   "link": "https://www.nasdaq.com/articles/stocks-settle-lower-crude-oil-surges-iran-war-fears",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed down -0.90% on Thursday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.88%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -1.06%. March E-mini S&P futures (ESH27 ) fell -1.00%, and March E-mini Nasdaq futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2027-01-01T01:06:35+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
+  },
+  {
    "id": "ab439e78f824",
    "title": "South Korea exports post best year in more than half a century on AI boom",
    "link": "https://www.investing.com/news/economic-indicators/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom-5109595",
@@ -223,50 +330,6 @@
    "domain": "biztoc.com",
    "published": "2027-01-01T01:02:54+00:00",
    "tickers": []
-  },
-  {
-   "id": "70e03ebdb213",
-   "title": "Wheat Falls Lower on the Final Day of 2026",
-   "link": "https://www.nasdaq.com/articles/wheat-falls-lower-final-day-2026",
-   "summary": "The wheat complex faded lower into year-end. Chicago SRW futures saw fractional to 3 ¼ cent losses, with March down 2 ½ cents on the week. KC wheat futures were 1 to 2 cents lower on New Years Eve for a weekly loss of 3 cents. MPLS Spring wheat futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2027-01-01T01:00:37+00:00",
-   "tickers": []
-  },
-  {
-   "id": "2e5ff28f759b",
-   "title": "Corn Fades into the 2026 Close",
-   "link": "https://www.nasdaq.com/articles/corn-fades-2026-close",
-   "summary": "Corn futures closed out the last day of 2026 with contracts fractionally to 2 cents in the red, as the March contract was down 3 ¾ cents on the week. The CmdtyView national average Cash Corn price was down 1 1/4 cents at $4.10 3/4. The market will be closed...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2027-01-01T01:00:37+00:00",
-   "tickers": []
-  },
-  {
-   "id": "75bf7eeef9ed",
-   "title": "Sugar Prices Supported by Strength in Crude Oil",
-   "link": "https://www.nasdaq.com/articles/sugar-prices-supported-strength-crude-oil",
-   "summary": "March NY world sugar #11 (SBH27 ) closed up +0.03 (+0.18%) on Thursday, and March London ICE white sugar #5 (SWH27 ) closed up +4.30 (+0.87%). Sugar prices recovered from early losses on Thursday and settled higher as short covering emerged in sugar futures after WTI crude oil prices (CLG27...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2027-01-01T01:00:37+00:00",
-   "tickers": [
-    "ICE"
-   ]
   },
   {
    "id": "a557d8a65b16",
@@ -453,25 +516,6 @@
    "tickers": []
   },
   {
-   "id": "412a5d57c42b",
-   "title": "Stocks Settle Lower as Crude Oil Surges on Iran War Fears",
-   "link": "https://www.nasdaq.com/articles/stocks-settle-lower-crude-oil-surges-iran-war-fears",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed down -0.90% on Thursday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.88%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -1.06%. March E-mini S&P futures (ESH27 ) fell -1.00%, and March E-mini Nasdaq futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2027-01-01T00:54:15+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
-   ]
-  },
-  {
    "id": "e868ec5e1ae5",
    "title": "This Is the Biggest Lesson for Investors After a Month of Stock Market Volatility",
    "link": "https://www.nasdaq.com/articles/biggest-lesson-investors-after-month-stock-market-volatility",
@@ -511,20 +555,6 @@
    "sentiment": "neutral",
    "domain": "seekingalpha.com",
    "published": "2027-01-01T00:48:19+00:00",
-   "tickers": []
-  },
-  {
-   "id": "d1d968388602",
-   "title": "Cotton Posts Mixed Trade to Close the Year",
-   "link": "https://www.nasdaq.com/articles/cotton-posts-mixed-trade-close-year",
-   "summary": "Cotton futures were mixed at the Thursday close, with front months down 16 to 19 points and other contracts up 6 to 49 points. March was down 387 points on the week. Crude oil was up $4.28 per barrel on the session to $80.64, with the US dollar index $0.492...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2027-01-01T00:47:52+00:00",
    "tickers": []
   },
   {
@@ -801,22 +831,6 @@
    "domain": "investing.com",
    "published": "2027-01-01T00:36:20+00:00",
    "tickers": []
-  },
-  {
-   "id": "5e2e6edd249b",
-   "title": "Soybeans Post New Years Eve Gains, Following Bean Oil Strength and Export Business",
-   "link": "https://www.nasdaq.com/articles/soybeans-post-new-years-eve-gains-following-bean-oil-strength-and-export-business",
-   "summary": "Soybeans rounded out 2026 trade with contracts up 4 ¼ to 12 ¼ cents across the board Thursday, as January rallied back late in the week for just a ½ cent loss on the week. The cmdtyView national average Cash Bean price was up 9 1/2 cents at $12.20 3/4....",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2027-01-01T00:35:09+00:00",
-   "tickers": [
-    "POST"
-   ]
   },
   {
    "id": "42a41d75f653",
@@ -1313,20 +1327,6 @@
    "sentiment": "negative",
    "domain": "biztoc.com",
    "published": "2027-01-01T00:08:37+00:00",
-   "tickers": []
-  },
-  {
-   "id": "a8c1822c5c22",
-   "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
-   "link": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
-   "summary": "The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.",
-   "article_text": "",
-   "source": "NYT Business",
-   "category": "macro",
-   "type": "upgrade",
-   "sentiment": "positive",
-   "domain": "nytimes.com",
-   "published": "2027-01-01T00:08:35+00:00",
    "tickers": []
   },
   {
