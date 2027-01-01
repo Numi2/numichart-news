@@ -1,8 +1,22 @@
 {
- "generated": "2027-01-01T20:22:56.456030+00:00",
+ "generated": "2027-01-01T20:28:58.290608+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "b36d1d16ce00",
+   "title": "Wheat Slipping Lower on the Final Day of 2026",
+   "link": "https://www.nasdaq.com/articles/wheat-slipping-lower-final-day-2026",
+   "summary": "The wheat complex is fading lower into year-end. Chicago SRW futures are posting 6 to 7 cent losses at midday. KC wheat futures are 3 to 4 cents lower in the nearbys on New Years Eve. MPLS Spring wheat futures are down 5 to 6 cents in the front months...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2027-01-01T20:15:57+00:00",
+   "tickers": []
+  },
   {
    "id": "7cc1b3cc2567",
    "title": "White House sends BYD a bold 15-year signal",
@@ -105,6 +119,20 @@
    "sentiment": "neutral",
    "domain": "biztoc.com",
    "published": "2027-01-01T20:10:41+00:00",
+   "tickers": []
+  },
+  {
+   "id": "bfbcae123b58",
+   "title": "Soybeans Posting New Years Eve Gains, with Bean Oil Strength",
+   "link": "https://www.nasdaq.com/articles/soybeans-posting-new-years-eve-gains-bean-oil-strength",
+   "summary": "Soybeans are holding onto gains of 4 to 9 ¼ cents across the front months on Thursday. There were no deliveries against January soybeans overnight for First Notice Day. The cmdtyView national average Cash Bean price is up 7 cents at $12.17 1/4. Soymeal futures are mixed, 30 to down...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2027-01-01T20:10:35+00:00",
    "tickers": []
   },
   {
@@ -8861,38 +8889,6 @@
    "domain": "biztoc.com",
    "published": "2027-01-01T11:57:43+00:00",
    "tickers": []
-  },
-  {
-   "id": "b2ae6cae1158",
-   "title": "What’s open and closed on New Year’s Day 2027? Fast food, groceries, CVS, Walmart, Costco, and more",
-   "link": "https://biztoc.com/x/40f22c1484753197?ref=rss",
-   "summary": "The beauty of New Year’s Day is that the world pauses for a moment to dwell in possibility. There are fresh opportunities just around the corner for wonderful things to happen. That doesn’t mean you won’t have to run an errand or two on the big day—perhaps something from your holiday to-do list…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2027-01-01T11:57:35+00:00",
-   "tickers": [
-    "WMT",
-    "COST",
-    "CVS"
-   ]
-  },
-  {
-   "id": "d511f49cd39b",
-   "title": "Warren Buffett Wrote in 2013, &quot;The Risks of Being Out of the Game Are Huge.&quot; $10,000 Put Into Berkshire That Day Is Worth About $57,000.",
-   "link": "https://www.nasdaq.com/articles/warren-buffett-wrote-2013-risks-being-out-game-are-huge-10000-put-berkshire-day-worth",
-   "summary": "Key PointsIn 2013, Warren Buffett warned investors about the risks of “being out of the game” and trying to time re-entry.",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2027-01-01T11:56:02+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8987,7 +8983,6 @@
   "AMZN": "Whole Foods",
   "BA": "The Boeing",
   "CRM": "Salesforce",
-  "CVS": "CVS Health",
   "F": "Ford Motor",
   "FICO": "Fair Isaac",
   "MA": "Mastercard",
