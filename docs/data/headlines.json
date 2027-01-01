@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T20:48:05.075216+00:00",
+ "generated": "2027-01-01T20:54:18.596771+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -144,7 +144,21 @@
    "type": "stocks",
    "sentiment": "neutral",
    "domain": "nasdaq.com",
-   "published": "2027-01-01T20:33:10+00:00",
+   "published": "2027-01-01T20:39:32+00:00",
+   "tickers": []
+  },
+  {
+   "id": "b36d1d16ce00",
+   "title": "Wheat Slipping Lower on the Final Day of 2026",
+   "link": "https://www.nasdaq.com/articles/wheat-slipping-lower-final-day-2026",
+   "summary": "The wheat complex is fading lower into year-end. Chicago SRW futures are posting 6 to 7 cent losses at midday. KC wheat futures are 3 to 4 cents lower in the nearbys on New Years Eve. MPLS Spring wheat futures are down 5 to 6 cents in the front months...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2027-01-01T20:39:32+00:00",
    "tickers": []
   },
   {
@@ -354,20 +368,6 @@
     "FTEC",
     "NDAQ"
    ]
-  },
-  {
-   "id": "b36d1d16ce00",
-   "title": "Wheat Slipping Lower on the Final Day of 2026",
-   "link": "https://www.nasdaq.com/articles/wheat-slipping-lower-final-day-2026",
-   "summary": "The wheat complex is fading lower into year-end. Chicago SRW futures are posting 6 to 7 cent losses at midday. KC wheat futures are 3 to 4 cents lower in the nearbys on New Years Eve. MPLS Spring wheat futures are down 5 to 6 cents in the front months...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2027-01-01T20:15:57+00:00",
-   "tickers": []
   },
   {
    "id": "dc2410af4fdc",
