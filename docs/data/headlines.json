@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T11:50:42.693586+00:00",
+ "generated": "2027-01-01T11:56:52.025248+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -209,6 +209,53 @@
    "tickers": [
     "PEP"
    ]
+  },
+  {
+   "id": "13c328781552",
+   "title": "BYD posts weakest sales growth in six years as competition intensifies",
+   "link": "https://www.investing.com/news/stock-market-news/byd-sells-46-million-vehicles-in-2026-as-growth-stays-flat-5109669",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2027-01-01T11:36:19+00:00",
+   "tickers": [
+    "BYD"
+   ]
+  },
+  {
+   "id": "36199aec5068",
+   "title": "Investing $357 Per Month in This 1 ETF Could Give You a $100,000 Portfolio in 10 Years. But There's 1 Big Risk.",
+   "link": "https://www.nasdaq.com/articles/investing-357-month-1-etf-could-give-you-100000-portfolio-10-years-theres-1-big-risk",
+   "summary": "Key PointsThe Vanguard Morningstar Mega Cap Growth ETF holds 53 stocks, mostly in the tech sector, and has delivered an annualized return of 17.90% over the past 10 years.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2027-01-01T11:35:01+00:00",
+   "tickers": [
+    "MORN",
+    "VYMI"
+   ]
+  },
+  {
+   "id": "15cc12855b9b",
+   "title": "These 10 Stocks Were 2026’s Biggest Home Runs. History Says Their 2027 Could Be Scary",
+   "link": "https://www.nasdaq.com/articles/these-10-stocks-were-2026s-biggest-home-runs-history-says-their-2027-could-be-scary",
+   "summary": "Key Points• The 10 best-performing U.S.-listed stocks of 2026 (market caps above $1 billion) gained between 299% and 2,094%, led by a Hong Kong IoT company almost nobody has heard of and a biotech everybody has.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2027-01-01T11:33:02+00:00",
+   "tickers": []
   },
   {
    "id": "ad7472b8d634",
@@ -931,22 +978,6 @@
    "published": "2027-01-01T10:51:36+00:00",
    "tickers": [
     "COGT"
-   ]
-  },
-  {
-   "id": "13c328781552",
-   "title": "BYD posts weakest sales growth in six years as competition intensifies",
-   "link": "https://www.investing.com/news/stock-market-news/byd-sells-46-million-vehicles-in-2026-as-growth-stays-flat-5109669",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2027-01-01T10:48:19+00:00",
-   "tickers": [
-    "BYD"
    ]
   },
   {
@@ -8764,42 +8795,10 @@
    "domain": "biztoc.com",
    "published": "2026-12-31T23:22:30+00:00",
    "tickers": []
-  },
-  {
-   "id": "d92bf5271dd9",
-   "title": "Stocks Retreat as Crude Prices and Bond Yields Jump",
-   "link": "https://www.nasdaq.com/articles/stocks-retreat-crude-prices-and-bond-yields-jump",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) is down -0.65% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.67%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -0.73%. March E-mini S&P futures (ESH27 ) are down -0.65%, and March E-mini Nasdaq futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2026-12-31T23:22:26+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
-   ]
-  },
-  {
-   "id": "60a5c587104a",
-   "title": "Trump to impose 35% tariff on Canadian auto imports",
-   "link": "https://biztoc.com/x/cc3309f67d5806ca?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "macro",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-31T23:22:20+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
+  "VYMI": "Vanguard International High Dividend Yield ETF",
   "DIA": "SPDR Dow Jones Industrial Average ETF",
   "BTC": "Grayscale Bitcoin Mini Trust (BTC)",
   "TSM": "Taiwan Semiconductor Manufacturing",
@@ -8872,6 +8871,7 @@
   "BYD": "Boyd Gaming",
   "CAT": "Caterpillar",
   "LCID": "Lucid Group",
+  "MORN": "Morningstar",
   "PSX": "Phillips 66",
   "YUM": "Yum! Brands",
   "AAPL": "Apple Watch",
