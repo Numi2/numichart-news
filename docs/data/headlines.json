@@ -1,8 +1,22 @@
 {
- "generated": "2027-01-01T08:28:22.702138+00:00",
+ "generated": "2027-01-01T08:36:00.748643+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "1b0f2b808d0e",
+   "title": "Introducing Sykka: Borderless Spending for a Digital World",
+   "link": "https://www.prnewswire.com/news-releases/introducing-sykka-borderless-spending-for-a-digital-world-302976840.html",
+   "summary": "Sykka launches today to turn digital assets into everyday spending power, starting with a global virtual card. Users can earn up to 3% cashback on eligible purchases, with transparent pricing and card controls in one app. Sykka plans to bring AI into the payment experience, helping users...",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "press",
+   "sentiment": "neutral",
+   "domain": "prnewswire.com",
+   "published": "2027-01-01T08:30:00+00:00",
+   "tickers": []
+  },
   {
    "id": "bc48a383f0a2",
    "title": "Russia: Three drones downed over Bryansk",
@@ -87,6 +101,34 @@
    "sentiment": "neutral",
    "domain": "biztoc.com",
    "published": "2027-01-01T08:21:20+00:00",
+   "tickers": []
+  },
+  {
+   "id": "87c8eb1bd4a7",
+   "title": "China vows countermeasures over U.S. car ban",
+   "link": "https://www.investing.com/news/economy-news/china-vows-countermeasures-over-us-car-ban-5109641",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2027-01-01T08:18:42+00:00",
+   "tickers": []
+  },
+  {
+   "id": "0ebc7dc37040",
+   "title": "Chinese court declares Evergrande onshore unit bankrupt",
+   "link": "https://www.ft.com/content/5f54d767-743f-487e-995e-a39dcabebdfc?syn-25a6b1a6=1",
+   "summary": "Property developer, which defaulted on its offshore bonds in 2021, came to embody struggles of sector that drove much of China’s economy",
+   "article_text": "",
+   "source": "FT Companies",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "ft.com",
+   "published": "2027-01-01T08:16:17+00:00",
    "tickers": []
   },
   {
@@ -2402,7 +2444,7 @@
    "id": "ee444050d556",
    "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
    "link": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
-   "summary": "US president’s decision draws rebuke from Mark Carney and threatens to inflame an affordability crisis",
+   "summary": "US president’s decision draws rebuke from Mark Carney and threatens to inflame affordability crisis",
    "article_text": "",
    "source": "FT Companies",
    "category": "stocks",
@@ -8728,51 +8770,6 @@
    "domain": "seekingalpha.com",
    "published": "2026-12-31T21:57:51+00:00",
    "tickers": []
-  },
-  {
-   "id": "15374e6d22d3",
-   "title": "T-Mobile US Now #140 Largest Company, Surpassing Elevance Health",
-   "link": "https://www.nasdaq.com/articles/t-mobile-us-now-140-largest-company-surpassing-elevance-health",
-   "summary": "In the latest look at the underlying components of the S&P 500 ordered by largest market capitalization, T-Mobile US Inc (Symbol: TMUS) has taken over the #140 spot from Elevance Health Inc (Symbol: ELV), according to The Online Investor. Market capitalization is an impo",
-   "article_text": "",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2026-12-31T21:57:50+00:00",
-   "tickers": [
-    "TMUS",
-    "ELV"
-   ]
-  },
-  {
-   "id": "5dd094ee5947",
-   "title": "8-K - Genprex, Inc. (0001595248) (Filer)",
-   "link": "https://www.sec.gov/Archives/edgar/data/1595248/000143774926040989/0001437749-26-040989-index.htm",
-   "summary": "Filed: 2026-12-31 AccNo: 0001437749-26-040989 Size: 176 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
-   "article_text": "",
-   "source": "SEC 8-K Filings",
-   "category": "filings",
-   "type": "8k",
-   "sentiment": "neutral",
-   "domain": "sec.gov",
-   "published": "2026-12-31T21:55:24+00:00",
-   "tickers": []
-  },
-  {
-   "id": "7587d1b96b1b",
-   "title": "Jobs data could provide early 2027 jolt for US stocks",
-   "link": "https://www.investing.com/news/economy-news/jobs-data-could-provide-early-2027-jolt-for-us-stocks-5108602",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2026-12-31T21:54:22+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8819,7 +8816,6 @@
   "COIN": "Coinbase Global",
   "DAL": "Delta Air Lines",
   "DIS": "The Walt Disney",
-  "ELV": "Elevance Health",
   "JBLU": "JetBlue Airways",
   "PH": "Parker-Hannifin",
   "PWR": "Quanta Services",
@@ -8844,7 +8840,6 @@
   "CAT": "Caterpillar",
   "LCID": "Lucid Group",
   "PSX": "Phillips 66",
-  "TMUS": "T-Mobile US",
   "AAPL": "Apple Watch",
   "AMZN": "Whole Foods",
   "DDOG": "Datadog Inc",
