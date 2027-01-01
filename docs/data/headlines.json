@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T23:50:52.832429+00:00",
+ "generated": "2027-01-01T23:57:08.838232+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -14,7 +14,49 @@
    "type": "markets",
    "sentiment": "positive",
    "domain": "cnbc.com",
-   "published": "2027-01-01T23:48:43+00:00",
+   "published": "2027-01-01T23:54:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "2a319f54559b",
+   "title": "U.S., Israel launch joint strikes on Iran",
+   "link": "https://seekingalpha.com/news/4687971-us-israel-launch-joint-strikes-on-iran?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2027-01-01T23:52:43+00:00",
+   "tickers": []
+  },
+  {
+   "id": "81ebb3168562",
+   "title": "Cotton Holding Mixed on New Years Eve Trade",
+   "link": "https://www.nasdaq.com/articles/cotton-holding-mixed-new-years-eve-trade",
+   "summary": "Cotton futures are showing marginally mixed trade on Thursday, with front months down 14 to 23 points and other contracts slightly higher. Crude oil is up $4.61 per barrel on the session to $80.97, with the US dollar index $0.412 higher on the day. The market will close at a...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2027-01-01T23:51:41+00:00",
+   "tickers": []
+  },
+  {
+   "id": "3f312d9464a8",
+   "title": "JetBlue flight lands in Florida with nose gear up",
+   "link": "https://www.cnbc.com/2027/01/01/jetblue-flight-lands-in-florida-with-nose-gear-up-us-faa-says.html",
+   "summary": "",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "cnbc.com",
+   "published": "2027-01-01T23:50:34+00:00",
    "tickers": []
   },
   {
@@ -132,20 +174,6 @@
    "tickers": []
   },
   {
-   "id": "81ebb3168562",
-   "title": "Cotton Holding Mixed on New Years Eve Trade",
-   "link": "https://www.nasdaq.com/articles/cotton-holding-mixed-new-years-eve-trade",
-   "summary": "Cotton futures are showing marginally mixed trade on Thursday, with front months down 14 to 23 points and other contracts slightly higher. Crude oil is up $4.61 per barrel on the session to $80.97, with the US dollar index $0.412 higher on the day. The market will close at a...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2027-01-01T23:45:22+00:00",
-   "tickers": []
-  },
-  {
    "id": "037c0d34d360",
    "title": "Corn Posting Slight New Years Eve Losses at Midday",
    "link": "https://www.nasdaq.com/articles/corn-posting-slight-new-years-eve-losses-midday",
@@ -160,18 +188,21 @@
    "tickers": []
   },
   {
-   "id": "3f312d9464a8",
-   "title": "JetBlue flight lands in Florida with nose gear up, U.S. FAA says",
-   "link": "https://www.cnbc.com/2027/01/01/jetblue-flight-lands-in-florida-with-nose-gear-up-us-faa-says.html",
-   "summary": "",
+   "id": "e5b93ac8325b",
+   "title": "Invesco QQQ's Unluckiest Buyers Waited Almost 15 Years to Break Even. Here's What $100 a Month Starting the Same Day Is Worth Now.",
+   "link": "https://www.nasdaq.com/articles/invesco-qqqs-unluckiest-buyers-waited-almost-15-years-break-even-heres-what-100-month",
+   "summary": "Key PointsEven with dividends reinvested, Invesco QQQ didn't fully recover from its March 2000 peak until February 2015.",
    "article_text": "",
-   "source": "CNBC Top",
+   "source": "NASDAQ Markets",
    "category": "markets",
    "type": "markets",
    "sentiment": "neutral",
-   "domain": "cnbc.com",
-   "published": "2027-01-01T23:31:41+00:00",
-   "tickers": []
+   "domain": "nasdaq.com",
+   "published": "2027-01-01T23:40:02+00:00",
+   "tickers": [
+    "IVZ",
+    "QQQ"
+   ]
   },
   {
    "id": "a081c7e3490b",
@@ -376,6 +407,34 @@
    "sentiment": "neutral",
    "domain": "biztoc.com",
    "published": "2027-01-01T23:30:22+00:00",
+   "tickers": []
+  },
+  {
+   "id": "0466aad0ad01",
+   "title": "Radiant Logistics' Adjusted EBITDA Jumps 79%",
+   "link": "https://www.nasdaq.com/articles/radiant-logistics-adjusted-ebitda-jumps-79",
+   "summary": "Key PointsAdjusted EBITDA increased 79.4% year over year to $12.2 million.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2027-01-01T23:26:42+00:00",
+   "tickers": []
+  },
+  {
+   "id": "67ac9a4bc13f",
+   "title": "3 Key Takeaways Investors Should Know About Nexstar Stock",
+   "link": "https://www.nasdaq.com/articles/3-key-takeaways-investors-should-know-about-nexstar-stock",
+   "summary": "Key PointsCombined full-year political advertising revenue reached $1.1 billion in 2026.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2027-01-01T23:24:58+00:00",
    "tickers": []
   },
   {
@@ -8797,66 +8856,6 @@
    "domain": "biztoc.com",
    "published": "2027-01-01T14:16:34+00:00",
    "tickers": []
-  },
-  {
-   "id": "e805c0ccfa7e",
-   "title": "Jensen Huang Makes $126M Stock Donation. What His Nvidia Holdings Are Worth Now",
-   "link": "https://biztoc.com/x/a22d1f7f75f18e8a?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2027-01-01T14:16:30+00:00",
-   "tickers": []
-  },
-  {
-   "id": "0955eee15ab8",
-   "title": "RECAP: IPOs in 2026 - SpaceX and Anthropic make history",
-   "link": "https://biztoc.com/x/0fe209d6ad37af2c?ref=rss",
-   "summary": "The year 2026 was a historic one in business, with the two largest initial public offerings (IPOs) in history. SpaceX and Anthropic dominated the scene, raising $86 billion and $93.5 billion, respecti...",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2027-01-01T14:16:26+00:00",
-   "tickers": [
-    "SPCX"
-   ]
-  },
-  {
-   "id": "9c61565dccf3",
-   "title": "Social Security Tax Cap Push Heads Into 2027 With Experts Warning Workers Could Bear the Brunt,…",
-   "link": "https://biztoc.com/x/e406b8dd9cadacc4?ref=rss",
-   "summary": "Social Security payroll tax cap proposals spark debate as experts weigh higher taxes, worker costs, investment income and solvency.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2027-01-01T14:16:20+00:00",
-   "tickers": []
-  },
-  {
-   "id": "78a01374efa2",
-   "title": "IRS income tax changes for 2027 could pad your paycheck",
-   "link": "https://biztoc.com/x/a0c00d9485b35442?ref=rss",
-   "summary": "Your paycheck could get a little bigger in 2027, thanks to the IRS. New federal income tax brackets and higher standard deductions take effect Jan. 1, which could lower what many Americans owe on their earnings. The Internal Revenue Service announced the inflation adjustments in November, updating…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2027-01-01T14:16:19+00:00",
-   "tickers": [
-    "SCI"
-   ]
   }
  ],
  "ticker_names": {
@@ -8872,6 +8871,7 @@
   "SCHD": "Schwab US Dividend Equity ETF",
   "WST": "West Pharmaceutical Services",
   "FIGR": "Figure Technology Solutions",
+  "QQQ": "Invesco QQQ Trust, Series 1",
   "STX": "Seagate Technology Holdings",
   "FBIN": "Fortune Brands Innovations",
   "ICE": "Intercontinental Exchange",
@@ -8975,6 +8975,7 @@
   "SNAP": "Snapchat",
   "RTX": "Raytheon",
   "BPOP": "Popular",
+  "IVZ": "Invesco",
   "MDLN": "Medline",
   "MRNA": "Moderna",
   "PODD": "Insulet",
