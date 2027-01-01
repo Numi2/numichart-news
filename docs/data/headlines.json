@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T20:35:54.245272+00:00",
+ "generated": "2027-01-01T20:42:09.842466+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -194,6 +194,24 @@
    "tickers": []
   },
   {
+   "id": "57ffa126901f",
+   "title": "History Says This ETF Could Make You a Millionaire. Here's How.",
+   "link": "https://www.nasdaq.com/articles/history-says-etf-could-make-you-millionaire-heres-how",
+   "summary": "Key PointsThe Fidelity MSCI Information Technology ETF has strongly outperformed the S&P 500 and the tech-heavy Nasdaq-100 index in the past 13 years.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2027-01-01T20:20:02+00:00",
+   "tickers": [
+    "MSCI",
+    "FTEC",
+    "NDAQ"
+   ]
+  },
+  {
    "id": "b36d1d16ce00",
    "title": "Wheat Slipping Lower on the Final Day of 2026",
    "link": "https://www.nasdaq.com/articles/wheat-slipping-lower-final-day-2026",
@@ -205,6 +223,20 @@
    "sentiment": "negative",
    "domain": "nasdaq.com",
    "published": "2027-01-01T20:15:57+00:00",
+   "tickers": []
+  },
+  {
+   "id": "dc2410af4fdc",
+   "title": "The S&P 500 Just Fell 4 Months in a Row to End the Year. That Hasn't Happened Since 1941",
+   "link": "https://www.nasdaq.com/articles/sp-500-just-fell-4-months-row-end-year-hasnt-happened-1941",
+   "summary": "Key PointsThe S&P 500 declined in September, October, November and December, something it had done only three times before.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2027-01-01T20:12:24+00:00",
    "tickers": []
   },
   {
@@ -352,6 +384,22 @@
    "domain": "biztoc.com",
    "published": "2027-01-01T20:10:26+00:00",
    "tickers": []
+  },
+  {
+   "id": "a4e0c9bc10e4",
+   "title": "Fastly vs. Okta: Here's What Revenue Trends Tell Investors About These Growth Stocks",
+   "link": "https://www.nasdaq.com/articles/fastly-vs-okta-heres-what-revenue-trends-tell-investors-about-these-growth-stocks",
+   "summary": "Key PointsOkta sported higher total revenue in each of the last eight quarters.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2027-01-01T20:06:20+00:00",
+   "tickers": [
+    "OKTA"
+   ]
   },
   {
    "id": "18a4f10be0be",
@@ -8843,56 +8891,11 @@
    "domain": "biztoc.com",
    "published": "2027-01-01T12:13:12+00:00",
    "tickers": []
-  },
-  {
-   "id": "5d212d442ada",
-   "title": "Brussels' Denials Collapse As Telegraph Counts Millions Channeled Directly Into Cuba's State",
-   "link": "https://biztoc.com/x/0d2dac460fdc1cf0?ref=rss",
-   "summary": "Brussels' Denials Collapse As Telegraph Counts Millions Channeled Directly Into Cuba's State The European Union has earmarked or paid out about €200 million in grants for Cuba, according to EU documents analyzed by the Telegraph which found at least €12.8 million of EU aid went directly into the…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2027-01-01T12:13:11+00:00",
-   "tickers": []
-  },
-  {
-   "id": "e713aeb14f65",
-   "title": "A Father-in-Law Bought a Married Couple a House but Won’t Put It in Their Names and Dave Ramsey Says ‘He Doesn’t Trust You’",
-   "link": "https://biztoc.com/x/55eaccc8e7441116?ref=rss",
-   "summary": "A Father-in-Law Bought a Married Couple a House but Won’t Put It in Their Names and Dave Ramsey Says ‘He Doesn’t Trust You’ A married caller told Dave Ramsey his father-in-law bought a house for the couple to live in but refused to put it in their name. The call first aired in August. It…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2027-01-01T12:13:11+00:00",
-   "tickers": [
-    "DAVE"
-   ]
-  },
-  {
-   "id": "df185bad910e",
-   "title": "This Popular Osteoarthritis Drug Was Supposed to Ease Knee Pain. Instead, a Placebo Worked Just as Well",
-   "link": "https://biztoc.com/x/de127af69d35d572?ref=rss",
-   "summary": "A clinical trial of 262 adults found that the anti-inflammatory drug offered no significant advantage for knee pain relief.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2027-01-01T12:13:06+00:00",
-   "tickers": [
-    "BPOP"
-   ]
   }
  ],
  "ticker_names": {
   "JIRE": "JPMorgan International Research Enhanced Equity ETF",
+  "FTEC": "Fidelity MSCI Information Technology Index ETF",
   "VYMI": "Vanguard International High Dividend Yield ETF",
   "GPIQ": "Goldman Sachs Nasdaq-100 Premium Income ETF",
   "SPYM": "State Street SPDR Portfolio S&P 500 ETF",
@@ -9030,6 +9033,7 @@
   "NE": "Noble",
   "XPEV": "XPeng",
   "DAVE": "Dave",
+  "MSCI": "MSCI",
   "OKTA": "Okta",
   "T": "AT&T",
   "KLAC": "KLA"
