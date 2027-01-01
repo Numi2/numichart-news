@@ -1,8 +1,22 @@
 {
- "generated": "2027-01-01T04:13:27.468262+00:00",
+ "generated": "2027-01-01T04:22:51.518085+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "2f980a848d62",
+   "title": "2027: Why I'm Doubling Down On REITs",
+   "link": "https://seekingalpha.com/article/4981403-2027-why-im-doubling-down-on-reits?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2027-01-01T04:14:10+00:00",
+   "tickers": []
+  },
   {
    "id": "c2a7253f76f7",
    "title": "Stretnutia so životom pozdĺž rieky Jang-c'-ťiang. Beličky vyskakujú z priezračných vĺn: Srbský majster sveta v basketbale objavuje premenu jazera Taihu",
@@ -150,6 +164,25 @@
    "tickers": []
   },
   {
+   "id": "412a5d57c42b",
+   "title": "Stocks Settle Lower as Crude Oil Surges on Iran War Fears",
+   "link": "https://www.nasdaq.com/articles/stocks-settle-lower-crude-oil-surges-iran-war-fears",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed down -0.90% on Thursday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.88%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -1.06%. March E-mini S&P futures (ESH27 ) fell -1.00%, and March E-mini Nasdaq futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2027-01-01T03:59:04+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
+  },
+  {
    "id": "011049582b51",
    "title": "QQMG: GARP Tilt, Yet Risk Profile Remains Unappealing, Hold Maintained",
    "link": "https://seekingalpha.com/article/4981401-qqmg-garp-tilt-yet-risk-profile-remains-unappealing-hold-maintained?source=feed_all_articles",
@@ -162,25 +195,6 @@
    "domain": "seekingalpha.com",
    "published": "2027-01-01T03:47:18+00:00",
    "tickers": []
-  },
-  {
-   "id": "412a5d57c42b",
-   "title": "Stocks Settle Lower as Crude Oil Surges on Iran War Fears",
-   "link": "https://www.nasdaq.com/articles/stocks-settle-lower-crude-oil-surges-iran-war-fears",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed down -0.90% on Thursday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.88%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -1.06%. March E-mini S&P futures (ESH27 ) fell -1.00%, and March E-mini Nasdaq futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2027-01-01T03:47:15+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
-   ]
   },
   {
    "id": "714d8138d343",
@@ -8746,20 +8760,6 @@
    "tickers": [
     "POST"
    ]
-  },
-  {
-   "id": "ef00b21a8d15",
-   "title": "8-K - IMAX CORP (0000921582) (Filer)",
-   "link": "https://www.sec.gov/Archives/edgar/data/921582/000162828026081575/0001628280-26-081575-index.htm",
-   "summary": "Filed: 2026-12-31 AccNo: 0001628280-26-081575 Size: 189 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
-   "article_text": "",
-   "source": "SEC 8-K Filings",
-   "category": "filings",
-   "type": "8k",
-   "sentiment": "neutral",
-   "domain": "sec.gov",
-   "published": "2026-12-31T21:13:58+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
