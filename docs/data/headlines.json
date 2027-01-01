@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T13:23:57.409336+00:00",
+ "generated": "2027-01-01T13:30:38.267633+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -311,6 +311,22 @@
    "domain": "biztoc.com",
    "published": "2027-01-01T13:14:37+00:00",
    "tickers": []
+  },
+  {
+   "id": "716a6983aeda",
+   "title": "If You'd Invested $10,000 in Boeing 10 Years Ago, Here's How Much You'd Have Today",
+   "link": "https://www.nasdaq.com/articles/if-youd-invested-10000-boeing-10-years-ago-heres-how-much-youd-have-today",
+   "summary": "Key PointsBoeing has returned a little over 1% per year since 2016.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2027-01-01T13:05:01+00:00",
+   "tickers": [
+    "BA"
+   ]
   },
   {
    "id": "f49853a54f3d",
@@ -8811,23 +8827,6 @@
    "domain": "ft.com",
    "published": "2027-01-01T00:55:13+00:00",
    "tickers": []
-  },
-  {
-   "id": "5e8118940cd4",
-   "title": "Goldman Sachs Stock Plunged About 62% in 2 Months. Warren Buffett’s $5 Billion Deal Kept Paying Berkshire $500 Million a Year",
-   "link": "https://biztoc.com/x/d30cc83d674c7ac9?ref=rss",
-   "summary": "Goldman Sachs Stock Plunged About 62% in 2 Months. Warren Buffett’s $5 Billion Deal Kept Paying Berkshire $500 Million a Year On Sept. 23, 2008, eight days after Lehman Brothers said it would file for bankruptcy, Goldman Sachs announced that Warren Buffett’s Berkshire Hathaway would put $5 billion…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "ma",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2027-01-01T00:55:07+00:00",
-   "tickers": [
-    "BRK-A",
-    "GS"
-   ]
   }
  ],
  "ticker_names": {
@@ -8917,6 +8916,7 @@
   "YUM": "Yum! Brands",
   "AAPL": "Apple Watch",
   "AMZN": "Whole Foods",
+  "BA": "The Boeing",
   "CVS": "CVS Health",
   "F": "Ford Motor",
   "PHM": "PulteGroup",
