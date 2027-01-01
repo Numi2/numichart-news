@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T19:32:30.225588+00:00",
+ "generated": "2027-01-01T19:38:51.473588+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -188,6 +188,38 @@
    "domain": "biztoc.com",
    "published": "2027-01-01T19:24:20+00:00",
    "tickers": []
+  },
+  {
+   "id": "0cd0c7aa07dc",
+   "title": "Sugar Prices Rebound as Crude Oil Surges",
+   "link": "https://www.nasdaq.com/articles/sugar-prices-rebound-crude-oil-surges",
+   "summary": "March NY world sugar #11 (SBH27 ) is up +0.12 (+0.71%) today, and March London ICE white sugar #5 (SWH27 ) is up +6.40 (+1.29%). Sugar prices recovered from early losses today and moved higher as short covering emerged in sugar futures after WTI crude oil prices (CLG27 ) surged...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2027-01-01T19:19:37+00:00",
+   "tickers": [
+    "ICE"
+   ]
+  },
+  {
+   "id": "25da73b8cc9b",
+   "title": "Goldman Sachs names its top copper stock after U.S. announces 15% tariff",
+   "link": "https://www.investing.com/news/analyst-ratings/goldman-sachs-names-its-top-copper-stock-after-us-announces-15-tariff-5109715",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "macro",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2027-01-01T19:11:44+00:00",
+   "tickers": [
+    "GS"
+   ]
   },
   {
    "id": "e4d747d39816",
@@ -8856,34 +8888,6 @@
    "sentiment": "positive",
    "domain": "biztoc.com",
    "published": "2027-01-01T11:27:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "ce9d34309200",
-   "title": "The Protect College Sports Act only helps Trump and allies muscle in on sports",
-   "link": "https://biztoc.com/x/d6ac6f71c3d6bde6?ref=rss",
-   "summary": "President Donald Trump has launched several failed sports business ventures in his life. But throughout the past year, he has used the power of the presidency to impose his and his conservative allies’ will on the world of sports and, more specifically, on the laborers who fuel it — as if to make…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2027-01-01T11:26:55+00:00",
-   "tickers": []
-  },
-  {
-   "id": "440309a8e957",
-   "title": "Binance Wallet reports third-party service incident",
-   "link": "https://biztoc.com/x/89e863638428b10b?ref=rss",
-   "summary": "Binance Wallet announced on Friday that there has been a security incident involving Relay Protocol, the third-party cross-chain bridge service used for swapping, bridging, and executing blockchain tr...",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2027-01-01T11:26:53+00:00",
    "tickers": []
   }
  ],
