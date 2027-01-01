@@ -1,8 +1,22 @@
 {
- "generated": "2027-01-01T02:30:18.527567+00:00",
+ "generated": "2027-01-01T02:38:09.627938+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "5e75f0005115",
+   "title": "US raises tariff on Canadian autos, intensifying trade war",
+   "link": "https://www.investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2027-01-01T02:30:23+00:00",
+   "tickers": []
+  },
   {
    "id": "043b791d24d7",
    "title": "Record number of restaurants file for bankruptcy as major chains fall",
@@ -62,6 +76,20 @@
    "tickers": [
     "NSA"
    ]
+  },
+  {
+   "id": "42262669a467",
+   "title": "China court declares Evergrande’s main property unit bankrupt",
+   "link": "https://www.investing.com/news/stock-market-news/china-court-declares-evergrandes-main-property-unit-bankrupt-5109618",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "negative",
+   "domain": "investing.com",
+   "published": "2027-01-01T02:18:25+00:00",
+   "tickers": []
   },
   {
    "id": "0796a77370a0",
@@ -1571,20 +1599,6 @@
    "sentiment": "neutral",
    "domain": "biztoc.com",
    "published": "2027-01-01T00:39:25+00:00",
-   "tickers": []
-  },
-  {
-   "id": "5e75f0005115",
-   "title": "US raises tariff on Canadian autos, intensifying trade war",
-   "link": "https://www.investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "upgrade",
-   "sentiment": "positive",
-   "domain": "investing.com",
-   "published": "2027-01-01T00:36:20+00:00",
    "tickers": []
   },
   {
@@ -8748,22 +8762,6 @@
    "tickers": [
     "DAVE"
    ]
-  },
-  {
-   "id": "d903c782891d",
-   "title": "Palantir Stock at a Record High: Strong Business, Steep Price",
-   "link": "https://biztoc.com/x/496706fa01cab555?ref=rss",
-   "summary": "Palantir Technologies (NASDAQ:PLTR) stock hit a record on Dec. 30, trading above $215 at one point. The same day, William Blair analyst Louie DiPalma said Palantir's Maven Smart System has passed $1 billion in annualized revenue and will likely reach $2 billion next year, according to reports. The…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2026-12-31T21:04:00+00:00",
-   "tickers": [
-    "PLTR"
-   ]
   }
  ],
  "ticker_names": {
@@ -8788,7 +8786,6 @@
   "CRCL": "Circle Internet Group",
   "HALO": "Halozyme Therapeutics",
   "LHX": "L3Harris Technologies",
-  "PLTR": "Palantir Technologies",
   "ASB": "Associated Banc-Corp",
   "AWK": "American Water Works",
   "RVMD": "Revolution Medicines",
