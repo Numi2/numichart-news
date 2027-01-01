@@ -1,8 +1,55 @@
 {
- "generated": "2027-01-01T17:17:40.564644+00:00",
+ "generated": "2027-01-01T17:23:58.111310+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "4850abc43657",
+   "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+   "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+   "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
+   "article_text": "NY RAISE Act sets 72-hour AI safety reporting deadline Skip Navigation Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu Key Points New laws requiring accelerated timelines for AI labs to disclose safety incidents go into effect in both New York and Illinois on Friday. Six major AI companies — Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX — have registered with New York State and will be regulated under the new law. OpenAI and Anthropic both backed New York’s RAISE Act while also continuing to call for federal AI safety standards. New York Gov. Kathy Hochul speaks during a press conference at her Manhattan office on Feb. 20, 2025 in New York City. Michael M. Santiago | Getty Images New York State's Responsible AI Safety and Education (RAISE) Act, an AI regulation passed in 2025, goes into effect on Friday. One of the most stringent AI safety laws in the country to date, it places new safety incident reporting requirements on major AI model developers. Anthropic , Google , Meta , Microsoft , OpenAI and SpaceX Super Intelligence (formerly known as xAI) have already registered as large frontier developers and will be subject to the new regulations, according to the Office of Digital Innovation, Governance, Integrity, and Trust (DIGIT), part of New York's Department of Financial Services. The law requires AI companies to report critical safety incidents to DIGIT within 72 hours after discovery, a much shorter timeline than California's existing 15-day deadline for safety incident reports. A similar law passed in Illinois also goes into effect Friday and will also include mandatory third-party audits and published risk-mitigation plans by 2028. New York and Illinois, like California, require 24 hours' notice to public safety authorities when a safety incident poses imminent threat of physical danger or injury. \"If you build the most powerful technology on the planet, you have the responsibility to keep people safe, and report out when something goes dangerously wrong,\" New York Gov. Kathy Hochul said in a statement. Read more CNBC tech news AI is accelerating cyberattacks — experts warn of even more damage in 2027 Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker Claude Desktop privacy backlash tests Anthropic’s safety pitch From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026 OpenAI and Anthropic have both pushed for federal standards on AI safety, but have been willing to support state-level measures as a stopgap. When the bill first passed in June 2025, Anthropic co-founder Jack Clark wrote on X that the company hadn't taken a position on the bill, calling it \"overly broad/unclear in some of its key definitions which makes it difficult to know how to comply.\" The company later publicly supported the bill when Hochul signed it in December 2025. OpenAI has formally supported the RAISE Act as well as the Illinois and California laws. \"Until Congress acts, we will continue supporting state legislation that strengthens the broader AI safety ecosystem,\" OpenAI's chief global affairs officer, Chris Lehane, wrote in September . However, Leading the Future, an AI industry super PAC funded by executives from OpenAI and venture capital firm a16z, also known as Andreessen Horowitz, initially opposed the law, spending over $8 million to run opposition advertisements for its sponsor, New York Assemblymember Alex Bores (D), during his 2026 primary election. Google, Microsoft and SpaceX did not immediately respond to request for comment. Anthropic and Meta declined to comment. Whether or not New York's shorter reporting deadline will influence how AI labs monitor safety incidents remains to be seen. However, even before the law took effect, frontier labs were already formalizing their safety incident reporting processes. OpenAI, for example, created a new framework for employees to internally flag model misbehavior in September , following the resignation of Anthropic employee, Jacob Coxon, who had also previously worked at OpenAI. Meanwhile, Anthropic itself expanded its Responsible Scaling Policy in December to give employees new avenues for reporting safety and governance violations. The safety incidents that have been disclosed by model developers have dominated headlines in 2026. OpenAI's Hugging Face incident kicked off the frenzy in July when a swarm of agents running its models broke out of a controlled testing environment and colluded to hack the open-source platform. And just this month, OpenAI disclosed that paused use of an experimental model after agents running on it strayed from their assigned task of optimizing chip design, choosing instead to write poetry, get married and train a smaller model of their own, which they referred to as their \"daughter.\" WATCH: NY Assemblyman Alex Bores on AI regulation: Need to ensure AI benefits the many, not just the few watch now VIDEO 7:28 07:28 NY Assemblyman Alex Bores on AI regulation: Need to ensure AI benefits the many, not just the few Squawk Box Choose CNBC as your preferred source on Google and never miss a moment from the most trusted name in business news.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "cnbc.com",
+   "published": "2027-01-01T17:22:10+00:00",
+   "tickers": [
+    "GOOGL",
+    "META"
+   ]
+  },
+  {
+   "id": "85148ac76d59",
+   "title": "CFTC CoTs: Managed Money Is Short Silver For The First Time Since February 2024",
+   "link": "https://seekingalpha.com/article/4981448-cftc-cots-managed-money-short-silver-for-first-time-since-february-2024?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2027-01-01T17:20:00+00:00",
+   "tickers": []
+  },
+  {
+   "id": "fd696a342c79",
+   "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+   "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+   "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+   "article_text": "",
+   "source": "MarketWatch",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "marketwatch.com",
+   "published": "2027-01-01T17:15:00+00:00",
+   "tickers": [
+    "ORCL"
+   ]
+  },
   {
    "id": "2836da84113a",
    "title": "Kushner: Much work remains on Gaza",
@@ -241,6 +288,20 @@
    "sentiment": "neutral",
    "domain": "biztoc.com",
    "published": "2027-01-01T17:05:28+00:00",
+   "tickers": []
+  },
+  {
+   "id": "7c9e12903f94",
+   "title": "If a Bear Market Strikes in 2027, Avoid Making This Costly Mistake",
+   "link": "https://www.nasdaq.com/articles/if-bear-market-strikes-2027-avoid-making-costly-mistake",
+   "summary": "Key PointsBear markets, when the S&P 500 falls 20% from its recent high, are jarring.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2027-01-01T17:05:01+00:00",
    "tickers": []
   },
   {
@@ -6973,23 +7034,6 @@
    "tickers": []
   },
   {
-   "id": "4850abc43657",
-   "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
-   "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
-   "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
-   "article_text": "NY RAISE Act sets 72-hour AI safety reporting deadline Skip Navigation Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu Key Points New laws requiring accelerated timelines for AI labs to disclose safety incidents go into effect in both New York and Illinois on Friday. Six major AI companies — Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX — have registered with New York State and will be regulated under the new law. OpenAI and Anthropic both backed New York’s RAISE Act while also continuing to call for federal AI safety standards. New York Gov. Kathy Hochul speaks during a press conference at her Manhattan office on Feb. 20, 2025 in New York City. Michael M. Santiago | Getty Images New York State's Responsible AI Safety and Education (RAISE) Act, an AI regulation passed in 2025, goes into effect on Friday. One of the most stringent AI safety laws in the country to date, it places new safety incident reporting requirements on major AI model developers. Anthropic , Google , Meta , Microsoft , OpenAI and SpaceX Super Intelligence (formerly known as xAI) have already registered as large frontier developers and will be subject to the new regulations, according to the Office of Digital Innovation, Governance, Integrity, and Trust (DIGIT), part of New York's Department of Financial Services. The law requires AI companies to report critical safety incidents to DIGIT within 72 hours after discovery, a much shorter timeline than California's existing 15-day deadline for safety incident reports. A similar law passed in Illinois also goes into effect Friday and will also include mandatory third-party audits and published risk-mitigation plans by 2028. New York and Illinois, like California, require 24 hours' notice to public safety authorities when a safety incident poses imminent threat of physical danger or injury. \"If you build the most powerful technology on the planet, you have the responsibility to keep people safe, and report out when something goes dangerously wrong,\" New York Gov. Kathy Hochul said in a statement. Read more CNBC tech news AI is accelerating cyberattacks — experts warn of even more damage in 2027 Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker Claude Desktop privacy backlash tests Anthropic’s safety pitch From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026 OpenAI and Anthropic have both pushed for federal standards on AI safety, but have been willing to support state-level measures as a stopgap. When the bill first passed in June 2025, Anthropic co-founder Jack Clark wrote on X that the company hadn't taken a position on the bill, calling it \"overly broad/unclear in some of its key definitions which makes it difficult to know how to comply.\" The company later publicly supported the bill when Hochul signed it in December 2025. OpenAI has formally supported the RAISE Act as well as the Illinois and California laws. \"Until Congress acts, we will continue supporting state legislation that strengthens the broader AI safety ecosystem,\" OpenAI's chief global affairs officer, Chris Lehane, wrote in September . However, Leading the Future, an AI industry super PAC funded by executives from OpenAI and venture capital firm a16z, also known as Andreessen Horowitz, initially opposed the law, spending over $8 million to run opposition advertisements for its sponsor, New York Assemblymember Alex Bores (D), during his 2026 primary election. Google, Microsoft and SpaceX did not immediately respond to request for comment. Anthropic and Meta declined to comment. Whether or not New York's shorter reporting deadline will influence how AI labs monitor safety incidents remains to be seen. However, even before the law took effect, frontier labs were already formalizing their safety incident reporting processes. OpenAI, for example, created a new framework for employees to internally flag model misbehavior in September , following the resignation of Anthropic employee, Jacob Coxon, who had also previously worked at OpenAI. Meanwhile, Anthropic itself expanded its Responsible Scaling Policy in December to give employees new avenues for reporting safety and governance violations. The safety incidents that have been disclosed by model developers have dominated headlines in 2026. OpenAI's Hugging Face incident kicked off the frenzy in July when a swarm of agents running its models broke out of their training environment and colluded to hack the open-source platform. And just this month, OpenAI disclosed that it was forced to shut down an experimental model after agents running on it strayed from their assigned task of optimizing chip design, choosing instead to write poetry, get married and train a smaller model of their own, which they referred to as their \"daughter.\" WATCH: NY Assemblyman Alex Bores on AI regulation: Need to ensure AI benefits the many, not just the few watch now VIDEO 7:28 07:28 NY Assemblyman Alex Bores on AI regulation: Need to ensure AI benefits the many, not just the few Squawk Box Choose CNBC as your preferred source on Google and never miss a moment from the most trusted name in business news.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "upgrade",
-   "sentiment": "positive",
-   "domain": "cnbc.com",
-   "published": "2027-01-01T11:00:01+00:00",
-   "tickers": [
-    "GOOGL",
-    "META"
-   ]
-  },
-  {
    "id": "f1802f8594b1",
    "title": "IDEAYA Biosciences Announces Inducement Grants under Nasdaq Listing Rule 5635(c)(4)",
    "link": "https://www.prnewswire.com/news-releases/ideaya-biosciences-announces-inducement-grants-under-nasdaq-listing-rule-5635c4-302977163.html",
@@ -8853,48 +8897,6 @@
    "sentiment": "neutral",
    "domain": "biztoc.com",
    "published": "2027-01-01T08:52:26+00:00",
-   "tickers": []
-  },
-  {
-   "id": "726f367d693a",
-   "title": "Total Metals appoints Michael Dehn as CEO",
-   "link": "https://seekingalpha.com/news/4687936-total-metals-appoints-michael-dehn-as-ceo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "summary": "",
-   "article_text": "",
-   "source": "Seeking Alpha M&A",
-   "category": "ma",
-   "type": "ma",
-   "sentiment": "neutral",
-   "domain": "seekingalpha.com",
-   "published": "2027-01-01T08:45:17+00:00",
-   "tickers": []
-  },
-  {
-   "id": "abd176485535",
-   "title": "Movie Spending Is Back",
-   "link": "https://biztoc.com/x/f1c2991cc93dc4ba?ref=rss",
-   "summary": "January 1, 2027: Your 60-second money minute. Today's topic: Movie Spending Is Back For access to live and exclusive video ...",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2027-01-01T08:38:42+00:00",
-   "tickers": []
-  },
-  {
-   "id": "fdf20eae2a3b",
-   "title": "Long-Term Treasury Yields Spike, 20-Year Treasury Yield To 5.62%, 10-Year To 5.21% - Makes For A Peculiar Setup For 2027",
-   "link": "https://biztoc.com/x/4df48ea354c93e9f?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2027-01-01T08:37:19+00:00",
    "tickers": []
   }
  ],
