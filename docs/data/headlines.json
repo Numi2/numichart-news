@@ -1,8 +1,36 @@
 {
- "generated": "2027-01-01T02:38:09.627938+00:00",
+ "generated": "2027-01-01T02:44:10.959544+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "a8c1822c5c22",
+   "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+   "link": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+   "summary": "The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.",
+   "article_text": "",
+   "source": "NYT Business",
+   "category": "macro",
+   "type": "upgrade",
+   "sentiment": "positive",
+   "domain": "nytimes.com",
+   "published": "2027-01-01T02:39:53+00:00",
+   "tickers": []
+  },
+  {
+   "id": "7aad99806652",
+   "title": "Build-A-Bear Deadline: BBW Investors Have Opportunity to Lead Build-A-Bear Workshop, Inc. Securities Fraud Lawsuit First Filed by The Rosen Law Firm",
+   "link": "https://www.prnewswire.com/news-releases/build-a-bear-deadline-bbw-investors-have-opportunity-to-lead-build-a-bear-workshop-inc-securities-fraud-lawsuit-first-filed-by-the-rosen-law-firm-302977161.html",
+   "summary": "NEW YORK, Dec. 31, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, reminds purchasers of securities of Build-A-Bear Workshop, Inc. (NYSE: BBW) between May 28, 2026 and August 26, 2026, both dates inclusive (the \"Class Period\"), of the important January 19,...",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "legal",
+   "sentiment": "negative",
+   "domain": "prnewswire.com",
+   "published": "2027-01-01T02:38:00+00:00",
+   "tickers": []
+  },
   {
    "id": "5e75f0005115",
    "title": "US raises tariff on Canadian autos, intensifying trade war",
@@ -848,20 +876,6 @@
     "BLSH",
     "AMZN"
    ]
-  },
-  {
-   "id": "a8c1822c5c22",
-   "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
-   "link": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
-   "summary": "The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.",
-   "article_text": "",
-   "source": "NYT Business",
-   "category": "macro",
-   "type": "upgrade",
-   "sentiment": "positive",
-   "domain": "nytimes.com",
-   "published": "2027-01-01T01:16:43+00:00",
-   "tickers": []
   },
   {
    "id": "7895f26aba88",
@@ -7171,7 +7185,7 @@
    "link": "https://www.prnewswire.com/news-releases/neuberger-energy-infrastructure-and-income-fund-announces-monthly-distribution-302975425.html",
    "summary": "NEW YORK, December 31, 2026 /PRNewswire/ -- Neuberger Energy Infrastructure and Income Fund Inc. (NYSE American: NML) (the \"Fund\") has announced a distribution declaration of $0.07008 per share of common stock. The distribution announced today is payable on January 29, 2027, has a record...",
    "article_text": "",
-   "source": "PR Newswire All",
+   "source": "PR Newswire Fin",
    "category": "press",
    "type": "press",
    "sentiment": "neutral",
@@ -8746,22 +8760,6 @@
    "domain": "biztoc.com",
    "published": "2026-12-31T21:04:02+00:00",
    "tickers": []
-  },
-  {
-   "id": "1d67535561a9",
-   "title": "Dave Ramsey calls one popular retirement move ‘mathematically stupid' and owns just 3 things instead",
-   "link": "https://biztoc.com/x/6af0bb44fb7aab87?ref=rss",
-   "summary": "Bonds are the sensible shoes of retirement planning. Nobody brags about them at parties, but sooner or later somebody will suggest you buy a pair. Ramsey Solutions founder Dave Ramsey isn’t trying them on. The radio host has spent years telling listeners that the usual advice about growing older…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2026-12-31T21:04:00+00:00",
-   "tickers": [
-    "DAVE"
-   ]
   }
  ],
  "ticker_names": {
@@ -8870,7 +8868,6 @@
   "TOST": "Toast",
   "XPEV": "XPeng",
   "BALL": "Ball",
-  "DAVE": "Dave",
   "NKE": "NIKE",
   "POOL": "Pool"
  }
