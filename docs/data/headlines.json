@@ -1,8 +1,22 @@
 {
- "generated": "2027-01-02T10:25:36.654970+00:00",
+ "generated": "2027-01-02T10:31:33.085246+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "d8c74cd67b0c",
+   "title": "Israel targets Iran's supreme leader as Trump cites chemical weapons threat",
+   "link": "https://seekingalpha.com/news/4687975-israel-targets-irans-supreme-leader-as-trump-cites-chemical-weapons-threat?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha M&A",
+   "category": "ma",
+   "type": "ma",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2027-01-02T10:26:03+00:00",
+   "tickers": []
+  },
   {
    "id": "2051afecb62a",
    "title": "Where I Believe Old Republic International Will Go In 2027E",
@@ -218,6 +232,22 @@
    "tickers": []
   },
   {
+   "id": "61beab179715",
+   "title": "Warren Buffett Said Buy This Vanguard Index Fund -- It Could Turn $500 Per Month Into $961,000",
+   "link": "https://www.nasdaq.com/articles/warren-buffett-said-buy-vanguard-index-fund-it-could-turn-500-month-961000",
+   "summary": "Key PointsWarren Buffett believed an S&P 500 index fund was the most prudent form of stock market exposure for most investors.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2027-01-02T10:13:02+00:00",
+   "tickers": [
+    "VYMI"
+   ]
+  },
+  {
    "id": "7cc37ca96b20",
    "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
    "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
@@ -230,6 +260,22 @@
    "domain": "cnbc.com",
    "published": "2027-01-02T10:10:17+00:00",
    "tickers": []
+  },
+  {
+   "id": "103add9ad571",
+   "title": "Nvidia Stock Investors Just Got Great News From Wall Street (Hint: Analysts Expect the Stock to Soar)",
+   "link": "https://www.nasdaq.com/articles/nvidia-stock-investors-just-got-great-news-wall-street-hint-analysts-expect-stock-soar",
+   "summary": "Key PointsNvidia stock fell 28% in 2026 despite continued demand for AI infrastructure.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2027-01-02T10:08:01+00:00",
+   "tickers": [
+    "NWSA"
+   ]
   },
   {
    "id": "30b6e1834506",
@@ -8692,50 +8738,6 @@
    "tickers": [
     "FRT"
    ]
-  },
-  {
-   "id": "2b5c766ff4e2",
-   "title": "Grayscale's 2027 Crypto Outlook: Bitcoin to $100,000 Is a Long Shot",
-   "link": "https://biztoc.com/x/38cf751ed599c6c1?ref=rss",
-   "summary": "Grayscale says Bitcoin may reclaim $100K in 2027, while tokenization growth could boost Ethereum, Solana and other crypto networks.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "guidance",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2027-01-01T21:27:46+00:00",
-   "tickers": []
-  },
-  {
-   "id": "f3507c839fdf",
-   "title": "Arbor Realty Lost 90% in 2026. Now the NYSE Wants It Above $1",
-   "link": "https://biztoc.com/x/c8a738274bf09e44?ref=rss",
-   "summary": "Arbor Realty Lost 90% in 2026. Now the NYSE Wants It Above $1 A stock that began 2026 at $7.76 ended the year at $0.7868. The New York Stock Exchange has now formally warned Arbor Realty Trust (NYSE:ABR), a real estate investment trust that lends mostly to apartment owners, about that price. Arbor…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2027-01-01T21:27:45+00:00",
-   "tickers": []
-  },
-  {
-   "id": "4066a83c1e62",
-   "title": "Billionaire Bill Gates’ Foundation Dumped 6.2 Million Shares of This Dividend Stock but Still Has $4.2 Billion Invested",
-   "link": "https://biztoc.com/x/1df1b83de778011d?ref=rss",
-   "summary": "Billionaire Bill Gates’ Foundation Dumped 6.2 Million Shares of This Dividend Stock but Still Has $4.2 Billion Invested The Gates Foundation Trust reduced its Waste Management (NYSE:WM | WM Price Prediction) holdings by 6,207,678 shares in the third quarter of 2026, according to its September 30…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "dividend",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2027-01-01T21:27:44+00:00",
-   "tickers": [
-    "WM"
-   ]
   }
  ],
  "ticker_names": {
@@ -8777,7 +8779,6 @@
   "GD": "General Dynamics",
   "GTLS": "Chart Industries",
   "NVO": "Novo Nordisk A/S",
-  "WM": "Waste Management",
   "CRML": "Critical Metals",
   "DIS": "The Walt Disney",
   "EXP": "Eagle Materials",
