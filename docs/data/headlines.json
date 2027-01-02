@@ -1,8 +1,43 @@
 {
- "generated": "2027-01-02T07:20:51.857583+00:00",
+ "generated": "2027-01-02T07:26:38.694712+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "412a5d57c42b",
+   "title": "Stocks Settle Lower as Crude Oil Surges on Iran War Fears",
+   "link": "https://www.nasdaq.com/articles/stocks-settle-lower-crude-oil-surges-iran-war-fears",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed down -0.90% on Thursday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.88%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -1.06%. March E-mini S&P futures (ESH27 ) fell -1.00%, and March E-mini Nasdaq futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2027-01-02T07:21:09+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
+  },
+  {
+   "id": "5e2e6edd249b",
+   "title": "Soybeans Post New Years Eve Gains, Following Bean Oil Strength and Export Business",
+   "link": "https://www.nasdaq.com/articles/soybeans-post-new-years-eve-gains-following-bean-oil-strength-and-export-business",
+   "summary": "Soybeans rounded out 2026 trade with contracts up 4 ¼ to 12 ¼ cents across the board Thursday, as January rallied back late in the week for just a ½ cent loss on the week. The cmdtyView national average Cash Bean price was up 9 1/2 cents at $12.20 3/4....",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2027-01-02T07:21:09+00:00",
+   "tickers": [
+    "POST"
+   ]
+  },
   {
    "id": "2e232ccf205d",
    "title": "MINT: When Boring Delivers",
@@ -18,6 +53,96 @@
    "tickers": [
     "MINT"
    ]
+  },
+  {
+   "id": "f01cfb0702e1",
+   "title": "Jeff Swickard Buys Fox Tower",
+   "link": "https://biztoc.com/x/dfc9a269253e7c1a?ref=rss",
+   "summary": "Billionaire auto dealer Jeff Swickard on Thursday bought his second downtown landmark in as many days as his Swickard Group closed on Fox Tower for $109 million. The Swickard Group CEO had a day earlier shocked many with his purchase of Wells Fargo Center—Oregon’s tallest building—for $89…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2027-01-02T07:12:40+00:00",
+   "tickers": [
+    "WFC"
+   ]
+  },
+  {
+   "id": "2b2dfb5dc278",
+   "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+   "link": "https://biztoc.com/x/83aa68959b496e28?ref=rss",
+   "summary": "",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2027-01-02T07:12:30+00:00",
+   "tickers": []
+  },
+  {
+   "id": "37330b622ffc",
+   "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+   "link": "https://biztoc.com/x/4bf83e5de96e02db?ref=rss",
+   "summary": "Less power, less complexity, less latency: Lambda sings praise for CPO switching OG rent-a-GPU racket is one of the first neoclouds to embrace Nvidia's co-packaged optical switching tech - interview MariaDB welcomes AI-assisted contributions, but wants humans accountable Open source database…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2027-01-02T07:12:29+00:00",
+   "tickers": [
+    "NSA"
+   ]
+  },
+  {
+   "id": "29a5dad07329",
+   "title": "Starbucks makes a surprising move beyond coffee in 2027",
+   "link": "https://biztoc.com/x/f1f35a6ffd288dbc?ref=rss",
+   "summary": "",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2027-01-02T07:12:18+00:00",
+   "tickers": [
+    "SBUX"
+   ]
+  },
+  {
+   "id": "7ffdd5081a6e",
+   "title": "UAE partially closes airspace amid Iran tensions",
+   "link": "https://biztoc.com/x/800a82a72b5a667b?ref=rss",
+   "summary": "Some flights at Dubai International Airport (DXB) and Al Maktoum International Airport (DWC) were delayed or cancelled after the UAE partially closed its airspace amid escalating regional tensions, Du...",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2027-01-02T07:12:17+00:00",
+   "tickers": []
+  },
+  {
+   "id": "6c6a98908654",
+   "title": "Get financially resilient: eight ways to protect your money in 2027",
+   "link": "https://biztoc.com/x/c7b527bb27ba5b6f?ref=rss",
+   "summary": "Cyber-attacks, higher energy bills and interest rate rises could be on the way – here’s how to future-proof your cash We’re only one day into the new year and many people’s finances will already have had a shock. The energy cap on bills rose by 26% on Friday pushing up prices for about 22 million…",
+   "article_text": "",
+   "source": "BizToc",
+   "category": "aggregator",
+   "type": "aggregator",
+   "sentiment": "neutral",
+   "domain": "biztoc.com",
+   "published": "2027-01-02T07:12:16+00:00",
+   "tickers": []
   },
   {
    "id": "5f2eee8211be",
@@ -88,41 +213,6 @@
    "domain": "seekingalpha.com",
    "published": "2027-01-02T07:01:49+00:00",
    "tickers": []
-  },
-  {
-   "id": "412a5d57c42b",
-   "title": "Stocks Settle Lower as Crude Oil Surges on Iran War Fears",
-   "link": "https://www.nasdaq.com/articles/stocks-settle-lower-crude-oil-surges-iran-war-fears",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed down -0.90% on Thursday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.88%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -1.06%. March E-mini S&P futures (ESH27 ) fell -1.00%, and March E-mini Nasdaq futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2027-01-02T06:59:53+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
-   ]
-  },
-  {
-   "id": "5e2e6edd249b",
-   "title": "Soybeans Post New Years Eve Gains, Following Bean Oil Strength and Export Business",
-   "link": "https://www.nasdaq.com/articles/soybeans-post-new-years-eve-gains-following-bean-oil-strength-and-export-business",
-   "summary": "Soybeans rounded out 2026 trade with contracts up 4 ¼ to 12 ¼ cents across the board Thursday, as January rallied back late in the week for just a ½ cent loss on the week. The cmdtyView national average Cash Bean price was up 9 1/2 cents at $12.20 3/4....",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2027-01-02T06:59:53+00:00",
-   "tickers": [
-    "POST"
-   ]
   },
   {
    "id": "25186d003271",
@@ -8657,90 +8747,6 @@
    "domain": "biztoc.com",
    "published": "2027-01-01T19:09:15+00:00",
    "tickers": []
-  },
-  {
-   "id": "7eca6390e441",
-   "title": "After visiting all 50 states and hundreds of US cities, there are only 5 cities that I'd choose to live in",
-   "link": "https://biztoc.com/x/fe03a2c2a4c9ca68?ref=rss",
-   "summary": "I've visited a lot of cities in the US, but only a few of them have left me dreaming about what it'd be like to move to them. Courtesy of Katherine Parker-Magyar I've visited 50 states and hundreds of US cities, but there are only a few I'd choose to call home. I'm drawn to the irrepressible…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2027-01-01T19:09:13+00:00",
-   "tickers": []
-  },
-  {
-   "id": "26d7f6ab3cb7",
-   "title": "Watch: Massachusetts Auditor Erupts At Her Own Party, Gets Thrown Out As Democrats Vote To Keep Their Emails Secret",
-   "link": "https://biztoc.com/x/1b0444fa816e63ca?ref=rss",
-   "summary": "Watch: Massachusetts Auditor Erupts At Her Own Party, Gets Thrown Out As Democrats Vote To Keep Their Emails Secret Massachusetts' elected state auditor was escorted out of the House chamber on Tuesday after shouting at lawmakers who were in the middle of voting to kill a public records law that…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2027-01-01T19:09:13+00:00",
-   "tickers": []
-  },
-  {
-   "id": "6bb388f98932",
-   "title": "The HOA Dues Were Only $25 a Month. Then the Retired Teacher in Arizona Planned a Garden and a Dog Fence, and She Says the HOA Asked for $4,000 in Fees",
-   "link": "https://biztoc.com/x/07e8ee45a408e719?ref=rss",
-   "summary": "The HOA Dues Were Only $25 a Month. Then the Retired Teacher in Arizona Planned a Garden and a Dog Fence, and She Says the HOA Asked for $4,000 in Fees Shari Wallace, a 70-year-old retired teacher, moved from Louisiana to Cottonwood, Arizona, with plans for a garden and a fence for her dog. Her…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2027-01-01T19:09:13+00:00",
-   "tickers": []
-  },
-  {
-   "id": "411eb3ed8dda",
-   "title": "UK pulls staff out of Iran over security worries",
-   "link": "https://biztoc.com/x/786c71bd279bbaf6?ref=rss",
-   "summary": "United Kingdom's Foreign Office announced on Friday that it took a \"precautionary measure\" and temporarily withdrew its staff from Iran, over \"security concerns.\"\"Our embassy continues to operate remo...",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2027-01-01T19:09:07+00:00",
-   "tickers": []
-  },
-  {
-   "id": "d594ac0d9d9d",
-   "title": "ChatGPT Predicts XRP’s Price if Its ETF Assets Double in 2027",
-   "link": "https://biztoc.com/x/f448c9223588fb13?ref=rss",
-   "summary": "ChatGPT Predicts XRP’s Price if Its ETF Assets Double in 2027 ChatGPT’s primary forecast for XRP (CRYPTO: XRP) hinges on one key condition: U.S. spot XRP ETF assets must double by December 2027. An ETF like this directly holds the coin and trades on a stock exchange, meaning its assets are equal…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2027-01-01T19:09:07+00:00",
-   "tickers": []
-  },
-  {
-   "id": "531eadac57ef",
-   "title": "Small-truck explosion on New York street injures 8, FDNY says",
-   "link": "https://biztoc.com/x/87ad9ab0018f1f3c?ref=rss",
-   "summary": "At least eight people were injured when an explosion occurred on a small truck in New York City. The incident was being investigated as an accident, authorities said.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2027-01-01T19:09:07+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8792,6 +8798,7 @@
   "ELF": "e.l.f. Beauty",
   "GIS": "General Mills",
   "POST": "Post Holdings",
+  "WFC": "Wells Fargo &",
   "UNH": "United Health",
   "MP": "MP Materials",
   "SPY": "SPDR S&P 500",
