@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T23:57:08.838232+00:00",
+ "generated": "2027-01-02T00:09:48.391122+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
@@ -14,7 +14,35 @@
    "type": "markets",
    "sentiment": "positive",
    "domain": "cnbc.com",
-   "published": "2027-01-01T23:54:00+00:00",
+   "published": "2027-01-02T00:07:36+00:00",
+   "tickers": []
+  },
+  {
+   "id": "3f312d9464a8",
+   "title": "JetBlue flight lands in Florida with nose gear up",
+   "link": "https://www.cnbc.com/2027/01/01/jetblue-flight-lands-in-florida-with-nose-gear-up-us-faa-says.html",
+   "summary": "",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "cnbc.com",
+   "published": "2027-01-02T00:01:54+00:00",
+   "tickers": []
+  },
+  {
+   "id": "7e74cac9f676",
+   "title": "Core Nutritionals, LLC Recalls Core Glucose Disposal Agent Dietary Supplement Due to Undeclared Caffeine",
+   "link": "https://www.prnewswire.com/news-releases/core-nutritionals-llc-recalls-core-glucose-disposal-agent-dietary-supplement-due-to-undeclared-caffeine-302977256.html",
+   "summary": "STATESVILLE, N.C., Jan. 1, 2027 /PRNewswire/ -- Core Nutritionals, LLC is recalling one lot of Core Clinical Strength Glucose Disposal Agent (GDA), a dietary supplement sold in jars of 180 vegetable capsules, because it contains undeclared caffeine. The recall covers lot 0926094 only....",
+   "article_text": "",
+   "source": "PR Newswire All",
+   "category": "press",
+   "type": "press",
+   "sentiment": "negative",
+   "domain": "prnewswire.com",
+   "published": "2027-01-02T00:00:00+00:00",
    "tickers": []
   },
   {
@@ -29,34 +57,6 @@
    "sentiment": "neutral",
    "domain": "seekingalpha.com",
    "published": "2027-01-01T23:52:43+00:00",
-   "tickers": []
-  },
-  {
-   "id": "81ebb3168562",
-   "title": "Cotton Holding Mixed on New Years Eve Trade",
-   "link": "https://www.nasdaq.com/articles/cotton-holding-mixed-new-years-eve-trade",
-   "summary": "Cotton futures are showing marginally mixed trade on Thursday, with front months down 14 to 23 points and other contracts slightly higher. Crude oil is up $4.61 per barrel on the session to $80.97, with the US dollar index $0.412 higher on the day. The market will close at a...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2027-01-01T23:51:41+00:00",
-   "tickers": []
-  },
-  {
-   "id": "3f312d9464a8",
-   "title": "JetBlue flight lands in Florida with nose gear up",
-   "link": "https://www.cnbc.com/2027/01/01/jetblue-flight-lands-in-florida-with-nose-gear-up-us-faa-says.html",
-   "summary": "",
-   "article_text": "",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "cnbc.com",
-   "published": "2027-01-01T23:50:34+00:00",
    "tickers": []
   },
   {
@@ -171,6 +171,20 @@
    "sentiment": "neutral",
    "domain": "biztoc.com",
    "published": "2027-01-01T23:45:48+00:00",
+   "tickers": []
+  },
+  {
+   "id": "81ebb3168562",
+   "title": "Cotton Holding Mixed on New Years Eve Trade",
+   "link": "https://www.nasdaq.com/articles/cotton-holding-mixed-new-years-eve-trade",
+   "summary": "Cotton futures are showing marginally mixed trade on Thursday, with front months down 14 to 23 points and other contracts slightly higher. Crude oil is up $4.61 per barrel on the session to $80.97, with the US dollar index $0.412 higher on the day. The market will close at a...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2027-01-01T23:45:22+00:00",
    "tickers": []
   },
   {
@@ -8842,20 +8856,6 @@
     "CRWV",
     "SNDK"
    ]
-  },
-  {
-   "id": "66a3dceeb267",
-   "title": "A Plaque in The Villages Dates the Cattlemen’s Association to 1872. The History Is Made Up. The Fee of More Than $200 a Month That New Buyers Pay Is Real",
-   "link": "https://biztoc.com/x/31323bf85bba475c?ref=rss",
-   "summary": "A Plaque in The Villages Dates the Cattlemen’s Association to 1872. The History Is Made Up. The Fee of More Than $200 a Month That New Buyers Pay Is Real Say you’re in your late 50s or 60s, pricing a home in The Villages, and wondering about the old-looking plaques in its town squares. In a 2010…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2027-01-01T14:16:34+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
