@@ -1,8 +1,22 @@
 {
- "generated": "2027-01-02T01:40:38.689240+00:00",
+ "generated": "2027-01-02T01:47:41.024721+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "7cc37ca96b20",
+   "title": "Trump says the U.S. has launched airstrikes against Iran",
+   "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+   "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "positive",
+   "domain": "cnbc.com",
+   "published": "2027-01-02T01:45:43+00:00",
+   "tickers": []
+  },
   {
    "id": "822e34f6c385",
    "title": "The dark secret of 90s Cabramatta #history #australia #crime",
@@ -35,6 +49,20 @@
     "MS",
     "WH"
    ]
+  },
+  {
+   "id": "70e03ebdb213",
+   "title": "Wheat Falls Lower on the Final Day of 2026",
+   "link": "https://www.nasdaq.com/articles/wheat-falls-lower-final-day-2026",
+   "summary": "The wheat complex faded lower into year-end. Chicago SRW futures saw fractional to 3 ¼ cent losses, with March down 2 ½ cents on the week. KC wheat futures were 1 to 2 cents lower on New Years Eve for a weekly loss of 3 cents. MPLS Spring wheat futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2027-01-02T01:34:16+00:00",
+   "tickers": []
   },
   {
    "id": "fe544617832e",
@@ -167,6 +195,55 @@
    ]
   },
   {
+   "id": "412a5d57c42b",
+   "title": "Stocks Settle Lower as Crude Oil Surges on Iran War Fears",
+   "link": "https://www.nasdaq.com/articles/stocks-settle-lower-crude-oil-surges-iran-war-fears",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed down -0.90% on Thursday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.88%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -1.06%. March E-mini S&P futures (ESH27 ) fell -1.00%, and March E-mini Nasdaq futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2027-01-02T01:21:13+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
+  },
+  {
+   "id": "2e5ff28f759b",
+   "title": "Corn Fades into the 2026 Close",
+   "link": "https://www.nasdaq.com/articles/corn-fades-2026-close",
+   "summary": "Corn futures closed out the last day of 2026 with contracts fractionally to 2 cents in the red, as the March contract was down 3 ¾ cents on the week. The CmdtyView national average Cash Corn price was down 1 1/4 cents at $4.10 3/4. The market will be closed...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2027-01-02T01:21:13+00:00",
+   "tickers": []
+  },
+  {
+   "id": "75bf7eeef9ed",
+   "title": "Sugar Prices Supported by Strength in Crude Oil",
+   "link": "https://www.nasdaq.com/articles/sugar-prices-supported-strength-crude-oil",
+   "summary": "March NY world sugar #11 (SBH27 ) closed up +0.03 (+0.18%) on Thursday, and March London ICE white sugar #5 (SWH27 ) closed up +4.30 (+0.87%). Sugar prices recovered from early losses on Thursday and settled higher as short covering emerged in sugar futures after WTI crude oil prices (CLG27...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2027-01-02T01:21:13+00:00",
+   "tickers": [
+    "ICE"
+   ]
+  },
+  {
    "id": "c24c0e009b4f",
    "title": "North Korean economy supported by Russia and China ties, but gains are uneven",
    "link": "https://www.investing.com/news/economy-news/north-korean-economy-supported-by-russia-and-china-ties-but-gains-are-uneven-5109729",
@@ -256,17 +333,17 @@
    "tickers": []
   },
   {
-   "id": "7cc37ca96b20",
-   "title": "Trump says the U.S. has launched airstrikes against Iran",
-   "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-   "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+   "id": "90ac70a4981e",
+   "title": "Energy Vault Sees 2027 Revenue of $600M-$700M",
+   "link": "https://www.nasdaq.com/articles/energy-vault-sees-2027-revenue-600m-700m",
+   "summary": "Key PointsEnergy Vault projects 2027 revenue of $600 million to $700 million.",
    "article_text": "",
-   "source": "CNBC Top",
+   "source": "NASDAQ Markets",
    "category": "markets",
    "type": "markets",
-   "sentiment": "positive",
-   "domain": "cnbc.com",
-   "published": "2027-01-02T01:10:11+00:00",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2027-01-02T01:13:23+00:00",
    "tickers": []
   },
   {
@@ -618,25 +695,6 @@
    "domain": "biztoc.com",
    "published": "2027-01-02T00:47:22+00:00",
    "tickers": []
-  },
-  {
-   "id": "412a5d57c42b",
-   "title": "Stocks Settle Lower as Crude Oil Surges on Iran War Fears",
-   "link": "https://www.nasdaq.com/articles/stocks-settle-lower-crude-oil-surges-iran-war-fears",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed down -0.90% on Thursday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.88%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -1.06%. March E-mini S&P futures (ESH27 ) fell -1.00%, and March E-mini Nasdaq futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2027-01-02T00:38:30+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
-   ]
   },
   {
    "id": "9414022c514d",
@@ -8754,64 +8812,6 @@
    "domain": "biztoc.com",
    "published": "2027-01-01T15:33:11+00:00",
    "tickers": []
-  },
-  {
-   "id": "802a043a646c",
-   "title": "Up The Escalation Ladder: Beijing Vows Retaliation After Trump Bans Chinese Cars From US",
-   "link": "https://biztoc.com/x/7e74045fc66945cb?ref=rss",
-   "summary": "Up The Escalation Ladder: Beijing Vows Retaliation After Trump Bans Chinese Cars From US Sino-US relations are set for another round of deterioration as the new year kicks off, with a series of recent developments pointing to an accelerating US effort to contain Beijing's economic and…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2027-01-01T15:33:10+00:00",
-   "tickers": []
-  },
-  {
-   "id": "68c6662bfd20",
-   "title": "‘I Buy Bitcoin on Every Floor,’ Says Michael Saylor. Strategy Stock Plunged 58% in 2026 as Bitcoin’s Slide Weighed on MSTR",
-   "link": "https://biztoc.com/x/aeaef99f0fa4af4b?ref=rss",
-   "summary": "‘I Buy Bitcoin on Every Floor,’ Says Michael Saylor. Strategy Stock Plunged 58% in 2026 as Bitcoin’s Slide Weighed on MSTR Michael Saylor, executive chairman of Strategy (NASDAQ:MSTR | MSTR Price Prediction), ended 2026 by reiterating the conviction that defines his company. “I buy Bitcoin on…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2027-01-01T15:33:10+00:00",
-   "tickers": [
-    "MSTR"
-   ]
-  },
-  {
-   "id": "3e593a173c02",
-   "title": "Has Your Daughter Ever Been Sued? Is She Getting Divorced? Is Her Kid Applying for College Aid? Ask Before You Put Her Name on Your Checking Account",
-   "link": "https://biztoc.com/x/4598fcf55dfd7b6f?ref=rss",
-   "summary": "Has Your Daughter Ever Been Sued? Is She Getting Divorced? Is Her Kid Applying for College Aid? Ask Before You Put Her Name on Your Checking Account. Picture yourself at the bank counter with the paperwork already filled out, your daughter’s name on the joint-owner line, as the banker slides the…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "legal",
-   "sentiment": "negative",
-   "domain": "biztoc.com",
-   "published": "2027-01-01T15:33:09+00:00",
-   "tickers": []
-  },
-  {
-   "id": "14108c1804a1",
-   "title": "Fragile truce between Ukraine and Russia appears to hold",
-   "link": "https://biztoc.com/x/2ad35e9930470e48?ref=rss",
-   "summary": "The truce ends late on New Year’s Day and Ukraine has accused Russia of violations",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2027-01-01T15:33:06+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8881,7 +8881,6 @@
   "O": "Realty Income",
   "POST": "Post Holdings",
   "UNH": "United Health",
-  "MSTR": "MicroStrategy",
   "ASML": "ASML Holding",
   "MP": "MP Materials",
   "NBIS": "Nebius Group",
