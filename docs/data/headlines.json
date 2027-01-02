@@ -1,8 +1,22 @@
 {
- "generated": "2027-01-02T05:57:52.576556+00:00",
+ "generated": "2027-01-02T06:11:15.796595+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "1dbaaa888249",
+   "title": "Iran Has Upended Oil Markets for Months With Attacks on Ships",
+   "link": "https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html",
+   "summary": "The war initially stopped exports through the Strait of Hormuz. While crude is flowing again, the region’s energy trade has changed drastically.",
+   "article_text": "",
+   "source": "NYT Business",
+   "category": "macro",
+   "type": "macro",
+   "sentiment": "neutral",
+   "domain": "nytimes.com",
+   "published": "2027-01-02T05:56:09+00:00",
+   "tickers": []
+  },
   {
    "id": "1ea1c2e0b88c",
    "title": "IRGC's Mousavi: Trump will be brought to his knees",
@@ -134,6 +148,22 @@
    ]
   },
   {
+   "id": "63982588c374",
+   "title": "Broadcom Stock: AI Revenue Momentum To Drive Stock Higher",
+   "link": "https://seekingalpha.com/article/4981472-broadcom-stock-ai-revenue-momentum-to-drive-stock-higher?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2027-01-02T05:54:06+00:00",
+   "tickers": [
+    "AVGO"
+   ]
+  },
+  {
    "id": "f92c5456acb4",
    "title": "Bitcoin drops below $47,000 as Iran war escalation, Fed rate hike fears rattle",
    "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
@@ -145,6 +175,36 @@
    "sentiment": "positive",
    "domain": "investing.com",
    "published": "2027-01-02T05:52:37+00:00",
+   "tickers": []
+  },
+  {
+   "id": "5e2e6edd249b",
+   "title": "Soybeans Post New Years Eve Gains, Following Bean Oil Strength and Export Business",
+   "link": "https://www.nasdaq.com/articles/soybeans-post-new-years-eve-gains-following-bean-oil-strength-and-export-business",
+   "summary": "Soybeans rounded out 2026 trade with contracts up 4 ¼ to 12 ¼ cents across the board Thursday, as January rallied back late in the week for just a ½ cent loss on the week. The cmdtyView national average Cash Bean price was up 9 1/2 cents at $12.20 3/4....",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2027-01-02T05:51:25+00:00",
+   "tickers": [
+    "POST"
+   ]
+  },
+  {
+   "id": "d1d968388602",
+   "title": "Cotton Posts Mixed Trade to Close the Year",
+   "link": "https://www.nasdaq.com/articles/cotton-posts-mixed-trade-close-year",
+   "summary": "Cotton futures were mixed at the Thursday close, with front months down 16 to 19 points and other contracts up 6 to 49 points. March was down 387 points on the week. Crude oil was up $4.28 per barrel on the session to $80.64, with the US dollar index $0.492...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2027-01-02T05:45:04+00:00",
    "tickers": []
   },
   {
@@ -293,36 +353,6 @@
    "tickers": []
   },
   {
-   "id": "1dbaaa888249",
-   "title": "Iran has upended oil markets for months with attacks on ships.",
-   "link": "https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html",
-   "summary": "The war initially stopped exports through the Strait of Hormuz. While crude is flowing again, the region’s energy trade has changed drastically.",
-   "article_text": "",
-   "source": "NYT Business",
-   "category": "macro",
-   "type": "macro",
-   "sentiment": "neutral",
-   "domain": "nytimes.com",
-   "published": "2027-01-02T05:34:12+00:00",
-   "tickers": []
-  },
-  {
-   "id": "5e2e6edd249b",
-   "title": "Soybeans Post New Years Eve Gains, Following Bean Oil Strength and Export Business",
-   "link": "https://www.nasdaq.com/articles/soybeans-post-new-years-eve-gains-following-bean-oil-strength-and-export-business",
-   "summary": "Soybeans rounded out 2026 trade with contracts up 4 ¼ to 12 ¼ cents across the board Thursday, as January rallied back late in the week for just a ½ cent loss on the week. The cmdtyView national average Cash Bean price was up 9 1/2 cents at $12.20 3/4....",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2027-01-02T05:32:20+00:00",
-   "tickers": [
-    "POST"
-   ]
-  },
-  {
    "id": "55b279837b09",
    "title": "Moving Averages Of The Ivy Portfolio And S&P 500: December 2026",
    "link": "https://seekingalpha.com/article/4981465-moving-averages-of-ivy-portfolio-sp-500-december-2026?source=feed_all_articles",
@@ -446,20 +476,6 @@
    "sentiment": "neutral",
    "domain": "nasdaq.com",
    "published": "2027-01-02T05:20:02+00:00",
-   "tickers": []
-  },
-  {
-   "id": "d1d968388602",
-   "title": "Cotton Posts Mixed Trade to Close the Year",
-   "link": "https://www.nasdaq.com/articles/cotton-posts-mixed-trade-close-year",
-   "summary": "Cotton futures were mixed at the Thursday close, with front months down 16 to 19 points and other contracts up 6 to 49 points. March was down 387 points on the week. Crude oil was up $4.28 per barrel on the session to $80.64, with the US dollar index $0.492...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2027-01-02T05:19:36+00:00",
    "tickers": []
   },
   {
@@ -8720,20 +8736,6 @@
    "domain": "nasdaq.com",
    "published": "2027-01-01T18:35:01+00:00",
    "tickers": []
-  },
-  {
-   "id": "c4ec002539b3",
-   "title": "How Cuba has resisted an American military assault | In Brief",
-   "link": "https://biztoc.com/x/ad057be85368a4d1?ref=rss",
-   "summary": "Why did Donald Trump attack Cuba, and why has his plan not been as successful as his targeting of Maduro's Venezuela?",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2027-01-01T18:24:55+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
@@ -8810,6 +8812,7 @@
   "TE": "T1 Energy",
   "NWSA": "News Corp",
   "APP": "AppLovin",
+  "AVGO": "Broadcom",
   "FAST": "Fastenal",
   "GOOG": "Alphabet",
   "PEN": "Penumbra",
