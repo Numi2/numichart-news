@@ -1,42 +1,49 @@
 {
- "generated": "2027-01-02T07:04:42.045044+00:00",
+ "generated": "2027-01-02T07:13:35.363656+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
   {
-   "id": "412a5d57c42b",
-   "title": "Stocks Settle Lower as Crude Oil Surges on Iran War Fears",
-   "link": "https://www.nasdaq.com/articles/stocks-settle-lower-crude-oil-surges-iran-war-fears",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed down -0.90% on Thursday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.88%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -1.06%. March E-mini S&P futures (ESH27 ) fell -1.00%, and March E-mini Nasdaq futures...",
+   "id": "7cc37ca96b20",
+   "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+   "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+   "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
    "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2027-01-02T06:59:53+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
-   ]
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "positive",
+   "domain": "cnbc.com",
+   "published": "2027-01-02T07:11:40+00:00",
+   "tickers": []
   },
   {
-   "id": "5e2e6edd249b",
-   "title": "Soybeans Post New Years Eve Gains, Following Bean Oil Strength and Export Business",
-   "link": "https://www.nasdaq.com/articles/soybeans-post-new-years-eve-gains-following-bean-oil-strength-and-export-business",
-   "summary": "Soybeans rounded out 2026 trade with contracts up 4 ¼ to 12 ¼ cents across the board Thursday, as January rallied back late in the week for just a ½ cent loss on the week. The cmdtyView national average Cash Bean price was up 9 1/2 cents at $12.20 3/4....",
+   "id": "115844661422",
+   "title": "UTF: Buy The Holdings, But Sell The Investment Vehicle",
+   "link": "https://seekingalpha.com/article/4981476-utf-buy-the-holdings-but-sell-the-investment-vehicle?source=feed_all_articles",
+   "summary": "",
    "article_text": "",
-   "source": "NASDAQ Stocks",
+   "source": "Seeking Alpha",
    "category": "stocks",
    "type": "stocks",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2027-01-02T06:59:53+00:00",
-   "tickers": [
-    "POST"
-   ]
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2027-01-02T07:03:02+00:00",
+   "tickers": []
+  },
+  {
+   "id": "a976e9a0a7f0",
+   "title": "United Rentals: The Guidance Keeps Rising, The Free Cash Flow Doesn't",
+   "link": "https://seekingalpha.com/article/4981475-united-rentals-the-guidance-keeps-rising-the-free-cash-flow-doesnt?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2027-01-02T07:01:49+00:00",
+   "tickers": []
   },
   {
    "id": "25186d003271",
@@ -142,6 +149,41 @@
    "published": "2027-01-02T06:56:37+00:00",
    "tickers": [
     "STX"
+   ]
+  },
+  {
+   "id": "412a5d57c42b",
+   "title": "Stocks Settle Lower as Crude Oil Surges on Iran War Fears",
+   "link": "https://www.nasdaq.com/articles/stocks-settle-lower-crude-oil-surges-iran-war-fears",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed down -0.90% on Thursday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.88%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -1.06%. March E-mini S&P futures (ESH27 ) fell -1.00%, and March E-mini Nasdaq futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2027-01-02T06:53:30+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
+  },
+  {
+   "id": "5e2e6edd249b",
+   "title": "Soybeans Post New Years Eve Gains, Following Bean Oil Strength and Export Business",
+   "link": "https://www.nasdaq.com/articles/soybeans-post-new-years-eve-gains-following-bean-oil-strength-and-export-business",
+   "summary": "Soybeans rounded out 2026 trade with contracts up 4 ¼ to 12 ¼ cents across the board Thursday, as January rallied back late in the week for just a ½ cent loss on the week. The cmdtyView national average Cash Bean price was up 9 1/2 cents at $12.20 3/4....",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2027-01-02T06:53:30+00:00",
+   "tickers": [
+    "POST"
    ]
   },
   {
@@ -3874,20 +3916,6 @@
    "tickers": [
     "PEN"
    ]
-  },
-  {
-   "id": "7cc37ca96b20",
-   "title": "Trump says the U.S. has launched airstrikes against Iran",
-   "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-   "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
-   "article_text": "",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "positive",
-   "domain": "cnbc.com",
-   "published": "2027-01-02T01:47:44+00:00",
-   "tickers": []
   },
   {
    "id": "1b153fdff061",
@@ -8711,39 +8739,6 @@
    "domain": "biztoc.com",
    "published": "2027-01-01T19:09:02+00:00",
    "tickers": []
-  },
-  {
-   "id": "ec0992d32212",
-   "title": "OpenAI IPO in Late 2027? Top Analyst Sees $900 Billion Valuation for ChatGPT-Maker, Says Oracle,…",
-   "link": "https://biztoc.com/x/e40eaa7e5499fa58?ref=rss",
-   "summary": "Nicholas Mugalli predicts a late 2027 OpenAI IPO, sees a $900 billion valuation and names Oracle and AMD as potential winners.",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "offering",
-   "sentiment": "positive",
-   "domain": "biztoc.com",
-   "published": "2027-01-01T19:08:58+00:00",
-   "tickers": [
-    "AMD",
-    "ORCL"
-   ]
-  },
-  {
-   "id": "9b91a5ab32b8",
-   "title": "Nick Saban Has Blunt Warning for Michigan’s Jake Dickert on Rose Bowl Day",
-   "link": "https://biztoc.com/x/f0e2036699d2ae2f?ref=rss",
-   "summary": "Nick Saban used ESPN's \"College GameDay\" on Jan. 1 to tell new Michigan Wolverines coach Jake Dickert how much his Rose Bowl viewing would hurt. Wake Forest, the program Dickert just left, faces the No. 5 Texas Longhorns with a College Football Playoff semifinal berth at stake. Friday's scheduled…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2027-01-01T19:08:53+00:00",
-   "tickers": [
-    "DIS"
-   ]
   }
  ],
  "ticker_names": {
@@ -8839,7 +8834,6 @@
   "SNA": "Snap-on",
   "NFLX": "Netflix",
   "NDAQ": "Nasdaq",
-  "ORCL": "Oracle",
   "PATH": "UiPath",
   "RBRK": "Rubrik",
   "SPCX": "SpaceX",
