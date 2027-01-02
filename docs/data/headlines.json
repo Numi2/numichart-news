@@ -1,8 +1,38 @@
 {
- "generated": "2027-01-02T05:18:58.842094+00:00",
+ "generated": "2027-01-02T05:26:00.617351+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "5e2e6edd249b",
+   "title": "Soybeans Post New Years Eve Gains, Following Bean Oil Strength and Export Business",
+   "link": "https://www.nasdaq.com/articles/soybeans-post-new-years-eve-gains-following-bean-oil-strength-and-export-business",
+   "summary": "Soybeans rounded out 2026 trade with contracts up 4 ¼ to 12 ¼ cents across the board Thursday, as January rallied back late in the week for just a ½ cent loss on the week. The cmdtyView national average Cash Bean price was up 9 1/2 cents at $12.20 3/4....",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2027-01-02T05:19:36+00:00",
+   "tickers": [
+    "POST"
+   ]
+  },
+  {
+   "id": "d1d968388602",
+   "title": "Cotton Posts Mixed Trade to Close the Year",
+   "link": "https://www.nasdaq.com/articles/cotton-posts-mixed-trade-close-year",
+   "summary": "Cotton futures were mixed at the Thursday close, with front months down 16 to 19 points and other contracts up 6 to 49 points. March was down 387 points on the week. Crude oil was up $4.28 per barrel on the session to $80.64, with the US dollar index $0.492...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2027-01-02T05:19:36+00:00",
+   "tickers": []
+  },
   {
    "id": "d6e3741c0c1a",
    "title": "Sirens said to sound at UK base in Cyprus",
@@ -132,6 +162,34 @@
    "tickers": []
   },
   {
+   "id": "70e03ebdb213",
+   "title": "Wheat Falls Lower on the Final Day of 2026",
+   "link": "https://www.nasdaq.com/articles/wheat-falls-lower-final-day-2026",
+   "summary": "The wheat complex faded lower into year-end. Chicago SRW futures saw fractional to 3 ¼ cent losses, with March down 2 ½ cents on the week. KC wheat futures were 1 to 2 cents lower on New Years Eve for a weekly loss of 3 cents. MPLS Spring wheat futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2027-01-02T05:06:52+00:00",
+   "tickers": []
+  },
+  {
+   "id": "aea0fa61388c",
+   "title": "3 Things to Know About Ur-Energy's Q3",
+   "link": "https://www.nasdaq.com/articles/3-things-know-about-ur-energys-q3",
+   "summary": "Key PointsUr-Energy delivered 190,000 pounds of uranium in the third quarter.",
+   "article_text": "",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "type": "earnings",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2027-01-02T05:06:06+00:00",
+   "tickers": []
+  },
+  {
    "id": "bea37917013b",
    "title": "Lessons from the manager of a giant active mutual fund",
    "link": "https://www.ft.com/content/9fe6abb6-2076-48ef-8f33-291b4ed7fa6e",
@@ -172,6 +230,22 @@
    "domain": "ft.com",
    "published": "2027-01-02T05:00:30+00:00",
    "tickers": []
+  },
+  {
+   "id": "75bf7eeef9ed",
+   "title": "Sugar Prices Supported by Strength in Crude Oil",
+   "link": "https://www.nasdaq.com/articles/sugar-prices-supported-strength-crude-oil",
+   "summary": "March NY world sugar #11 (SBH27 ) closed up +0.03 (+0.18%) on Thursday, and March London ICE white sugar #5 (SWH27 ) closed up +4.30 (+0.87%). Sugar prices recovered from early losses on Thursday and settled higher as short covering emerged in sugar futures after WTI crude oil prices (CLG27...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "nasdaq.com",
+   "published": "2027-01-02T05:00:30+00:00",
+   "tickers": [
+    "ICE"
+   ]
   },
   {
    "id": "a487c326527a",
@@ -257,36 +331,6 @@
    "published": "2027-01-02T04:59:00+00:00",
    "tickers": [
     "GIS"
-   ]
-  },
-  {
-   "id": "70e03ebdb213",
-   "title": "Wheat Falls Lower on the Final Day of 2026",
-   "link": "https://www.nasdaq.com/articles/wheat-falls-lower-final-day-2026",
-   "summary": "The wheat complex faded lower into year-end. Chicago SRW futures saw fractional to 3 ¼ cent losses, with March down 2 ½ cents on the week. KC wheat futures were 1 to 2 cents lower on New Years Eve for a weekly loss of 3 cents. MPLS Spring wheat futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2027-01-02T04:54:08+00:00",
-   "tickers": []
-  },
-  {
-   "id": "75bf7eeef9ed",
-   "title": "Sugar Prices Supported by Strength in Crude Oil",
-   "link": "https://www.nasdaq.com/articles/sugar-prices-supported-strength-crude-oil",
-   "summary": "March NY world sugar #11 (SBH27 ) closed up +0.03 (+0.18%) on Thursday, and March London ICE white sugar #5 (SWH27 ) closed up +4.30 (+0.87%). Sugar prices recovered from early losses on Thursday and settled higher as short covering emerged in sugar futures after WTI crude oil prices (CLG27...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2027-01-02T04:54:08+00:00",
-   "tickers": [
-    "ICE"
    ]
   },
   {
@@ -514,22 +558,6 @@
    "tickers": []
   },
   {
-   "id": "5e2e6edd249b",
-   "title": "Soybeans Post New Years Eve Gains, Following Bean Oil Strength and Export Business",
-   "link": "https://www.nasdaq.com/articles/soybeans-post-new-years-eve-gains-following-bean-oil-strength-and-export-business",
-   "summary": "Soybeans rounded out 2026 trade with contracts up 4 ¼ to 12 ¼ cents across the board Thursday, as January rallied back late in the week for just a ½ cent loss on the week. The cmdtyView national average Cash Bean price was up 9 1/2 cents at $12.20 3/4....",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2027-01-02T04:41:23+00:00",
-   "tickers": [
-    "POST"
-   ]
-  },
-  {
    "id": "24835e977ec2",
    "title": "CAT Investors Have Opportunity to Lead Caterpillar Inc. Securities Fraud Lawsuit",
    "link": "https://www.prnewswire.com/news-releases/cat-investors-have-opportunity-to-lead-caterpillar-inc-securities-fraud-lawsuit-302977261.html",
@@ -746,20 +774,6 @@
    "sentiment": "positive",
    "domain": "biztoc.com",
    "published": "2027-01-02T04:30:45+00:00",
-   "tickers": []
-  },
-  {
-   "id": "d1d968388602",
-   "title": "Cotton Posts Mixed Trade to Close the Year",
-   "link": "https://www.nasdaq.com/articles/cotton-posts-mixed-trade-close-year",
-   "summary": "Cotton futures were mixed at the Thursday close, with front months down 16 to 19 points and other contracts up 6 to 49 points. March was down 387 points on the week. Crude oil was up $4.28 per barrel on the session to $80.64, with the US dollar index $0.492...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "neutral",
-   "domain": "nasdaq.com",
-   "published": "2027-01-02T04:30:33+00:00",
    "tickers": []
   },
   {
@@ -8732,22 +8746,6 @@
    "domain": "biztoc.com",
    "published": "2027-01-01T18:07:28+00:00",
    "tickers": []
-  },
-  {
-   "id": "03aa72839843",
-   "title": "Everyone Is Chasing Flashy AI While Apple Collects a Toll on Two Billion Devices—I’m Still Buying",
-   "link": "https://biztoc.com/x/c95a918e3ac5b201?ref=rss",
-   "summary": "Everyone Is Chasing Flashy AI While Apple Collects a Toll on Two Billion Devices—I’m Still Buying I bought more of the stock again this month, and I already know I will add more next quarter. While the market piles into the latest AI rocket, I keep sending fresh money to Apple (NASDAQ:AAPL | AAPL…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2027-01-01T18:07:27+00:00",
-   "tickers": [
-    "AAPL"
-   ]
   }
  ],
  "ticker_names": {
