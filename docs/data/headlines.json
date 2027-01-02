@@ -1,8 +1,22 @@
 {
- "generated": "2027-01-02T07:46:42.844829+00:00",
+ "generated": "2027-01-02T07:52:35.325626+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "7cc37ca96b20",
+   "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+   "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+   "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "positive",
+   "domain": "cnbc.com",
+   "published": "2027-01-02T07:45:15+00:00",
+   "tickers": []
+  },
   {
    "id": "f5d97aa8938f",
    "title": "Here's How Many Shares of Realty Income You'd Need for $500 in Monthly Dividends",
@@ -95,6 +109,36 @@
    ]
   },
   {
+   "id": "5e2e6edd249b",
+   "title": "Soybeans Post New Years Eve Gains, Following Bean Oil Strength and Export Business",
+   "link": "https://www.nasdaq.com/articles/soybeans-post-new-years-eve-gains-following-bean-oil-strength-and-export-business",
+   "summary": "Soybeans rounded out 2026 trade with contracts up 4 ¼ to 12 ¼ cents across the board Thursday, as January rallied back late in the week for just a ½ cent loss on the week. The cmdtyView national average Cash Bean price was up 9 1/2 cents at $12.20 3/4....",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2027-01-02T07:38:36+00:00",
+   "tickers": [
+    "POST"
+   ]
+  },
+  {
+   "id": "70e03ebdb213",
+   "title": "Wheat Falls Lower on the Final Day of 2026",
+   "link": "https://www.nasdaq.com/articles/wheat-falls-lower-final-day-2026",
+   "summary": "The wheat complex faded lower into year-end. Chicago SRW futures saw fractional to 3 ¼ cent losses, with March down 2 ½ cents on the week. KC wheat futures were 1 to 2 cents lower on New Years Eve for a weekly loss of 3 cents. MPLS Spring wheat futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2027-01-02T07:38:36+00:00",
+   "tickers": []
+  },
+  {
    "id": "f5a36116af2b",
    "title": "Geely: Encouraging Developments For Chinese And European Businesses",
    "link": "https://seekingalpha.com/article/4981481-geely-encouraging-developments-for-chinese-european-businesses?source=feed_all_articles",
@@ -178,28 +222,12 @@
    "type": "downgrade",
    "sentiment": "negative",
    "domain": "nasdaq.com",
-   "published": "2027-01-02T07:21:09+00:00",
+   "published": "2027-01-02T07:25:31+00:00",
    "tickers": [
     "QQQ",
     "NDAQ",
     "SPY",
     "DIA"
-   ]
-  },
-  {
-   "id": "5e2e6edd249b",
-   "title": "Soybeans Post New Years Eve Gains, Following Bean Oil Strength and Export Business",
-   "link": "https://www.nasdaq.com/articles/soybeans-post-new-years-eve-gains-following-bean-oil-strength-and-export-business",
-   "summary": "Soybeans rounded out 2026 trade with contracts up 4 ¼ to 12 ¼ cents across the board Thursday, as January rallied back late in the week for just a ½ cent loss on the week. The cmdtyView national average Cash Bean price was up 9 1/2 cents at $12.20 3/4....",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2027-01-02T07:21:09+00:00",
-   "tickers": [
-    "POST"
    ]
   },
   {
@@ -320,20 +348,6 @@
    "sentiment": "neutral",
    "domain": "seekingalpha.com",
    "published": "2027-01-02T07:12:02+00:00",
-   "tickers": []
-  },
-  {
-   "id": "7cc37ca96b20",
-   "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
-   "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-   "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
-   "article_text": "",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "positive",
-   "domain": "cnbc.com",
-   "published": "2027-01-02T07:11:40+00:00",
    "tickers": []
   },
   {
@@ -687,20 +701,6 @@
    "sentiment": "neutral",
    "domain": "biztoc.com",
    "published": "2027-01-02T06:26:20+00:00",
-   "tickers": []
-  },
-  {
-   "id": "70e03ebdb213",
-   "title": "Wheat Falls Lower on the Final Day of 2026",
-   "link": "https://www.nasdaq.com/articles/wheat-falls-lower-final-day-2026",
-   "summary": "The wheat complex faded lower into year-end. Chicago SRW futures saw fractional to 3 ¼ cent losses, with March down 2 ½ cents on the week. KC wheat futures were 1 to 2 cents lower on New Years Eve for a weekly loss of 3 cents. MPLS Spring wheat futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2027-01-02T06:26:15+00:00",
    "tickers": []
   },
   {
