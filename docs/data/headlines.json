@@ -1,8 +1,36 @@
 {
- "generated": "2027-01-02T00:53:37.720966+00:00",
+ "generated": "2027-01-02T00:59:50.532708+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "7cc37ca96b20",
+   "title": "Trump says the U.S. has launched airstrikes against Iran",
+   "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+   "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+   "article_text": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "positive",
+   "domain": "cnbc.com",
+   "published": "2027-01-02T00:57:12+00:00",
+   "tickers": []
+  },
+  {
+   "id": "794f9f709977",
+   "title": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+   "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+   "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+   "article_text": "",
+   "source": "MarketWatch",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "marketwatch.com",
+   "published": "2027-01-02T00:57:00+00:00",
+   "tickers": []
+  },
   {
    "id": "c65fb67f0d3a",
    "title": "NVIDIA Stock And California Tech Shares After The Tax Fight ముగ",
@@ -169,20 +197,6 @@
     "SPY",
     "DIA"
    ]
-  },
-  {
-   "id": "7cc37ca96b20",
-   "title": "Trump says the U.S. has launched airstrikes against Iran",
-   "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-   "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
-   "article_text": "",
-   "source": "CNBC Top",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "positive",
-   "domain": "cnbc.com",
-   "published": "2027-01-02T00:36:02+00:00",
-   "tickers": []
   },
   {
    "id": "ad6c20cc6f42",
@@ -8804,22 +8818,6 @@
     "JPM",
     "JIRE"
    ]
-  },
-  {
-   "id": "66c53f5013e6",
-   "title": "This Costco and Sam's Club offer can wipe out your savings",
-   "link": "https://biztoc.com/x/2b28bd5bf8c7612d?ref=rss",
-   "summary": "When you pay to join Costco or Sam’s Club, it’s relatively easy to earn back the cost of the membership. One big purchase or a year’s worth of gas savings can offset the cost of the membership, but there’s a payment mistake that can wipe out any money you might save. It’s not about what you buy,…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2027-01-01T15:02:50+00:00",
-   "tickers": [
-    "COST"
-   ]
   }
  ],
  "ticker_names": {
@@ -8862,7 +8860,6 @@
   "QUBT": "Quantum Computing",
   "RIVN": "Rivian Automotive",
   "UBER": "Uber Technologies",
-  "COST": "Costco Wholesale",
   "GD": "General Dynamics",
   "JPM": "JPMorgan Chase &",
   "LOW": "Lowe's Companies",
