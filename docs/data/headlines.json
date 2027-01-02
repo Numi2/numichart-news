@@ -1,8 +1,38 @@
 {
- "generated": "2027-01-02T07:13:35.363656+00:00",
+ "generated": "2027-01-02T07:20:51.857583+00:00",
  "feed_count": 28,
  "ticker_universe_size": 1754,
  "headlines": [
+  {
+   "id": "2e232ccf205d",
+   "title": "MINT: When Boring Delivers",
+   "link": "https://seekingalpha.com/article/4981478-mint-when-boring-delivers?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2027-01-02T07:12:41+00:00",
+   "tickers": [
+    "MINT"
+   ]
+  },
+  {
+   "id": "5f2eee8211be",
+   "title": "LYTE After The GoPro Absurdity: 2 Reasons To Follow It And 1 Fear",
+   "link": "https://seekingalpha.com/article/4981477-lyte-after-the-gopro-absurdity-2-reasons-to-follow-it-and-1-fear?source=feed_all_articles",
+   "summary": "",
+   "article_text": "",
+   "source": "Seeking Alpha",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "neutral",
+   "domain": "seekingalpha.com",
+   "published": "2027-01-02T07:12:02+00:00",
+   "tickers": []
+  },
   {
    "id": "7cc37ca96b20",
    "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
@@ -15,6 +45,20 @@
    "sentiment": "positive",
    "domain": "cnbc.com",
    "published": "2027-01-02T07:11:40+00:00",
+   "tickers": []
+  },
+  {
+   "id": "70781fd5c760",
+   "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+   "link": "https://www.investing.com/news/commodities-news/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices-5109730",
+   "summary": "",
+   "article_text": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "type": "markets",
+   "sentiment": "neutral",
+   "domain": "investing.com",
+   "published": "2027-01-02T07:06:24+00:00",
    "tickers": []
   },
   {
@@ -44,6 +88,41 @@
    "domain": "seekingalpha.com",
    "published": "2027-01-02T07:01:49+00:00",
    "tickers": []
+  },
+  {
+   "id": "412a5d57c42b",
+   "title": "Stocks Settle Lower as Crude Oil Surges on Iran War Fears",
+   "link": "https://www.nasdaq.com/articles/stocks-settle-lower-crude-oil-surges-iran-war-fears",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed down -0.90% on Thursday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.88%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -1.06%. March E-mini S&P futures (ESH27 ) fell -1.00%, and March E-mini Nasdaq futures...",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "downgrade",
+   "sentiment": "negative",
+   "domain": "nasdaq.com",
+   "published": "2027-01-02T06:59:53+00:00",
+   "tickers": [
+    "QQQ",
+    "NDAQ",
+    "SPY",
+    "DIA"
+   ]
+  },
+  {
+   "id": "5e2e6edd249b",
+   "title": "Soybeans Post New Years Eve Gains, Following Bean Oil Strength and Export Business",
+   "link": "https://www.nasdaq.com/articles/soybeans-post-new-years-eve-gains-following-bean-oil-strength-and-export-business",
+   "summary": "Soybeans rounded out 2026 trade with contracts up 4 ¼ to 12 ¼ cents across the board Thursday, as January rallied back late in the week for just a ½ cent loss on the week. The cmdtyView national average Cash Bean price was up 9 1/2 cents at $12.20 3/4....",
+   "article_text": "",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "type": "stocks",
+   "sentiment": "positive",
+   "domain": "nasdaq.com",
+   "published": "2027-01-02T06:59:53+00:00",
+   "tickers": [
+    "POST"
+   ]
   },
   {
    "id": "25186d003271",
@@ -149,41 +228,6 @@
    "published": "2027-01-02T06:56:37+00:00",
    "tickers": [
     "STX"
-   ]
-  },
-  {
-   "id": "412a5d57c42b",
-   "title": "Stocks Settle Lower as Crude Oil Surges on Iran War Fears",
-   "link": "https://www.nasdaq.com/articles/stocks-settle-lower-crude-oil-surges-iran-war-fears",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed down -0.90% on Thursday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.88%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -1.06%. March E-mini S&P futures (ESH27 ) fell -1.00%, and March E-mini Nasdaq futures...",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "downgrade",
-   "sentiment": "negative",
-   "domain": "nasdaq.com",
-   "published": "2027-01-02T06:53:30+00:00",
-   "tickers": [
-    "QQQ",
-    "NDAQ",
-    "SPY",
-    "DIA"
-   ]
-  },
-  {
-   "id": "5e2e6edd249b",
-   "title": "Soybeans Post New Years Eve Gains, Following Bean Oil Strength and Export Business",
-   "link": "https://www.nasdaq.com/articles/soybeans-post-new-years-eve-gains-following-bean-oil-strength-and-export-business",
-   "summary": "Soybeans rounded out 2026 trade with contracts up 4 ¼ to 12 ¼ cents across the board Thursday, as January rallied back late in the week for just a ½ cent loss on the week. The cmdtyView national average Cash Bean price was up 9 1/2 cents at $12.20 3/4....",
-   "article_text": "",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "type": "stocks",
-   "sentiment": "positive",
-   "domain": "nasdaq.com",
-   "published": "2027-01-02T06:53:30+00:00",
-   "tickers": [
-    "POST"
    ]
   },
   {
@@ -1567,20 +1611,6 @@
    "sentiment": "neutral",
    "domain": "seekingalpha.com",
    "published": "2027-01-02T04:45:00+00:00",
-   "tickers": []
-  },
-  {
-   "id": "70781fd5c760",
-   "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
-   "link": "https://www.investing.com/news/commodities-news/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices-5109730",
-   "summary": "",
-   "article_text": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "type": "markets",
-   "sentiment": "neutral",
-   "domain": "investing.com",
-   "published": "2027-01-02T04:42:17+00:00",
    "tickers": []
   },
   {
@@ -8711,37 +8741,10 @@
    "domain": "biztoc.com",
    "published": "2027-01-01T19:09:07+00:00",
    "tickers": []
-  },
-  {
-   "id": "4cdf1b732497",
-   "title": "Here's How Much to Put Into These 4 High-Yield Financial Stocks to Collect $1,000 a Month in 2027",
-   "link": "https://biztoc.com/x/b465b5af382aaa09?ref=rss",
-   "summary": "Dividends are one of the simplest ways to build passive income. A good payer sends you cash on a schedule, whether the stock rises or falls in any given month, so you don't have to watch every swing in the market. The catch is that the dividend is never guaranteed. Companies can only keep paying…",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2027-01-01T19:09:04+00:00",
-   "tickers": []
-  },
-  {
-   "id": "723b620c8b74",
-   "title": "Bringing in the New Year with a Boom!",
-   "link": "https://biztoc.com/x/983d42d9a526b641?ref=rss",
-   "summary": "",
-   "article_text": "",
-   "source": "BizToc",
-   "category": "aggregator",
-   "type": "aggregator",
-   "sentiment": "neutral",
-   "domain": "biztoc.com",
-   "published": "2027-01-01T19:09:02+00:00",
-   "tickers": []
   }
  ],
  "ticker_names": {
+  "MINT": "PIMCO Enhanced Short Maturity Active Exchange-Traded Fund",
   "FTEC": "Fidelity MSCI Information Technology Index ETF",
   "VYMI": "Vanguard International High Dividend Yield ETF",
   "PFF": "iShares Preferred and Income Securities ETF",
